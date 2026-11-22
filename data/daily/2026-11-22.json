@@ -1,0 +1,244 @@
+{
+  "date": "2026-11-22",
+  "generatedAt": "2026-11-22T01:46:55.775Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37581&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "추론 칩을 바이브 코딩하기",
+      "url": "https://news.hada.io/topic?id=37581&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37581&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-21T23:38:47+09:00",
+      "snippet": "FPGA 개발 경험이 없는 상태에서 회로 구성을 바꿀 수 있는 AWS FPGA에 코딩 에이전트로 LLM 추론을 구현 함. 기준 출력과 비트 단위로 일치하는 최초 구현보다 약 33배 빠른 초당 213토큰 에 도달 Conductor에서 며칠간 실행한 에이전트는 수백 차례 실험하며 누적 약 300만 줄의 코드 를 작성하고 3,000만 줄의 출력 파일을 분석했으며, 토큰 비용으로 약 1만 달러 를 사용함 성능 향상은 한두 번의 큰 변화보다 메모리 접근, 병렬화, 파이프라인, 추측 디코딩 의 점진적 개선이 누적된 결과이며, 최종 속도는 213.13토큰/초 에 도달함 동일한 …",
+      "oneLineKo": "코딩 에이전트로 AWS FPGA에 LLM 추론 구현해 213배속 달성",
+      "summaryKo": "FPGA 개발 경험 없이 코딩 에이전트를 이용해 AWS FPGA 상에서 LLM 추론을 구현한 사례입니다. Conductor에서 며칠간 실행된 에이전트는 수백 차례 실험을 통해 약 300만 줄의 코드를 작성하고 3,000만 줄의 출력을 분석했으며, 토큰 비용으로 약 1만 달러를 사용했습니다. 그 결과 초당 213.13토큰 처리 속도에 도달해 최초 구현 대비 약 33배 빠른 성능을 달성했으며, 이는 메모리 접근, 병렬화, 파이프라인, 추측 디코딩 등 점진적 개선이 누적된 결과입니다.",
+      "tags": [
+        "fpga",
+        "llm-inference",
+        "coding-agent"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50583761",
+      "title": "Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?",
+      "url": "https://news.ycombinator.com/item?id=50583761",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50583761",
+      "publishedAt": "2026-11-20T23:18:32Z",
+      "score": 613,
+      "comments": 683,
+      "snippet": "I&#x27;m Senior software engineer in the US (DMV area), with 15y of experience. Worked for Fortune 50+ company and bunch of mid-size companies. Been unemployed for 2y and can&#x27;t find a job, within those 2 years, I pretty much spent my savings that I&#x27;ve saved through years, maybe have 4-5 months left to support my household. Currently, I tutor math and probably about to start working as manager in pizzaria.<p>In Jan 2025, I quit from a mid-size insurance tech company(1000+) after working there for almost 4y, because I was tipped off the they were about to start layoffs and they did. Well, since then I have zero luck finding any job in SWE.<p>At this point, I have massive gap in my resume that I can&#x27;t explain to recruiters, I can still code (C#&#x2F;.NET&#x2F;AWS) and learned the AI, but who cares if date of my last employment is Jan2025. What should I do ?<p>If you have an alternative path (something completely different from SWE or SWE adjacent) that pays &quot;well&quot;, I would like to hear.",
+      "oneLineKo": "15년차 美 엔지니어, 2년 실업 끝에 생계 위기 호소",
+      "summaryKo": "미국 DMV 지역의 15년 경력 시니어 소프트웨어 엔지니어가 2년간 구직에 실패해 저축을 거의 소진했다고 토로했다. 2025년 1월 레이오프를 예상해 중견 보험기술회사를 퇴사한 후 C#/.NET/AWS 경력과 AI 학습에도 불구하고 구직에 어려움을 겪고 있으며, 현재 수학 과외와 피자가게 매니저직을 고려 중이다. 이력서 공백을 설명하기 어렵다고 하며, SWE 외 괜찮은 보수의 대안 커리어에 대한 조언을 구하는 Ask HN 게시글이다.",
+      "tags": [
+        "career",
+        "software-engineering",
+        "job-market"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37600&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "UI SDK - AI 에이전트가 UI의 기본 동작을 조합해 컴포넌트를 만드는 라이브러리",
+      "url": "https://news.hada.io/topic?id=37600&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37600&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-22T09:30:02+09:00",
+      "snippet": "AI 에이전트가 UI의 기본 동작을 조합해 맞춤형 컴포넌트를 만드는 라이브러리 팝업 열기, 항목 선택, 입력한 글자로 항목 찾기 를 재사용해 Select부터 자동완성, 콤보박스, 사용자 선택기까지 제작 50개 이상의 동작 제공. 키보드 탐색, 포커스 관리, 드래그 앤 드롭, 크기 조절, 화면 확대와 축소 등을 처리 직접 구현하기 까다로운 키보드 조작과 스크린 리더 지원을 재사용 하고, 완성한 컴포넌트의 접근성을 검사하는 테스트 도구도 제공 React, Vue, Svelte, Solid, Web Components 지원 . 같은 동작 정의를 각 프레임워크에서 렌더링 …",
+      "oneLineKo": "AI 에이전트용 UI 기본 동작 조합 라이브러리",
+      "summaryKo": "UI SDK는 팝업 열기, 항목 선택, 글자로 항목 찾기 등 재사용 가능한 기본 동작을 조합해 Select, 자동완성, 콤보박스 등 맞춤형 컴포넌트를 만드는 라이브러리입니다. 키보드 탐색, 포커스 관리, 드래그 앤 드롭, 크기 조절 등 50개 이상의 동작을 제공하며, 접근성 구현이 까다로운 키보드 조작과 스크린 리더 지원을 재사용하고 접근성 검사 테스트 도구도 포함합니다. React, Vue, Svelte, Solid, Web Components 등 다양한 프레임워크에서 동일한 동작 정의를 렌더링할 수 있습니다.",
+      "tags": [
+        "ui-library",
+        "accessibility",
+        "frontend"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50589618",
+      "title": "Lean verification of the Riemann Hypothesis",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50589618",
+      "publishedAt": "2026-11-21T14:36:45Z",
+      "score": 830,
+      "comments": 679,
+      "snippet": "Lean verification of the Riemann Hypothesis | Lean community blog Skip to main content Lean community blog Main site Archive Tags About RSS feed Lean verification of the Riemann Hypothesis Lean and Mathlib communities 2026-11-21 13:55 Source Lean verification of the Riemann Hypothesis Joint statement by the Lean and Mathlib communities, endorsed by the Lean FRO and the Mathlib Initiative. On November 20, 2026, Levent Alpöge released a proof of the Riemann Hypothesis as a Lean library comprising 17 million lines of code. We have full confidence that Alpöge's proof of the Riemann Hypothesis is correct, and we congratulate him on this achievement. Our rationale is outlined below. The codebase depends directly only on Mathlib. Over the past day, the Lean and Mathlib communities have rallied to verify the proof's correctness. We hereby certify that both the statement and the proof of the Riemann Hypothesis are correct. The four criteria in https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/ are all satisfied. The statement of the Riemann Hypothesis is correct. This statement is part of Mathlib: RiemannHypothesis and has been carefully vetted by experts in Lean and number theory. Alpöge’s library compiles correctly. By now, dozens of people have reported correct compilation of the codebase, reproducing the same raw proof export file. The library compiles without errors or build failures. The code proves the correct statement. Crucially, the community has added a file that isolates the statement of the Riemann Hypothesis and imports only Mathlib. That statement was compared against the theorem proved by Alpöge using two independent tools ( comparator and con-leche –compare ), both confirming that the theorem proved in Alpöge’s library is exactly Mathlib’s statement of the Riemann Hypothesis. The Lean proof is valid. The exported raw proof has been checked by several proof checkers, including Lean’s official kernel, the con-leche and con-ron checkers, and several independent checkers contributed by third parties and implemented in different programming languages. The checkers con-leche and con-ron come with a formal proof, relative to set theory, that they cannot accept a false proof, thus addressing concerns that Lean’s logic itself might have flaws that the proof could exploit. An extensive overview is available at https://math.mit.edu/~drew/grh/ . These checks ran on an inert export of the proof, out of reach of hypothetical malicious code in the Lean proof sources. Thanks are owed to everyone in the community who provided resources for the verification. We look forward to all the activity in the mathematical community that will help explain the new ideas in this proof. Previous post Contents © 2026 The Lean prover community - Powered by Nikola",
+      "oneLineKo": "리만 가설, Lean으로 증명 검증 완료",
+      "summaryKo": "2026년 11월 20일 Levent Alpöge가 리만 가설에 대한 증명을 1700만 줄 규모의 Lean 라이브러리로 공개했다. Lean 및 Mathlib 커뮤니티는 진술문의 정확성, 코드 컴파일 성공, 증명된 명제가 Mathlib의 리만 가설 진술과 정확히 일치함, 그리고 여러 독립적인 증명 검사기를 통한 검증까지 네 가지 기준을 모두 충족했다고 발표했다. con-leche와 con-ron 같은 검사기는 집합론에 대해 상대적으로 거짓 증명을 수용할 수 없음이 형식적으로 증명되어 있어 Lean 논리 자체의 결함 악용 가능성도 배제했다. 커뮤니티는 이번 증명에 담긴 새로운 아이디어를 수학계가 이해하는 데 도움이 될 활동을 기대한다고 밝혔다.",
+      "tags": [
+        "lean",
+        "formal-verification",
+        "mathematics"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37602&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Astra 6.2와 Sol 6.2, SimpleBench에서 부진",
+      "url": "https://news.hada.io/topic?id=37602&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37602&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-22T10:32:10+09:00",
+      "snippet": "일상적 추론을 평가하는 SimpleBench에서 GPT-6.2 Astra는 77.3% , GPT-6.2 Sol은 69.9% 를 기록해 각각 17위와 30위에 머무름 SimpleBench 는 고등학교 수준의 비전문 지식으로 풀 수 있는 객관식 텍스트 벤치마크로, 200개가 넘는 문항을 통해 시공간 추론, 사회적 지능, 함정 질문 대응 능력을 평가함 인간 기준 점수는 83.7% 로 두 모델보다 높지만, 이 기준은 참가자 9명 의 소규모 표본에 기반함 GPT-6.2 Astra Pro 도 79.2%로 인간 기준에 미치지 못했으며, 표에 있는 GPT-6 Astra Pro의 86.5%보다 낮음 선두인 Claude Fable 5.2는 94 …",
+      "oneLineKo": "GPT-6.2 Astra·Sol, SimpleBench서 인간 기준 밑돌며 부진",
+      "summaryKo": "일상 추론 평가 벤치마크인 SimpleBench에서 GPT-6.2 Astra는 77.3%(17위), GPT-6.2 Sol은 69.9%(30위)를 기록했다. 소규모 표본(9명) 기반 인간 기준 점수 83.7%에 두 모델 모두 못 미쳤으며, GPT-6.2 Astra Pro도 79.2%로 인간 기준에 미달했다. 이는 이전 버전인 GPT-6 Astra Pro의 86.5%보다 낮은 수치로, 선두는 Claude Fable 5.2가 94%대를 기록하며 차지했다.",
+      "tags": [
+        "llm",
+        "benchmark",
+        "gpt"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50532613",
+      "title": "Brazil's tax authority open-sources its tax calculator on GitHub under MIT",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50532613",
+      "publishedAt": "2026-11-17T15:22:57Z",
+      "score": 751,
+      "comments": 241,
+      "oneLineKo": "브라질 국세청, 세금 계산기 소스코드 MIT 라이선스로 공개",
+      "summaryKo": "브라질 연방 국세청(Receita Federal)이 자체 세금 계산기 소스코드를 GitHub에 MIT 라이선스로 공개했다. 이는 세제 개혁의 투명성을 높이기 위한 조치로 소개되었다. 제목 기준으로 공개된 저장소의 구체적 기능이나 활용 범위는 본문에서 확인되지 않는다.",
+      "tags": [
+        "open-source",
+        "github",
+        "govtech"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37594&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "binder.c 제거, Android Binder의 C 구현을 Rust로 대체",
+      "url": "https://news.hada.io/topic?id=37594&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37594&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-22T05:02:02+09:00",
+      "snippet": "Android의 핵심 프로세스 간 통신 드라이버인 Binder의 C 구현이 Linux 7.4에서 제거됨 . 5년 넘게 진행한 Rust 전환이 기존 구현을 대체하는 단계에 도달함 Google 내부 보안팀은 Binder를 운영체제에서 코드 줄 수 대비 CVE가 가장 많은 구성 요소 로 평가함. C 구현에 새 기능을 추가할 때마다 취약점이 계속 생겨, 새 기능은 Rust 구현에만 추가하도록 정책을 바꿈 성능 측면에서 전환의 관건은 처리량보다 꼬리 지연 시간 이었음. 화면 렌더링 경로에 Binder가 들어가므로, 잠금 경합으로 드물게 발생하는 20밀리초 지연도 사용자가 체감할 수 있음 …",
+      "oneLineKo": "Android Binder, C 구현 제거하고 Rust로 완전 대체",
+      "summaryKo": "Android의 핵심 IPC 드라이버인 Binder의 C 구현이 Linux 7.4에서 제거되고, 5년간 진행된 Rust 전환이 완료됐다. Google 보안팀은 Binder를 코드량 대비 CVE가 가장 많은 구성 요소로 평가했으며, 이후 신규 기능은 Rust 구현에만 추가하는 정책으로 전환했다. 성능 측면에서는 처리량보다 꼬리 지연 시간이 핵심 과제였는데, 화면 렌더링 경로에 Binder가 포함되어 잠금 경합으로 인한 드문 20ms 지연도 사용자가 체감할 수 있기 때문이다.",
+      "tags": [
+        "rust",
+        "android",
+        "kernel"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50582069",
+      "title": "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
+      "url": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50582069",
+      "publishedAt": "2026-11-20T21:03:12Z",
+      "score": 605,
+      "comments": 145,
+      "snippet": "Pill to treat pancreatic cancer hailed as ‘biggest breakthrough in decades’ | Pancreas cancer | The Guardian Skip to main content Skip to navigation Close dialogue 1 / 1 Next image Previous image Toggle caption Print subscriptions Newsletters Sign in US US edition UK edition Australia edition Europe edition International edition The Guardian - Back to home The Guardian News Opinion Sport Culture Lifestyle Show more Hide expanded menu News View all News US news US politics Midterms 2026 World news Climate crisis Middle East Ukraine US immigration Soccer Business Environment Tech Science Newsletters The Filter Wellness Opinion View all Opinion The Guardian view Columnists Letters Opinion videos Cartoons Sport View all Sport Soccer NFL Tennis MLB MLS NBA WNBA NHL F1 Golf Culture View all Culture Film Books Music Art & design TV & radio Stage Classical Games Design a better world Lifestyle View all Lifestyle The Filter Wellness Fashion Food Recipes Love & sex Home & garden Health & fitness Family Travel Money Search input google-search Search Support us Print subscriptions Newsletters Download the app Digital Archive Guardian Licensing Live events About Us The Guardian app Video Podcasts Pictures Inside the Guardian Guardian Weekly Crosswords Puzzles & games Corrections Tips Search input google-search Search Digital Archive Guardian Licensing Live events About Us UK UK politics Education Media Society Law Scotland Wales Northern Ireland A year after starting treatment, 76.6% of patients were alive; usually 40-45 % of patients given chemotherapy alone survive a year. Photograph: Jeff Moore/PA View image in fullscreen A year after starting treatment, 76.6% of patients were alive; usually 40-45 % of patients given chemotherapy alone survive a year. Photograph: Jeff Moore/PA Pancreas cancer Pill to treat pancreatic cancer hailed as ‘biggest breakthrough in decades’ Cancer undetectable for one in 12 patients in daraxonrasib trial, while nearly all participants’ tumours stopped growing Helena Horton Fri 20 Nov 2026 04.36 EST Last modified on Sat 21 Nov 2026 00.07 EST Share Prefer the Guardian on Google A pill that can shrink and potentially eliminate pancreas tumours is being hailed as the biggest breakthrough treatment for the cancer in decades. In one in 12 of the patients given the drug, daraxonrasib , during a trial, the cancer became undetectable, and the tumours stopped growing in almost all of the 61 patients. The trial participants had recently been diagnosed with advanced pancreatic cancer that had spread to other parts of the body. Though doctors have said the pill cannot yet be considered a cure, and they do not know how long it can keep the disease at bay, they have said it is encouraging news because it appears it will offer patients more time, even if it does not cause full remission. ‘The undruggable became druggable’: a gamechanging treatment for the world’s deadliest cancer – podcast Read more Half of all people diagnosed with pancreatic c",
+      "oneLineKo": "췌장암 신약 다락손라십, 생존율 대폭 개선",
+      "summaryKo": "신약 다락손라십(daraxonrasib) 임상시험에서 61명의 전이성 췌장암 환자 중 1명꼴로 암이 발견되지 않을 정도로 사라졌고, 거의 모든 환자의 종양 성장이 멈췄다. 치료 시작 1년 후 생존율은 76.6%로, 기존 항암화학요법 단독 치료 시 생존율 40~45%에 비해 크게 높았다. 의료진은 아직 완치로 보기는 이르지만 환자들에게 더 많은 생존 시간을 제공할 수 있는 획기적인 발전이라고 평가했다.",
+      "tags": [
+        "biotech",
+        "cancer-treatment",
+        "clinical-trial"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37590&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "GnuPG의 원격 코드 실행(RCE) 취약점",
+      "url": "https://news.hada.io/topic?id=37590&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37590&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-22T03:35:45+09:00",
+      "snippet": "GPGME 2.3.1 이 조작된 OpenPGP 키로 이중 해제를 유발하는 치명적 보안 취약점 CVE-2026-129975 를 수정함 매우 긴 사용자 ID가 포함된 키로 애플리케이션의 데이터를 유출 할 수 있으며, 원격 코드 실행 가능성도 배제할 수 없어 즉시 업데이트를 권고함 버퍼 재할당 후 오류 등으로 함수가 일찍 반환하면 컨텍스트에 해제된 메모리의 포인터 가 남고, 이후 컨텍스트 정리 과정에서 같은 메모리를 다시 해제함 GPGME 2.3.0 미만 을 공유 라이브러리, DLL 또는 정적 링크로 사용하는 모든 소프트웨어가 영향을 받으며, 2.3.0은 공개 배포된 적 …",
+      "oneLineKo": "GPGME 치명적 취약점, RCE 가능성에 긴급 업데이트 권고",
+      "summaryKo": "GPGME 2.3.1에서 조작된 OpenPGP 키로 인한 이중 해제(double-free) 취약점 CVE-2026-129975가 수정되었습니다. 매우 긴 사용자 ID가 포함된 키를 통해 애플리케이션 데이터 유출이 가능하며, 원격 코드 실행 가능성도 배제할 수 없습니다. 버퍼 재할당 후 오류로 함수가 조기 반환되면 해제된 메모리 포인터가 컨텍스트에 남아 이후 다시 해제되는 구조적 문제가 원인입니다. GPGME 2.3.0 미만 버전을 사용하는 모든 소프트웨어가 영향을 받으므로 즉시 업데이트가 권고됩니다.",
+      "tags": [
+        "gnupg",
+        "vulnerability",
+        "rce"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50588982",
+      "title": "Detonating a pile of lead azide",
+      "url": "https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50588982",
+      "publishedAt": "2026-11-21T13:23:14Z",
+      "score": 521,
+      "comments": 346,
+      "oneLineKo": "아자이드화 납 더미 폭발 실험 소개",
+      "summaryKo": "이 글은 아자이드화 납(lead azide)이라는 1차 기폭제 화합물의 대량 폭발 실험을 다루는 블로그 포스트입니다. 제목만 제공되어 구체적인 실험 방법이나 결과는 알 수 없습니다. 화학 및 폭발물 관련 과학 콘텐츠로 추정됩니다.",
+      "tags": [
+        "chemistry",
+        "science"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37589&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: AriadneNSD - 알고리즘을 NS 차트로 그리는 구조 편집기",
+      "url": "https://news.hada.io/topic?id=37589&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37589&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-22T02:56:31+09:00",
+      "snippet": "알고리즘을 NS 차트 (Nassi–Shneiderman Diagram)로 그리는 웹 편집기, 베타로 공개 NS 차트는 플로우차트와 동일하게 로직을 표현하면서 지면은 훨씬 적게 차지하지만, 손으로는 줄 맞추고 지우기를 반복해야 해서 복잡한 로직은 그리기 어려웠음 저장 형식 .ns.svg 는 NS 차트의 다이어그램 구조를 메타에 포함 하고있는 .svg 파일 README 등 Markdown 문서에 삽입하면 그림으로 보임 AriadenNSD 편집기에서 열면 다이어그램 편집 가능 Claude 스킬 제공: \"이 함수 NS 차트로 그려 줘\"라고 하면 .svg 파일과 AriadenNSD에서 바로 편집 가 …",
+      "oneLineKo": "알고리즘을 NS 차트로 그리는 웹 구조 편집기 공개",
+      "summaryKo": "AriadneNSD는 알고리즘 로직을 플로우차트보다 공간을 덜 차지하는 NS 차트(Nassi-Shneiderman Diagram)로 그릴 수 있는 웹 기반 구조 편집기로 베타 공개되었습니다. 저장 형식은 .ns.svg로, 다이어그램 구조 정보를 메타데이터에 포함한 SVG 파일이라 Markdown 문서에 삽입하면 그림으로 보이고, 편집기에서 열면 다시 편집 가능합니다. 또한 Claude 스킬을 제공해 '이 함수 NS 차트로 그려줘'라고 요청하면 바로 .svg 파일을 생성하고 편집기에서 열어볼 수 있습니다.",
+      "tags": [
+        "developer-tools",
+        "diagram",
+        "visualization"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50575644",
+      "title": "Why there are still no non-WebKit browsers on iOS",
+      "url": "https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50575644",
+      "publishedAt": "2026-11-20T15:03:31Z",
+      "score": 486,
+      "comments": 269,
+      "snippet": "Why there are still no non-WebKit browsers on iOS Why there are still no non-WebKit browsers on iOS | The Mozilla Blog Skip to content Mozilla Internet Culture Life Online Deep Dives Q&As Firefox Privacy & Security Firefox Features Tips and Tricks Firefox AI Mozilla VPN New Products Advertising Principles Our Work Internet Policy From the Team Download Firefox Search Search for: Internet Policy Why there are still no non-WebKit browsers on iOS November 20, 2026 Mozilla Firefox on iPhone is growing fast across the world. This is especially true in the EU since 2024, when the EU Digital Markets Act (DMA) started requiring Apple to let people choose their default browser; millions have picked Firefox, and daily use on iOS has doubled. People want to choose the browser on their phone. But there remains an important limitation to what is available on iPhones: Apple forces all browsers on iOS to be built on Apple’s own browser engine. This has meant that companies like Mozilla cannot easily bring the full range of Firefox features and functionality to iPhone users because many of these are built within our browser engine , Gecko. iPhones and iPads are unique in having this restriction. On all other major operating systems, including Apple’s macOS, people can access the Gecko-powered version of Firefox. As a result of the DMA, Apple began allowing alternative browser engines on iOS in the EU. It published a set of conditions that companies like Mozilla must comply with to bring their own browser engine. At the time we said Apple’s rules made it “as painful as possible” for alternatives like Gecko. In the meantime, Japan also introduced new rules requiring alternative browser engines on iOS. Apple applied very similar conditions in Japan to those in the EU. Nearly three years since Apple introduced these conditions in the EU and almost a year since Japan, not one developer has been able to launch a non-WebKit browser on iOS. The reason is simple: Apple’s conditions remain unworkable. The real test of any rule is whether it delivers the change it was meant to achieve in practice. Compliance on paper alone falls short of that test. Since the DMA came into effect we’ve been working behind the scenes to test and improve Apple’s conditions so that we can bring Gecko to iOS users. Those efforts have so far largely failed. One of the conditions requires us not to disclose non-public information related to the project, but here’s an example of what we are up against: to use Gecko, we can’t simply update the Firefox app people already use and love. We’d have to build a whole separate app, a second Firefox. Then we’d have to ask every Firefox user to download it, move their bookmarks, passwords and history across, and manually switch over, step by confusing step. That’s a lot to ask of people who already made their choice. A significant proportion of people would understandably give up, including many who picked Firefox from the EU’s choice screen. The conditions ",
+      "oneLineKo": "애플 iOS 브라우저 엔진 규제, 여전히 유명무실",
+      "summaryKo": "EU DMA와 일본 규제로 애플이 iOS에서 대체 브라우저 엔진 허용 조건을 공개했지만, 3년이 지나도록 WebKit이 아닌 엔진을 쓰는 브라우저는 하나도 출시되지 못했다. Mozilla는 Gecko 엔진을 iOS에 적용하려 시도했으나, 애플의 조건이 비현실적이어서 기존 Firefox 앱 업데이트가 아닌 완전히 별도의 새 앱을 만들어야 하고, 사용자가 북마크·비밀번호·기록을 수동으로 옮겨야 하는 문제가 있다고 밝혔다. 결국 법적 요건은 충족됐지만 실질적인 선택권 확대로 이어지지 못하고 있다는 비판이다.",
+      "tags": [
+        "ios",
+        "webkit",
+        "dma"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50587875",
+      "title": "My monitor was cutting my download speed by 75%",
+      "url": "https://blog.tymscar.com/posts/studiodisplayethernet/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50587875",
+      "publishedAt": "2026-11-21T10:36:32Z",
+      "score": 485,
+      "comments": 232,
+      "snippet": "My Monitor Was Cutting My Download Speed by 75% :: The Tymscar Blog Tymscar My Monitor Was Cutting My Download Speed by 75% 2026-11-15 Oscar Molnar 8 min read (1684 words) # networking # debugging # apple # macOS # usb # unifi Somehow I am one of those few very lucky people to have the opportunity of owning a 2.5 gig symmetrical line for my internet. But one day, when I wanted to brag to my equally nerdy friends, shock and horror: 600 Mbps down? Luckily my upload speed was still 2.4 Gbps, so I didn&rsquo;t lose all my bragging rights, but that&rsquo;s weird, right? If anything, you&rsquo;d expect the opposite! My ISP is pretty cool. It&rsquo;s run by this one guy (Hey Keith!), and I know I can always message them and they respond promptly, as they did this time. We tried to run through a few debugging steps, they checked on their end, and everything was normal. I tried my work laptop too, same speed. I didn&rsquo;t have time for debugging, because I needed to travel 2000 km to the other side of the continent for a family emergency. But as soon as I got back, I got curious again. What could it be? In retrospect, I now know when it started: when I moved all my connections onto my Studio Display XDR . I wanted to have a one-cable setup, and the monitor offered me that. I&rsquo;ve had it for half a year now, and I don&rsquo;t think I&rsquo;ve ever run a speed test through it. 600 Mbps was more than fast enough for me to never realise I wasn&rsquo;t getting three quarters of the speed I was paying for 🤦 The setup # MacBook Pro M3 Pro 2026 Studio Display XDR, with everything plugged into it so switching laptops is one cable UGREEN USB-C to 2.5G Ethernet adapter, plugged into the display UniFi Dream Router 7, the same one from my WiFi 7 debugging post What I thought was interesting # Pings to other wired computers during a download would fail 10% of the time over Ethernet through the adapter plugged into my screen, and 0% of the time over Wi-Fi. What made it stranger was that there were no dropped frame errors in macOS&rsquo;s logs at all. This was the big hint for me: the adapter was dropping them before the computer could know. I then plugged the adapter straight into my Mac instead of the monitor, and ran an iperf3 server on my UDR 7: 2.3 Gbps. So the cable, the router and the adapter are all fine? What about fast.com? Perfect speeds there too! 2.2 down and 2.3 up when connected straight in. As soon as I connected it to the display, it was back to 600 down again. So it&rsquo;s the display, right? Well, I would find out: sort of yes, sort of no, which is why I wanted to write this blog post. I couldn&rsquo;t find anything online explaining the exact cause, and it&rsquo;s quite a cool reason. The driver and flow control # The adapter uses a Realtek RTL8156B, which on macOS binds to Apple&rsquo;s generic USB networking driver. But Realtek ship their own driver on their website , so I thought I&rsquo;d give that a go! I installed it and, to my surprise,",
+      "oneLineKo": "스튜디오 디스플레이 USB 허브가 다운로드 속도 75% 저하 원인",
+      "summaryKo": "작성자는 2.5기가 대칭형 인터넷 회선에서 다운로드 속도가 600Mbps로 제한되는 문제를 겪었다. 디버깅 결과 Apple Studio Display XDR에 연결된 UGREEN USB-C to 2.5G 이더넷 어댑터가 원인으로 밝혀졌으며, Realtek RTL8156B 칩이 macOS 기본 드라이버와 결합될 때 플로우 컨트롤 문제로 패킷이 드롭되는 것이 핵심이었다. 어댑터를 Mac에 직접 연결하면 정상 속도가 나왔지만 모니터를 통하면 속도가 저하됐다. Realtek 자체 드라이버를 설치해 문제를 해결하려는 과정을 블로그에 기록했다.",
+      "tags": [
+        "usb",
+        "networking",
+        "macos"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50591853",
+      "title": "Inkling-2-Mini in 5.4 GB Memory",
+      "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50591853",
+      "publishedAt": "2026-11-21T18:02:19Z",
+      "score": 356,
+      "comments": 91,
+      "snippet": "GitHub - ShinMegamiBoson/lookatmyquant: A quantization compiler that delivers 12× lower KL than Q4_K_M at the same file size · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Team Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} ShinMegamiBoson lookatmyquant Repository navigation Code Issues 1 ( 1 ) Pull requests 1 ( 1 ) Actions Projects Security and quality Insights More items lookatmyquant Public Notifications You must be signed in to change notification settings Fork 10 ( 10 ) Star 287 ( 287 ) You must be signed in to star a repository About A quantization compiler that delivers 12× lower KL than Q4_K_M at the same file size lookatmyquant.pages.dev Resources Readme MIT license Activity Stars 287 stars Watchers 1 watching Forks 10 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 39 Commits 39 Commits Folders and files Name Name Last commit message Last commit date cache/ codes cache/ codes drafter drafter opgraph opgraph results results runtime_mlx runtime_mlx site site site2 site2 tests tests .gitignore .gitignore LICENSE LICENSE README.md README.md analyze_compiler.py analyze_compiler.py calc_check.py calc_check.py checked_solutions.py checked_solutions.py compiler.py compiler.py compiler_arch.py compiler_arch.py compiler_artifact.py compiler_artifact.py eval_tasks.",
+      "oneLineKo": "양자화 컴파일러로 Inkling-2-Mini를 5.4GB에 구동",
+      "summaryKo": "GitHub 프로젝트 'lookatmyquant'는 동일한 파일 크기에서 Q4_K_M 대비 KL divergence를 12배 낮추는 양자화 컴파일러입니다. 이를 통해 Inkling-2-Mini 모델을 5.4GB 메모리에서 실행할 수 있다고 소개합니다. 저장소에는 컴파일러, 연산 그래프, MLX 런타임 등 관련 코드가 포함되어 있습니다.",
+      "tags": [
+        "quantization",
+        "llm",
+        "mlx"
+      ]
+    }
+  ]
+}
