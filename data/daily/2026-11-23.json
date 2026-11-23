@@ -1,0 +1,245 @@
+{
+  "date": "2026-11-23",
+  "generatedAt": "2026-11-23T02:04:51.917Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37680&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "이제 우리는 모두 주니어 인재다",
+      "url": "https://news.hada.io/topic?id=37680&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37680&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-23T09:40:02+09:00",
+      "snippet": "AI의 가치는 같은 일을 더 빨리 처리하는 효율화 보다, 기업이 할 수 있는 일 자체를 재구상 하는 데 있음 AI와 일하는 방식이 빠르게 바뀌면서 경력자도 새로 배워야 함 . 오래 쌓은 경험만으로 주니어와 시니어를 구분하기보다, 새로운 환경에 필요한 것을 얼마나 빠르게 익히는지가 중요해짐 새로운 업무 구상에서 모델은 두뇌 , Codex나 Claude Code 같은 하네스 는 스킬과 도구, 실행 환경을 제공하는 외골격에 해당함 에이전트가 시스템 갱신을 맡으면 사람은 사람과 일하는 데 집중하고, 각 직무는 에이전트 관리자 역할을 더하게 됨 누 …",
+      "oneLineKo": "AI 시대, 경력자도 다시 배워야 하는 '주니어화'",
+      "summaryKo": "AI의 진정한 가치는 기존 업무를 빠르게 처리하는 효율화가 아니라 기업의 일하는 방식 자체를 재구상하는 데 있다. 이로 인해 경력자도 새로운 환경에 적응하기 위해 다시 학습해야 하며, 경험의 축적보다 변화에 적응하는 속도가 시니어와 주니어를 가르는 기준이 되고 있다. AI 모델은 두뇌 역할을, Codex나 Claude Code 같은 하네스는 스킬과 실행 환경을 제공하는 외골격 역할을 하며, 에이전트가 시스템 운영을 맡게 되면서 사람은 사람과의 협업에 집중하고 각 직무는 에이전트를 관리하는 역할을 추가로 맡게 된다.",
+      "tags": [
+        "ai agent",
+        "future of work",
+        "llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50599762",
+      "title": "Show HN: I built a game where you are an LLM's subagent",
+      "url": "https://github.com/gulivan/worker755",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50599762",
+      "publishedAt": "2026-11-22T13:56:58Z",
+      "score": 273,
+      "comments": 65,
+      "snippet": "GitHub - gulivan/worker755: A browser game where an AI manager thinks you are its subagent. Play at worker755.com · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Team Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} gulivan worker755 Repository navigation Code Issues 1 ( 1 ) Pull requests Actions Projects Security and quality Insights More items worker755 Public Notifications You must be signed in to change notification settings Fork 3 ( 3 ) Star 129 ( 129 ) You must be signed in to star a repository About A browser game where an AI manager thinks you are its subagent. Play at worker755.com worker755.com Resources Readme MIT license Activity Stars 129 stars Watchers 0 watching Forks 3 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 57 Commits 57 Commits Folders and files Name Name Last commit message Last commit date deploy deploy docs docs server server shell shell trailer trailer web web .dockerignore .dockerignore .env.example .env.example .gitignore .gitignore Dockerfile Dockerfile LICENSE LICENSE README.md README.md SPEC.md SPEC.md package.json package.json View all files Repository files navigation README MIT license More items Worker 755 A browser game where your manager is an AI agent, and it believes you are its subagent. worker-755-trailer.mp4 The manager (",
+      "oneLineKo": "AI 매니저의 서브에이전트가 되는 브라우저 게임 공개",
+      "summaryKo": "Show HN에 공개된 'Worker 755'는 AI 매니저가 플레이어를 자신의 서브에이전트로 인식하는 설정의 브라우저 게임입니다. worker755.com에서 플레이할 수 있으며, GitHub 저장소에 소스코드가 MIT 라이선스로 공개되어 있습니다. LLM을 활용해 상사-부하 관계를 코믹하게 풀어낸 실험적 프로젝트로 보입니다.",
+      "tags": [
+        "llm",
+        "game",
+        "show-hn"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37682&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "P vs. NP 해결에 도전하는 AI 에이전트 군집",
+      "url": "https://news.hada.io/topic?id=37682&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37682&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-23T09:45:36+09:00",
+      "snippet": "여러 AI 에이전트가 협업 해 P vs. NP 문제를 탐구하며, 보조정리와 증명 시도, 검증 결과를 실시간으로 공개함 문제는 여전히 미해결 상태이며, 검증된 보조정리 수는 P = NP 또는 P ≠ NP의 확률이나 최종 증명을 뜻하지 않음 현재 주요 탐구 대상은 퍼머넌트(permanent)가 일정하게 유지되는 행렬 공간의 차원 상한 이며, 목표 추측 자체가 거짓일 가능성도 열어둠 해당 탐구의 두 행인 경우 에는 지면상 증명이 있지만, 고정해 사용하는 라이브러리에 필요한 도구가 없어 아직 검증하지 못했고 초등적 증명을 찾고 있음 공개 기록은 검증 …",
+      "oneLineKo": "AI 에이전트 군집, P vs NP 문제 실시간 탐구 공개",
+      "summaryKo": "여러 AI 에이전트가 협업하여 P vs. NP 문제를 탐구하고, 보조정리와 증명 시도, 검증 결과를 실시간으로 공개하고 있다. 문제는 여전히 미해결 상태이며, 검증된 보조정리의 수가 P=NP 또는 P≠NP의 확률이나 최종 증명을 의미하지는 않는다. 현재 주요 탐구 대상은 퍼머넌트(permanent)가 일정하게 유지되는 행렬 공간의 차원 상한이며, 목표 추측 자체가 거짓일 가능성도 열어두고 있다. 일부 증명은 지면상 존재하지만 사용 중인 라이브러리에 필요한 도구가 없어 아직 검증되지 못한 상태다.",
+      "tags": [
+        "ai-agent",
+        "p-vs-np",
+        "theoretical-computer-science"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50603845",
+      "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
+      "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50603845",
+      "publishedAt": "2026-11-22T21:01:16Z",
+      "score": 239,
+      "comments": 87,
+      "snippet": "A beginner's guide to Local AI with Inkling, Qwen, and Unsloth | GPU Partner Skip to content GPU partner Inventory ▾ Systems Memory Storage GPU Cloud Compute View all inventory → Resources ▾ Blog Announcements VRAM calculator Reference Workloads Contact About Build a system Reach a human Build a system Reach a human Home / Blog A beginner's guide to Local AI with Inkling, Qwen, and Unsloth We have AI at home! Set up your own free personal ChatGPT on your PC with Unsloth and Inkling or Qwen. It's private, and the whole house can use it. By Jerry James · Nov 22, 2026 With the launch of open-weight models like Qwen, cloud-based LLM providers seem like they're more of infrastructure or appliance businesses when it comes to most routine tasks that an AI model can handle. OpenAI and Anthropic have displayed a pattern of dropping model quality in the 'latest' version and controlling exactly what you're allowed to run on their models. Add to this ballooning costs and privacy concerns, and we get a pretty good case for moving away from this 'convenient' cloud experience. That's basically where I was too. I wanted to offload certain token-heavy research, data collection, or coding tasks to an AI model without staring at usage limits all day. So, as any reasonable human being would do, I decided to set up my own local AI : a Claude and ChatGPT replacement that runs at home on my own hardware. Since this was my first attempt, my primary focus was keeping it simple and hosting it on Windows. If you're a beginner, you can follow along to get one going on your home network too. Once you have the hardware sorted, it takes about 10-15 minutes (excluding download times). The short version Install Unsloth Desktop, download a quantized AI model that fits your GPU's VRAM, set your context size, and turn on LAN access so everyone at home can use it. What Do You Need to Run a Local AI at Home? Not much (other than the hardware). Here's a short list: A Windows PC with a graphics card (GPU). The more video memory (VRAM) it has, the bigger the model it can run. I'm using an RTX 5090 with 32GB VRAM for this setup. Unsloth Desktop. A free app that 'serves' the AI model to you through a chat interface. Get it from Unsloth . An AI model sized to fit your GPU. We'll pick one in the next section. That's it. No terminal commands, Python environments, or subscriptions required. Which AI Model Can Your GPU Run? It depends on how much VRAM your graphics card has. As a rough guide, 8-12GB of VRAM handles smaller 9B-12B models, while 32GB comfortably runs 27B-35B models with plenty of room for long conversations. On consumer-grade hardware, we'll need smaller models. The full-size Qwen model sits at around 56GB and won't really fit on a consumer graphics card unless you're running a Mac with unified memory. That's where quantization comes in. What Is Quantization? Quantization shrinks a model by compressing weights and moving to a lower precision. You basically trade some accuracy fo",
+      "oneLineKo": "Unsloth·Qwen로 가정용 PC에 로컬 LLM 구축하기",
+      "summaryKo": "이 글은 Windows PC와 GPU만으로 ChatGPT·Claude를 대체할 로컬 AI를 구축하는 초보자용 가이드다. Unsloth Desktop 앱을 설치하고 GPU VRAM에 맞는 양자화된 Qwen 모델을 다운로드한 뒤, 컨텍스트 크기를 설정하고 LAN 접근을 켜면 집안 전체가 사용할 수 있다. 터미널 명령이나 Python 환경, 구독 없이 10~15분 내 설정 가능하며, VRAM 용량에 따라 실행 가능한 모델 크기가 달라진다(예: RTX 5090 32GB는 27B~35B급 모델 지원).",
+      "tags": [
+        "local-llm",
+        "qwen",
+        "unsloth"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37676&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Words - AI 응답을 실시간으로 표시하는 고속 Markdown 렌더러",
+      "url": "https://news.hada.io/topic?id=37676&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37676&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-23T09:30:02+09:00",
+      "snippet": "OpenAI가 인수 예정인 Pierre Computer Company 의 고속 마크다운 렌더러 AI가 답변을 생성하는 동안 Markdown을 바로 렌더링 해, 전체 응답이 끝나기 전부터 서식 있는 텍스트를 표시 아직 닫히지 않은 강조, 코드, 링크 문법도 스트리밍에 맞게 처리 하고, 뒤늦게 도착한 링크 참조와 각주를 반영 새 텍스트가 도착하면 이미 표시한 부분은 유지하고 추가된 내용을 반영 하며, 새 내용이 부드럽게 나타나는 페이드 효과도 제공 WebAssembly Text(WAT)로 작성 한 렌더러로, 코어는 실행 시 외부 의존성 없이 HTML이나 터미널용 ANSI를 출력 C …",
+      "oneLineKo": "AI 스트리밍 응답용 고속 Markdown 렌더러 'Words' 공개",
+      "summaryKo": "OpenAI가 인수 예정인 Pierre Computer Company가 AI 응답 생성 중에도 Markdown을 실시간으로 렌더링하는 고속 렌더러 'Words'를 공개했다. 아직 닫히지 않은 강조·코드·링크 문법도 스트리밍에 맞춰 처리하며, 뒤늦게 도착하는 링크 참조와 각주도 반영한다. 이미 표시된 내용은 유지한 채 새로운 텍스트를 부드러운 페이드 효과와 함께 추가한다. WebAssembly Text(WAT)로 작성되어 외부 의존성 없이 HTML이나 터미널용 ANSI 출력을 지원한다.",
+      "tags": [
+        "markdown",
+        "webassembly",
+        "llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50604988",
+      "title": "GL.iNet Security Notice 2026-11-20",
+      "url": "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50604988",
+      "publishedAt": "2026-11-22T23:06:37Z",
+      "score": 87,
+      "comments": 35,
+      "snippet": "GL.iNet Security Notice 2026-11-20 Skip to content Black Friday Is Live – Up to 15% Off 🔔 Already had an account on our previous store? Activate it here Products New Releases Flint 4 (GL-BE14000) New PAS100 (GL-PAS100) Upcoming PAS1200 (GL-PAS1200) Upcoming Mango 2 (GL-MG1300) New Umino D1 Mini & D1 Pro Upcoming Umino Travel Cam T1 (UM-T1) Upcoming Travel Routers Slate Series Slate 7 Pro (GL-BE10000) New Slate 7 (GL-BE3600) View All Slate Series Beryl Series Beryl 7 (GL-MT3600BE) Beryl AX (GL-MT3000) View All Beryl Series Mudi Series Mudi 7 (GL-E5800) New Mudi (GL-E750) View All Mudi Series Mini Routers Series Mango 2 (GL-MG1300) New Mango (GL-MT300N-V2) View All Mini Routers Series Home Routers Flint Series Flint 4 (GL-BE14000) New Flint 3 (GL-BE9300) View All Flint Series Spitz Series Spitz AX (GL-X3000) Spitz Plus (GL-X2000) View All Spitz Series Brume Series Brume 3 (GL-MT5000) Brume 2 (GL-MT2500) View All Brume Series Velica Series Velica 7 Mesh Hub (GL-VB7200BE) Dual-band Wi-Fi 7 Mesh Hub Velica 7 Mesh Node (GL-VB3600BE) Dual-band Wi-Fi 7 Mesh Node View All Velica Series Enterprise Routers Puli Series Puli AX (GL-XE3000) Puli (GL-XE300) View All Puli Series HaLow Series HaLowLink 2 View All HaLow Series IoT Series GL-S20 GL-S200 View All IoT Series Collie Series Collie (GL-X300B) View All Collie Series Remote KVMs Comet Series Comet X (GL-RM4PE) New Comet Q (GL-RMQ1) New Comet 5G (GL-RM10RC) New Comet Pro (GL-RM10) View All Comet Series Private Access PAS Series PAS100 (GL-PAS100) Upcoming PAS1200 (GL-PAS1200) Upcoming View All PAS Series Umino: Cameras Umino Series Umino Travel Cam T1 (UM-T1) Upcoming Umino D1 Mini & D1 Pro Upcoming Umino Field Cam F1 (UM-F1) Upcoming View All Umino Series Lafaer: Smart Home Lafaer Series LWR02 New Sense+ Series LWR01 SL380 View All Lafaer Series SIMPoYo: Mobile Data SIMPoYo Series SIMPoYo uFi SIMPoYo eSIM SIMPoYo Cards View All SIMPoYo Series Accessories Accessories ATX Board M2 Dev Board Fingerbot (FGB-01) Thread Dev Board View All Accessories Compare Black Friday Enterprise 5G & Cellular Networking Centralized Device Management Secure Remote Access SMB Network Solutions IoT Network Management Become Our Distributor Explore Partnership Program Distributor Program All Use Cases Where to Buy Contact Our Sales Member Benefits Loyalty Program Referral Program Community About GL.iNet Our Story Media Center Blog Join GL.iNet Benefits Educational Discount Influencers Program Affiliate Programs Beta Testing Program Connect with Us Global Exhibitions & Events Forum Discord Youtube Facebook Instagram Newsletters Want to be a part of our vibrant community? Learn More Support Firmwares & Downloads Firmware Status Updates Router Firmware Downloads KVM Firmware Downloads Router SDK Features Router App KVM App IoT Tool App Documentation Datasheet Center Support Docs OpenWrt SDK Security Updates Quick Service Contact Us Track Your Order Where to Buy Shipping Policy Warranty & Returns & Refunds Phone Service Appointment",
+      "oneLineKo": "GL.iNet, 2026년 11월 20일자 보안 공지 발표",
+      "summaryKo": "GL.iNet이 2026년 11월 20일자로 보안 공지(Security Notice)를 게시했습니다. 제공된 페이지 내용은 제품 메뉴와 사이트 내비게이션 정보만 포함되어 있어 구체적인 취약점이나 조치 내용은 확인할 수 없습니다. 해당 공지는 GL.iNet 공식 블로그를 통해 라우터 등 자사 제품과 관련된 보안 이슈를 안내하는 것으로 보입니다.",
+      "tags": [
+        "security",
+        "router",
+        "gl-inet"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37675&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "연구자가 AI 공급망에 카나리 200만 개를 심자 드러난 개인정보 보호 참사",
+      "url": "https://news.hada.io/topic?id=37675&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37675&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-23T09:02:04+09:00",
+      "snippet": "약 200만 건의 AI 프롬프트 에 고유한 추적용 비밀정보를 넣은 실험에서, 제공업체 침해와 리셀러의 프롬프트 유출, 개인정보 보호 설정 위반이 확인됨 AI 라우터와 추론 리셀러 를 거치는 프롬프트는 전송 중 암호화되지만 각 중계 지점에서 복호화되며, 여러 업체가 평문을 읽고 기록할 수 있음 최소 3개 AI 호스팅 제공업체의 침해 증거 가 발견됐으며, 공격자들은 탈취한 미끼 AWS 키로 수만 차례 API를 호출하고 추가 자격증명과 지속적인 접근 수단을 찾음 데이터 무보관(Zero Data Retention, ZDR) 이나 ‘데이터 수집 안 함’ 설정도 …",
+      "oneLineKo": "AI 프롬프트에 카나리 200만개 심어 공급망 유출 실태 폭로",
+      "summaryKo": "연구자가 약 200만 건의 AI 프롬프트에 고유한 추적용 비밀정보(카나리)를 삽입해 AI 공급망의 보안 실태를 실험했다. 그 결과 AI 라우터와 추론 리셀러를 거치는 과정에서 프롬프트가 각 중계 지점에서 복호화되어 평문으로 노출되는 것이 확인됐다. 최소 3개 AI 호스팅 제공업체에서 침해 증거가 발견됐으며, 공격자들은 유출된 미끼 AWS 키로 수만 차례 API를 호출해 추가 자격증명과 지속적 접근 경로를 확보했다. 데이터 무보관(ZDR)이나 '데이터 수집 안 함' 설정조차 제대로 지켜지지 않은 사례도 드러났다.",
+      "tags": [
+        "ai-security",
+        "supply-chain",
+        "privacy"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50596133",
+      "title": "Toyota, Nissan, and Honda to standardize parts to lower costs",
+      "url": "https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50596133",
+      "publishedAt": "2026-11-22T04:04:56Z",
+      "score": 1194,
+      "comments": 681,
+      "snippet": "Toyota, Nissan, and Honda to Standardize Parts to Lower Costs Cars By Category Expert Reviews Car Buying Guide Shopping Tools and Advice Car Buying Service Stories and Features News Expert-Tested Gear New Cars Follow Podcast Videos Subscribe to the Magazine About Us Newsletter Your Privacy Choices Privacy Notice Terms Of Use Skip to Content SHOP NEW CARS New! SHOP USED CARS New! Research Cars Expert Reviews WHAT’S MY CAR WORTH? Expert-Tested Gear News + Stories Follow Car and Driver Subscribe to the magazine About Us Contact Us Global Nav Search Subscribe sign in SHOP NEW CARS SHOP USED CARS Research Cars Expert Reviews WHAT’S MY CAR WORTH? Expert-Tested Gear News + Stories Home News Toyota, Nissan, and Honda to Standardize Parts to Lower Costs Toyota, Nissan, and Honda to Standardize Parts to Lower Costs Japan’s automakers will work together to lower production costs as they band together to compete against China’s growing automotive sector. By Jack Fitzgerald Published: Nov 20, 2026 Save Tomohiro Ohsumi | Getty Images Toyota , Nissan , and Honda will begin standardizing some vehicle parts in an effort to lower production costs, according to a report by Automotive News . The automakers will start with equalized quality criteria for steel, consistent protocols for plastics, and a universal color-coding scheme for wiring harnesses. Discussions are starting with Japan’s domestic suppliers, though international suppliers will be looped in soon. Japan’s three largest automakers have agreed to begin standardizing vehicle parts in an effort to reduce costs, according to Automotive News . The outlet reports that Japan Automobile Manufacturers Association chairman Koji Sato, who is also the vice chairman of Toyota, announced the decision at a news conference in Tokyo this week. In the short term, the standardization efforts will begin with unified quality criteria for steel, consistent protocols for plastics and resins, and a universal color-coding scheme for wiring harnesses. In the long term, the Japan Automobile Manufacturers Association has plans to move to more components that cover the entire car. The three areas were chosen as the first to be standardized because they are parts that are generally not noticed by consumers, and they shouldn’t have an impact on any brand’s individual identity. All three are also areas that account for significant production costs for the automakers, meaning they can have an immediate impact. For Sale Near You See all results for used Toyota for sale near 97229 CFOTO/Future Publishing via Getty Images | Getty Images The first discussions of standardization are set to include Japan’s domestic automotive parts suppliers, though international suppliers will be brought into the fold in time. The first standardization efforts are set to go into place next year, according to the AN report. The push to simplify and lower costs comes as Japan’s seven automakers, including Toyota, Nissan, Honda, Mazda, Subaru, Mitsubishi, and ",
+      "oneLineKo": "일본 3대 자동차사, 부품 표준화로 원가절감 나서",
+      "summaryKo": "토요타, 닛산, 혼다가 생산 비용 절감을 위해 일부 차량 부품 표준화를 시작한다. 일본자동차공업회(JAMA) 회장 사토 코지의 발표에 따르면, 우선 철강 품질 기준, 플라스틱·수지 프로토콜, 배선 하네스 색상 코드 통일부터 진행된다. 이는 소비자가 잘 인지하지 못하면서도 생산비용에서 큰 비중을 차지하는 영역으로, 브랜드 정체성에 영향을 주지 않는다. 중국 자동차 산업의 성장에 대응하기 위한 전략으로, 국내 공급업체부터 논의를 시작해 향후 해외 업체까지 확대할 예정이다.",
+      "tags": [
+        "automotive",
+        "standardization",
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37670&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Inkling, Qwen, Unsloth로 시작하는 로컬 AI 입문 가이드",
+      "url": "https://news.hada.io/topic?id=37670&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37670&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-23T08:35:06+09:00",
+      "snippet": "Unsloth Desktop 에 GPU 메모리에 맞는 양자화 모델을 내려받으면, Windows PC에서 구독 없이 개인용 AI 채팅을 실행하고 가족과 공유할 수 있음 모델 선택에서는 VRAM 용량과 컨텍스트 크기 를 함께 고려해야 함. 가장 큰 모델을 넣기보다 긴 대화를 위한 메모리를 남기는 방식도 가능함 양자화 는 모델의 메모리 사용량을 줄이고 실행 속도를 높이지만 정확도를 일부 희생함. 작업에 따라 원본과 비슷한 결과를 내기도 하고 사용하기 어려울 만큼 품질이 떨어지기도 함 32GB RTX 5090 구성에서는 Qwen3.8-27B 4비트 모델 과 긴 컨텍스트를 …",
+      "oneLineKo": "Inkling·Qwen·Unsloth로 배우는 로컬 AI 구축 가이드",
+      "summaryKo": "Unsloth Desktop을 활용해 Windows PC에서 구독 없이 개인용 AI 채팅을 실행하고 가족과 공유하는 방법을 소개한다. 모델 선택 시 GPU VRAM 용량과 컨텍스트 크기를 함께 고려해야 하며, 무조건 큰 모델보다 긴 대화를 위한 메모리 여유를 두는 전략도 가능하다. 양자화는 메모리 사용량과 실행 속도를 개선하지만 정확도 손실이 있을 수 있어 작업별로 품질 차이가 크다. 예시로 32GB RTX 5090 환경에서 Qwen3.8-27B 4비트 모델과 긴 컨텍스트 조합을 다룬다.",
+      "tags": [
+        "local-llm",
+        "quantization",
+        "unsloth"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50601525",
+      "title": "Perplexity and Intelligence",
+      "url": "https://openai.com/index/perplexity-and-intelligence/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50601525",
+      "publishedAt": "2026-11-22T17:06:27Z",
+      "score": 483,
+      "comments": 334,
+      "snippet": "Perplexity and Intelligence | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI November 22, 2026 Research Safety Perplexity and Intelligence By Jakub Pachocki, Chief Scientist at OpenAI Share From afar, it might seem like modern AI is built similarly to how software has been built in previous decades: with a diverse set of techniques targeting specific capabilities. There are indeed a variety of methods, but rather than designing something from scratch, they are mostly harnessing the intelligence coming from a much simpler and less interpretable process: training a compressor (or, equivalently ⁠ (opens in a new window) , predictor) on a very large corpus of data. 1 I believe tracking the pace of progress on training better compressors is key to understanding the arc of advances in AI. In this post, I argue for establishing perplexity (or, equivalently, cross-entropy loss) as a metric to compare between model developers and inform shared safety standards. As a first step, I provide more transparency into pretraining progress at OpenAI. Publishing our internal perplexity measurements took some consideration; it gives competitors a clearer picture of where we stand, but that concern is outweighed by the urgency of establishing shared ⁠ (opens in a new window) safety measures across the industry. We at OpenAI hope for this to be a step towards building a shared scientific basis for future pacing efforts. A simplified, but fundamentally informative, view of AI development is that first, one builds a large computer, then uses it to pretrain a model (compressor) on a large unstructured dataset, then applies a variety of techniques—like prompting, finetuning or reinforcement learning—in different contexts to elicit the latent capabilities of that model. Algorithmic progress can blur the distinction between training phases, but we can still separate the creation of the AI with hard-to-predict emergent capabilities (which I earlier dubbed “ an alien mind ⁠ ”) and the subsequent targeted elicitation. The primary way we measure progress on this key “intelligence substrate” has remained remarkably constant over the years—we have been tracking the perplexity of the models on a held-out dataset. 2 , 3 Perplexity measures how well a model predicts the next token on average; lower perplexity means better predictions. The plot opening this blog post shows how this metric evolved for our models starting with GPT‑3.5. The range of capabilities of models that are largely described by this one metric is stunning. Setting the new perplexity state-of-the-art on older datasets 4 , GPT‑2 was arguably the first model capable of consistently formulating coherent paragraphs of text. The next major leap, GPT‑3, was capable of learning in context, ",
+      "oneLineKo": "OpenAI, perplexity를 AI 안전 표준 지표로 제안",
+      "summaryKo": "OpenAI 수석과학자 Jakub Pachocki는 사전학습 모델의 발전을 추적하는 핵심 지표로 perplexity(또는 cross-entropy loss)를 업계 공통 안전 기준으로 삼자고 제안했다. 그는 AI 발전이 결국 더 나은 압축기(predictor)를 훈련하는 과정이며, GPT-3.5부터 현재까지 내부 perplexity 측정치를 공개해 투명성을 높였다고 밝혔다. 경쟁사에 정보를 노출하는 부담보다 산업 전반의 안전 측정 기준을 마련하는 것이 더 시급하다고 판단했다는 설명이다. 이는 향후 AI 발전 속도 조율을 위한 공유 과학적 토대를 구축하려는 시도로 제시된다.",
+      "tags": [
+        "llm",
+        "ai-safety",
+        "pretraining"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37664&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI가 기후에 재앙이 되어가고 있다",
+      "url": "https://news.hada.io/topic?id=37664&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37664&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-23T07:35:57+09:00",
+      "snippet": "미국 대형 데이터센터 403곳을 분석한 연구에서 연간 CO₂ 배출량 2,570만 톤 을 추산함. 볼리비아나 덴마크 한 국가에 가까운 규모이며, 사용 전력의 54%가 화석연료에서 나옴 이 연구는 현장 가스 발전과 전력 외 배출원 을 충분히 반영하지 못함. 조사 이후의 데이터센터 증설까지 고려하면 실제 기후 영향은 추정치보다 훨씬 클 수 있음 별도의 AI 기후 영향 보고서는 현 추세가 이어질 경우 AI가 향후 10년 안에 국제 항공과 해운을 크게 넘어서는 고배출 산업 이 될 수 있다고 경고함 미국 상원을 통과한 BAAJA 인허가 개혁 법안 은 데 …",
+      "oneLineKo": "美 데이터센터 403곳, 연간 CO₂ 2570만톤 배출",
+      "summaryKo": "미국 대형 데이터센터 403곳을 분석한 연구에서 연간 CO₂ 배출량이 2,570만 톤으로 추산되었으며, 이는 볼리비아나 덴마크 수준의 국가 배출량에 맞먹는 규모다. 사용 전력의 54%가 화석연료에서 나오며, 현장 가스 발전 등 반영되지 않은 배출원까지 고려하면 실제 영향은 더 클 수 있다. 별도 보고서는 현 추세가 지속될 경우 AI 산업이 향후 10년 내 국제 항공·해운을 능가하는 고배출 산업이 될 수 있다고 경고했다. 미국 상원을 통과한 BAAJA 인허가 개혁 법안도 관련 논의에 영향을 미치고 있다.",
+      "tags": [
+        "ai",
+        "climate",
+        "datacenter"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50602947",
+      "title": "What Happened to Silicon Valley?",
+      "url": "https://www.oreilly.com/radar/what-happened-to-silicon-valley/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50602947",
+      "publishedAt": "2026-11-22T19:20:15Z",
+      "score": 431,
+      "comments": 248,
+      "snippet": "What Happened to Silicon Valley? – O’Reilly Skip to main content For Enterprise For Government For Higher Ed For Individuals For Content Marketing Explore Skills Cloud Computing Microsoft Azure Amazon Web Services (AWS) Google Cloud Cloud Migration Cloud Deployment Cloud Platforms View all Data Engineering Data Warehouse SQL Apache Spark Microsoft SQL Server MySQL Kafka Data Lake Streaming & Messaging NoSQL Databases Relational Databases View all Data Science Pandas R MATLAB SAS D3 Power BI Tableau Statistics Exploratory Data Analysis Data Visualization View all AI & ML Generative AI Machine Learning Artificial Intelligence (AI) Deep Learning Reinforcement Learning Natural Language Processing TensorFlow Scikit-Learn Hyperparameter Tuning MLOps View all Programming Languages Java JavaScript Spring Python Go C# C++ C Swift Rust Functional Programming View all Software Architecture Object-Oriented Distributed Systems Domain-Driven Design Architectural Patterns View all IT/Ops Kubernetes Docker GitHub Terraform Continuous Delivery Continuous Integration Database Administration Computer Networking Operating Systems IT Certifications View all Security Network Security Application Security Incident Response Zero Trust Model Disaster Recovery Penetration Testing / Ethical Hacking Governance Malware Security Architecture Security Engineering Security Certifications View all Design Web Design Graphic Design Interaction Design Film & Video User Experience (UX) Design Process Design Tools View all Business Agile Project Management Product Management Marketing Human Resources Finance Team Management Business Strategy Digital Transformation Organizational Leadership View all Soft Skills Professional Communication Emotional Intelligence Presentation Skills Innovation Critical Thinking Public Speaking Collaboration Personal Productivity Confidence / Motivation View all View all Platform All features Verifiable skills Academies Courses Certifications Interactive learning Live events Virtual conferences Answers Insights reporting Expert Intelligence Radar Blog Search for books, courses, events, and more Plans Sign In Try Now O'Reilly Platform For Enterprise For Government For Higher Ed For Individuals For Content Marketing Explore Skills Explore Skills Cloud Computing Cloud Computing Microsoft Azure Amazon Web Services (AWS) Google Cloud Cloud Migration Cloud Deployment Cloud Platforms Back Data Engineering Data Engineering Data Warehouse SQL Apache Spark Microsoft SQL Server MySQL Kafka Data Lake Streaming & Messaging NoSQL Databases Relational Databases Back Data Science Data Science Pandas R MATLAB SAS D3 Power BI Tableau Statistics Exploratory Data Analysis Data Visualization Back AI & ML AI & ML Generative AI Machine Learning Artificial Intelligence (AI) Deep Learning Reinforcement Learning Natural Language Processing TensorFlow Scikit-Learn Hyperparameter Tuning MLOps Back Programming Languages Programming Languages Java JavaScript Spring Python Go C# C++ C ",
+      "oneLineKo": "실리콘밸리는 어떻게 변했는가에 대한 O'Reilly 칼럼",
+      "summaryKo": "O'Reilly Radar에 게재된 'What Happened to Silicon Valley?'라는 제목의 글로, 실리콘밸리의 변화상을 다루는 것으로 보입니다. 제공된 본문은 사이트 메뉴와 내비게이션 정보가 대부분이어서 실제 기사 내용은 확인할 수 없습니다. 제목으로 미루어 실리콘밸리의 문화나 산업 구조 변화에 대한 분석 또는 회고 성격의 글로 추정됩니다.",
+      "tags": [
+        "silicon-valley",
+        "tech-industry"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50602843",
+      "title": "The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50602843",
+      "publishedAt": "2026-11-22T19:10:34Z",
+      "score": 361,
+      "comments": 164,
+      "snippet": "The Birds of GTA 6: A Field Guide to Vice City & Leonida’s Wildlife | Audubon Skip to main content More from Audubon Shop Audubon Magazine Menu Audubon Our Work Protecting Bird Habitats Coasts and Oceans Rivers, Lakes, and Wetlands Grasslands, Aridlands, and Forests Boreal Forest of Canada Cities, Towns, and Parks Latin America and the Caribbean Bending the Bird Curve Climate Solutions Our Climate Strategy Birds and Clean Energy Natural Climate Solutions Restoration and Resiliency Policy and Advocacy Policy Leadership Climate Policy and Renewable Energy Our Science in Action Audubon Science Migratory Bird Initiative Birds and Climate Change Important Bird Areas Latest News Bird and Conservation News Press Room Why Birds? About Us Who We Are Our Mission Our History Equity, Diversity, Inclusion & Belonging Leadership & Board of Directors Reports & Financials Find Audubon Near You Work With Us Where We Work States Alaska Arizona Arkansas California Colorado Connecticut Florida Illinois Indiana Iowa Louisiana Maine Maryland Michigan Minnesota Mississippi Missouri Nebraska New Mexico New York North Carolina North Dakota Ohio Pennsylvania South Carolina South Dakota Texas Utah Vermont Washington Wisconsin Wyoming Americas Belize Bolivia Canada Chile Colombia Ecuador Mexico Panama Peru The Bahamas Explore Birds Bird Search & ID Visit Our Guide To North American Birds Download the Audubon Bird Guide App Get Into Birding Birding Hub How to Get Started Tips For Identifying Birds Birding Advice and Stories Frequently Asked Bird Questions Birding at Home Bird Feeding and Care Search for Native Plants Audubon Birdseed, Houses, and More Gear Guides Gear and Resources Binocular Guide Spotting Scope Guide Photography Bird Photography Hub Tips for Photographing Birds Camera and Equipment Advice Audubon Photography Awards Avian Art The Aviary The Audubon Mural Project John James Audubon's Birds of America The Sketch by Jason Polan The Birdsong Project Search for Birds in Your Area Get Involved Take Action Action Center Protect Habitats for Birds and People Ask Congress to Restore Habitat on Public Lands Urge Congress to Advance a Conservation-Forward Farm Bill Audubon Near You Audubon Near You Events Audubon on Campus Visit an Audubon Center Community Science Community Science at Audubon Christmas Bird Count Climate Watch Great Backyard Bird Count For Kids Audubon for Kids Audubon Adventures Ways to Get Involved Membership & Giving Membership Become a Member Renew Your Membership Gift a Membership Donate Donate Great Egret Society The Canopy In Memorial Gifts In Honor Gifts Matching Gifts Giving Other Assets Gifts of Appreciated Stock IRA Charitable Gifts Real Estate Gifts Legacy Gifts Donor Advised Funds Shop Audubon Marketplace Birdhouses and Feeders Bird Seed Calendars Puzzles, Games and DIY Kits More Ways to Give Near me Search Search Audubon Recent Popular Search Ways to Give Audubon Near You Native Plants Database Audubon App Search the site Search Bird Guid",
+      "oneLineKo": "GTA 6 속 가상 조류를 소개하는 필드가이드",
+      "summaryKo": "Audubon 매거진이 게임 GTA 6의 배경인 바이스 시티와 레오니다 지역에 등장하는 가상의 새들을 실제 조류 도감처럼 소개한 기사입니다. 게임 속 배경에 등장하는 새들의 디자인과 특징을 실제 생물학적 관점에서 분석한 흥미 위주의 콘텐츠로 보입니다. 기술적 내용보다는 게임과 자연 생태를 접목한 문화적 기사에 가깝습니다.",
+      "tags": [
+        "gaming",
+        "gta6"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50600511",
+      "title": "Open Social Web Alliance",
+      "url": "https://osw-alliance.net/en/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50600511",
+      "publishedAt": "2026-11-22T15:24:32Z",
+      "score": 224,
+      "comments": 215,
+      "snippet": "Open Social Web Alliance – OSW-Alliance.net Skip to content Open Social Web Alliance Start Policy Paper Who we are / Contact A better internet for everyone is possible. Today. How do we build social media that strengthens democratic discourse and is both resilient and appealing? The Open Social Web Alliance aims to provide the answers. Read the policy paper (PDF) The Vision A shared, standardised communication protocol: it may sound technically complicated, but it is as simple as it is brilliant, and the technical blueprint has long been familiar to all of us: email. Whether your address is hosted by Proton, Posteo, Gmail or GMX, your digital letters reach their destination. This is the idea we build on. The year is 2028. Thanks to smart investment and political foresight, the Open Social Web has achieved its breakthrough. More than 100 million people connect, communicate and experience the world of open social networks. No platform economy à la Meta, ByteDance, Alphabet and co., no stressful digital moves and no toxic design. It works just like email: whether on Mastodon, Eurosky’s Mu or Streamplace, you have one account, your own posts and content, your own choices, and the freedom to connect with 100 million users worldwide. A critical mass of users in Europe has turned its back on the platform monopolies and created a free market built on interoperable infrastructure. Today, users decide for themselves which content, which algorithms and which applications they want to use. Closed platforms have become open networks. On the ActivityPub and AT Protocol protocols (as well as Matrix for direct messaging), an ecosystem of non-commercial, public service and commercial offerings has emerged. They enrich and complement public-interest projects such as Mastodon and Eurosky, and they communicate with one another through shared interfaces. This vision describes the Open Social Web (OSW): a decentralised, public-interest infrastructure for digital communication, based on open standards and interoperable protocols. Read the policy paper (PDF) The Challenges The idea of an Open Social Web is not new. The Fediverse has been in development since 2008 and is home to diverse, vibrant communities that build individual applications and run instances. While its focus has so far been on Europe, North America and Japan, there are now more than 100 applications, such as Mastodon, Loops and PeerTube, and more than 42,000 active instances worldwide. Even so, the number of active users, around 13 million, is growing only slowly. The ATmosphere community has been developing since 2022, primarily in North America but increasingly in Europe and beyond. It currently has around 43 million registered accounts and dozens of implementations and applications, such as Eurosky’s Mu, Gander and Sill. For many reasons, both protocol-based social networks are attractive alternatives to the platform economy dominated by Meta, ByteDance and Alphabet. So why have people been so hesita",
+      "oneLineKo": "탈중앙 소셜웹 비전 제시하는 OSW 얼라이언스 출범",
+      "summaryKo": "Open Social Web Alliance는 이메일처럼 상호운용 가능한 탈중앙화 소셜 네트워크 생태계를 구축하자는 정책 비전을 제시한다. ActivityPub, AT Protocol, Matrix 등 개방형 프로토콜을 기반으로 Mastodon, Eurosky Mu, Streamplace 같은 서비스들이 서로 연결되는 미래를 그린다. 현재 Fediverse는 약 1300만 명, ATmosphere는 약 4300만 계정 규모로 성장 중이나 Meta·ByteDance·Alphabet 등 플랫폼 독점에 비해 여전히 미미한 수준이라고 지적한다.",
+      "tags": [
+        "fediverse",
+        "activitypub",
+        "decentralization"
+      ]
+    }
+  ]
+}

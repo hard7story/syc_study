@@ -1,133 +1,5 @@
 [
   {
-    "id": "https://news.hada.io/topic?id=35841",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "news.hada.io/topic?id=35841",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50198675",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "github.com/NVIDIA/OpenShell",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "t3_1xcc8i8",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "reddit.com/r/programming/comments/1xcc8i8/tornadovm_7_enables_gpunative_workloads_from_java",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=35827",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "news.hada.io/topic?id=35827",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50197313",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "modelcompare.ai/blog/ai-models-controversial-take-on-humans",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "t3_1xcgl1u",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "reddit.com/r/programming/comments/1xcgl1u/arcana_one_purejava_library_for_almost_every",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=35800",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "news.hada.io/topic?id=35800",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50157456",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "arstechnica.com/science/2026/10/startup-taps-underwater-volcano-as-energy-source-in-proof-point-test",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=35834",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "news.hada.io/topic?id=35834",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50199230",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "arxiv.org/abs/2610.27251",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=35833",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "news.hada.io/topic?id=35833",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50195959",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "quad9.net/news/blog/au-revoir-france",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=35828",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "news.hada.io/topic?id=35828",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50195110",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "emudhra.com/en/press-release/emudhra-to-exit-global-ssl-tls-certificate-business",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50192536",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "pepsipu.com/blog/2026-10-switch2-jailbreak-ns2jb",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50194833",
-    "date": "2026-10-23"
-  },
-  {
-    "id": "techspot.com/news/114296-woman-spends-three-nights-jail-faces-six-years.html",
-    "date": "2026-10-23"
-  },
-  {
     "id": "https://news.hada.io/topic?id=35866",
     "date": "2026-10-24"
   },
@@ -3790,5 +3662,117 @@
   {
     "id": "github.com/ShinMegamiBoson/lookatmyquant",
     "date": "2026-11-22"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=37680&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "news.hada.io/topic?id=37680",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50599762",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "github.com/gulivan/worker755",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=37682&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "news.hada.io/topic?id=37682",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50603845",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=37676&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "news.hada.io/topic?id=37676",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50604988",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=37675&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "news.hada.io/topic?id=37675",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50596133",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=37670&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "news.hada.io/topic?id=37670",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50601525",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "openai.com/index/perplexity-and-intelligence",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=37664&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "news.hada.io/topic?id=37664",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50602947",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "oreilly.com/radar/what-happened-to-silicon-valley",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50602843",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50600511",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "osw-alliance.net/en",
+    "date": "2026-11-23"
   }
 ]
