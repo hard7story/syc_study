@@ -1,0 +1,245 @@
+{
+  "date": "2026-11-24",
+  "generatedAt": "2026-11-24T05:42:24.283Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37749&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "NariQ: BF16 수준의 Qwen3.8-27B를 10GB 파일에 담다",
+      "url": "https://news.hada.io/topic?id=37749&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37749&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-24T10:39:18+09:00",
+      "snippet": "NariQ v1 은 Qwen3.8-27B를 가중치당 3비트, 2.5비트, 2비트로 양자화한 GGUF 모델로, 3비트와 2.5비트 버전은 공개된 장기 에이전트 작업, 수학, 이미지 이해 평가에서 BF16 수준 의 성능을 보임 실제 코딩 에이전트 실행 기록으로 보정하는 트렐리스 부호화 기반 학습 후 양자화(PTQ) 를 사용하며, 단일 GPU에서 실행할 수 있는 레이아웃으로 저장함 3비트 모델은 10.12GB , 2.5비트는 8.44GB로 BF16의 53.8GB보다 작음. 6.75GB인 2비트 모델은 더 작지만 수학과 에이전트 작업 성능이 떨어짐 실행에는 NariQ 전용 llama.cpp 포크가 필수 이 …",
+      "oneLineKo": "Qwen3.8-27B를 10GB로 압축한 양자화 모델 NariQ v1",
+      "summaryKo": "NariQ v1은 Qwen3.8-27B 모델을 3비트, 2.5비트, 2비트로 양자화한 GGUF 모델이다. 3비트(10.12GB)와 2.5비트(8.44GB) 버전은 실제 코딩 에이전트 실행 기록으로 보정한 트렐리스 부호화 기반 PTQ를 사용해 BF16(53.8GB) 수준의 성능을 보인다. 2비트(6.75GB) 모델은 더 작지만 수학 및 에이전트 작업 성능이 저하된다. 실행을 위해서는 NariQ 전용 llama.cpp 포크가 필요하다.",
+      "tags": [
+        "quantization",
+        "llm",
+        "gguf"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50611576",
+      "title": "Nvidia Reinstates Jensen Huang as CEO",
+      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50611576",
+      "publishedAt": "2026-11-23T14:00:18Z",
+      "score": 2366,
+      "comments": 3340,
+      "snippet": "<a href=\"https:&#x2F;&#x2F;nvidianews.nvidia.com&#x2F;news&#x2F;nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director\" rel=\"nofollow\">https:&#x2F;&#x2F;nvidianews.nvidia.com&#x2F;news&#x2F;nvidia-board-reinstates-j...</a><p><a href=\"https:&#x2F;&#x2F;www.cnbc.com&#x2F;2026&#x2F;11&#x2F;23&#x2F;nvidia-jensen-huang-congress-trump.html\" rel=\"nofollow\">https:&#x2F;&#x2F;www.cnbc.com&#x2F;2026&#x2F;11&#x2F;23&#x2F;nvidia-jensen-huang-congress...</a>",
+      "oneLineKo": "엔비디아, 젠슨 황 CEO직 복귀시켜",
+      "summaryKo": "엔비디아 이사회가 젠슨 황을 사장 겸 CEO, 이사회 이사로 재선임했다는 소식이다. 관련 발표는 엔비디아 공식 뉴스룸을 통해 공개됐다. 함께 링크된 CNBC 기사는 젠슨 황과 미국 의회, 트럼프 관련 사안을 다루고 있어 정치적 맥락과도 연관된 것으로 보인다. 본문에 구체적인 배경 설명은 제공되지 않았다.",
+      "tags": [
+        "nvidia",
+        "leadership"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37745&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "평가는 AI 엔지니어링에서 가장 과소평가된 역량이다",
+      "url": "https://news.hada.io/topic?id=37745&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37745&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-24T09:40:02+09:00",
+      "snippet": "모델이나 프롬프트를 바꿨을 때 실제로 개선됐는지 판단하려면 , 평가 지표보다 실제 실패 사례 분석부터 시작해야 함. 운영 기록 100개 이상에서 실패를 분류하고 가장 빈번한 문제부터 평가함 입력과 기대 결과, 평가 기준을 담은 기준 데이터셋을 버전 관리 해야 함. 합성 데이터도 사용자 유형, 질문 의도, 난도와 경계 조건을 조합해 만들어야 비슷한 예시만 반복되는 일을 피할 수 있음 결정론적 검사 를 우선 적용하고, RAG는 검색과 생성을 분리해 평가하며, 에이전트는 최종 답뿐 아니라 도구 호출 경로와 효율까지 점검해야 함 반 …",
+      "oneLineKo": "AI 엔지니어링서 평가 역량이 가장 과소평가됨",
+      "summaryKo": "모델이나 프롬프트 변경의 실제 개선 여부를 판단하려면 평가 지표보다 실제 실패 사례 분석이 우선되어야 한다. 운영 기록 100개 이상에서 실패를 분류하고 빈번한 문제부터 평가하며, 입력·기대 결과·평가 기준을 담은 기준 데이터셋을 버전 관리해야 한다. 합성 데이터는 사용자 유형, 질문 의도, 난도, 경계 조건을 조합해 다양하게 생성해야 하며, 결정론적 검사를 우선 적용하고 RAG는 검색과 생성을 분리해 평가해야 한다. 에이전트의 경우 최종 답변뿐 아니라 도구 호출 경로와 효율성까지 점검해야 한다.",
+      "tags": [
+        "llm",
+        "evaluation",
+        "rag"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50614249",
+      "title": "Ladybird is now in alpha",
+      "url": "https://ladybird.org/posts/alpha/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50614249",
+      "publishedAt": "2026-11-23T16:13:12Z",
+      "score": 1632,
+      "comments": 380,
+      "snippet": "Ladybird is now in alpha - Ladybird Download News Get involved Sponsors FAQ Donate Andreas Kling &mdash; Mon, 23 Nov 2026 Ladybird is now in alpha Hello friends! Ladybird is now in alpha. You can download it for macOS and Linux. I’ve been looking forward to writing this post for a long time. :^) Ladybird is a browser with a new engine. The engine is our own, built from the ground up, and not a fork. The browser around it is modest, but functional. This is an alpha, so some websites won’t work, and it will crash sometimes. When that happens, tell us! You can report a broken site from inside the browser. After a crash, you can read the crash report and decide whether to send it. Our privacy policy has the details. We want security nerds to hack it! A new browser gets hacked, over and over, and that’s part of the process, so we make no promises about security today. When you pwn us, please tell us how so we can harden Ladybird! The alpha is a rolling channel, and we’ll be pushing out automatic updates regularly. This is the part I’m most excited about. Ladybird improves quickly, and until now you had to build it from source to see that. If you build websites, try yours in Ladybird and tell us what breaks. It supports WebDriver for automated testing, as well as the Firefox DevTools protocol. Thank you to our sponsors and donors, and to everyone who has tested, reported bugs, and written code over the years. There’s still a mountain of work ahead of us, but I’m very happy that you can finally try Ladybird for yourself! Stay in the loop Monthly updates about Ladybird, straight to your inbox. Subscribe About Download News Get involved FAQ Donate Organization Privacy Trademark &copy; 2024&ndash;2026 Ladybird Browser Initiative GitHub Discord YouTube X RSS",
+      "oneLineKo": "독자 엔진 브라우저 Ladybird, 알파 버전 출시",
+      "summaryKo": "처음부터 새로 만든 독자 브라우저 엔진 Ladybird가 알파 버전으로 macOS와 Linux에서 다운로드 가능해졌습니다. 알파 단계이므로 일부 웹사이트가 제대로 작동하지 않거나 크래시가 발생할 수 있으며, 브라우저 내에서 깨진 사이트를 신고하고 크래시 리포트를 전송할 수 있습니다. 롤링 채널로 자동 업데이트가 정기적으로 제공되며, WebDriver와 Firefox DevTools 프로토콜을 지원해 자동화 테스트도 가능합니다. 보안 연구자들의 취약점 제보도 적극 환영한다고 밝혔습니다.",
+      "tags": [
+        "browser",
+        "ladybird",
+        "web-engine"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37742&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Pine - 파일과 메시지, 기기 변화에 반응해 작업하는 AI 에이전트 하네스",
+      "url": "https://news.hada.io/topic?id=37742&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37742&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-24T09:30:02+09:00",
+      "snippet": "새 파일, 메일, 메시지 같은 이벤트가 발생하면 에이전트가 작업을 시작 하는 실행 환경 \"스캔 폴더에 문서가 들어오면 요약하고 납부 금액과 기한을 정리해 줘\"처럼 감시할 대상과 할 일을 말로 지정 메일, Slack, Telegram, 웹훅, 웹페이지, RSS와 연결하고, MQTT나 기기 프로토콜로 센서와 가전의 변화에도 대응 가능 메인 에이전트에게 요청해 담당 에이전트와 도구, 스킬, 반복 일정까지 구성 하며, 사용자가 설정 파일을 직접 편집하는 부담을 줄임 여러 에이전트가 역할을 나눠 병렬 작업하고, 공유 작업 보드에서 진행 상황과 결과 …",
+      "oneLineKo": "이벤트 기반 AI 에이전트 실행 환경 'Pine' 공개",
+      "summaryKo": "Pine은 파일, 메일, 메시지 등 이벤트 발생 시 자동으로 작업을 수행하는 AI 에이전트 실행 환경이다. 사용자는 자연어로 감시 대상과 할 일을 지정할 수 있으며, 메일·Slack·Telegram·웹훅·RSS뿐 아니라 MQTT 등 기기 프로토콜과도 연동해 센서나 가전 변화에 반응한다. 메인 에이전트가 하위 에이전트와 도구, 스킬, 일정을 구성해 설정 파일 편집 부담을 줄이며, 여러 에이전트가 역할을 나눠 병렬로 작업하고 공유 작업 보드에서 진행 상황을 확인할 수 있다.",
+      "tags": [
+        "ai-agent",
+        "automation",
+        "iot"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50615308",
+      "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
+      "url": "https://twitter.com/ylecun/status/2124550037912920090",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50615308",
+      "publishedAt": "2026-11-23T17:07:26Z",
+      "score": 1427,
+      "comments": 798,
+      "snippet": "Yann LeCun on X: \"Dario's spiel since GPT-2 has always been about hyping the dangers so that open models would be made illegal and *he* would stay in control. He left OpenAI because he wasn't going to have control. It's like the Ottoman Empire banning the printing press for Arabic so they would kee… / X Post Log in Sign up Post Log in Sign up Yann LeCun on X: \"Dario's spiel since GPT-2 has always been about hyping the dangers so that open models would be made illegal and *he* would stay in control. He left OpenAI because he wasn't going to have control. It's like the Ottoman Empire banning the printing press for Arabic so they would keep in control of the dogma. It stops the population from freely accessing diverse knowledge. It's a new form of medieval obscurantism.\" Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people Yann LeCun @ ylecun Follow Founder/Chair, AMI Labs; Professor, NYU; Partner, 224 Ventures; Ex-Chief AI Scientist, Meta. Researcher in AI, ML, Robotics, etc. ACM Turing Award Laureate. What’s happening Show more Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp. Hux @huxlab Nov 22 Dario Amodei 在国会听证会上把话挑明了： 开源 AI 再这么走下去，会走向极其危险的境地。 他的逻辑很赤裸： 模型握在自己手里，你能监控谁在用、能随时拔掉某个用户的网线，还能随时给模型划定红线。 但一旦开源放出去，这些“刹车片”就全废了： 模型彻底脱手，你再也收不回来。 Show more Veee 00:00 Veee 600 298 1.4K 539K Yann LeCun @ylecun Dario's spiel since GPT-2 has always been about hyping the dangers so that open models would be made illegal and *he* would stay in control. He left OpenAI because he wasn't going to have control. It's like the Ottoman Empire banning the printing press for Arabic so they would keep in control of the dogma. It stops the population from freely accessing diverse knowledge. It's a new form of medieval obscurantism. 5:06 PM · Nov 22, 2026 · 1.3M Views 478 3.6K 22K 3.4K Ano @anomsiiwa Nov 22 Notice how the people screaming loudest that AI could destroy humanity are never volunteering to shut down their own data centers. They just want yours regulated out of existence. 7 42 1.1K 105K VraserX e/acc @VraserX Nov 22 Dario Amodei is the most dangerous man on the planet. 8 6 447 49K Hux @huxlab Nov 23 I totally agree. You've pointed out the truth that a lot of people are being kept in the dark about. 1 3 303 108K",
+      "oneLineKo": "얀 르쿤, 다리오 아모데이의 AI 위험성 과장 비판",
+      "summaryKo": "Yann LeCun은 X(트위터)에서 Anthropic CEO 다리오 아모데이가 GPT-2 시절부터 AI 위험성을 과장해 오픈소스 모델을 불법화하고 자신이 통제권을 유지하려 한다고 비판했다. 그는 이를 오스만 제국이 아랍어 인쇄기를 금지해 지식 독점을 유지한 사례에 비유하며 '중세적 몽매주의'라고 표현했다. 이 발언은 다리오 아모데이가 의회 청문회에서 오픈소스 AI의 위험성을 경고한 것에 대한 반응으로 나온 것이다.",
+      "tags": [
+        "open-source-ai",
+        "ai-safety",
+        "llm"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37736&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "모든 체에서 VP ≠ VNP",
+      "url": "https://news.hada.io/topic?id=37736&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37736&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-24T08:31:40+09:00",
+      "snippet": "내부 연구용 Claude 모델 이 발견한 모든 체에서의 VP와 VNP 분리 결과를 논문과 Lean 4 형식화로 공개함. 둘 다 AI 모델이 작성했으며, 인간 수학자는 아직 증명을 검토하지 않음 해밀턴 순환 다항식과 표수가 2가 아닌 체에서의 퍼머넌트를 계산하는 회로에는 충분히 큰 모든 m에 대해 m^(c (log m)^(1/3)) 보다 많은 게이트 가 필요함 같은 하한이 근사 회로 에도 적용되며, 이에 따라 VP는 VNP의 진부분집합이고 VNP는 VP의 폐포에도 포함되지 않음 Lean은 증명을 검사 하지만, 형식화된 명제가 실제로 공개한 수학적 주장과 일치하는지는 …",
+      "oneLineKo": "AI가 증명한 'VP≠VNP' 복잡도 분리 결과 공개",
+      "summaryKo": "내부 연구용 Claude 모델이 모든 체(field)에서 VP와 VNP가 분리된다는 결과를 발견해 논문과 Lean 4 형식화로 공개했습니다. 해밀턴 순환 다항식과 표수 2가 아닌 체에서의 퍼머넌트 계산 회로에 대해 게이트 수 하한을 증명했으며, 이는 근사 회로에도 적용되어 VP가 VNP의 진부분집합임을 보입니다. 논문과 형식화 모두 AI가 작성했으며, 아직 인간 수학자의 검토는 이루어지지 않았습니다.",
+      "tags": [
+        "lean",
+        "complexity-theory",
+        "ai-math"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50609685",
+      "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
+      "url": "https://z.ai/blog/glm-5.4",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50609685",
+      "publishedAt": "2026-11-23T10:06:43Z",
+      "score": 1088,
+      "comments": 356,
+      "oneLineKo": "GLM-5.4, 루프 트랜스포머 기반 범용 코딩 모델 공개",
+      "summaryKo": "Z.ai가 GLM-5.4를 발표하며 자사 최초의 루프 트랜스포머(loop transformer) 아키텍처를 적용했다고 밝혔다. 이는 범용 코딩(generalized coding) 능력 향상을 목표로 한다. 제목 외 구체적인 본문 내용은 제공되지 않아 세부 성능이나 구조는 확인할 수 없다.",
+      "tags": [
+        "llm",
+        "transformer",
+        "coding-model"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37763&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "지역별 용달 요금 – 실제 화물 운송 데이터 기반 요금 통계",
+      "url": "https://news.hada.io/topic?id=37763&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37763&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-24T13:53:46+09:00",
+      "snippet": "안녕하세요. 화물운송 플랫폼 센디에서 프론트엔드 개발을 하고 있습니다. 센디에 축적된 실제 화물 운송 데이터를 활용해 지역별·노선별 용달 요금 통계를 확인할 수 있는 페이지를 만들었습니다. 만든 배경 용달 운송은 이동 거리, 차량 종류, 운반 옵션 등에 따라 가격이 달라지기 때문에, 이용 경험이 없는 사람은 어느 정도의 비용이 적정한지 판단하기 어렵습니다. 플랫폼 내부에 축적된 운송 데이터를 집계하고 시각화하면 이러한 정보 비대칭을 조금이나마 해소할 수 있지 않을까 생각했습니다. 확인할 수 있는 데이터 전국 17개 …",
+      "oneLineKo": "화물 운송 데이터 기반 지역별 용달 요금 통계 페이지 공개",
+      "summaryKo": "화물운송 플랫폼 센디의 프론트엔드 개발자가 실제 운송 데이터를 활용해 지역별·노선별 용달 요금 통계 페이지를 제작했습니다. 용달 요금은 이동 거리, 차량 종류, 운반 옵션 등에 따라 달라져 비전문가가 적정 가격을 판단하기 어렵다는 문제의식에서 출발했습니다. 플랫폼에 축적된 데이터를 집계·시각화해 전국 17개 지역의 요금 정보 비대칭을 해소하고자 합니다.",
+      "tags": [
+        "data-visualization",
+        "logistics",
+        "frontend"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50606192",
+      "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
+      "url": "https://spelunkr.tv",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50606192",
+      "publishedAt": "2026-11-23T01:13:51Z",
+      "score": 968,
+      "comments": 170,
+      "snippet": "SPELUNKR — Cable TV, but weirder here, before anything is drawn. Under the 8s look the six faces are asked for now, so they are there when the page first draws; under the modern look they are never fetched. Inline on purpose: the site's Content-Security-Policy (vercel.json) is frame-ancestors only and restricts no script. If a script-src is ever added, this block's hash has to be in it. -->",
+      "oneLineKo": "인터넷 아카이브 영상으로 만든 무료 케이블TV 스타일 사이트",
+      "summaryKo": "Spelunkr.tv는 Internet Archive에 묻혀 있던 잊혀진 영상들을 모아 케이블TV 채널처럼 재생해주는 무료 서비스입니다. 사용자가 직접 콘텐츠를 선택하는 대신 방송처럼 자동 재생되는 방식을 제공하는 것으로 보입니다. 사이트는 Vercel에 호스팅되어 있으며 Content-Security-Policy 설정을 통해 frame-ancestors만 제한하는 구조를 갖추고 있습니다.",
+      "tags": [
+        "internet-archive",
+        "streaming",
+        "web"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37755&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Bored.com: 심심할 때 둘러볼 재미있고 흥미로운 웹사이트 모음",
+      "url": "https://news.hada.io/topic?id=37755&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37755&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-24T12:32:41+09:00",
+      "snippet": "Bored.com 은 브라우저 게임, 인터랙티브 장난감, 퀴즈, 창작 도구와 탐색용 웹사이트를 주제별로 모아 둔 디렉터리임 게임 은 5분 정도 즐기는 미니 게임부터 RPG, 전략, 퍼즐, 방 탈출까지 나뉘며, 온라인 파티 게임과 키보드 하나로 둘이 하는 게임도 있음 AI 실험과 창작 도구 에는 생성형 AI 도구, 시각 효과, 그림 그리기, 브라우저 악기, 색상과 글꼴 실험 등이 포함됨 코딩과 디자인 관련 사이트뿐 아니라 우주, 날씨, 지도, 데이터 시각화, 가상 박물관처럼 둘러보며 탐색할 수 있는 자료도 모아 둠 레트로 웹과 인터넷 문화 , 특이 …",
+      "oneLineKo": "심심풀이 웹사이트 모음 디렉터리, Bored.com",
+      "summaryKo": "Bored.com은 심심할 때 둘러볼 만한 다양한 웹사이트를 주제별로 모아놓은 디렉터리 사이트입니다. 브라우저 게임, 퀴즈, 창작 도구부터 생성형 AI 실험, 시각 효과, 그림 도구 등 AI 관련 콘텐츠도 포함되어 있습니다. 또한 우주, 날씨, 지도, 데이터 시각화, 가상 박물관 등 탐색용 자료와 레트로 웹, 인터넷 문화 관련 사이트도 카테고리별로 정리되어 있습니다.",
+      "tags": [
+        "web",
+        "curation",
+        "entertainment"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50617499",
+      "title": "Per Arm's request, this site will be discontinued on 4 December 2026 :(",
+      "url": "https://arm.jonpalmisc.com/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50617499",
+      "publishedAt": "2026-11-23T19:17:55Z",
+      "score": 954,
+      "comments": 219,
+      "snippet": "Jon's Arm Reference PER ARM'S REQUEST, THIS SITE WILL BE DISCONTINUED ON 4 DECEMBER 2026. :( Arm's lawyers have notified me to take down this site or face legal action. To all of the fans of this site over the years (even the ones at Arm): thank you for your support! I'm glad I could provide a resource so many people found value in. I will look into solutions that can potentially keep bookmarks and links working. &mdash; Jon Jon's Arm Reference This site offers reference documentation for the AArch64 instruction set and system registers defined by the Armv8-A and Armv9-A architectures. You can use the search field below (and at the top of every page) to search for an instruction or system register. Alternatively, you can browse the full listings manually: All Instructions: Base | SIMD | SVE | SME All Registers: AArch64 | AArch32 If you find this site useful or have any suggestions, don't hesitate to let me know . If you see this note instead of a search field, your browser either does not support WebAssembly or it has been disabled, e.g. in Apple's Lockdown Mode .",
+      "oneLineKo": "Arm 요청으로 AArch64 레퍼런스 사이트 2026년 폐쇄 예정",
+      "summaryKo": "Jon's Arm Reference는 Armv8-A/v9-A 아키텍처의 AArch64 명령어 및 시스템 레지스터를 정리한 참고 사이트였다. 운영자는 Arm 측 법률팀으로부터 사이트 폐쇄 요청과 법적 조치 경고를 받았다고 밝혔다. 이에 따라 사이트는 2026년 12월 4일 폐쇄될 예정이며, 운영자는 북마크와 링크가 계속 작동할 수 있는 방안을 모색 중이다.",
+      "tags": [
+        "arm",
+        "aarch64",
+        "documentation"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50615481",
+      "title": "Kagi Mail (public beta)",
+      "url": "https://blog.kagi.com/kagi-mail-public-beta",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50615481",
+      "publishedAt": "2026-11-23T17:17:01Z",
+      "score": 389,
+      "comments": 292,
+      "snippet": "Kagi Blog - Kagi Mail is here (Public Beta) Skip to content Menu Close Products Assistant Mail News Translate Maps Summarize API Overview Docs Pricing Pricing Overview API Kagi for Teams Libraries Blog Sign up for free Sign in All Posts Copy link Kagi Mail is here (Public Beta) # Announcements November 23, 2026 5 min read We are proud to announce something that our small team of very dedicated people at Kagi has been building for a long time – the public beta of Kagi Mail . A private email and calendar with a @kagimail.com address, or with your own domains. If you’ve already swapped Google Search for Kagi and Chrome for Orion, your inbox is probably the last big piece of your digital life still at Google. Now you can move that too. Try Kagi Mail free for 60 days $99/year (+ Sales Tax) after that. Included with Kagi Ultimate. Why we built it Does the world need another email service? We asked ourselves that question more than once. There are great ones out there, and we’re fans of what Fastmail and Tuta are doing. We still built our own, for the same reason we build everything at Kagi: technology should do its job and then get out of your way . For email, that job is to be fast, private, and secure. On top of that, it should help you stay on track with what’s important: bring forward what you need to act on, respond to, or acknowledge, and quietly handle the rest. Kagi Mail also has to treat you the way Kagi Search and Orion do: no surveillance, no ads, open standards, and no lock-in. Already a Kagi member? Kagi Mail is included in Ultimate . Sign in with your Kagi account, and you’re set. AI features draw from your existing Allowance. On another plan, or no Kagi account yet? After the free 60-day trial, you can get Kagi Mail for $99/year (+ Sales Tax). How it works: A service and a client, on open standards To deliver the experience we believe in, we built the full stack: hosting for your addresses and domains, plus the mail and calendar apps. It runs on open standards and open-source infrastructure (the Stalwart server, IMAP, JMAP, and CalDAV), so you can use Kagi’s apps or any compatible client you already like. The basics A @kagimail.com address Unlimited aliases Unlimited domains Built-in Calendar 50 GB of storage Intelligence Organize your mail in your own words. Brief it the way you’d brief an assistant: “Label anything where beta users send product feedback. It might come from @kagimail.com, but use judgment.” You decide what permissions each rule gets (read the content, or skip the inbox). Inbox Highlights show what needs you today, and learn from what you dismiss. Ask your inbox in plain language and get direct answers with the source email, including text inside scanned PDFs and photos. Newsletter view reads newsletters like a feed, out of the way of real mail. Responsible AI, with one switch to turn it all off. You control what AI is allowed to do and infer . Private by default Tracking pixels and remote images are blocked or proxied, ",
+      "oneLineKo": "Kagi, 프라이버시 중심 메일·캘린더 서비스 공개 베타 출시",
+      "summaryKo": "Kagi가 @kagimail.com 주소와 자체 도메인을 지원하는 프라이빗 이메일·캘린더 서비스 'Kagi Mail'의 공개 베타를 발표했다. Stalwart 서버와 IMAP, JMAP, CalDAV 등 개방형 표준 기반으로 구축되어 호환 클라이언트 사용이 가능하며, 광고와 추적 없이 AI 기반 분류·요약 기능을 제공한다. Kagi Ultimate 구독자는 무료로 포함되며, 그 외에는 60일 무료 체험 후 연 99달러에 이용할 수 있다.",
+      "tags": [
+        "email",
+        "privacy",
+        "kagi"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50620349",
+      "title": "Stalwart is now a drop-in replacement for Microsoft Exchange",
+      "url": "https://stalw.art/blog/microsoft-exchange-replacement/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50620349",
+      "publishedAt": "2026-11-23T22:32:29Z",
+      "score": 334,
+      "comments": 162,
+      "snippet": "Stalwart is now a drop-in replacement for Microsoft Exchange | Stalwart Skip to content Platform Platform Mail Server Collaboration MTA Anti-spam Architecture Integrations Editions Enterprise Community Enterprise Cloud Compare Pricing Evaluate Solutions Solutions Enterprise Cloud Compliance Lawful Interception Documentation Install Linux / macOS Windows Docker Overview Get started Configuration Management Development FAQ Settings Server Storage Access Control Encryption MTA Email Store Collaboration Spam & Phishing Sieve Clustering Telemetry Services Services Support Plans Professional Services Migration Support Portal Company Company About Blog Contact Legal Search Ctrl K Cancel Get Stalwart Platform Platform Mail Server Collaboration MTA Anti-spam Architecture Integrations Editions Enterprise Community Enterprise Cloud Compare Pricing Evaluate Solutions Enterprise Cloud Compliance Lawful Interception Documentation Overview Get started Configuration Management Development FAQ Install Linux / macOS Windows Docker Services Support Plans Professional Services Migration Support Portal Company About Blog Contact Legal Contact Get Stalwart All posts Recent posts Stalwart is now a drop-in replacement for Microsoft Exchange Masked Email is now Open Source Stalwart Keep: The Fastest Way to Run a Mail Cluster Encryption Gateway and Post-Quantum Email Encryption Stalwart v1.0: The Fastest Mail Server on the Planet Private Tests, Public Code: Protecting Stalwart from AI Clones Introducing Sievepad: write and debug Sieve scripts in the browser How we use AI at Stalwart DKIM2 and DMARCbis have landed, and Stalwart speaks them first Zero open bug reports: The road to Stalwart 1.0 Tags server (26) mail (21) stalwart (17) email (13) jmap (9) security (9) smtp (9) rust (7) performance (6) release (6) dkim (5) dmarc (4) imap (4) migration (4) sieve (4) spam (4) caldav (3) carddav (3) collaboration (3) milter (3) oidc (3) open-source (3) support (3) webdav (3) acme (2) agpl (2) ai (2) audit (2) benchmarks (2) clustering (2) dane (2) encryption (2) enterprise (2) exchange (2) exploit (2) files (2) filter (2) grant (2) ietf (2) mime (2) mta-hooks (2) nlnet (2) oauth (2) openid (2) openpgp (2) penetration (2) roadmap (2) search (2) smime (2) storage (2) test (2) vandelay (2) webui (2) 2fa (1) activesync (1) address (1) alerts (1) announcement (1) arc (1) auth (1) availability (1) backup (1) balancing (1) bimi (1) branding (1) calendar (1) calendars (1) cli (1) community (1) contact (1) contacts (1) create (1) cyrus (1) dashboard (1) data-sovereignty (1) debugging (1) delivery (1) dioxus (1) distributed (1) dkim2 (1) dmarcbis (1) dns (1) dns-01 (1) engineering (1) envelope (1) ews (1) expressions (1) fail2ban (1) flexibility (1) gains (1) groupware (1) high (1) http-01 (1) idn (1) ietf123 (1) interpreter (1) jepsen (1) license (1) llm (1) load (1) mapi (1) marginal (1) masked-email (1) metrics (1) mta (1) mta-sts (1) mtahook (1) multi-tenancy (1) nextcloud (1) ngi0 (1)",
+      "oneLineKo": "Stalwart, 마이크로소프트 익스체인지 대체 지원 발표",
+      "summaryKo": "오픈소스 메일 서버 Stalwart가 Microsoft Exchange의 드롭인 교체(drop-in replacement)를 지원한다고 발표했습니다. 이는 EWS, MAPI 등 Exchange 관련 프로토콜 호환성을 강화해 기존 Exchange 환경을 손쉽게 마이그레이션할 수 있도록 하는 것으로 보입니다. Stalwart는 Rust로 작성된 메일/협업 서버로 JMAP, IMAP, CalDAV 등 다양한 프로토콜을 지원합니다.",
+      "tags": [
+        "email",
+        "exchange",
+        "rust"
+      ]
+    }
+  ]
+}
