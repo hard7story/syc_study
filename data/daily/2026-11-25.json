@@ -1,0 +1,246 @@
+{
+  "date": "2026-11-25",
+  "generatedAt": "2026-11-25T04:41:32.140Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37807&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI 네이티브 서비스 비즈니스 모델의 내부 구조",
+      "url": "https://news.hada.io/topic?id=37807&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37807&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-25T10:20:02+09:00",
+      "snippet": "AI 네이티브 서비스는 계약 검토 도구를 파는 대신 계약 검토를 직접 맡는 사업 임. 완성된 업무와 그에 대한 책임을 판매하며, 초기 매출이 발생해도 인력을 비례해서 늘리지 않고 품질과 업무량을 유지할 수 있는지는 별도로 검증해야 함 검증할 것은 고객이 다시 일을 맡기는지 , 고객이 늘어도 건당 인력과 비용을 줄일 수 있는지 임. 맞춤 대응에 사람을 많이 쓰면 비용이 함께 늘고, 자동화를 과하게 밀어붙이면 품질과 신뢰를 잃을 수 있음 반복 의뢰와 고객당 업무량으로 수요를 확인하고 , 사람의 투입 시간, 건당 가격과 비용, 처리 시간과 재작업으로 운영이 나아지는지 살펴야 함. 첫 매출이 생겼다고 고객 수요와 확장성 검증이 끝난 것은 아님 …",
+      "oneLineKo": "AI 네이티브 서비스, 매출보다 확장성 검증이 핵심",
+      "summaryKo": "AI 네이티브 서비스는 도구 판매가 아니라 업무 자체와 그 책임을 대신 수행하는 비즈니스 모델임. 초기 매출이 발생해도 인력을 비례 증가시키지 않고 품질과 업무량을 유지할 수 있는지 별도로 검증해야 함. 고객의 재의뢰 여부와 고객 증가 시 건당 인력·비용 절감 여부를 통해 수요와 확장성을 확인해야 하며, 과도한 맞춤 대응은 비용 증가를, 과도한 자동화는 품질 저하를 초래할 수 있음. 투입 시간, 가격, 처리 시간, 재작업률 등 운영 지표를 통해 실제 개선 여부를 살펴야 첫 매출만으로 검증이 끝난 것이 아님을 알 수 있음.",
+      "tags": [
+        "ai-native",
+        "business-model",
+        "scalability"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50630594",
+      "title": "Active intrusion campaign against Check Point security management servers",
+      "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50630594",
+      "publishedAt": "2026-11-24T16:32:17Z",
+      "score": 272,
+      "comments": 139,
+      "snippet": "An Active Intrusion Campaign Against Check Point Security Management Servers New! AI Cyber Index: Benchmarking AI Models on Defensive Capabilities View the index For Government For Enterprise Products Enterprise and Government GreyNoise Platform Real-time, verifiable network threat intelligence Learn More Small and Mid-Sized Businesses GreyNoise Block Fully configurable, real-time blocklists to stop attackers in their tracks Learn More Plans Integrations Resources Blog Resource Library AI Cyber Index Tag Request Documentation Company About In the News Press Room Upcoming Events Partners Community Project Swarm Academic Partnership Program Careers GreyNoise Love Login Search for free Get a demo Get a demo Login Search data For Government For Enterprise Products Enterprise and Government GreyNoise Platform Real-time, verifiable network threat intelligence Small and Mid-Sized Businesses GreyNoise Block Fully configurable, real-time blocklists to stop attackers in their tracks Plans Integrations Resources Blog Resource Library AI Cyber Index Tag Request Documentation Company About Press Room In the News Upcoming Events Partners Community Project Swarm Academic Partnership Program Careers GreyNoise Love Link Link 2 Link 3 Blog > Threat Insights Follow us Follow us and don’t miss a thing. Get the latest blog articles delivered right to your inbox. Threat Insights 99 IPs but a C2 ain’t one: An Active Intrusion Campaign Against Check Point Security Management Servers Steve Miller November 23, 2026 GreyNoise tracks threat activity using our Global Observation Grid (GOG), a sensor network designed to attract adversarial scanning and exploitation attempts on our managed infrastructure. One might think of these sensors as conventional “honeypots,” but that doesn’t quite capture the variety, versatility, and scale at which we deploy and manage the complex fabric of the GOG. Unsolicited activity against our sensors is sketchy if not outright nefarious, and our approach allows us to capture end-to-end intrusions and analyze a broad swath of attacker infrastructure, tools, and tactics in near realtime, without waiting for lengthy incident response investigations. We fuse data from our sensor network with additional novel sources and methods to develop a comprehensive picture of adversaries. ‍ Campaign Summary GreyNoise recently discovered an intrusion campaign targeting Check Point Security Management Servers, with confirmed attack activity between October 17th and November 2nd, 2026, impacting at least 22 distinct organizations globally. We are tracking this set of threat activity as GreyNoise Threat 13 (GT13) which represents adversary infrastructure, tools and post-exploitation action against the 22 victims. The campaign targeting does not appear to be focused on any specific geography or industry sector. The impacted orgs include victims with assets in the United Kingdom, Ireland, France, Netherlands, Greece, Germany, Austria, Bulgaria, Poland, India, Thaila",
+      "oneLineKo": "Check Point 보안관리서버 겨냥한 적극 침투 캠페인 포착",
+      "summaryKo": "GreyNoise가 자사 센서망(GOG)을 통해 Check Point Security Management Servers를 표적으로 한 침투 캠페인을 발견했다. GT13으로 명명된 이 공격은 2026년 10월 17일부터 11월 2일까지 확인되었으며, 영국, 프랑스, 독일, 인도 등 전 세계 22개 이상의 조직이 피해를 입었다. 특정 지역이나 산업군에 국한되지 않은 광범위한 공격 양상을 보인다.",
+      "tags": [
+        "check-point",
+        "security-management",
+        "intrusion-campaign"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37797&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Microsoft, 대규모 장애 이후 ‘Code Red’ 선언…내부 메모로 드러난 대응 문제",
+      "url": "https://news.hada.io/topic?id=37797&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37797&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-25T07:38:44+09:00",
+      "snippet": "Microsoft가 24시간 서비스 장애 이후 재발 방지와 복구 체계 개선을 최우선으로 추진하는 ‘Code Red’에 돌입 함. 내부 메모에는 엔지니어링 체계와 장애 대응 과정의 취약점이 드러남 Exchange Online 역사상 고객 영향이 가장 컸던 장애로, Outlook, Teams, Copilot 등 Microsoft 365 서비스와 여러 국가의 정부, 금융 거래 업체, 항공사 통신에 차질이 발생함 원인은 7월에 도입된 뒤 발견되지 않은 Windows 확장성 결함 이며, Microsoft는 사이버 활동이나 AI 에이전트와는 무관하다고 밝힘 대응 인력이 Teams 채팅방 11개에서 메시지 …",
+      "oneLineKo": "MS, 대규모 장애 후 ‘Code Red’ 선언… 대응 체계 허점 드러나",
+      "summaryKo": "Microsoft는 24시간 지속된 서비스 장애 이후 재발 방지와 복구 체계 개선을 위해 ‘Code Red’ 비상 대응 체계를 선언했다. 이번 장애는 Exchange Online 역사상 고객 영향이 가장 컸던 사례로, Outlook·Teams·Copilot 등 Microsoft 365 서비스는 물론 각국 정부, 금융 거래 업체, 항공사 통신에도 차질을 빚었다. 원인은 7월 도입 후 발견되지 못한 Windows 확장성 결함으로 밝혀졌으며, 사이버 공격이나 AI 에이전트와는 무관하다고 Microsoft는 설명했다. 내부 메모에 따르면 대응 인력이 11개의 Teams 채팅방에 분산돼 혼선을 겪는 등 장애 대응 과정의 구조적 문제도 드러났다.",
+      "tags": [
+        "microsoft",
+        "cloud-outage",
+        "exchange-online"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50598555",
+      "title": "The Spray Bottle",
+      "url": "https://mechanical-pencil.com/products/spray-bottle",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50598555",
+      "publishedAt": "2026-11-22T11:16:30Z",
+      "score": 408,
+      "comments": 106,
+      "snippet": "Mechanical Pencil UNBRANDED | SPRAY BOTTLE c : 1970s MECHANICAL PENCIL BREAKDOWNS SIGN UP ABOUT An illustrated celebration of the engineering around us MECHANICAL PENCIL An illustrated celebration of the engineering around us MECHANICAL PENCIL SCROLL DOWN Why the Spray Bottle? NOV 2026 When I first started designing this site, I would constantly look around my home for objects that I had never given a second thought. Two products stood out to me as wonderfully mechanical and common: the mechanical pencil and the spray bottle. The modern spray bottle emerged in the early 1970s, and by now there must be hundreds, maybe even thousands, of spray bottle designs out there in the world, with variations on their nozzle design, trigger mechanism and more. But they all utilize the same basic one-way-valve mechanism. The main question we want to answer: How does fluid keep spraying out, pull after pull, every time you squeeze the Trigger? Let's get into it! How Do You Use A Spray Bottle? Before we look inside, let’s cover the basics: pull the Trigger to spray, release it to reload. PULL RELEASE Click through to explore each state What's Inside a Spray Bottle? Let’s take the Spray Bottle apart to see what’s inside OPEN UP Cover Chamber Insert Chamber Seal Plug Bottle Cap Bottle Piston Spring Trigger Ball Joint Nozzle Nozzle Lock Let's Look At The Moving Parts Click through to see how the moving parts connect TRIGGER PISTON PLUG SPRING Cut a cross section to see inside the bottle Let's Break Down the One-Way Valve A one-way valve is exactly what it sounds like: a valve that lets fluid flow one way and blocks it from going the other way. They are everywhere. Soap bottles, toilets, even your heart! Let's examine how it works in the context of the Spray Bottle. Let's begin Let's Step Through the Mechanism Click through the spray mechanism to see how all the parts work together. Let's start with pulling the Trigger Thanks for reading! Want More? I'm in the process of illustrating some fun exploded views and cutaways. Head over to Instagram to take a look. And sign up if you want to know about any future product breakdowns or updates. SUBMIT Enable JavaScript to submit this form. Thanks for reading! Want More? I'm in the process of illustrating some fun exploded views and cutaways. Head over to Instagram to take a look. And sign up if you want to know about any future product breakdowns or updates. SUBMIT Enable JavaScript to submit this form. © 2026 Bryan Macomber Design LLC. All Rights Reserved. © 2026 Bryan Macomber Design LLC. All Rights Reserved. © 2026 Bryan Macomber Design LLC. All Rights Reserved.",
+      "oneLineKo": "스프레이 병의 일방향 밸브 작동 원리 시각 해설",
+      "summaryKo": "이 글은 일상 속 흔한 기계 장치인 스프레이 병을 분해하여 그 작동 원리를 삽화로 설명한다. 트리거, 피스톤, 스프링, 플러그 등 내부 부품의 구조와 연결 방식을 단계별로 보여준다. 핵심은 유체가 한 방향으로만 흐르도록 하는 일방향 밸브 메커니즘으로, 트리거를 당기고 놓는 과정에서 어떻게 반복적으로 분사가 가능한지를 다룬다. 비누 용기나 변기, 심장 판막 등 유사한 원리가 적용되는 다른 사례도 언급한다.",
+      "tags": [
+        "mechanical-design",
+        "engineering",
+        "illustration"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37791&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Jetty Pro - macOS Dock을 보완하거나 대체하는 맞춤형 팔레트 앱",
+      "url": "https://news.hada.io/topic?id=37791&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37791&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-25T04:35:31+09:00",
+      "snippet": "Jetty Pro 는 Mac 화면 가장자리에 Dock과 비슷한 부동 팔레트를 만드는 앱으로, 파일, 폴더, 앱, 볼륨, 단축어, 휴지통 등을 원하는 조합으로 배치할 수 있음 팔레트의 모양과 아이콘뿐 아니라 클릭 동작 , 실행 중인 앱과 알림 배지의 표시 여부를 조정할 수 있으며, 디스플레이별 배치도 설정 가능함 Mac App Store 밖에서 배포하는 비샌드박스 앱 으로, 비공개 API와 여러 특별 권한을 활용하지만 Dock만 가능한 기능도 남아 있음 AI 코딩 에이전트로 하루 이틀 만에 개인용 폴더 팔레트를 만들려던 작업이 3개월 반의 개발 로 이어지며 …",
+      "oneLineKo": "macOS Dock 대체·보완하는 맞춤형 팔레트 앱 Jetty Pro",
+      "summaryKo": "Jetty Pro는 Mac 화면 가장자리에 Dock과 유사한 부동 팔레트를 만들어주는 앱으로, 파일, 폴더, 앱, 볼륨, 단축어, 휴지통 등을 자유롭게 배치할 수 있다. 팔레트의 모양과 아이콘, 클릭 동작, 실행 중인 앱과 알림 배지 표시 여부를 조정할 수 있으며 디스플레이별 배치 설정도 지원한다. Mac App Store 밖에서 배포되는 비샌드박스 앱으로 비공개 API와 특별 권한을 활용하지만 여전히 Dock만 가능한 기능도 일부 남아 있다. 개발자는 AI 코딩 에이전트로 간단한 개인용 폴더 팔레트를 만들려다 3개월 반에 걸친 개발로 이어졌다고 밝혔다.",
+      "tags": [
+        "macos",
+        "productivity",
+        "app"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50627783",
+      "title": "GTA 6 Running on Windows",
+      "url": "https://twitter.com/raul_bs3/status/2125213756238291075",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50627783",
+      "publishedAt": "2026-11-24T13:19:31Z",
+      "score": 325,
+      "comments": 421,
+      "snippet": "rust1co on X: \"TA ACONTECENDO RAPAZIADAAAA, isso é no computaaadorr!!! repito COMPUTADOR!! GTA 6 no PC quase com shaders completo velho, q loucuraaaaaa 🤡🤡\" / X Post Log in Sign up Post Log in Sign up rust1co on X: \"TA ACONTECENDO RAPAZIADAAAA, isso é no computaaadorr!!! repito COMPUTADOR!! GTA 6 no PC quase com shaders completo velho, q loucuraaaaaa 🤡🤡\" Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people rust1co @ raul_bs3 Follow Game dev em Source 2 e RAGE (GTA/RDR) Na RAGE desde 2019 • Cfx re • RPF7/RPF8 Cubro as noticias de GTA VI e respondo vocês. t.me/portwatchbrasil What’s happening Show more Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp. rust1co @raul_bs3 Show translation TA ACONTECENDO RAPAZIADAAAA, isso é no computaaadorr!!! repito COMPUTADOR!! GTA 6 no PC quase com shaders completo velho, q loucuraaaaaa 🤡🤡 1:03 PM · Nov 24, 2026 · 165.1K Views 83 109 4.6K 281 rust1co @raul_bs3 15h Parece que o projeto VIctory do marvy abriu portas pra vários outros desenvolvedores, MENOS DE 24h de lançamento do cyberleek, apenas inacreditável 2 328 36K rust1co @raul_bs3 15h Inacreditável rapaziada, eu mesmo to em choque, menos de 24h kkkkk 00:00 6 2 267 29K rust1co @raul_bs3 15h A magica do Vulkan e Claude 😂 1 121 28K rust1co @raul_bs3 15h Explicando para vocês o porque do Vulkan que é um motor gráfico que é mais tolerante a erros, diferente do DX12 que é beeem mais chato , por isso optaram por ele 1 1 82 20K Just Shin!✝️₿ @OnlyWashington_ 15h Q loucura kkkkkk É literamente História sendo feita. Galera não sabe o quanto isso é revolucionário, o maior jogo de todos os tempos tá sendo reconstruido em menos de 1 semana devido a I.A. 5 222 18K",
+      "oneLineKo": "GTA 6, AI 도움으로 PC 이식 프로젝트 등장",
+      "summaryKo": "브라질 트위터 사용자가 GTA 6가 PC(컴퓨터)에서 거의 완전한 셰이더와 함께 실행되는 영상을 공유했다. 'Victory 프로젝트'라는 커뮤니티 이식 작업이 공개 24시간 만에 여러 개발자의 참여를 이끌어냈다고 언급된다. 이 작업은 DirectX12보다 오류에 관대한 Vulkan 그래픽 엔진과 Claude 같은 AI 도구의 도움을 받아 빠르게 진행되었다고 설명된다. 다만 게시물은 소셜미디어 트윗 기반으로 공식 확인된 정보는 아니다.",
+      "tags": [
+        "gta6",
+        "vulkan",
+        "ai"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37811&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: Tern - Ctrl+ㅊ 를 Ctrl-C 로 처리해주는 한글 특화 터미널 에뮬레이터 앱",
+      "url": "https://news.hada.io/topic?id=37811&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37811&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-25T11:20:17+09:00",
+      "snippet": "저는 데스크탑에서 하던 작업을 어디서나 그대로 이어가기 위해 서버에 tmux를 켜놓고 SSH로 붙어서 사용하고 있습니다. 컴퓨터로 작업하다가 밥 먹으러 나와서 폰에서 SSH로 LLM들이 잘 하고 있나 보고 다음 프롬프트를 넣기 위해 들어가는 경우가 많은데요, 안드로이드의 터미널 앱들은 대부분 한글 입력이 아예 불가능하고, 최근 LLM 덕에 지원하는 앱이 늘긴 했지만 사용자 경험이 그렇게 매끄럽지는 않았습니다. 한글 폰트도 따로 넣어주지 않으면 못생긴 fallback 폰트가 나오고요. 그래서 앱을 직접 만들었습니다. 별로 특별한 건 …",
+      "oneLineKo": "Ctrl+한글 단축키 지원하는 안드로이드 터미널 앱 Tern 출시",
+      "summaryKo": "개발자가 안드로이드에서 SSH/tmux로 서버 작업을 이어가면서 겪은 한글 입력 문제를 해결하기 위해 Tern이라는 터미널 에뮬레이터 앱을 직접 만들었습니다. 기존 안드로이드 터미널 앱들은 한글 입력이 아예 불가능하거나 Ctrl+ㅊ 같은 단축키 조합을 제대로 처리하지 못하는 문제가 있었습니다. Tern은 이런 한글 키보드 환경에 특화되어 Ctrl+ㅊ를 Ctrl-C로 올바르게 처리하며, 한글 폰트도 기본 지원합니다.",
+      "tags": [
+        "terminal",
+        "android",
+        "ssh"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50637220",
+      "title": "Matrix Multiplication is Θ(n^2.25) [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50637220",
+      "publishedAt": "2026-11-25T01:19:26Z",
+      "score": 283,
+      "comments": 129,
+      "snippet": "math/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf at main · openai/math · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Team Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} openai math Repository navigation Code Pull requests Only collaborators can create PRs Actions Security and quality Insights More items Files Expand file tree main Breadcrumbs math / preprints / The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026 / paper.pdf Copy path More file actions More file actions Latest commit History History History 1.03 MB main Breadcrumbs math / preprints / The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026 / paper.pdf Copy path Top File metadata and controls 1.03 MB Download raw file Edit and raw actions Loading Viewer requires iframe. Footer &copy; 2026 GitHub, Inc. Footer navigation Terms Privacy Security Status Community Docs Contact Manage cookies Do not share my personal information You can’t perform that action at this time.",
+      "oneLineKo": "OpenAI math 저장소, 행렬곱 지수 2.25 증명 논문 공개",
+      "summaryKo": "OpenAI의 math GitHub 저장소에 행렬 곱셈의 연산 복잡도 지수가 정확히 9/4(2.25)임을 증명했다고 주장하는 프리프린트 PDF가 게시되었습니다. 저장소 경로와 파일명에 2026년 11월 날짜가 포함되어 있어 미래 날짜로 표기된 점이 눈에 띕니다. 본문은 GitHub 파일 뷰어 페이지로, 논문의 구체적 증명 내용이나 저자 정보는 확인되지 않았습니다.",
+      "tags": [
+        "matrix-multiplication",
+        "algorithms",
+        "openai"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37806&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "2026년 기업용 AI 현황",
+      "url": "https://news.hada.io/topic?id=37806&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37806&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-25T10:10:02+09:00",
+      "snippet": "기업용 AI 활용 지출이 2026년 9월 기준 연환산 1,770억 달러 로 전년 대비 5.4배 증가함. 에이전트의 자율 병렬 실행으로 지출이 사용자 수보다 수행하는 업무량 에 연동되기 시작함 Anthropic, OpenAI, Google이 전체 AI 활용 지출의 69% 를 차지함. 저렴한 대안이 늘어도 구매자는 모델 성능 에 더 높은 가격을 지불하고 있음 코딩과 기업용 챗봇이 773억 달러 규모 AI 앱 시장의 76% 를 차지함. 코드와 업무 도구에 접근하고, 문서와 작업 사례를 참고하며, 테스트나 명확한 성공 기준으로 결과를 확인할 수 있는 분야에 지출이 집중됨 …",
+      "oneLineKo": "2026년 기업 AI 지출 1,770억 달러로 5.4배 급증",
+      "summaryKo": "2026년 9월 기준 기업용 AI 지출이 연환산 1,770억 달러로 전년 대비 5.4배 증가했으며, 에이전트의 자율 병렬 실행으로 지출이 사용자 수보다 업무량에 연동되기 시작했다. Anthropic, OpenAI, Google 3사가 전체 AI 지출의 69%를 차지하며, 구매자는 저렴한 대안보다 모델 성능에 더 높은 가격을 지불하는 경향을 보인다. 코딩과 기업용 챗봇이 773억 달러 규모 AI 앱 시장의 76%를 차지하며, 명확한 성공 기준으로 결과를 검증할 수 있는 분야에 지출이 집중되고 있다.",
+      "tags": [
+        "ai",
+        "enterprise",
+        "llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50634658",
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50634658",
+      "publishedAt": "2026-11-24T21:02:22Z",
+      "score": 210,
+      "comments": 65,
+      "snippet": "GPT-6 models demonstrate intrinsic protein-design capabilities | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI November 24, 2026 Science Publication GPT‑6 models demonstrate intrinsic protein-design capabilities Read the paper (opens in a new window) Share Key findings: Key findings: A closer look at our models’ protein designs Laboratory Experiment 1: Designing small proteins that bind to a target Laboratory Experiment 2: Designing new sequences for 3D protein structures Redesigning the parts of an antibody that bind to a target What else can our models design and predict? Limitations What’s next Key findings: A closer look at our models’ protein designs Laboratory Experiment 1: Designing small proteins that bind to a target Laboratory Experiment 2: Designing new sequences for 3D protein structures Redesigning the parts of an antibody that bind to a target What else can our models design and predict? Limitations What’s next Key findings: Our GPT‑6 family of models can design new protein shapes and the sequence of their chemical building blocks using only reasoning and code, without calling specialized biology models to generate those designs. An internal research model matched or outperformed specialized models on many protein design tasks. Researchers could also guide designs by prompting the model on where a protein should attach and what shape it should take. In lab tests with Onava, proteins based on GPT‑6.2’s designs showed evidence of binding, or attachment, across five targets. Redesigned antibodies also retained binding. Specialized models helped supply sequences and select candidates for testing. The models’ written reasoning and code suggest they draw on math, physics, chemistry, and biological knowledge to reason about protein shapes and interactions with other molecules. In a preprint titled GPT‑6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models , we show that our GPT‑6 family of models has intrinsic capabilities for designing new proteins: the models can design new protein structures and sequences without relying on specialized biology models, using only reasoning and general-purpose coding tools. Proteins do much of the work in living cells. They drive the chemical reactions that sustain life, carry oxygen through the blood, and defend the body against infection. Incorrectly shaped proteins can also cause disease and dysfunction. Proteins are made from chains of chemical building blocks called amino acids. The order, or sequence, of these amino acids helps determine how a protein folds into a three-dimensional shape, which in turn influences what it does. Scientists often start with a clear idea of what they want a protein to do. They might want it to block a signal that",
+      "oneLineKo": "OpenAI GPT-6, 전문 생물학 모델 없이 단백질 설계 성공",
+      "summaryKo": "OpenAI는 GPT-6 계열 모델이 추론과 코드만으로 새로운 단백질 구조와 서열을 설계할 수 있음을 발표했다. 내부 연구 모델은 여러 단백질 설계 과제에서 전문 생물학 모델과 비슷하거나 더 나은 성능을 보였다. 실험실 테스트에서 GPT-6.2 설계 기반 단백질이 5개 표적에 대해 결합 증거를 보였고, 재설계된 항체도 결합력을 유지했다. 연구진은 모델이 수학, 물리, 화학, 생물학 지식을 활용해 단백질 구조와 상호작용을 추론한다고 설명했다.",
+      "tags": [
+        "gpt-6",
+        "protein-design",
+        "ai-biology"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37796&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Ternary Bonsai 2.5 27B - 5.9GB 크기를 유지하며 에이전트 코딩을 강화한 로컬 AI 모델",
+      "url": "https://news.hada.io/topic?id=37796&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37796&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-25T07:35:44+09:00",
+      "snippet": "PrismML이 Qwen3.8 27B 기반 Ternary Bonsai 2.5 27B 를 공개함. 이전 버전의 5.9GB 모델 크기 를 유지하면서 에이전트 코딩, 여러 턴에 걸친 도구 사용, 다단계 작업 실행을 강화함 연속된 도구 호출에서 결과 해석, 실패 시 대응, 작업 목표 유지 능력을 개선하고 과도한 추론과 반복 루프 를 줄임. PrismML에 따르면 이전 버전보다 적은 턴과 토큰으로 작업을 더 빠르고 정확하게 완료함 자체 평가에서 SWE-bench Verified는 60.8에서 75.6으로, AppWorld는 51.2에서 90.5로 상승 해 압축 전 원본 Qwen3.8 27B와의 격차를 줄임. 다만 LiveCodeBench v6 점수는 소폭 하락함 …",
+      "oneLineKo": "5.9GB 유지하며 에이전트 코딩 성능 강화한 로컬 AI 모델 공개",
+      "summaryKo": "PrismML이 Qwen3.8 27B 기반의 Ternary Bonsai 2.5 27B 모델을 공개했다. 이전 버전과 동일한 5.9GB 크기를 유지하면서 에이전트 코딩, 다중 턴 도구 사용, 다단계 작업 실행 능력을 강화했다. 자체 평가에서 SWE-bench Verified는 60.8에서 75.6으로, AppWorld는 51.2에서 90.5로 상승해 원본 모델과의 격차를 줄였으나, LiveCodeBench v6 점수는 소폭 하락했다.",
+      "tags": [
+        "llm",
+        "agentic-coding",
+        "model-compression"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50629231",
+      "title": "A training engine for your local model, using your idle compute",
+      "url": "https://github.com/sous-labs/songe",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50629231",
+      "publishedAt": "2026-11-24T15:03:40Z",
+      "score": 202,
+      "comments": 64,
+      "snippet": "GitHub - sous-labs/songe: A training engine for your local model, using your idle compute · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Team Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} sous-labs songe Repository navigation Code Issues 4 ( 4 ) Pull requests 20 ( 20 ) Actions Projects Security and quality Insights More items songe Public Notifications You must be signed in to change notification settings Fork 61 ( 61 ) Star 730 ( 730 ) You must be signed in to star a repository About A training engine for your local model, using your idle compute souslabs.ai/songe Topics coding-agents distillation fine-tuning llm local-llm lora mlx Resources Readme Apache-2.0 license Contributing Contributing Security policy Security policy Activity Custom properties Stars 730 stars Watchers 2 watching Forks 61 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 121 Commits 121 Commits Folders and files Name Name Last commit message Last commit date .github .github docs docs packaging/ homebrew packaging/ homebrew scripts scripts src/ songe src/ songe tests tests .gitignore .gitignore CONTRIBUTING.md CONTRIBUTING.md DESIGN.md DESIGN.md LICENSE LICENSE README.md README.md ROADMAP.md ROADMAP.md SECURITY.md SECURITY.md pyproject.toml pyproject.toml uv.lock uv.lock View all files Reposi",
+      "oneLineKo": "유휴 컴퓨팅으로 로컬 모델 학습하는 오픈소스 엔진",
+      "summaryKo": "Songe는 유휴 컴퓨팅 자원을 활용해 로컬 LLM을 학습시키는 오픈소스 트레이닝 엔진입니다. LoRA 기반 파인튜닝과 distillation을 지원하며, MLX 환경과 코딩 에이전트 활용을 염두에 둔 설계로 보입니다. GitHub에서 Apache-2.0 라이선스로 공개되어 있으며 활발한 기여가 이루어지고 있습니다.",
+      "tags": [
+        "llm",
+        "fine-tuning",
+        "mlx"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50635271",
+      "title": "Heart attack and stroke risk detectable decades in advance",
+      "url": "https://www.ed.ac.uk/news/heart-attack-and-stroke-risk-detectable-decades-in-advance",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50635271",
+      "publishedAt": "2026-11-24T21:51:21Z",
+      "score": 194,
+      "comments": 96,
+      "snippet": "Heart attack and stroke risk detectable decades in advance | News | The University of Edinburgh Skip to main content Study Global Visit Research News About Alumni Local Staff Students Schools & departments MyEd Submit search News Subsite menu Home Latest news Staff & student news Video news highlights News archive Subsite mobile menu Home Latest news Staff & student news Video news highlights News archive Breadcrumb Home The University of Edinburgh News Heart attack and stroke risk detectable decades in advance Heart attack and stroke risk detectable decades in advance Early warning signs could help doctors predict those at risk of a heart attack or stroke up to 30 years before an event, research suggests. Scientists identified early patterns in a range of risk factors for cardiovascular disease – conditions affecting the heart and blood vessels – including high blood pressure, diabetes and kidney function. They also revealed differences in the blood of those who went on to have a cardiovascular event, such as a heart attack or stroke, more than a decade beforehand. The findings highlight a large window of opportunity to intervene to reduce cardiovascular risk and prevent the development of serious disease, experts say. Disease risk Cardiovascular disease kills one in four people in the UK. Traditional risk factors, such as high blood pressure and cholesterol, have been widely linked to the risk of disease. However, previous studies have typically focused on a single risk factor and don’t monitor long-term changes. Other influences, such as kidney function and biomarkers in the blood, could also play an important role in establishing disease risk. A research team, led by the University of Edinburgh, examined data from more than 100,000 people between 1985 and 2019 to explore the patterns of multiple risk factors in relation to cardiovascular events over time. The research, funded by the British Heart Foundation, included data from four population studies across the United States, Norway and the United Kingdom. Blood pressure Systolic blood pressure – the pressure in arteries when the heart beats or contracts – was consistently higher in those who went on to develop cardiovascular disease compared with those who were event-free, starting at 4 mmHg higher three decades before and increasing to 7 mmHg closer to the event. Patterns were different between sexes throughout life. Younger women had lower blood pressure than younger men, but this switched around the age of 65, when female readings tended to be higher than males. Other patterns Researchers also identified important differences by age. Those who experienced a cardiovascular event at a younger age were more likely to have diabetes and a higher body mass index in the decades before the event. Patterns in blood biomarkers also revealed early differences between those who went on to develop cardiovascular disease compared with those who didn’t. Changes in the levels of a protein called NT-proBN",
+      "oneLineKo": "심혈관질환 위험, 최대 30년 전부터 징후 포착 가능",
+      "summaryKo": "에든버러대 연구팀이 1985~2019년 10만 명 이상의 데이터를 분석해 심장마비와 뇌졸중 위험이 사건 발생 최대 30년 전부터 혈압, 당뇨, 신장 기능 등 여러 지표에서 패턴으로 나타남을 확인했다. 수축기 혈압은 심혈관질환을 겪은 사람에서 30년 전부터 이미 더 높았고, 사건 발생 시점에 가까워질수록 차이가 커졌다. 성별에 따라 혈압 패턴이 다르게 나타났으며, 65세를 기점으로 여성의 혈압이 남성보다 높아지는 역전 현상도 발견됐다. 연구진은 이러한 장기적 위험 요인 변화를 조기에 파악하면 심혈관질환 예방을 위한 개입 기회를 크게 넓힐 수 있다고 강조했다.",
+      "tags": [
+        "healthtech",
+        "biomarkers",
+        "cardiovascular-disease"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50610820",
+      "title": "An Italian folding bicycle design that fits into a suitcase",
+      "url": "https://www.core77.com/posts/145766/An-Italian-Folding-Bicycle-Design-that-Fits-Into-a-Suitcase",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50610820",
+      "publishedAt": "2026-11-23T12:40:08Z",
+      "score": 145,
+      "comments": 99,
+      "snippet": "An Italian Folding Bicycle Design that Fits Into a Suitcase - Core77 Company Directory ID Jobs Awards Blog Guides Discussion About Contact Us Terms of Use Privacy Policy Advertise Sign In / Join Now Core77 Company Directory ID Jobs Awards Blog Guides Discussion e Sign In / Join Now e An Italian Folding Bicycle Design that Fits Into a Suitcase The T&C Pocket Bici, from 1963 By Rain Noe - October 29 in Bikes This T&C Pocket Bici is a folding bicycle made by Tresoldi & Casiraghi, an Italian metalworking firm, in 1963. Unlike the folding bicycles of today that split in half, the components here all fold into the racetrack-shaped frame. The whole thing then fits within its own suitcase. (Brompton bike in the photo for scale.) The bike's origin story is a bit murky; one auction site claims it was created specifically for the Chinese market, and that 2,500 units were sold. In contrast, BikeFlip says a Chinese group placed an initial order for 2,000 units, but that after T&C produced the first 1,000 units, payment never materialized and the project was scrapped. I could only find one video of the bike being unfurled: Enter a caption (optional) Notably that channel is Chinese, so it appears at least some of the production units landed in the originally intended market. o 2 Favorite This Q 1 Comment Comments Alan Nomoto 23 days ago Z Z Reply Those wheels are even smaller than the small 16 inch Brompton wheels. Bike Friday managed to package 20 inch wheels into a suitcase. The physics of a larger wheel provide a better ride. I can't even ride 16 inch wheels. These look like scooter wheels. ! Report as spam Share your thoughts Join over 240,000 designers who stay up-to-date with the Core77 newsletter. Subscribe Test it out; it only takes a single click to unsubscribe Directory Company Profiles Core77 Industrial Design Resources Core77 Directory Find the Best Industrial Design Companies Go Y Studios Y Studios is an award-winning Industrial Design and Research consultancy in San Francisco with exten... Mixer Design Group We specialize in electronic product design and engineering for wearables, electronics, bioscience an... The Metcalfe Group, Inc. Located in the greater Cleveland, Ohio area, we are an experienced full-service product design firm ... Shark Design Shark Design is a full service product development company with offices in Hong Kong, Shenzhen (Chin... Sprout Studios Sprout Studios is an award-winning, concept-to-launch design studio deeply rooted in technology and ... Enki Product Development Access a product team with over 100 years of Dyson experience. One team, idea to shelf. Hardware is... Shikatani Lacroix Design (SLD) Shikatani Lacroix Design (SLD) is a Toronto-based strategic design agency with over 35 years of expe... K { Welcome m Sign In with Twitter U Sign In with Linkedin OR j Sign In with Core77 Account Email or Username Password Forgot password? Keep me signed in Cancel Don't have an account? Join Now K { Welcome Create a Core77 Acco",
+      "oneLineKo": "1963년 이탈리아제 접이식 자전거, 수트케이스에 쏙",
+      "summaryKo": "T&C Pocket Bici는 이탈리아 금속가공 업체 Tresoldi & Casiraghi가 1963년에 만든 접이식 자전거로, 부품들이 모두 트랙 모양의 프레임 안으로 접혀 들어가 전용 수트케이스에 수납된다. 중국 시장을 겨냥해 제작됐다는 설이 있으며, 판매량에 대해서는 2500대가 팔렸다는 주장과 2000대 주문 후 대금 미지급으로 프로젝트가 무산됐다는 상반된 이야기가 전해진다. 현재 남아있는 펼침 영상은 중국 채널에서 찾을 수 있어 일부 물량이 실제로 중국 시장에 유통된 것으로 추정된다.",
+      "tags": [
+        "folding-bicycle",
+        "industrial-design"
+      ]
+    }
+  ]
+}
