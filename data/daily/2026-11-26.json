@@ -1,0 +1,246 @@
+{
+  "date": "2026-11-26",
+  "generatedAt": "2026-11-26T03:52:57.541Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37861&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "오래된 Java 휴대폰을 다시 인터넷에 연결하기",
+      "url": "https://news.hada.io/topic?id=37861&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37861&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-26T09:32:58+09:00",
+      "snippet": "2G 서비스 종료로 모바일 인터넷을 쓸 수 없게 된 Sony Ericsson S500i 를 Raspberry Pi의 인터넷 연결을 공유하는 방식으로 다시 온라인에 연결함 휴대폰의 인터넷을 PC에 공유하던 Bluetooth 테더링을 반대로 활용 함. 인터넷에 연결된 컴퓨터가 접속점 역할을 맡고, 휴대폰은 Bluetooth로 연결해 웹을 이용함. 휴대폰이 Bluetooth PAN의 클라이언트 기능(PANU) 을 지원해야 함 Raspberry Pi 5에서 BlueZ와 NetworkManager로 인터넷 공유를 구성 했으며, Arch Linux 노트북에서도 동작을 확인함. 별도의 Windows 연결 방법도 공개돼 있음 …",
+      "oneLineKo": "Raspberry Pi로 2G 종료된 구형 Java폰 인터넷 재연결",
+      "summaryKo": "2G 서비스 종료로 모바일 인터넷을 쓸 수 없게 된 Sony Ericsson S500i를 Raspberry Pi의 인터넷 연결 공유를 통해 다시 온라인에 연결하는 방법을 소개한다. 기존에 휴대폰이 PC에 인터넷을 공유하던 Bluetooth 테더링(PAN) 구조를 반대로 활용해, 인터넷에 연결된 컴퓨터가 접속점 역할을 하고 휴대폰은 Bluetooth 클라이언트(PANU)로 접속한다. Raspberry Pi 5에서 BlueZ와 NetworkManager로 구성했으며 Arch Linux 노트북에서도 동작을 확인했고, Windows용 연결 방법도 함께 공개됐다.",
+      "tags": [
+        "bluetooth",
+        "raspberry-pi",
+        "retro-tech"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50644817",
+      "title": "1Password Security Incident",
+      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50644817",
+      "publishedAt": "2026-11-25T17:18:26Z",
+      "score": 1241,
+      "comments": 524,
+      "snippet": "Update on a security incident involving 1Password’s backend systems. | 1Password Skip to Main Content 1Password for Agents: Give AI Agents access, not your passwords. Learn more Sign in Sign in Get started free Business Business Enterprise Small teams Unified Access Platform Enterprise Password Manager Privileged Access Credential Broker SaaS Manager Device Trust Credential governance Business Watchtower Developer Watchtower Access requests Access reviews License management Passwordless authentication Just-in-time access Zero standing privileges Agentic AI security Credential management Secrets management SaaS lifecycle management AI spend management Request a demo View plans Compare providers Personal Individuals Families How it works Meta Muse Grok Bot Instinct Autofill Dark web monitoring Secure password sharing Travel mode Zero knowledge encryption Password generator Username generator Demos Compare password managers Apple Passwords Bitwarden Dashlane Google Password Manager Keeper LastPass Nordpass Holiday sale: Save 25% Help and documentation Community Developers Partners Managed Service Providers Channel partners Partners Overview Enterprise Password Manager MSP Edition 1Password Marketplace Demos AWS Crowdstrike Drata Perplexity Tailscale 1Password Partner Portal MSP Edition login Become a partner Register an Apono deal 1Password is the Official Cybersecurity Partner of Oracle Red Bull Racing Resources Our security model Password Management 1Password Security Research Blog Customer stories Webinars Credentials management Device security SaaS management View all demos macOS Windows iOS Android Browser extension Linux Command line Request a demo Help and documentation Community 2026 Gartner® Magic Quadrant™ for SaaS Management Platforms Pricing Talk to sales Get started free Back to blog Update on a security incident involving 1Password’s backend systems. Customer vaults were not affected and all vault contents remain secure. by 1Password November 25, 2026 - 4 min Related Categories Security The short version An attacker gained access to some of our backend systems and copied a limited amount of customer account information from a subset of our customers, including the names and email addresses that customers use to sign into 1Password. Your vault data, the items in them, and the keys that protect them are safe and were not affected. 1Password does not have access to your password or secret keys. We implemented containment measures, restored clean versions of the affected service, and have triggered a rotation of internal credentials. You do not need to update anything in your 1Password account. We recommend being cautious of phishing attempts in the form of unexpected emails about 1Password, such as invitations or account recovery requests that you did not initiate. 1Password apps and services are working normally. What happened On November 19, 2026, 1Password began investigating indications that an attacker gained access to an employee’s ",
+      "oneLineKo": "1Password 백엔드 침해, 계정 정보 일부 유출",
+      "summaryKo": "2026년 11월 19일 1Password는 공격자가 내부 백엔드 시스템에 접근한 정황을 발견해 조사에 착수했다. 일부 고객의 이름과 로그인용 이메일 주소가 유출되었으나, 볼트 데이터와 이를 보호하는 키는 영향을 받지 않았다. 회사는 침해 범위를 차단하고 서비스를 정상 버전으로 복구했으며 내부 자격증명을 교체했다. 이용자는 별도 조치 없이 피싱 이메일 등을 주의하면 된다.",
+      "tags": [
+        "security",
+        "data-breach",
+        "password-manager"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37853&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "LLM으로 문서 없는 9달러 AliExpress ‘YP3’ MP3 플레이어에 Rockbox 포팅하기",
+      "url": "https://news.hada.io/topic?id=37853&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37853&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-26T06:34:31+09:00",
+      "snippet": "RAM이 512 KiB뿐인 9달러 MP3 플레이어에 오픈소스 음악 재생 펌웨어 Rockbox를 이식 함. LLM이 코드를 작성하고 사람이 개발 방향과 테스트를 맡아, 약 일주일 만에 부팅과 음악 재생에 성공한 뒤 한 달가량 최적화와 버그 수정을 진행함 메모리에 맞춰 일부 기능을 줄였지만 MP3, AAC, Opus, FLAC 등 다양한 형식과 Bluetooth 재생을 지원 함. 코덱과 플러그인이 같은 메모리 공간을 사용해, 게임 같은 플러그인을 실행하면 음악은 중단됨 펌웨어 역공학과 하드웨어 검증 을 기기 분해나 납땜 없이 수행함. 에이전트가 기존 플래시 도구, Ghidra, 웹캠, 오디오 입력, Bluetooth 어댑터로 기기를 관찰하고 제어함 …",
+      "oneLineKo": "LLM으로 9달러 MP3 플레이어에 Rockbox 포팅 성공",
+      "summaryKo": "RAM 512 KiB에 불과한 9달러 AliExpress 'YP3' MP3 플레이어에 오픈소스 펌웨어 Rockbox를 이식한 프로젝트입니다. LLM이 코드 작성을 맡고 사람이 개발 방향과 테스트를 담당해 약 일주일 만에 부팅과 음악 재생에 성공했으며, 이후 한 달간 최적화와 버그 수정을 거쳤습니다. 메모리 제약으로 일부 기능은 축소했지만 MP3, AAC, Opus, FLAC 등 다양한 포맷과 Bluetooth 재생을 지원하며, 분해나 납땜 없이 에이전트가 플래시 도구, Ghidra, 웹캠, 오디오 입력 등을 이용해 펌웨어 역공학과 하드웨어 검증을 수행했습니다.",
+      "tags": [
+        "rockbox",
+        "llm",
+        "firmware"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50647673",
+      "title": "The New York Times warns photographers not to update Photoshop over AI features",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50647673",
+      "publishedAt": "2026-11-25T21:18:02Z",
+      "score": 248,
+      "comments": 201,
+      "snippet": "The New York Times warns photographers not to update Photoshop over AI features | The Verge Skip to main content The homepage The Verge The Verge logo. The Verge The Verge logo. Tech Reviews Science Entertainment AI Policy Notifications Notifications Hamburger Navigation Button The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up close Close Search Light System Dark Tech Expand Amazon Apple Facebook Google Microsoft Samsung Business See all tech Reviews Expand Smart Home Reviews Phone Reviews Tablet Reviews Headphone Reviews See all reviews Science Expand Space Energy Environment Health See all science Entertainment Expand TV Shows Movies Audio See all entertainment AI Expand OpenAI Anthropic See all AI Policy Expand Antitrust Politics Law Security See all policy Gadgets Expand Laptops Phones TVs Headphones Speakers Wearables See all gadgets Verge Shopping Expand Buying Guides Deals Gift Guides See all shopping Gaming Expand Xbox PlayStation Nintendo See all gaming Streaming Expand Disney HBO Netflix YouTube Creators See all streaming Transportation Expand Electric Cars Autonomous Cars Ride-sharing Scooters See all transportation Features Verge Video Expand TikTok YouTube Instagram Podcasts Expand Decoder The Vergecast Version History Newsletters Archives Store Verge Product Updates Subscribe Facebook Threads Instagram Youtube RSS The Verge The Verge logo. The New York Times warns photographers not to update Photoshop over AI features Notifications Notifications Comments Drawer Notifications Comments Loading comments Getting the conversation ready... AI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI News Close News Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All News Tech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech The New York Times warns photographers not to update Photoshop over AI features An email sent to freelance photographers says Photoshop’s latest update uses AI ‘in ways that may not be apparent.’ An email sent to freelance photographers says Photoshop’s latest update uses AI ‘in ways that may not be apparent.’ by Emma Roth Close Emma Roth News Writer Posts from this author will be added to your daily email digest and your homepage feed. Follow Follow See All by Emma Roth Nov 24, 2026, 4:09 PM UTC Link Share Gift Photo: Marcin Golba / NurPhoto via Getty Images Emma Roth Close Emma Roth Posts from this author will be added to your daily email digest and your homepage feed. Follow Follow See All by Emma Roth is a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more. Previously, she was a writer and editor at MUO. The New York Times is asking freelance photographers not to use the newest",
+      "oneLineKo": "뉴욕타임스, 포토샵 AI 기능 우려로 업데이트 자제 권고",
+      "summaryKo": "뉴욕타임스가 프리랜서 사진작가들에게 포토샵 최신 업데이트를 하지 말 것을 당부하는 이메일을 보냈다. 해당 업데이트가 '명확히 드러나지 않는 방식'으로 AI 기능을 사용한다는 이유에서다. 이는 보도 사진의 신뢰성과 진위 여부에 대한 우려를 반영한 조치로 보인다.",
+      "tags": [
+        "photoshop",
+        "ai",
+        "journalism"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37868&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "지금 효과를 내는 B2B GTM 전략 5가지와 실제 사례",
+      "url": "https://news.hada.io/topic?id=37868&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37868&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-26T10:40:02+09:00",
+      "snippet": "이미 효과가 있는 고객 확보 채널을 AI와 자동화로 확장 한 B2B 성장 사례 5가지를 소개함. 광고 운영, 실무자의 추천, 구매 경로 분석, 대면 행사, 해커톤에 각각 다른 방식을 적용함 incident.io 는 Claude 기반 자율 광고 에이전시로 캠페인 제작과 운영을 자동화함. 특정 잠재 고객사에 맞춘 캠페인 준비 시간을 기존 2~3일에서 3분으로 줄임 Granola 는 실제 제품을 사용하는 실무자 200명 이상을 앰배서더로 확보하고, 이들의 LinkedIn 게시물을 광고로 확산함. 평균 참여도는 Granola의 다른 LinkedIn 광고 대비 10배 임 Clay 는 여러 …",
+      "oneLineKo": "AI·자동화 활용한 B2B 고객 확보 전략 5가지 사례",
+      "summaryKo": "효과가 검증된 B2B 고객 확보 채널을 AI와 자동화로 확장한 5가지 성장 사례를 소개한다. incident.io는 Claude 기반 자율 광고 에이전시를 통해 캠페인 제작 시간을 2~3일에서 3분으로 단축했다. Granola는 실제 제품 사용자 200명 이상을 앰배서더로 확보해 이들의 LinkedIn 게시물을 광고로 활용, 기존 대비 10배 높은 참여도를 기록했다. 이 외에도 구매 경로 분석, 대면 행사, 해커톤 등 다양한 방식이 GTM 전략에 적용된 사례가 포함되어 있다.",
+      "tags": [
+        "b2b",
+        "gtm",
+        "ai-automation"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50647181",
+      "title": "Slow Ubuntu security response times",
+      "url": "https://www.openwall.com/lists/oss-security/2026/11/25/9",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50647181",
+      "publishedAt": "2026-11-25T20:38:00Z",
+      "score": 174,
+      "comments": 86,
+      "snippet": "oss-security - Slow Ubuntu security response times Products Openwall GNU/*/Linux server OS Linux Kernel Runtime Guard John the Ripper password cracker Free & Open Source for any platform in the cloud Pro for Linux Pro for macOS Wordlists for password cracking passwdqc policy enforcement Free & Open Source for Unix Pro for Windows (Active Directory) yescrypt KDF & password hashing yespower Proof-of-Work (PoW) crypt_blowfish password hashing phpass ditto in PHP tcb better password shadowing Pluggable Authentication Modules scanlogd port scan detector popa3d tiny POP3 daemon blists web interface to mailing lists msulogin single user mode login php_mt_seed mt_rand() cracker Services Publications Articles Presentations Resources Mailing lists Community wiki Source code repositories (GitHub) File archive & mirrors How to verify digital signatures OVE IDs What's new Follow @Openwall on Twitter for new release announcements and other news [<prev] [next>] [day] [month] [year] [list] Message-ID: <20261125172638.73c0a05b@hboeck.de> Date: Wed, 25 Nov 2026 17:26:38 +0100 From: Hanno Böck <hanno@...eck.de> To: oss-security@...ts.openwall.com Subject: Slow Ubuntu security response times Hello, Lately, I'm observing that Ubuntu's response to severe security flaws is concerning. On November 16th, details about a remote memory corruption called NoisyTCP (CVE-2026-99288) in the Linux kernel's TCP stack were published: https://www.openwall.com/lists/oss-security/2026/11/15/2 Today, nine days later, Ubuntu still has not published a fix yet: https://ubuntu.com/security/CVE-2026-99288 Other distros had a fix already available when the details were published. Likewise, a KVM host escape (CVE-2026-99312) affecting AMD virtualization published on Nov 18th has no fix yet either [3]: https://ubuntu.com/security/CVE-2026-99312 Ubuntu has been slow in patching another remote TCP corruption (CVE-2026-98432) lately, where it took multiple weeks until a fix was available. See also: https://chalmovsky.com/posts/wtf-ubuntu Recent news indicates that this is might be exploited in the wild: https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign I think everyone understands that these times aren't easy for security teams. Nevertheless, remote corruption vulnerabilities in the Linux kernel are the kind of thing where I expect updates to be available within hours, not days or weeks. On a recent Ubuntu LTS system, the kernel version is 7.0.0-44. This seems to indicate that Ubuntu is not relying on longterm supported kernels from kernel.org, but is instead backporting patches to an old kernel version. On a Debian stable system, the kernel version is 6.12.118+deb13, indicating that it's based on a very recent longterm kernel from kernel.org. I would consider the backporting strategy for the kernel to be hardly viable and probably everyone should base their Linux kernels on longterm releases supported by the Linux kernel developers. -- Hanno Böck - Indepen",
+      "oneLineKo": "우분투, 커널 보안 패치 대응 지연 논란",
+      "summaryKo": "Hanno Böck는 Ubuntu가 TCP 스택 원격 메모리 손상(CVE-2026-99288), AMD 가상화 KVM 호스트 탈출(CVE-2026-99312) 등 심각한 보안 취약점에 대해 다른 배포판보다 패치 제공이 현저히 느리다고 지적했다. 또 다른 TCP 취약점(CVE-2026-98432)도 수주가 걸려 패치됐으며 이미 실제 악용 사례도 보고됐다고 언급한다. 저자는 Ubuntu가 커널닷오알지의 longterm 지원 커널을 쓰지 않고 오래된 커널에 패치를 백포팅하는 전략을 쓰는 것이 문제의 원인일 수 있다고 분석하며, Debian처럼 최신 longterm 커널 기반 전략을 권장한다.",
+      "tags": [
+        "ubuntu",
+        "linux-kernel",
+        "security-patch"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37851&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "똑똑하고 진심으로 책임지는 사람들은 도구를 쓴다",
+      "url": "https://news.hada.io/topic?id=37851&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37851&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-26T05:43:13+09:00",
+      "snippet": "LLM은 사용자의 기존 태도를 증폭함 . 호기심과 책임감이 강한 엔지니어는 구현과 검증의 범위를 넓힐 수 있지만, 무책임한 엔지니어는 생성된 코드를 이해하지 않은 채 더 빠르게 배포할 수 있음 책임감 있는 엔지니어에게 부족했던 것은 의지보다 시간 이었음. AI를 활용하면 미뤄뒀던 설계 검증, 외부 API 시뮬레이터 제작, 경계 조건 테스트 까지 수행할 수 있음 검증 없는 코드 배포와 이해 부족 은 실제 위험임. 특히 초급 엔지니어가 직접 버그와 씨름하지 않으면 판단력을 기르기 어렵고, 모델의 자신감 있는 오류는 이런 위험을 키움 …",
+      "oneLineKo": "LLM은 사용자 태도를 증폭하는 도구일 뿐",
+      "summaryKo": "LLM은 사용자의 기존 태도를 그대로 증폭시키는 도구로, 책임감 있는 엔지니어는 이를 활용해 설계 검증과 테스트 범위를 넓히지만 무책임한 엔지니어는 검증 없이 코드를 더 빠르게 배포할 수 있다. 책임감 있는 엔지니어에게 부족했던 것은 의지가 아니라 시간이었으며, AI는 미뤄뒀던 작업을 가능하게 해준다. 다만 검증 없는 코드 배포와 이해 부족은 실제 위험이며, 특히 초급 엔지니어는 버그와 직접 씨름하지 않으면 판단력을 기르기 어렵고 모델의 자신감 있는 오류가 이 위험을 키운다.",
+      "tags": [
+        "llm",
+        "software-engineering",
+        "ai"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50611593",
+      "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
+      "url": "https://chszlab.github.io/AgenticAlgorithmEngineering/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50611593",
+      "publishedAt": "2026-11-23T14:02:15Z",
+      "score": 89,
+      "comments": 10,
+      "snippet": "Hi all, I am a professor in algorithm engineering. In our field we use a method of falsifiable hypothesis testing to improve algorithms. More precisely, this is a cycle consisting of designing an algorithm, analyzing the algorithm, then implementing it and lastly testing it using experiments on real-world instances which leads to designing new algorithms based on the current observations.<p>We put this methodology into an AI skill which runs in an infinite loop. This skill first creates a performance profile, then produces a hypothesis which is implemented and tested automatically using an AI agent. If the change improved the performance and tests negotiated with the user verify it, the change is kept, if not it is discarded. Everything is tracked via version control.<p>Part of the output is a pdf report which documents all the code changes and progress over time as well as individual patches to only merge specific patches if one chooses to do so. Moreover, this comes with a knowledge-base in which we collect global optimization knowledge, thereby improving the skill over time.<p>We ran this on a wide range of public code bases, e.g. our KaHIP graph partitioning toolkit, which improved running time by 3.9x, or our VieCut minimum cut solver, where the skill improved the running time of the system by 8.9x; I do believe the skill is very easy to use and hence am sharing this here. Let me know what you think!",
+      "oneLineKo": "반증 가능 가설 기반 코드 자동 최적화 AI 에이전트 스킬",
+      "summaryKo": "알고리즘 엔지니어링 교수가 개발한 이 스킬은 성능 프로파일링→가설 생성→구현→실험 검증의 반증 가능 가설 검정 사이클을 AI 에이전트로 자동화해 무한 루프로 코드를 최적화한다. 성능이 개선되고 사용자와 합의된 테스트를 통과하면 변경을 유지하고, 아니면 폐기하며 모든 과정은 버전 관리로 추적된다. 변경 이력과 진행 상황을 담은 PDF 리포트와 개별 패치 선택 병합 기능을 제공하며, 전역 최적화 지식을 축적하는 지식베이스로 스킬 자체도 점차 개선된다. 공개 코드베이스인 KaHIP 그래프 분할 툴킷에서 실행 시간 3.9배, VieCut 최소 컷 솔버에서 8.9배 개선을 달성했다.",
+      "tags": [
+        "ai-agent",
+        "algorithm-optimization",
+        "automated-testing"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37867&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI 검색 메타 분석 - 2026년 4분기",
+      "url": "https://news.hada.io/topic?id=37867&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37867&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-26T10:30:02+09:00",
+      "snippet": "AI 검색 이용이 확대 되고 있지만, 이를 Google 검색의 대체 비율로 환산하기는 어려움. 이용자는 검색엔진과 챗봇을 오가며, 검토한 연구에서는 Google 이용 감소를 확인할 근거를 찾지 못함 AI 답변은 외부 사이트로 향하는 클릭을 줄임 . 한 무작위 실험에서는 AI Overview가 나타날 때 자연 검색 외부 클릭이 39.8% 감소 했지만, 감소 폭은 답변 형식과 검색어, 이용 맥락에 따라 다름 검색, 출처 인용, 브랜드 언급, 방문과 구매는 서로 다른 단계 임. AI가 페이지를 인용해도 브랜드를 언급하거나 이용자가 방문한다는 보장은 없어, 단계별 성과를 나눠 봐야 함 …",
+      "oneLineKo": "AI 검색 확산에도 구글 대체 효과는 불확실, 클릭률 감소",
+      "summaryKo": "AI 검색 사용이 늘고 있지만 Google 검색을 대체한다는 근거는 아직 명확하지 않으며, 이용자들은 검색엔진과 챗봇을 병행해서 사용하는 것으로 나타났다. 무작위 실험 결과 AI Overview가 노출되면 자연 검색 결과의 외부 클릭이 평균 39.8% 감소했으나, 그 폭은 검색어와 답변 형식, 맥락에 따라 상이했다. 검색, 출처 인용, 브랜드 언급, 실제 방문·구매는 서로 다른 단계이므로, AI가 페이지를 인용했다고 해서 브랜드 언급이나 방문으로 이어진다는 보장은 없다는 점이 강조된다.",
+      "tags": [
+        "ai-search",
+        "seo",
+        "google"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50646108",
+      "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
+      "url": "https://scottaaronson.blog/?p=10379",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50646108",
+      "publishedAt": "2026-11-25T19:11:27Z",
+      "score": 1030,
+      "comments": 878,
+      "snippet": "See also <i>The matrix multiplication exponent is nine fourths [pdf]</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50637220\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50637220</a>",
+      "oneLineKo": "행렬곱 지수 2.25 돌파, 이론전산학계 충격",
+      "summaryKo": "Scott Aaronson의 블로그 글로, 행렬 곱셈의 연산 복잡도 지수(matrix multiplication exponent)가 9/4(2.25)로 개선되었다는 새로운 연구 결과에 대한 강한 반응을 담고 있다. 관련 논문 'The matrix multiplication exponent is nine fourths'가 Hacker News에서도 함께 논의되고 있다. 이는 오랫동안 정체되어 있던 이론 전산학 분야의 중요한 진전으로 평가된다.",
+      "tags": [
+        "theoretical-computer-science",
+        "matrix-multiplication",
+        "algorithms"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37854&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Anthropic의 일반화 리만 가설 Lean 증명, 7만 6,000줄로 압축",
+      "url": "https://news.hada.io/topic?id=37854&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37854&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-26T08:31:57+09:00",
+      "snippet": "Levent Alpöge가 Claude와 만든 리만 가설과 디리클레 L-함수의 일반화 리만 가설(GRH) 증명 을, Anthropic 동료들과 Claude가 협업해 더 짧게 정리함 가독성 중심 버전은 약 30만 줄, 압축 버전은 약 7만 6,000줄 이며, 두 버전 모두 같은 다섯 정리를 담음 가독성 중심 버전은 배경 이론과 새로운 논증을 나누고 읽기 안내를 제공 해, 정리의 정의부터 핵심 논증까지 따라갈 수 있도록 구성함 Lean 4와 수학 라이브러리 Mathlib 위에 구축했으며, 추가 공리 없이 Lean의 기본 공리 세 가지만 사용 함 저장소 안내상 기계 검증을 통과했지만 …",
+      "oneLineKo": "Anthropic, GRH 리만가설 Lean 증명 7만6천줄로 압축",
+      "summaryKo": "Levent Alpöge가 Claude와 함께 작성한 디리클레 L-함수의 일반화 리만 가설(GRH) 증명을 Anthropic 동료들과 Claude가 협업해 더 짧게 재정리했다. 가독성 중심 버전은 약 30만 줄, 압축 버전은 약 7만 6,000줄이며 두 버전 모두 동일한 다섯 정리를 담고 있다. 증명은 Lean 4와 Mathlib 라이브러리 위에 구축되었고, 추가 공리 없이 Lean의 기본 공리 세 가지만 사용했다. 저장소 안내에 따르면 기계 검증을 통과했다고 한다.",
+      "tags": [
+        "lean",
+        "formal-verification",
+        "mathematics"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50642086",
+      "title": "Google releases Cogentic papers on integer factorization, discrete logs and more",
+      "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50642086",
+      "publishedAt": "2026-11-25T13:33:07Z",
+      "score": 460,
+      "comments": 341,
+      "snippet": "google-research/cogentic_research_papers at master · google-research/google-research · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Team Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} google-research google-research Repository navigation Code Issues 1.1k ( 1.1k ) Pull requests 890 ( 890 ) Actions Security and quality Insights More items Files Expand file tree master Breadcrumbs google-research / cogentic_research_papers / Copy path Directory actions More options More options Directory actions More options More options Latest commit History History History master Breadcrumbs google-research / cogentic_research_papers / Copy path Top Folders and files Name Name Last commit message Last commit date parent directory .. bimatrix_nash_equilibrium bimatrix_nash_equilibrium ce_convex_games ce_convex_games deterministic_factoring_l34 deterministic_factoring_l34 discrete_logarithm discrete_logarithm edge_reconstruction edge_reconstruction fictitious_play_convergence fictitious_play_convergence integer_factorization integer_factorization logrank_conjecture logrank_conjecture subadditive_prophet_inequalities subadditive_prophet_inequalities vc_sample_compression vc_sample_compression README.md README.md View all files README.md Outline Cogentic Research Papers This directory holds research papers that were produced by Cogentic . P",
+      "oneLineKo": "구글, 정수 인수분해·이산로그 등 Cogentic 연구 논문 공개",
+      "summaryKo": "구글이 GitHub 저장소를 통해 Cogentic이라는 시스템으로 생성된 다수의 연구 논문을 공개했습니다. 공개된 주제에는 정수 인수분해, 이산로그, 내시 균형, 프로펫 부등식, VC 샘플 압축 등 이론 컴퓨터과학 및 수학 분야가 포함됩니다. 각 주제별로 폴더가 구성되어 관련 논문과 자료가 정리되어 있습니다.",
+      "tags": [
+        "google-research",
+        "theoretical-computer-science",
+        "cryptography"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50643129",
+      "title": "A few questions for the guy who went snorkeling in a Home Depot retention pond",
+      "url": "https://www.vox.com/down-to-earth/511999/home-depot-retention-pond-snorkel-joseph-ricketts",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50643129",
+      "publishedAt": "2026-11-25T15:14:32Z",
+      "score": 452,
+      "comments": 111,
+      "snippet": "Why Joseph Ricketts went snorkeling in a Home Depot retention pond | Vox Skip to main content The homepage Vox Vox logo Explainers Politics Culture Advice Listen Podcast Watch Video Menu The homepage Vox Vox logo Navigation Drawer Login / Sign Up close Close Search Video Watch Podcast Listen Crossword Play Explainers Politics Culture Advice Science Technology Climate Health Money Life Future Perfect Newsletters Archives Become a Member Facebook Instagram Youtube RSS TikTok Vox Vox logo A few questions for the guy who went snorkeling in a Home Depot retention pond The context you need, when you need it When news breaks, you need to understand what actually matters — and what to do about it. At Vox, our mission to help you make sense of the world has never been more vital. But we can’t do it on our own. We rely on readers like you to fund our journalism. Will you support our work and become a Vox Member today? Join now Down to Earth A few questions for the guy who went snorkeling in a Home Depot retention pond He found it teeming with life and beauty. by Neel Dhanesha Nov 25, 2026, 12:00 PM UTC Share Joseph Ricketts in the retention pond. Joseph Ricketts Neel Dhanesha is a senior writer at Vox, covering biodiversity loss and climate change. Previously, he was a staff writer at the Nieman Journalism Lab at Harvard and helped launch the climate news site Heatmap. One night earlier this fall, a biologist and YouTuber in Florida named Joseph Ricketts went snorkeling in a retention pond next to his local Home Depot. He filmed what he saw and posted a video to his channel titled “ Night Snorkel In a Home Depot Retention Pond .” It quickly blew up, hitting more than 2 million views as of this writing, and for good reason: It’s not at all what you might expect. Ricketts found an aquatic world teeming with life on his dive into what is, from the surface, a stagnant pool of water filled with old beer cans. A water snake undulated through the pond, a bulge in its stomach revealing a recent meal. Tadpoles darted about, some of them half on their way to froghood. Mysterious shrimp scuttled along the silty bottom. Ricketts, who works as a crocodile and alligator research biologist in Florida, went for his first snorkeling trip when he was 16 years old. On that trip, he came face-to-face with a manatee — and was instantly hooked. “I experienced so much joy in that moment, and I just kind of subconsciously knew I’d be chasing that for the rest of my life to some degree or another,” he told me. Ricketts still takes a lot of joy in snorkeling, in part because of how it allows him to quickly access a totally different world hiding just under the surface of the water; his YouTube bio declares, “I’ll snorkel pretty much anywhere.” And his recent retention pond dive among the suburban detritus bears that out. I talked with Ricketts recently about urban ecology, snorkeling, and what motivates a person to jump into the pond behind the Home Depot three miles from his house",
+      "oneLineKo": "Home Depot 저류지 스노클링에서 발견한 생태계 다양성",
+      "summaryKo": "플로리다의 생물학자이자 유튜버인 Joseph Ricketts는 집 근처 Home Depot 저류지에서 야간 스노클링을 하며 그 모습을 영상으로 담아 200만 조회수를 기록했다. 겉보기엔 맥주캔이 떠다니는 정체된 물웅덩이였지만, 물뱀과 올챙이, 새우 등 다양한 생물이 서식하는 생태계임이 드러났다. Vox는 악어·앨리게이터 연구 생물학자인 그와의 인터뷰를 통해 도시 생태계와 스노클링에 대한 그의 열정을 소개했다.",
+      "tags": [
+        "biodiversity",
+        "urban-ecology"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50648050",
+      "title": "Much shorter version of GRH Lean verification from Anthropic",
+      "url": "https://github.com/lsernau/grh-lean",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50648050",
+      "publishedAt": "2026-11-25T21:48:10Z",
+      "score": 326,
+      "comments": 159,
+      "snippet": "GitHub - lsernau/grh-lean: A short Lean 4 proof of the Generalized Riemann Hypothesis · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Team Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} lsernau grh-lean Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items grh-lean Public Notifications You must be signed in to change notification settings Fork 29 ( 29 ) Star 384 ( 384 ) You must be signed in to star a repository About A short Lean 4 proof of the Generalized Riemann Hypothesis Resources Readme Apache-2.0 license Activity Stars 384 stars Watchers 1 watching Forks 29 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 1 Commit 1 Commit Folders and files Name Name Last commit message Last commit date grh-compact grh-compact grh grh LICENSE LICENSE README.md README.md View all files Repository files navigation README Apache-2.0 license More items GRH for Dirichlet L-functions, in Lean 4 Research artifact. Not maintained and not accepting contributions. A Lean 4 proof of the Riemann Hypothesis and of the Generalized Riemann Hypothesis for Dirichlet L-functions, built on Mathlib and using only the axioms propext , Classical.choice and Quot.sound . The proof is based on Levent Alpöge's, with Claude ( https://alpo.ge/remark.pd",
+      "oneLineKo": "Lean 4로 작성된 일반화 리만 가설(GRH) 증명 리포지토리 공개",
+      "summaryKo": "lsernau/grh-lean은 Mathlib을 기반으로 Dirichlet L-함수에 대한 일반화 리만 가설(GRH)과 리만 가설을 Lean 4로 증명했다고 주장하는 연구용 리포지토리입니다. propext, Classical.choice, Quot.sound 공리만을 사용했다고 명시되어 있습니다. 이 증명은 Levent Alpöge가 Claude와 함께 작업한 내용을 기반으로 하며, 유지보수나 기여를 받지 않는 연구 아티팩트로 소개됩니다.",
+      "tags": [
+        "lean",
+        "formal-verification",
+        "mathematics"
+      ]
+    }
+  ]
+}
