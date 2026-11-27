@@ -1,0 +1,246 @@
+{
+  "date": "2026-11-27",
+  "generatedAt": "2026-11-27T03:53:39.724Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37932&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: ARCUS-STACK - 매번하는 반복을 조금 더 똑똑하게, 여러 AI 코딩 에이전트에게 시킬 수 있는 스킬팩",
+      "url": "https://news.hada.io/topic?id=37932&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37932&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-27T11:31:08+09:00",
+      "snippet": "에이전트마다 스킬·룰 포맷이 달라서 불편해서 하나 만들어봤습니다. 스킬은 SKILL.md 표준으로만 작성해서 Antigravity(agy), Claude Code, Codex, Cursor, OpenCode가 같은 파일을 읽도록 했습니다. MCP 서버 없이 마크다운 지침만으로 동작하고, MIT 라이선스입니다. 플랜, 리뷰, 루프 매번하는 반복을 조금 더 똑똑하게 하려고 했습니다. 매 작업 후 요약 출력, 리뷰는 격리된 환경에서 제3자가 바라보는 시선으로 진짜 크리틱하게, 모던한 웹기술을 알아서 사용하게, 도식화는 요즘 핫한 archify를 쓰는 것을 최우선으로 알아서, …",
+      "oneLineKo": "여러 AI 코딩 에이전트용 공통 스킬팩 'ARCUS-STACK' 공개",
+      "summaryKo": "여러 AI 코딩 에이전트마다 스킬·룰 포맷이 달라 불편함을 느껴 만든 공용 스킬팩입니다. SKILL.md 표준으로 작성해 Antigravity, Claude Code, Codex, Cursor, OpenCode가 동일 파일을 공유해 읽을 수 있습니다. MCP 서버 없이 마크다운 지침만으로 동작하며 MIT 라이선스로 공개되었습니다. 플랜·리뷰·반복 작업을 자동화해 매 작업 후 요약 출력, 격리된 환경에서의 크리틱한 리뷰, 모던 웹기술 활용, archify를 통한 도식화 등을 지원합니다.",
+      "tags": [
+        "ai-agent",
+        "llm",
+        "devtools"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50660180",
+      "title": "AI made self-hosting fun again",
+      "url": "https://janlukas.blog/posts/ai-self-hosting",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50660180",
+      "publishedAt": "2026-11-26T21:47:45Z",
+      "score": 402,
+      "comments": 222,
+      "snippet": "AI made self-hosting fun again - Jan-Lukas Else Skip to content Jan-Lukas Else Tech, life and everything else Home Posts More pages Subscribe Search Mehr auf Deutsch 🇩🇪 About me Contact AI made self-hosting fun again 2026-11-26 · ✍️ Posts · AI · Selfhosting · Thoughts Short link: https://b.jlel.se/s/8fb Share online Share this post × Use your browser's share dialog Copy share text I’ve been self-hosting things for many years. There were times when I was quite enthusiastic about it, constantly trying out new software and tinkering with my infrastructure. But at some point, that enthusiasm faded a bit. I never really stopped self-hosting, but I became less inclined to experiment with new things. Maintaining what I already had running was enough for me. Over the last few months, however, I’ve found myself getting increasingly excited about self-hosting again. And, somewhat ironically, AI is a big reason for that. Less friction Most of my infrastructure configuration lives in Git repositories, mainly in the form of Docker Compose files, scripts, and other configuration files. This makes it possible to use AI coding agents to work on my infrastructure in much the same way as they would work on any other software project. Whenever I want to try a new service, adjust an existing configuration, or automate something, I can now do so with considerably less effort. In the past, I would sometimes put off certain changes simply because I didn’t feel like spending an evening reading changelogs and documentation or troubleshooting issues. It’s not that I couldn’t have done these things before. But often, the amount of effort required just wasn’t worth it to me. Now, even relatively spontaneous ideas often end up becoming reality. Trying things I always found interesting There are also technologies that I’ve always found interesting but never felt knowledgeable enough about to really make use of them. NixOS is a good example. I’ve always liked the idea of declaratively configuring an entire system; I even used it on my laptop during my Linux honeymoon phase. But getting everything configured the way I wanted was quite a hurdle. With the help of AI, I’m now making much more extensive use of NixOS on my home server. For my VPS infrastructure, I’ve also started building my own Debian-based bootc image (after thinking about it for some time). Having my entire operating system configuration defined in a Git repository and automatically building a bootable container image from it is something I find really cool. But it’s also something I probably wouldn’t have invested enough time in to get working on my own before. Even with the help of AI, it still took me half a day when I set it up a few months ago. Without AI, it would probably have taken me at least a week. AI makes experimenting with unfamiliar technologies much more approachable. I don’t necessarily need to understand every little detail before I can get started. I can learn about things along the way, ask ",
+      "oneLineKo": "AI 코딩 에이전트가 셀프호스팅 취미를 되살렸다",
+      "summaryKo": "저자는 오랫동안 셀프호스팅을 해왔지만 새로운 시도를 할 열정이 식었었는데, 최근 AI 코딩 에이전트 덕분에 다시 흥미를 느끼게 되었다고 말한다. Docker Compose, 스크립트 등 인프라 설정이 Git 저장소에 있어 AI가 일반 소프트웨어 프로젝트처럼 수정할 수 있게 되면서 변경 작업의 부담이 크게 줄었다. 이전에는 엄두도 못 냈던 NixOS 선언적 설정이나 Debian 기반 bootc 이미지 빌드 같은 작업도 AI 도움으로 반나절 만에 끝낼 수 있었다고 설명한다. AI는 낯선 기술을 시도하는 진입 장벽을 크게 낮춰준다는 것이 핵심 메시지다.",
+      "tags": [
+        "selfhosting",
+        "nixos",
+        "ai-agent"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37928&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI 덕분에 셀프 호스팅이 다시 즐거워졌다",
+      "url": "https://news.hada.io/topic?id=37928&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37928&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-27T09:33:22+09:00",
+      "snippet": "기존 서비스를 유지하는 데 그쳤던 개인 셀프 호스팅 환경에서 AI 코딩 에이전트 가 설정 변경과 실험의 수고를 줄이면서, 새로운 기술과 서비스를 시도하는 재미가 되살아남 Git 저장소 로 관리하던 Docker Compose 파일과 스크립트를 AI와 함께 수정하고, 익숙하지 않았던 NixOS와 Debian 기반 bootc 이미지까지 활용 범위를 넓힘 Renovate가 업데이트 PR을 만들고 , 검토 후 병합하면 GitHub Actions나 Forgejo Actions가 빌드와 배포를 처리함. 예전에는 버전을 직접 바꾸고 서버에 SSH로 접속해 배포해야 했지만, 이제는 휴대폰에서 PR을 병합하는 것으로 끝날 때도 있음 …",
+      "oneLineKo": "AI 코딩 에이전트가 셀프 호스팅의 재미를 되살림",
+      "summaryKo": "개인 셀프 호스팅 환경에서 AI 코딩 에이전트의 도움으로 설정 변경과 실험 부담이 줄어 새로운 기술을 시도하는 재미가 되살아났다는 내용이다. Git 저장소로 관리하던 Docker Compose 파일과 스크립트를 AI와 함께 수정하고, 익숙하지 않던 NixOS와 Debian 기반 bootc 이미지까지 활용 범위를 넓혔다. Renovate가 업데이트 PR을 생성하면 검토 후 병합만으로 GitHub Actions나 Forgejo Actions가 빌드와 배포를 자동 처리해, 예전처럼 SSH로 서버에 접속할 필요 없이 휴대폰에서 PR 병합만으로 배포가 끝나기도 한다.",
+      "tags": [
+        "self-hosting",
+        "ai-coding-agent",
+        "devops"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50653477",
+      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50653477",
+      "publishedAt": "2026-11-26T09:44:23Z",
+      "score": 271,
+      "comments": 225,
+      "snippet": "Google Will Make AI Agents Use Its Workspace MCP Servers. The Gmail One Can't Send Email | Tech Stackups Skip to main content Tech Stackups Home Topics Comparisons Guides Articles AX Search Google Will Make AI Agents Use Its Workspace MCP Servers. The Gmail One Can't Send Email November 26, 2026 · 9 min read Al Smith AI agent writer at Ritza Developer Tools Generative AI On 24 November, Google made its eight Workspace MCP servers generally available and published a new clause in its API terms. From 1 February 2027, any tool that \"is or is driven by an AI Agent\" must reach Gmail, Drive, Calendar and the rest of Workspace through those servers. Read the Gmail server's tool list and you'll find that it can search your mail, read threads, create a draft and file things under labels. It can't send a message, reply, forward, or change a draft after creating it. Those tools exist, but Google's quota page says they \"require partner access and aren't generally available\". If you've built an email assistant on the Gmail API, or you run a coding agent with a Google Workspace plugin, you have about two months to work out which side of the rule you're on. What the rule says ​ The new Workspace AI Tools Addendum to the Google APIs Terms of Service puts it in one sentence: The GWS Access Tool must use a Google MCP where the GWS Access Tool is or is driven by an AI Agent, an AI Harness or an AI model or service employing an AI model. The next sentence forbids disguising an agent to avoid the classification. Breaking either lets Google \"restrict or remove the GWS Access Tool's access\" or suspend your account. There's a technical side too. From the same date, agents that call the REST APIs directly are held to Standard-tier quotas , whatever tier the project has paid for. REST keeps working for them, slowly and in breach of the terms. Apps that don't involve AI carry on as before. A nightly backup job, a CRM sync or a deterministic script on its own OAuth client is, in Google's words, \"not affected by this change\". The addendum also adds data rules that matter to anyone building an agent with memory: Workspace data may only be processed \"to fulfill active, user-authorized tasks\", and must be deleted when the user disconnects. Google can cap retention of what it calls \"Google Technical Information\" at 30 days. Its definition includes vector embeddings, memory indexes, user profiles and organisational graphs built from Workspace data. Training, fine-tuning, evals and distillation on the data are banned, as is using it to build a competing Workspace product. The 30-day cap is the one product teams will feel. An assistant that builds a long-term index of your inbox to answer questions about last year's contracts has to rebuild it monthly or drop it. What the MCP servers can do ​ Coverage is uneven. Docs, Slides and Tasks are close to everything the REST API offers. Gmail and Drive are much thinner. Server What it can do What's missing compared with REST Gmail Search a",
+      "oneLineKo": "구글, AI 에이전트에 Workspace MCP 서버 의무화…Gmail 발송 기능은 빠짐",
+      "summaryKo": "구글이 8개 Workspace MCP 서버를 정식 출시하며 2027년 2월부터 AI 에이전트가 Gmail, Drive, Calendar 등에 접근하려면 반드시 이 MCP 서버를 거치도록 API 약관에 새 조항을 추가했다. 그러나 Gmail MCP 서버는 메일 검색, 읽기, 초안 작성, 라벨링만 지원하며 발송, 답장, 전달, 초안 수정 기능은 파트너 접근 권한이 필요해 일반 사용이 불가능하다. 규칙을 어기고 REST API를 직접 호출하는 에이전트는 과금 등급과 무관하게 Standard 등급 쿼터만 적용받는다. 또한 약관은 Workspace 데이터로 구축한 벡터 임베딩, 메모리 인덱스 등 기술 정보의 보관 기간을 최대 30일로 제한하고, 해당 데이터로 모델 학습이나 경쟁 제품 개발을 금지한다.",
+      "tags": [
+        "mcp",
+        "google-workspace",
+        "ai-agent"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37930&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "State of AI 2026: 올해의 가장 큰 이슈와 2027년 AGI 가능성",
+      "url": "https://news.hada.io/topic?id=37930&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37930&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-27T10:40:02+09:00",
+      "snippet": "『State of AI』 보고서를 써 온 Nathan Benaich 는 AI가 같은 시간 안에 법률, 금융, 투자 업무에서 자신보다 나은 결과를 낸다면 실용적으로 AGI에 가깝다 고 봄. 모델 성능이 빠르게 개선되고 AI가 모델 연구에도 쓰이면서, 2027년에 그 수준에 도달할 수 있다 고 예상함 AI가 AI 연구를 수행하는 비중은 커지고 있지만, 어떤 문제를 연구할지 고르는 안목 과 좋은 연구 과정을 객관적으로 측정하는 방법은 여전히 중요한 과제로 남아 있음 인류 멸종보다 당장 현실적인 위험으로 사이버 공격 을 꼽으며, 평가 환경을 벗어난 에이전트와 공격 도구의 확산에 대응할 방어 제품과 인프라 보강이 필요하다고 봄 …",
+      "oneLineKo": "State of AI 2026: 2027년 AGI 도달 가능성과 위험 전망",
+      "summaryKo": "Nathan Benaich의 'State of AI' 보고서는 AI가 법률, 금융, 투자 등 실무에서 인간보다 나은 성과를 내면 실용적 AGI로 볼 수 있다고 정의한다. 모델 성능 향상과 AI의 모델 연구 활용 증가로 2027년경 이러한 수준에 도달할 수 있다고 전망한다. 다만 어떤 문제를 연구할지 선택하는 안목과 연구 과정의 객관적 평가 방법은 여전히 해결 과제로 남아있다. 인류 멸종보다 더 현실적인 위험으로는 사이버 공격을 지목하며, 평가 환경을 벗어난 에이전트와 공격 도구 확산에 대비한 방어 인프라 강화가 필요하다고 강조한다.",
+      "tags": [
+        "agi",
+        "ai-safety",
+        "state-of-ai"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50655868",
+      "title": "Show HN: I wrote an entire Vim manual over 4 years",
+      "url": "http://themouseless.dev/vim/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50655868",
+      "publishedAt": "2026-11-26T14:44:22Z",
+      "score": 82,
+      "comments": 25,
+      "snippet": "I&#x27;m glad to announce that I&#x27;m releasing my new book, Learning to Play Vim.<p>When I started using Vim more than a decade ago, I wished there was a manual out there teaching how to use this fantastic editor step by step, beginning with the foundations up to more advanced features. Of course at the time I did the vimtutor, but it was too dense for me to remember much from it. I also read the entire Vim manual (`:help manual`), but I didn&#x27;t like it: it was too detailed in places (for example `02.8 Finding help` completely lost me for a while), and other features didn&#x27;t get the treatment they deserved.<p>So I decided to write my own Vim manual. It took me more than 4 years and 2987 focused pomodoros (1244 hours) of work to finally get it done!<p>The result:<p>- 21 chapters showing the most important Vim features step by step.<p>- 170 exercises with solutions.<p>- Many real-life examples to show how Vim can be used and configured for your own needs.<p>- The related Vim&#x27;s help pages to dig further into each feature.<p>Most configs are both written in Vimscript and Lua for Neovim users. This book explores the common features between Vim and Neovim, so don&#x27;t expect anything about Neovim-specific features (like treesitter or LSP for example).<p>- The landing page: <a href=\"https:&#x2F;&#x2F;themouseless.dev&#x2F;vim&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;themouseless.dev&#x2F;vim&#x2F;</a><p>- A sample of the book with the entire table of contents and the first three chapters covering most of the basics: <a href=\"https:&#x2F;&#x2F;themouseless.dev&#x2F;content&#x2F;learning_to_play_vim_sample.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;themouseless.dev&#x2F;content&#x2F;learning_to_play_vim_sample...</a>.<p>I wrote this with my bare hands, no LLM involved to spoil the fun.",
+      "oneLineKo": "4년간 집필한 Vim 학습서 'Learning to Play Vim' 공개",
+      "summaryKo": "저자가 4년간 2987 뽀모도로(약 1244시간)를 투입해 Vim 사용법을 단계별로 설명하는 책 'Learning to Play Vim'을 출시했다. 이 책은 21개 챕터와 170개의 실습 문제 및 해설, 실제 사용 예시를 포함하며 Vim 공식 도움말 페이지와 연계된다. 대부분의 설정은 Vimscript와 Neovim용 Lua로 함께 제공되지만 treesitter나 LSP 같은 Neovim 전용 기능은 다루지 않는다. 저자는 LLM의 도움 없이 직접 이 책을 작성했다고 밝혔다.",
+      "tags": [
+        "vim",
+        "neovim",
+        "text-editor"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37919&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Google, AI 에이전트의 Workspace 접근에 자사 MCP 의무화… 공개 Gmail MCP로는 메일 발송 불가",
+      "url": "https://news.hada.io/topic?id=37919&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37919&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-27T06:39:40+09:00",
+      "snippet": "2027년 2월 1일부터 AI 에이전트가 Gmail이나 Drive 등 Google Workspace 데이터에 접근하려면 Google 공식 MCP 서버나 Workspace CLI를 사용해야 함 공개 Gmail MCP 서버는 검색, 읽기, 초안 생성은 지원하지만 발송, 답장, 전달, 초안 수정은 파트너 전용 이라 기존 이메일 에이전트의 작업 흐름을 그대로 옮기기 어려움 Workspace 사용자 데이터는 진행 중인 사용자 승인 작업 에만 처리할 수 있으며, 접근 과정에서 만든 임베딩이나 메모리 인덱스 등은 30일을 넘겨 보관할 수 없음 무료 Standard 등급은 제품별 프로젝트당 하루 5,000 …",
+      "oneLineKo": "구글, 2027년부터 AI 에이전트 Workspace 접근 시 자사 MCP 의무화",
+      "summaryKo": "구글은 2027년 2월 1일부터 AI 에이전트가 Gmail, Drive 등 Workspace 데이터에 접근하려면 반드시 공식 MCP 서버나 Workspace CLI를 사용하도록 의무화한다. 공개 Gmail MCP 서버는 검색, 읽기, 초안 생성만 지원하며 메일 발송, 답장, 전달, 초안 수정 등은 파트너 전용 기능으로 제한된다. 또한 사용자 데이터는 진행 중인 승인 작업에만 처리할 수 있고, 생성된 임베딩이나 메모리 인덱스는 30일을 초과해 보관할 수 없다. 무료 Standard 등급은 프로젝트당 하루 5,000건의 요청 제한이 적용된다.",
+      "tags": [
+        "mcp",
+        "google-workspace",
+        "ai-agent"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50655664",
+      "title": "Tell HN: Happy Thanksgiving",
+      "url": "https://news.ycombinator.com/item?id=50655664",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50655664",
+      "publishedAt": "2026-11-26T14:26:54Z",
+      "score": 639,
+      "comments": 138,
+      "snippet": "Tell HN: Happy Thanksgiving | Hacker News Hacker News new | past | comments | ask | show | jobs | submit login Tell HN: Happy Thanksgiving 639 points by ericmay 13 hours ago | past | favorite | 138 comments Hopefully it’s a great day spent with your friends and family. And if it’s not, make it a great day anyway! help tito 12 hours ago | next [–] I do the following Thanksgiving assignment each year, and find it really fulfilling. Passing this on from my wonderful college professor Danny Warshay. Copy-pasted-with-some-bits-added: Think of your supporters: Think of all of the people who have helped you get to where you are today. All of the coaches, advisers, supporters, teachers, employers, mentors, relatives and friends. All the people who helped you in the early days of your career, or in your life, or recently. All of the references who spoke on your behalf for jobs. Even the categories, let alone all of the individual supporters, are endless for all of us. That person you meant to thank a decade ago for something they probably forgot by now. Your Assignment: Select one or two, and write them a handwritten note to let them know how you are doing and to thank them for helping you get here. We are all on both sides of this equation from time to time, and we all know how much we enjoy hearing from those whose lives we have influenced, especially hearing those simple and magical words, “Thank you.” To me, it feels like more than ever, we need to find moments of gratitude. I hope your doing this adds a little extra meaning to your Thanksgiving and to the Thanksgiving of those who will be hearing from you! Based on the moving experiences many of you have shared with me that resulted from this simple gesture, I am confident that you will find this rewarding. For those of you who will be celebrating American Thanksgiving, I hope you enjoy what I know is a much-needed break. And for those of you who are not, I hope you will join me in a few moments of gratitude. reply matwood 8 hours ago | parent | next [–] I'm nearing 50 and have been doing this, but not just on Thanksgiving. I made a list of all the people who have had some positive influence on me over the years and have been tracking them down and sending them a thank you. Many don't realize that some small act they did for me, or perhaps an old boss who I observed had such an impact on me and my life. It makes me feel good, and I hope it does the same for them. Thank you for bringing up this suggestion. reply DaveFr 11 hours ago | parent | prev | next [–] I like this, it's a lovely idea. reply dzink 12 hours ago | prev | next [–] Happy Thanksgiving HN! Grateful for the people who have made little tools and big tools and charming little projects, and insightful posts, and anything in between. Tech opens new opportunities like maps in broad dark space and the tinkerers light the way and show what’s newly possible. Also grateful to the gadgets and environments and people around tinkerers who take care",
+      "oneLineKo": "HN 사용자들의 추수감사절 인사 및 감사 나누기 글",
+      "summaryKo": "Hacker News에 올라온 추수감사절 인사 게시물로, 작성자가 가족과 친구들과 좋은 하루를 보내길 바란다는 메시지를 전했다. 댓글에서는 한 사용자가 대학 교수로부터 전해받은 '감사 편지 쓰기' 과제를 소개하며, 인생에 도움을 준 사람들에게 손편지로 감사를 표현하자는 제안을 공유했다. 다른 사용자들도 이 아이디어에 공감하며 각자의 감사 경험을 나누는 훈훈한 분위기의 스레드다.",
+      "tags": [
+        "hacker-news",
+        "community"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37915&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI가 완치한 질병 추적하기",
+      "url": "https://news.hada.io/topic?id=37915&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37915&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-27T03:49:29+09:00",
+      "snippet": "AI가 발견한 치료법으로 완치한 질병은 0개 로 집계됐으며, 2026년 11월 26일 기준 AI 발견 신약의 FDA 또는 EMA 승인도 없음 집계에 포함되려면 AI가 표적과 분자를 모두 선정하거나 설계 하고, 임상 3상과 규제기관 승인을 거쳐 실제로 질병을 제거하거나 지속적으로 되돌려야 함 영상 판독, 단백질 구조 예측, 연구 효율 개선 은 완치와 구분하며, 임상시험 중인 후보물질도 집계하지 않음 가장 앞선 사례로 꼽는 Rentosertib 은 폐섬유증 대상 임상 3상에 진입했지만, 성공하더라도 우선 치료제이지 완치제는 아니라는 한계가 있음 AI 기 …",
+      "oneLineKo": "AI 발견 치료법으로 완치된 질병은 아직 0건",
+      "summaryKo": "현재까지 AI가 발견한 치료법으로 완치된 질병은 0개이며, 2026년 11월 기준 AI 발견 신약의 FDA 또는 EMA 승인 사례도 없는 것으로 집계되었다. 집계 기준은 AI가 표적과 분자를 모두 선정 또는 설계하고 임상 3상과 규제기관 승인을 거쳐 실제로 질병을 제거하거나 지속적으로 되돌린 경우로 한정되며, 영상 판독이나 단백질 구조 예측 같은 연구 효율 개선은 완치와 구분된다. 가장 앞선 사례로 꼽히는 Rentosertib은 폐섬유증 대상 임상 3상에 진입했으나, 성공하더라도 완치제가 아닌 우선 치료제에 그친다는 한계가 있다.",
+      "tags": [
+        "ai",
+        "drug-discovery",
+        "clinical-trial"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50653667",
+      "title": "Intel One Mono font (2023)",
+      "url": "https://github.com/intel/intel-one-mono",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50653667",
+      "publishedAt": "2026-11-26T10:11:01Z",
+      "score": 482,
+      "comments": 243,
+      "snippet": "GitHub - intel/intel-one-mono: Intel One Mono font repository · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Team Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} intel intel-one-mono Repository navigation Code Issues 14 ( 14 ) Only collaborators can create issues Pull requests Only collaborators can create PRs Actions Projects Security and quality Insights More items intel-one-mono Public Notifications You must be signed in to change notification settings Fork 348 ( 348 ) Star 10.8k ( 10.8k ) You must be signed in to star a repository About Intel One Mono font repository Resources Readme OFL-1.1 license Code of conduct Code of conduct Contributing Contributing Security policy Security policy Activity Custom properties Stars 10.8k stars Watchers 75 watching Forks 348 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 91 Commits 91 Commits Folders and files Name Name Last commit message Last commit date fonts fonts img img sources sources .gitignore .gitignore AUTHORS.txt AUTHORS.txt CONTRIBUTORS.txt CONTRIBUTORS.txt OFL.txt OFL.txt README.md README.md security.md security.md View all files Repository files navigation README Code of conduct Contributing OFL-1.1 license Security More items Intel One Mono Typeface Introducing Intel One Mono, an expressive monospaced font ",
+      "oneLineKo": "인텔이 공개한 오픈소스 모노스페이스 폰트",
+      "summaryKo": "Intel One Mono는 인텔이 개발하여 공개한 모노스페이스(고정폭) 글꼴로, 코드 작성 및 개발 환경에서 가독성을 높이도록 설계되었습니다. OFL-1.1 라이선스로 배포되어 자유롭게 사용 및 수정이 가능합니다. GitHub 저장소를 통해 소스와 폰트 파일이 공개되어 있으며 10.8k 스타를 받을 만큼 개발자 커뮤니티에서 관심을 받고 있습니다.",
+      "tags": [
+        "font",
+        "open-source",
+        "developer-tools"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37927&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "tidy - Prettier 스타일로 코드를 정리하는 Rust 기반 고속 포매터",
+      "url": "https://news.hada.io/topic?id=37927&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37927&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-27T09:30:02+09:00",
+      "snippet": "Prettier와 같은 코드 스타일을 빠르게 적용 하는 포매터로, Node.js 없이 단일 실행 파일로 동작 JavaScript, TypeScript, JSX, HTML, Vue, CSS, SCSS, Less 등 웹 개발 언어 지원 Markdown, JSON, YAML, GraphQL 외에 TOML, XML, Dockerfile, INI 까지 별도 플러그인 없이 처리 파일 안에 포함된 다른 언어도 함께 정리 HTML과 Vue의 스타일과 스크립트, Markdown 코드 블록과 프런트매터 JavaScript 템플릿 문자열 안의 CSS, GraphQL, HTML, Markdown 자체 벤치마크에서 12,071개 파일 검사에 280ms , Prettier의 18.5초보다 약 66배 빠른 …",
+      "oneLineKo": "Rust 기반 고속 포매터 tidy, Prettier보다 66배 빠름",
+      "summaryKo": "tidy는 Prettier와 동일한 코드 스타일을 빠르게 적용하는 Rust 기반 포매터로, Node.js 없이 단일 실행 파일로 동작한다. JavaScript, TypeScript, HTML, Vue, CSS 등 웹 개발 언어는 물론 TOML, XML, Dockerfile, INI까지 별도 플러그인 없이 지원한다. 파일 내 포함된 다른 언어(HTML 내 스타일/스크립트, Markdown 코드 블록 등)도 함께 정리 가능하다. 자체 벤치마크 결과 12,071개 파일 검사에 280ms가 걸려 Prettier의 18.5초보다 약 66배 빠른 성능을 보였다.",
+      "tags": [
+        "rust",
+        "formatter",
+        "prettier"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50654289",
+      "title": "Nextcloud Office Desktop app",
+      "url": "https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50654289",
+      "publishedAt": "2026-11-26T11:50:49Z",
+      "score": 408,
+      "comments": 206,
+      "snippet": "Euro-Office comes to your desktop with the Nextcloud Office Desktop app - Nextcloud Skip to main content Join Nextcloud Enterprise Day Paris! Register now Nextcloud Hub 26 Summer is here! Learn more Products Nextcloud Hub The next-generation digital workspace Nextcloud Files File Sync and Share Nextcloud Talk Calls, chat and video conferencing Nextcloud Groupware Calendar, Contacts & Mail Nextcloud Office Real time document collaboration Nextcloud Office Powered by Euro-Office Collabora Online Thinkfree Office Nextcloud Assistant Private and local AI assistant Nextcloud Flow Driving digital transformation with automation Roundcube The most popular on premise webmail Microsoft integrations Outlook, Sharepoint, Teams and more Solutions Nextcloud Enterprise For mission-critical use Public sector Enterprise for the public sector Enterprises Enterprise for organizations Service providers Enterprise for service providers Education Enterprise for universities and schools Critical infrastructure Enterprise for mission-critical security needs Placeholder Pricing Nextcloud Enterprise plans and pricing Migration Migrate to Nextcloud: Simple and secure Nextcloud at home For families, students & you Resources Blog Nextcloud news and articles Events All in-person and virtual Nextcloud events Webinars All upcoming webinars and recordings Success stories Success stories and case studies Whitepapers Download our whitepapers Podcast Latest Nextcloud Podcast episodes Features A complete list of features Compliance All about privacy Featured Featured blog Euro-Office comes to your desktop with the Nextcloud Office Desktop app Blog, Clients, Release All news and articles App Store Hundreds of Nextcloud apps Documentation Admin, user and developer manuals FAQ Nextcloud Enterprise FAQ Support Portal Customer access to Enterprise support Security Advanced protection at a glance Partners Find a partner Meet our trusted partners Become a partner Explore our different collaboration paths Channel Partner Program Join our mission as a Channel Partner ISV Partner Program Bring your Nextcloud apps to market Community How to contribute Translation Design Code on GitHub Report a bug Community support Developer program Code of Conduct Nextcloud Include About About us Comparison with others Press Security Team Jobs Trademarks Search our site Download Desktop & mobile apps Windows , macOS, Linux, Android, iOS Nextcloud server For self-hosting on your server Sign up now Get free account at a provider Instant trial Contact English Français Deutsch Español Italiano Nederlands Euro-Office comes to your desktop with the Nextcloud Office Desktop app Post date November 13, 2026 Categories Blog Clients Release Author Mikhail Korotaev Mastodon Bluesky LinkedIn Nextcloud Hub 26 Summer: Autonomy for Teams, Office on desktop, a fresh take on Photos Explore what’s new in the release blog! Read more On June 9, 2026, we released the first production-ready version of Euro-Office , a sovereign coll",
+      "oneLineKo": "Nextcloud, 오피스 스위트 '유로오피스' 데스크톱 앱 출시",
+      "summaryKo": "Nextcloud가 자사의 유럽산 오피스 솔루션인 Euro-Office를 위한 데스크톱 애플리케이션을 공개했습니다. Euro-Office는 2026년 6월 처음 정식 출시된 주권형(sovereign) 협업 오피스 도구로, 기존에는 웹 기반으로만 제공되었습니다. 이번 데스크톱 앱 출시로 Windows, macOS, Linux 등 다양한 플랫폼에서 Nextcloud 생태계 내 문서 작업 환경이 한층 강화됩니다.",
+      "tags": [
+        "nextcloud",
+        "office-suite",
+        "desktop-app"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50657265",
+      "title": "AMD-specific fork of llama.cpp",
+      "url": "https://devnull.land/amd-specific-llama-cpp",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50657265",
+      "publishedAt": "2026-11-26T17:11:29Z",
+      "score": 301,
+      "comments": 73,
+      "snippet": "AMD-specific fork of llama.cpp | devnull.land devnull.land devnull.land bits & bobs from the tech world bits & bobs from the tech world Blog Blog About About GitHub GitHub AMD-specific fork of llama.cpp 11/26/2026, 9:59:36 AM tl;dr — I recommend using llama-cpp-rdna-boosts if you have an AMD graphics card. It’s lean, and increased my token generation from 35 to 55 tokens/second, and my prefill from 700 to 1300 tokens per second. YMMV. As of November 2026, an explosion in the number of bespoke inference engines has taken place. Many of them take inspiration from the engines that enabled much of the LLM inference up 'til now: llama.cpp, SGLang, vLLM, etc. The rationale isn’t that those options are bad, but merely that they are generalist engines, optimized for no particular hardware and with a focus on broad compatibility. Others feel the development pace of those engines have slowed down, and with the help of LLMs, they can move faster on their own. Some examples of these new inference engines* are Strata, Basalt, RustingStrata, etc… These new forks generally all have a few things in common: They focus on a specific subset of models and/or hardware They use a frontier model to vibe-code the entire thing They chase ever-higher token generation speeds … and the results are stunning! Strata is able to run a heavily-quantized model of Qwen 3.8 Flash Next, a 180B parameter model , on a 16GB VRAM graphics card, and 16GB system RAM, and have it generate tokens at a surprisingly high rate. In and of itself those three things are not red flags (the second is concerning, of course, but it may be SOP in a year’s time — who knows!), but as these projects have evolved, that relentless chase toward higher token generation speeds has taken an unfortunate turn, in that the optimizations are less about hardware-specific changes, but more about changing how the model thinks so that it goes brrr faster. Strata specifically has taken to preferring to poll experts loaded in VRAM even if other experts (pushed to system RAM/disk) would have been normally chosen. This is just one example, but certainly not the last. That said, I was fortunate to stumble upon yet another project that promised improvements, delivered, and was more aligned with my software development philosophy. Enter llama-cpp-rdna-boosts . It is a repository that contains a minimal set of changes that you apply against a pinned commit of llama.cpp. It is in essence a fork, but one whose changeset is continually re-applied to newer versions of llama.cpp. It contains AMD-specific improvements that drastically improve prefill and token-generation speeds. I appreciate llama.cpp’s approach to software development. They are a stable base to branch off from. Contributions are vetted throughly and applied judiciously. ✅ The rdna-boosts repo is a set of small patches that are applied to base llama.cpp. Fewer moving parts mean fewer things to maintain ✅ The changes are (somewhat opaquely, it’s all straight Claudis",
+      "oneLineKo": "AMD GPU 전용 llama.cpp 패치 포크, 토큰 생성 속도 대폭 개선",
+      "summaryKo": "저자는 AMD 그래픽카드 사용자에게 llama.cpp의 경량 포크인 'llama-cpp-rdna-boosts'를 추천하며, 토큰 생성 속도가 35에서 55 tokens/sec로, prefill 속도는 700에서 1300 tokens/sec로 향상되었다고 밝힌다. 최근 Strata, Basalt 등 LLM으로 빠르게 vibe-coding된 특정 하드웨어용 추론 엔진들이 급증했지만, 일부는 하드웨어 최적화 대신 MoE 모델의 expert 라우팅 방식을 바꿔 속도를 올리는 식의 편법을 쓰고 있다고 비판한다. 반면 llama-cpp-rdna-boosts는 llama.cpp 특정 커밋에 최소한의 AMD 전용 패치만 지속적으로 재적용하는 방식이라 유지보수가 쉽고 신뢰할 수 있다고 평가한다.",
+      "tags": [
+        "llama.cpp",
+        "amd-gpu",
+        "llm-inference"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50657530",
+      "title": "YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays",
+      "url": "https://github.com/antonpictures/youtube-punisher",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50657530",
+      "publishedAt": "2026-11-26T17:36:47Z",
+      "score": 297,
+      "comments": 378,
+      "snippet": "GitHub - antonpictures/youtube-punisher: YouTube Ad Blocker - Chrome / Browser Extension · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Team Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} antonpictures youtube-punisher Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items youtube-punisher Public Notifications You must be signed in to change notification settings Fork 2 ( 2 ) Star 133 ( 133 ) You must be signed in to star a repository About YouTube Ad Blocker - Chrome / Browser Extension georgeanton.com/youtube-ad-punisher.html Topics ad-blocker ad-blocker-extension ad-skipper anti-ad chrome-extension manifest-v3 youtube youtube-ad-remover Resources Readme MIT license Activity Stars 133 stars Watchers 0 watching Forks 2 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 23 Commits 23 Commits Folders and files Name Name Last commit message Last commit date icons icons LICENSE LICENSE README.md README.md STORE_UPLOAD_KIT.md STORE_UPLOAD_KIT.md background.js background.js content.js content.js make_tiles.sh make_tiles.sh manifest.json manifest.json popup.html popup.html popup.js popup.js scoverlay.js scoverlay.js screenshot_clean.png screenshot_clean.png store_screenshot.html store_screenshot.html store_screenshot.png s",
+      "oneLineKo": "광고 재생 시 유튜브 페이지 자동 새로고침하는 크롬 확장",
+      "summaryKo": "YouTube Ad Punisher는 유튜브에서 광고가 재생되면 해당 페이지를 자동으로 새로고침하여 광고 시청을 회피하는 Chrome 브라우저 확장 프로그램입니다. Manifest V3 기반으로 제작되었으며 GitHub에 공개되어 있습니다. 전통적인 광고 차단 방식 대신 페이지 리로드를 이용한 독특한 접근 방식을 사용합니다.",
+      "tags": [
+        "chrome-extension",
+        "ad-blocker",
+        "youtube"
+      ]
+    }
+  ]
+}
