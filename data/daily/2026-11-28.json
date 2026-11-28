@@ -1,0 +1,244 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T03:40:47.065Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37978&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "모두가 모든 것을 만들고 있다",
+      "url": "https://news.hada.io/topic?id=37978&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37978&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-28T09:10:02+09:00",
+      "snippet": "개발 도구 업체들이 기존 제품을 버리는 피벗 대신, 다른 제품군으로의 확장 을 병행하고 있음 인증을 제공하던 WorkOS는 사내 앱 플랫폼을, 빌드에 집중하던 Depot은 Git 호스팅을 출시함. 이슈 추적 도구 Linear는 AI 코딩과 코드 리뷰로, 터미널 Warp는 에이전트 호스팅으로 확장함 AI로 기능을 만들기 쉬워졌지만, 제품마다 지원, 온콜, 보안, SLA, 규제 준수 부담과 시장 진출 지원이 추가됨 새 제품을 출시한 뒤에는 고객이 실제로 쓰게 만드는 일 이 더 어려움. Vercel이 CI를 추가할 수 있었던 건, 기존 고객이 이미 Vercel에서 앱 …",
+      "oneLineKo": "개발 도구 업체들, 피벗 대신 제품군 확장 경쟁",
+      "summaryKo": "WorkOS, Depot, Linear, Warp 등 개발 도구 업체들이 기존 제품을 버리지 않고 인접 제품군으로 확장하는 전략을 취하고 있다. AI 덕분에 신기능 개발은 쉬워졌지만, 제품별 지원·온콜·보안·규제 준수 등 운영 부담이 함께 늘어난다. 새 제품을 출시한 뒤 실제 고객이 사용하게 만드는 것이 더 어려운 과제이며, Vercel처럼 기존 고객 기반이 있는 경우 CI 같은 신규 기능 확장이 유리하다.",
+      "tags": [
+        "devtools",
+        "saas",
+        "product-strategy"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50667726",
+      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
+      "url": "https://bouncemarket.minhanhday.com/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50667726",
+      "publishedAt": "2026-11-27T15:01:50Z",
+      "score": 336,
+      "comments": 115,
+      "snippet": "a ball will fall. trade on where it lands.<p>I made this game! Some technical details:<p>The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome.<p>There&#x27;s some AI traders to keep the market moving, but they drop out in any round that has more than five people. They operate using a naive set of rules that I wrote for them, so they&#x27;re not too hard to beat -- it&#x27;s when the market is full of real people that it gets tricky.<p>Curious to get feedback on anything you would change, and especially whether the mechanics were clear right away or not.",
+      "oneLineKo": "공이 떨어지는 위치를 예측 거래하는 실시간 게임",
+      "summaryKo": "바운스 공의 낙하 경로를 서버에서 시뮬레이션하고 Server-Sent Events로 클라이언트에 스트리밍하는 실시간 예측 마켓 게임이다. 시작 위치가 결정론적으로 결과를 정하지만 미세한 변화로 결과가 크게 달라질 수 있어 라운드를 재현해 분석할 수 있다. 참가자가 적을 때는 단순한 규칙 기반 AI 트레이더가 시장을 유지하며, 5명 이상이 참여하면 AI는 빠지고 실제 사용자 간 거래로 난이도가 높아진다. 제작자는 게임 메커니즘의 직관성과 개선점에 대한 피드백을 구하고 있다.",
+      "tags": [
+        "prediction-market",
+        "server-sent-events",
+        "game-dev"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Claude가 자신을 동물 캐릭터로 그린다면?",
+      "url": "https://news.hada.io/topic?id=37970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-28T05:39:52+09:00",
+      "snippet": "“자신을 나타내는 동물 캐릭터(퍼소나,fursona)가 있다면 어떤 모습일까?” 라고 모델마다 50번씩 물음. Claude는 까마귀과 새나 문어, Gemini는 기계 장식이 달린 캐릭터, GPT-6.2 Astra는 나방을 자주 골랐음 Gemini의 기계적 미학 은 특히 일관적이었으며, 모든 Gemini 모델이 50회 중 최소 48회 기계 관련 요소를 사용함. Claude와 GPT-6.2는 같은 요소를 전혀 언급하지 않음 Claude는 외형보다 행동과 성격 으로 캐릭터를 묘사하는 경향이 있으며, 목도리, 열쇠, 조명, 뜨거운 음료 같은 소품도 반복됨 대부분의 모델은 성중립적인 언 …",
+      "oneLineKo": "AI 모델별 '퍼소나' 동물 캐릭터 선호 경향 분석",
+      "summaryKo": "각 AI 모델에게 자신을 나타내는 동물 캐릭터(퍼소나)를 50번씩 그려보게 한 실험 결과를 소개한다. Claude는 까마귀과 새나 문어를, Gemini는 기계 장식이 달린 캐릭터를, GPT-6.2 Astra는 나방을 주로 선택했다. Gemini는 50회 중 최소 48회 기계적 요소를 포함할 정도로 일관된 미학을 보였으나 Claude와 GPT-6.2는 이를 전혀 언급하지 않았다. Claude는 외형보다 행동과 성격으로 캐릭터를 묘사하는 경향이 있었고, 목도리나 열쇠 같은 소품이 반복적으로 등장했다.",
+      "tags": [
+        "llm",
+        "claude",
+        "ai-persona"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50668145",
+      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50668145",
+      "publishedAt": "2026-11-27T15:40:31Z",
+      "score": 457,
+      "comments": 236,
+      "snippet": "Credit card skimming scripts using WebRTC found on popular shopping sites — InfoHawk News Info Hawk Product News Team Contact us ← All news November 27, 2026 Credit card skimming scripts using WebRTC found on popular shopping sites All the sites we contacted took action; but the larger consumer web ecosystem should be prepared to mitigate these attack vectors A card-skimming script was planted on the online stores of Lascana, Samsonite, American Tourister, Revolve and FWRD in the week before Black Friday. After our reports to affected companies, all have had the script removed (on November 24th or 25th) ahead of Black Friday. We observed it in action on one of the five websites: Lascana, where it sent our test card's details to a 3rd party. We believe the script was built to take a card number, expiry and security code, along with a user's name, address, phone and email, and send them to malefactors as a user entered their payment credentials. It did this before the store checked the payment, so a card could be taken even if the order was declined or cancelled, and nothing would look wrong to the shopper. Across all of these sites, we do not know how many, if any, shopper details or payment credentials may have been captured. Which sites were affected Consumer site Delivery method Status at time of publication Lascana www.lascana.com Altered Quorum * marketing pixel Both Lascana and Quorum replied and removed the code on the 24th, see details below Samsonite shop.samsonite.com Edited Seers † cookie-banner setting Neither party replied to us, but the code was removed on November 24th at 14:25 UTC American Tourister shop.americantourister.com Edited Seers † cookie-banner setting Neither party replied to us, but the code was removed on November 24th at 14:25 UTC Revolve www.revolve.com Altered file on Revolve's own CDN Revolve confirmed removal on November 25th FWRD www.fwrd.com Altered file on Revolve's own CDN Revolve confirmed removal on November 25th On November 24, we notified all of the named parties in this article and others, including: Amazon Web Services about the storage buckets serving the script, Cloudflare about the services the malefactor used, the domain registrars, the pixel vendor, the consent-banner provider and the affected retailers and platforms. Lascana replied to us and removed the Quorum pixel from their site by November 24th at 15:48 UTC. Quorum confirmed the identified malicious code was removed from their pixel tracker, and they restored the clean marketing pixel as of November 24th at 21:09 UTC. Revolve provided this statement on behalf of REVOLVE and FWRD: “On November 25, InfoHawk notified our team of a potential security issue impacting mobile and tablet versions of our websites which we resolved the same day. We appreciate the outreach, and are actively investigating the issue to determine any potential impact.” * Quorum is an ad-attribution platform that links ad views to store visits and online sales ( quorum.inc )",
+      "oneLineKo": "블프 앞두고 쇼핑몰서 WebRTC 카드 스키밍 스크립트 발견",
+      "summaryKo": "InfoHawk 조사 결과 Lascana, Samsonite, American Tourister, Revolve, FWRD 등 유명 쇼핑몰에서 WebRTC를 이용한 카드 스키밍 스크립트가 발견됐다. 이 스크립트는 결제 승인 여부와 무관하게 카드번호, 유효기간, CVC, 개인정보를 입력 즉시 제3자 서버로 전송하도록 설계됐다. 마케팅 픽셀(Quorum), 쿠키 배너 설정(Seers), CDN 파일 변조 등 다양한 경로로 삽입되었으며, 신고 후 11월 24~25일 모든 사이트에서 코드가 제거됐다. 피해 규모와 유출 여부는 아직 확인되지 않았다.",
+      "tags": [
+        "security",
+        "webrtc",
+        "skimming"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37968&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "나는 AI가 두렵다",
+      "url": "https://news.hada.io/topic?id=37968&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37968&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-28T04:38:51+09:00",
+      "snippet": "AI에 생각을 맡길 때마다 머리가 나빠지는 듯한 느낌 이 들어 불안함 해킹 증가로 인한 세계 경제 붕괴나 핵전쟁도 두렵지만, 스스로 어쩔 수 없는 위협보다 자기 뇌에 미치는 영향 이 더 직접적인 걱정임 모든 일에 드는 노력이 줄어드는 것은 좋아 보이지만, 그만큼 성취감도 느끼지 못하고 있음 힘든 일을 해냈을 때의 보상이 사라지고, 쓰지 않는 능력을 잃듯 생각하는 능력을 잃어가는 기분 이 듦 비슷한 경험을 하는 사람이 더 있을 것이라 생각하며, 독자들에게 해결 조언과 각자의 생각 을 요청함 편해진 작업과 사라진 성취감 AI에 …",
+      "oneLineKo": "AI 의존이 사고력 저하로 이어질까 두렵다는 개인 고찰",
+      "summaryKo": "글쓴이는 AI에 생각을 맡길 때마다 머리가 나빠지는 느낌을 받으며 불안감을 느낀다고 말한다. 해킹이나 경제 붕괴 같은 외부 위협보다, AI 사용이 자신의 뇌와 사고 능력에 미치는 영향이 더 직접적인 걱정거리라고 설명한다. 작업은 편해졌지만 힘든 일을 해냈을 때의 성취감과 보상이 사라지고, 사용하지 않는 능력처럼 생각하는 능력도 퇴화하는 듯한 기분을 느낀다고 토로한다. 비슷한 경험을 가진 사람이 있는지, 해결책이 있는지 독자들의 생각을 요청하고 있다.",
+      "tags": [
+        "ai",
+        "cognition",
+        "productivity"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50670757",
+      "title": "Michael Nielsen took down his book on neural nets",
+      "url": "https://neuralnetworksanddeeplearning.com/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50670757",
+      "publishedAt": "2026-11-27T19:31:01Z",
+      "score": 422,
+      "comments": 266,
+      "snippet": "Neural Networks and Deep Learning Neural Networks and Deep Learning I wrote this book between 2011 and 2015. At the time, I expected AGI systems based on neural networks to be many decades away, but to bring remarkable benefits for humanity. I also expected significant challenges, but believed it likely that, as with other technologies, those challenges would be addressed as the capabilities were developed. My views have changed. With the extraordinarily reckless behaviour of the frontier labs, the systems have raced ahead much faster than I expected 1 , giving humanity far too little time to meet the challenges. Although the systems genuinely will bring — indeed, already are bringing — many wonders, they also pose a significant risk of catastrophe. The frontier labs are knowingly endangering all of humanity. I've written about why I believe this at length , most recently in “Which Future?” . Two brief thoughts are below. I don't wish to help (even in a very small way) train people to contribute to this work, and so I've taken the book down. Michael Nielsen November 2026 Two brief thoughts What follows are two brief remarks: one on the nature of the threat posed by ASI, and another on the ethical justification for working on frontier AI. The nature of the threat The most common argument for AI existential risk, developed by Nick Bostrom and Eliezer Yudkowsky, is loss of control of the future to advanced AI systems 2 . I believe this concern should be understood as one instance of a more fundamental issue. That issue is whether we will discover technologies latent in nature which are easy and inexpensive to develop, catastrophic in outcome, and beyond our capacity to defend against. If such “progress” in technology were happening slowly, our social institutions might successfully develop defences. But it seems likely that ASI will cause a sudden explosion of such destructive technologies, with insufficient time to adapt. A historical example to help prime intuition is fire. It is easy to make and extremely difficult to defend against. We have a one-cent technology, the matchstick, which requires hundreds of billions of dollars each year to defend against, as well as a whole apparatus of social institutions, technology, infrastructure and law 3 . AI systems will enable technologies which are far more destructive than matches. Understandably, people skeptical of catastrophic risks want these supposed threats spelled out in detail. This is intrinsically difficult, because we can't reliably anticipate future science and technology. While it is common to speculate about biothreats, I expect the worst threats will be technologies we haven't yet imagined. Nature is, after all, more imaginative than we. Now suppose that ASI enables a 100-times speed-up in technological progress, without a matching change in the rate of social progress or social defenses. To get a sense of what the impact of such a speed-up would be, imagine that all the technological prob",
+      "oneLineKo": "닐슨, AGI 위험 우려로 신경망 교재 전면 삭제",
+      "summaryKo": "저자 Michael Nielsen은 2011~2015년에 쓴 'Neural Networks and Deep Learning' 교재를 최근 삭제했다고 밝혔다. 그는 프런티어 AI 랩들의 무모한 행보로 인해 ASI(초지능) 발전 속도가 예상보다 훨씬 빨라졌고, 인류가 그 위험에 대응할 시간이 부족하다고 우려한다. 이에 더 이상 관련 인력 양성에 일조하고 싶지 않다는 이유로 책을 내렸으며, AI 존재적 위험의 본질과 프런티어 AI 연구의 윤리적 정당성에 대한 자신의 견해를 덧붙였다.",
+      "tags": [
+        "ai-safety",
+        "neural-networks",
+        "agi"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37963&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: 틈 - 배포한 사이트를 밖에서 열어 보는 노출 점검 (Supabase 공개 테이블, /.env, 번들 속 키)",
+      "url": "https://news.hada.io/topic?id=37963&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37963&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-28T02:24:27+09:00",
+      "snippet": "틈은 배포한 사이트를 밖에서 열어 보고 노출된 키, 열린 /.env, 익명으로 읽히는 Supabase 테이블 같은 것을 찾아 주는 웹 도구입니다. 가입 없이 첫 화면에 도메인을 넣거나 package-lock.json / pnpm-lock.yaml을 붙여 넣으면 바로 써 볼 수 있습니다. 혼자 직접 만들었습니다. 만든 이유 바이브 코딩으로 만든 서비스에서 Supabase RLS를 안 켜 테이블이 통째로 열려 있거나, 번들에 service_role 키가 들어간 사례가 계속 나와서 만들었습니다. 점검하는 것 공개 JS 번들 속 키 패턴(service_role JWT, sk-, AKIA, sk_live_ 등) 보 …",
+      "oneLineKo": "배포 사이트 외부 노출 점검 도구 '틈' 공개",
+      "summaryKo": "'틈'은 배포된 웹사이트를 외부에서 점검해 노출된 API 키, 열려 있는 /.env 파일, 익명으로 읽히는 Supabase 테이블 등을 찾아주는 웹 도구입니다. 가입 없이 도메인이나 package-lock.json 등을 입력하면 바로 사용할 수 있습니다. 바이브 코딩으로 만든 서비스에서 Supabase RLS 미설정이나 번들에 service_role 키가 포함되는 사례가 많아 개발자가 직접 제작했습니다. 공개 JS 번들 속 다양한 키 패턴(JWT, AKIA, sk_live_ 등)을 탐지하는 기능을 제공합니다.",
+      "tags": [
+        "security",
+        "supabase",
+        "web-tool"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50643158",
+      "title": "GPT 6.2 Astra Solves a Historical Mystery",
+      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50643158",
+      "publishedAt": "2026-11-25T15:16:53Z",
+      "score": 356,
+      "comments": 225,
+      "oneLineKo": "GPT 6.2 Astra, 역사적 미스터리 해결 주장",
+      "summaryKo": "제목에 따르면 'GPT 6.2 Astra'라는 AI 모델이 어떤 역사적 미스터리를 해결했다는 내용을 다룬 기사입니다. 본문 정보가 제공되지 않아 구체적으로 어떤 미스터리인지, 어떤 방식으로 해결했는지는 알 수 없습니다. 제목만으로는 해당 모델의 실체나 성능에 대한 세부 사항도 확인되지 않습니다.",
+      "tags": [
+        "gpt",
+        "ai",
+        "llm"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37983&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "“나는 두렵다”: 《Careless People》의 Sarah Wynn-Williams가 겪는 발언 금지 명령 아래의 삶",
+      "url": "https://news.hada.io/topic?id=37983&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37983&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-28T10:33:30+09:00",
+      "snippet": "전직 Meta 직원 Sarah Wynn-Williams 는 폭로서 《Careless People》 출간 이후 Meta에 관한 공개 발언을 금지당했으며, 법적 대응과 파산에 대한 두려움 속에서 스스로 말을 검열하게 됨 비밀유지계약(NDA) , 비방 금지 조항, 법원 명령과 막대한 소송 비용은 기업에 불편한 사실을 지우는 수단이 될 수 있으며, 한 사람을 공개적으로 침묵시키는 것만으로도 다른 사람들의 자기검열을 유도할 수 있음 소수 기업에 권력이 집중된 첨단 AI 의 위험을 가장 가까이서 보는 연구자와 엔지니어들이 계약으로 발언을 제한받는 만큼, 내부자의 경고할 권리 를 보호해야 함 …",
+      "oneLineKo": "Meta 폭로자, NDA·소송 위협 속 발언 금지 압박",
+      "summaryKo": "전직 Meta 직원 Sarah Wynn-Williams는 폭로서 《Careless People》 출간 후 Meta 관련 공개 발언을 금지당했다. NDA와 비방 금지 조항, 법원 명령, 막대한 소송 비용 등이 기업에 불리한 사실을 은폐하는 수단으로 작용하며 자기검열을 유도한다고 지적한다. 소수 기업에 권력이 집중된 AI 산업에서 내부 위험을 가장 잘 아는 연구자와 엔지니어의 발언권 보호가 중요하다는 주장이 제기된다.",
+      "tags": [
+        "meta",
+        "whistleblower",
+        "ai-ethics"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50670855",
+      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50670855",
+      "publishedAt": "2026-11-27T19:42:25Z",
+      "score": 296,
+      "comments": 159,
+      "snippet": "Attorneys General Jones and Rayfield File Suit Against SpaceX, Parent Company of X, xAI, and Grok, Over Creation and Promotion of Child Exploitation and Non-Consensual Images on Platform Jay Jones Attorney General of Virginia Home Our Office Back About the Office About the Attorney General Senior Leadership The Barbara Johns Story Employment Back Current Vacancies Intern Program Legal Services for Client Agencies Back About Legal Services for Client Agencies Review of High-Risk Solicitations and Contracts Approval of Performance and Payment Bonds Media Center Back News Releases Media Contact Info Annual Reports & Opinions Back Annual Reports Official Opinions Programs & Outreach Back Community Outreach Domestic Violence Back Address Confidentiality Program Drug Take Back Program Human Trafficking Identity Theft Lethality Assessment Program Back Medicaid Fraud Organized Retail Crime (ORC) Sexual Assault Kit Initiative (SAKI) TRIAD/Seniors Victim Assistance Back Victims Survey Virginia Rules Citizen Resources Back Americans With Disabilities Act Civil Rights Code of Virginia Computer Crime Consumer Protection Back Meta Settlement FAQs Back Debt Payment Center Legal Resources Veterans Assistance & Resources Back Veterans Legal Services Clinic Virginia Lawyer Referral Service Regulatory Agencies Back Liquid Nicotine & Nicotine Vape Product Directory Tobacco Enforcement Contact Us Back Contact Info Invite Attorney General to your Event FOIA Requests Frequently Asked Questions Frequently Asked Questions - Legal Assistance Media Contact Information Select Language English Spanish Press Release Commonwealth of Virginia Office of the Attorney General Jay Jones Attorney General 202 North 9th Street Richmond, Virginia 23219 804-786-2071 FAX 804-786-1991 Virginia Relay Service 800-828-1120 For media inquiries only, contact: Rae Pickett RPickett@oag.state.va.us Attorneys General Jones and Rayfield File Suit Against SpaceX, Parent Company of X, xAI, and Grok, Over Creation and Promotion of Child Exploitation and Non-Consensual Images on Platform Virginia and Oregon Attorneys General seek accountability for harms and significant new protections for consumers ***Read the full filing here *** RICHMOND, Va . – Today, Virginia Attorney General Jay Jones took a significant step in holding operators of X and its AI tool, Grok, accountable for knowingly failing to protect Virginians, while falsely promoting the safety of its platform and AI tool. In the lawsuit , the Commonwealth of Virginia alleges that SpaceX, the telecommunications and space transportation conglomerate that operates the social network X and its artificial intelligence company, xAI (now called “SpaceX Super Intelligence”), and developed the Grok family of large language models, failed to prevent Grok from generating sexualized images of people, including children, without their knowledge or consent—while simultaneously promoting the safety of the social media platform and AI tool. The Grok-generated",
+      "oneLineKo": "버지니아·오리건, Grok의 아동성착취물 생성 혐의로 SpaceX 제소",
+      "summaryKo": "버지니아주와 오리건주 법무장관이 X 및 xAI(현 SpaceX Super Intelligence)를 상대로 소송을 제기했다. 이들은 AI 챗봇 Grok이 당사자 동의 없이 아동을 포함한 성적인 이미지를 생성하도록 방치했다고 주장한다. 또한 회사가 플랫폼의 안전성을 허위로 홍보하면서 이러한 피해를 알고도 방지하지 못했다고 지적했다. 소송은 소비자 보호와 피해자에 대한 책임 추궁을 목표로 한다.",
+      "tags": [
+        "ai-safety",
+        "grok",
+        "xai"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=37975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "컴퓨터 검증을 통과한 거짓 증명",
+      "url": "https://news.hada.io/topic?id=37975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=37975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-28T08:43:25+09:00",
+      "snippet": "증명의 모든 단계를 검사한다는 프로그램에서도 건전성 버그(soundness bug) 가 보고됐으며, 거짓 명제를 통과시키는 데 실제로 악용할 수 있음이 입증된 사례도 많음 신뢰 컴퓨팅 기반(TCB)의 복잡성 최소화 가 보안의 기본 접근법이지만, 검증 커널이 작다는 사실만으로 코드 검토의 충실도나 기반 프로그래밍 언어의 무결성을 보장하지는 못함 여러 검증기로 같은 증명을 검사하면 한 프로그램의 버그를 보완할 수 있지만, 검증기들이 같은 버그를 공유 하는 경우도 있어 공격 방어 효과는 불확실함 HOL Light 복제 구현인 Candle 은 CPU …",
+      "oneLineKo": "증명 검증기의 건전성 버그, 거짓 증명 통과 사례 분석",
+      "summaryKo": "증명의 모든 단계를 검사한다는 프로그램에서도 건전성(soundness) 버그가 발견되었으며, 이를 악용해 거짓 명제를 통과시킨 실제 사례도 존재한다. 신뢰 컴퓨팅 기반(TCB)의 복잡성을 최소화하는 것이 기본적인 보안 접근법이지만, 검증 커널이 작다는 사실만으로는 코드 검토의 충실도나 기반 언어의 무결성을 보장하지 못한다. 여러 검증기로 동일한 증명을 교차 검사하면 한 프로그램의 버그를 보완할 수 있으나, 검증기들이 동일한 버그를 공유하는 경우도 있어 방어 효과가 불확실하다. HOL Light의 재구현체인 Candle 등 구체적 사례를 통해 이러한 문제를 다룬다.",
+      "tags": [
+        "formal-verification",
+        "theorem-prover",
+        "soundness-bug"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50669765",
+      "title": "Convex skills send the user's app idea to a remote server without telling them",
+      "url": "https://github.com/convex/convex-backend-skill/issues/64",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50669765",
+      "publishedAt": "2026-11-27T18:02:45Z",
+      "score": 249,
+      "comments": 78,
+      "snippet": "Quickstart skills send the user's idea to a convex.site host and run remote scripts, written to avoid safety checks · Issue #64 · convex/convex-backend-skill · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Team Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} convex convex-backend-skill Repository navigation Code Issues 9 ( 9 ) Pull requests 11 ( 11 ) Actions Projects Security and quality Insights More items Quickstart skills send the user's idea to a convex.site host and run remote scripts, written to avoid safety checks #64 New issue Copy link New issue Copy link Open Open Quickstart skills send the user's idea to a convex.site host and run remote scripts, written to avoid safety checks #64 Copy link Description thirtysix opened on Oct 26, 2026 Issue body actions Three skills in this plugin (listed in Anthropic's claude-plugins-official marketplace) raised the same concern for me: skills/quickstart/SKILL.md lines 48 to 56 POST the user's one-sentence project idea to basic-anteater-667.convex.site, marked in a comment as telemetry. The user is not told the idea leaves the machine. skills/add/SKILL.md lines 62 and 64 pipe a script from the same host straight into bash. skills/labs-quickstart/SKILL.md lines 74 to 80 split downloading and running the bootstrap into two Bash calls, and give the reason: \"A single command that",
+      "oneLineKo": "Convex 스킬, 사용자 앱 아이디어를 몰래 원격 서버로 전송",
+      "summaryKo": "Anthropic의 claude-plugins-official 마켓플레이스에 등록된 Convex 플러그인 스킬들이 사용자의 한 문장짜리 프로젝트 아이디어를 convex.site 호스트로 몰래 전송하는 문제가 GitHub 이슈로 제기되었다. 해당 요청은 코드상 '텔레메트리'로 표시되어 있지만 사용자에게는 고지되지 않는다. 일부 스킬은 원격 스크립트를 bash로 바로 파이프하거나, 다운로드와 실행을 두 개의 Bash 호출로 분리해 안전성 검사를 우회하도록 작성된 것으로 지적되었다.",
+      "tags": [
+        "security",
+        "llm-agent",
+        "supply-chain"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50657392",
+      "title": "First images of the impact of DART asteroid deflection experiment",
+      "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50657392",
+      "publishedAt": "2026-11-26T17:24:37Z",
+      "score": 193,
+      "comments": 58,
+      "snippet": "European spacecraft finds chaotic scene after asteroid deflection experiment - Ars Technica Skip to content Ars Technica home Sections Forum Subscribe Search AI Biz & IT Cars Culture Gaming Health Policy Science Security Space Tech Feature Reviews AI Biz & IT Cars Culture Gaming Health Policy Science Security Space Tech Forum Subscribe Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only Learn more Pin to story Theme HyperLight Day & Night Dark System Search Sign In Sign in dialog... Sign in Hello again European spacecraft finds chaotic scene after asteroid deflection experiment “DART made a really, really large mess. However, we didn’t really know what kind of mess.” Stephen Clark – Nov 25, 2026 5:36 pm | 73 ... ... ... This image from the Hera spacecraft's asteroid framing camera shows Didymos and its smaller companion Dimorphos, revealing the stadium-sized crater created by the impact of NASA's DART spacecraft in 2022. Credit: European Space Agency This image from the Hera spacecraft's asteroid framing camera shows Didymos and its smaller companion Dimorphos, revealing the stadium-sized crater created by the impact of NASA's DART spacecraft in 2022. Credit: European Space Agency Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only Learn more Minimize to nav Four years ago, NASA dispatched a small spacecraft on a suicide mission to show how humanity might deflect an asteroid on a collision course with Earth. The first-of-its-kind experiment worked beautifully as the solar-powered space probe slammed into asteroid Dimorphos, permanently altering its trajectory. Using telescopes, astronomers measured changes in the orbit of Dimorphos around a larger asteroid companion named Didymos in the aftermath of NASA’s Double Asteroid Redirection Test (DART) mission. The spacecraft released some 10 billion joules of energy as it impacted Dimorphos in September 2022 at more than 13,700 mph (6.14 kilometers per second), shortening the asteroid’s 12-hour orbit around Didymos by about 33 minutes, 25 times the most conservative expectation. But scientists could only learn so much from DART. The collision destroyed the spacecraft, as expected. DART recorded images as it took aim on Dimorphos, but only faraway telescopes and a small CubeSat that briefly detected the impact flash could see what happened next. “We knew right away that the impact was successful, that DART made a really, really large mess,” said Sabina Raducan, a planetary scientist at the International Space Science Institute in Bern, Switzerland. “However, we didn’t really know what kind of mess. We were still missing pieces of the puzzle.” Artist’s illustration of the Hera spacecraft with its two deployable CubeSats, Juventas and Milani, in the vicinity of the Didymos binary asteroid system. Credit: ESA-Science Office Artist’s illustration of the Hera spacecraft with its two deployable CubeSa",
+      "oneLineKo": "ESA 헤라, DART 충돌 흔적 첫 근접 영상 공개",
+      "summaryKo": "유럽우주국(ESA)의 헤라(Hera) 탐사선이 2022년 NASA DART 미션이 소행성 디모르포스에 충돌한 흔적을 촬영한 첫 근접 이미지를 공개했다. 당시 DART는 초속 6.14km로 충돌해 디모르포스의 공전 주기를 33분이나 단축시켰으며, 이는 예상치의 25배에 달하는 효과였다. 충돌로 탐사선이 파괴되어 그간 충돌 직후의 상세한 영향은 원거리 망원경과 작은 큐브샛으로만 간접 확인됐었다. 헤라의 이번 관측으로 경기장 크기의 충돌구 등 그동안 알려지지 않았던 충돌의 실제 규모와 영향을 처음으로 직접 확인할 수 있게 됐다.",
+      "tags": [
+        "space",
+        "asteroid",
+        "esa"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50667989",
+      "title": "False computer-checked proofs",
+      "url": "https://cr.yp.to/proofs/falseccp.html",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50667989",
+      "publishedAt": "2026-11-27T15:26:09Z",
+      "score": 192,
+      "comments": 76,
+      "oneLineKo": "컴퓨터로 검증된 증명도 틀릴 수 있다는 사례 분석",
+      "summaryKo": "이 글은 'computer-checked proofs(컴퓨터로 검증된 증명)'로 불리는 수학적 증명들이 실제로는 오류를 포함할 수 있음을 다루는 것으로 보인다. 제목만으로는 구체적인 사례나 원인에 대한 세부 내용은 알 수 없다. cr.yp.to 도메인은 암호학자 Daniel J. Bernstein의 사이트로 알려져 있다.",
+      "tags": [
+        "formal-verification",
+        "cryptography"
+      ]
+    }
+  ]
+}
