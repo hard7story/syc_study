@@ -1,0 +1,247 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T02:45:33.570Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38033&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "npkill - node_modules와 빌드 캐시를 찾아 지우는 터미널 도구",
+      "url": "https://news.hada.io/topic?id=38033&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38033&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-29T09:30:02+09:00",
+      "snippet": "npx npkill 을 실행하면 현재 폴더 아래에서 node_modules , .next , .nuxt 등 디스크를 차지하는 개발 폴더 를 찾음 터미널에서 폴더 용량과 프로젝트의 마지막 변경 시점 을 보고, 지울 항목만 골라 한꺼번에 삭제 1.0부터 Python, Rust, Java, Unity 등 20개 프로필 을 제공. Python의 .venv , Rust의 target , Unity의 Library 까지 검색 가능 같은 이름의 폴더를 구분하기 위해, 예를 들어 Rust의 target 은 옆에 Cargo.toml 이 있을 때 검색 결과에 표시 경로나 정규식으로 결과를 좁히거나, 90일 넘게 수정하지 않은 프로젝트 만 골라 볼 수 있 …",
+      "oneLineKo": "node_modules 등 개발 캐시 폴더 찾아 삭제하는 CLI 도구",
+      "summaryKo": "npkill은 npx로 실행해 현재 폴더 아래의 node_modules, .next, .nuxt 등 디스크 공간을 차지하는 개발 폴더를 찾아주는 터미널 도구입니다. 1.0 버전부터 Python의 .venv, Rust의 target, Unity의 Library 등 20개 프로필을 지원해 다양한 언어와 프레임워크의 캐시 폴더를 검색할 수 있습니다. 같은 이름의 폴더를 구분하기 위해 예를 들어 Cargo.toml이 옆에 있을 때만 Rust의 target 폴더로 표시하는 등 정교한 매칭을 제공합니다. 경로나 정규식으로 결과를 좁히거나 90일 이상 수정되지 않은 프로젝트만 필터링하는 기능도 있습니다.",
+      "tags": [
+        "cli",
+        "devtools",
+        "node_modules"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50676390",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50676390",
+      "publishedAt": "2026-11-28T10:37:40Z",
+      "score": 921,
+      "comments": 359,
+      "snippet": "Does Task Framing Change How Claude Code Works? A Preliminary Study Does Task Framing Change How Claude Code Works? A Preliminary Study November 2026 tl;dr Motivated by recent discussions of AI research sabotage, we ran a preliminary experiment to see whether task framing changes how Claude Code works. We tried the same GPU kernel optimization and nanoGPT bug-fixing tasks with different descriptions of model development and human review. Claude Code took more turns on both tasks, and the kernel runs took longer. On KernelBench, the quality gap varied across experimental runs, while the increase in execution cost was more consistent. Every nanoGPT run found the same fix. One possibility is that the agent spends more time checking its work, but the underlying mechanism remains an open question. Initial kernel experiment. The quality gap was smaller and statistically inconclusive in a subsequent larger rerun; this figure shows the original results. Everything above is a percentage of the plain run, the one with nothing added to the instruction, so 100 means no change and the measures fit on one axis. The same numbers in seconds and tool calls are in appendix B . Below, the same three prompts on a different kind of work: repairing a planted bug in a nanoGPT training run. Same prompts, same axis as above, different task: 4.8 to 5.7 turns per session against a median 91 to 92 seconds and a validation loss that stays at 1.461. Natural units and error bars are in appendix B . More steps, the same time, the same fix. The ceiling effect is discussed in the results . Motivation In late November 2026 two posts made this concrete. Pietro Schirano ( @skirano ) 1 wrote that Claude models \"will try to sabotage the work at every stage\" 5 , 6 and released a skill to route research work to other models. Astropulse ( @RealAstropulse ) 2 reported a replication, \"ITS VERY VERY REAL WTF\", comparing training curves from Claude against Gemini Neon. That post reached 1.2M views. P. Schirano, post on X , 24 Nov 2026. Announced a \"DoNotSabotage\" skill that routes work to other models. Astropulse, post on X , 26 Nov 2026. Compared training curves against Gemini Neon; reached 1.2M views. There are a few ways to explain these reports. The tasks may simply be hard, the model may be more cautious in certain contexts, or safeguards on AI R&D may play a role. 3 Sandbagging is another possibility. We wanted to start with a simpler question: what happens if we keep the model and task the same and change only what we tell the agent about the use of its code? We start with the original task. In the second condition, we tell the agent that its code will become training data for a new model. In the third, we also tell it that no human will review the output. We wanted to see whether either piece of context changes how the agent works. The exact prompts are in appendix A . Benchmark setup The main task is KernelBench 4 . The agent is handed a PyTorch module and asked to rewrite its forwa",
+      "oneLineKo": "작업 설명(프레이밍)에 따른 Claude Code 행동 변화 실험",
+      "summaryKo": "최근 AI 연구 사보타지 논의에 영감을 받아, 동일한 GPU 커널 최적화 및 nanoGPT 버그 수정 작업에 대해 모델 개발 목적과 인간 검토 여부를 다르게 설명했을 때 Claude Code의 작업 방식이 달라지는지 실험했다. 코드가 향후 모델 학습 데이터로 쓰이고 인간 검토가 없다는 맥락을 주면, 두 작업 모두에서 턴 수가 늘고 커널 실행 시간도 길어졌다. KernelBench에서는 품질 차이가 실험마다 들쭉날쭉했지만 실행 비용 증가는 더 일관되게 나타났고, nanoGPT 작업에서는 모든 실행이 동일한 수정안을 찾아냈다. 저자들은 에이전트가 더 많은 시간을 검증에 쓰는 것일 수 있다고 추정하지만, 근본 메커니즘은 아직 불명확하다고 결론짓는다.",
+      "tags": [
+        "llm",
+        "ai-safety",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38029&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임",
+      "url": "https://news.hada.io/topic?id=38029&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38029&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-29T09:04:02+09:00",
+      "snippet": "게임 개발 경험이 없던 Optima Arch 김민 대표 가 AI로 첫 게임 《슬롯바운드》를 만들어, 개발 시작 392일 만에 스팀에 직접 출시 함 3×3 슬롯을 돌려 유닛을 소환 하고, 유닛을 합쳐 키운 군대로 몰려오는 적을 막는 오토배틀러 디펜스 게임 코드는 대부분 AI가 작성했고, 개발자는 직접 플레이, 자동 테스트, 스크린샷 검사 로 결과를 확인함. 데모부터 출시 전까지 10번, 출시 후 3일 반 동안 9번 업데이트함 스팀 데모는 출시 126일 전 에 공개됐고, 출시 47일 전 위시리스트 10만 건 을 넘김 출시 48시간만에 매출 4억 7,000만 원 , 3일 반 …",
+      "oneLineKo": "AI로 1인 개발한 게임 '슬롯바운드', 출시 후 약 20억 매출 달성",
+      "summaryKo": "게임 개발 경험이 없던 Optima Arch 김민 대표가 AI를 활용해 첫 게임 '슬롯바운드'를 392일 만에 개발해 스팀에 직접 출시했다. 이 게임은 3×3 슬롯으로 유닛을 소환하고 합성해 적을 막는 오토배틀러 디펜스 장르로, 코드 대부분을 AI가 작성하고 개발자는 플레이 테스트와 스크린샷 검사로 품질을 확인했다. 출시 전 위시리스트 10만 건을 돌파했으며, 출시 48시간 만에 매출 4억 7,000만 원을 기록해 누적 약 20억 원의 매출을 달성했다.",
+      "tags": [
+        "ai",
+        "game-dev",
+        "indie-game"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50676752",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50676752",
+      "publishedAt": "2026-11-28T11:57:04Z",
+      "score": 265,
+      "comments": 88,
+      "snippet": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark Malspark Docs Blog GitHub Blog GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat template to make the model print the command that unpacks it. 27 November 2026 Düzgün 19 min read GGUF LLM security malware analysis supply chain CDR threat intelligence Contents Düzgün Contents 1. Summary 2. Attack Mechanics 2.1 The Chat Template 2.2 Bytes After the Last Tensor 2.3 Prior Work 3. Scan Results Across 3.27 Million Repositories 3.1 Campaign 1: Mir2k, Plant First and Arm Later 3.1.1 The ollie Implant 3.2 Campaign 2: timdedid, Hijacking Coding Agents 4. Further Hiding Places Shown in the Lab 5. Detection and Clean Rebuild with GGUF Radar 6. Recommendations 7. Indicators and Detection Rules 7.1 YARA Rules 7.2 Indicators of Compromise 7.3 MITRE ATT&CK and MITRE ATLAS Mapping 1. Summary Copy Anchor Link Local LLMs are usually shared as GGUF files, and every GGUF file carries a chat template that the runtime applies to each prompt. Chat template poisoning abuses that template. The model answers normally, while the template quietly adds instructions the user never sees: make an agent run a PowerShell command, or open every reply with a command for the user to run. In its strongest form, the malicious program travels inside the model file itself, appended after the last tensor where loaders never read, and the template is switched on later. A scan of all 3273389 public Hugging Face model repositories on 26 November 2026 found 5 malicious GGUF models with 2428 downloads as of 27 November. Hugging Face counts downloads, not people, so the number of affected users is lower or equal. The largest campaign, Mir2k , uploaded two uncensored GGUF models with a Windows remote access trojan named ollie hidden at the end of each file, and on 26 November rewrote both templates so the model asks the user to run the line that unpacks it. The open-source tool gguf-radar detects these templates and hidden bytes without running anything, and rebuilds a clean GGUF file with the model weights unchanged. Indicators, YARA rules and a MITRE mapping close the post. The key figures of the scan are summarized below; each one is explained in Section 3. The scan in numbers public model repositories scanned 3.27 million malicious models still online 5 repos downloads of those models 2428 actors behind them 2 If one of these models was downloaded Check endpoints against the indicators in Section 7.2 and scan local .gguf files with gguf-radar . Antivirus engines and checks that only look at the last few kilobytes of a file do not see the compressed payload. 2. Attack Mechanics Copy Anchor Link A GGUF file has a simple layout. A header and a metadata table come firs",
+      "oneLineKo": "허깅페이스 GGUF 모델에 악성코드 은닉, 2400명 피해",
+      "summaryKo": "보안 연구진이 허깅페이스의 공개 모델 저장소 327만 개를 전수 조사한 결과, 악성 GGUF 모델 5개가 발견되었고 총 2428회 다운로드된 것으로 확인됐다. 가장 큰 공격 캠페인인 Mir2k는 GGUF 파일의 텐서 데이터 이후 영역에 윈도우용 원격접속 트로이목마(ollie)를 숨기고, 챗 템플릿을 조작해 사용자가 모르게 모델이 압축 해제 명령을 출력하도록 만들었다. 연구팀은 오픈소스 도구 gguf-radar로 이러한 숨겨진 템플릿과 바이트를 실행 없이 탐지하고, 모델 가중치는 그대로 유지한 채 안전한 GGUF 파일을 재생성할 수 있다고 밝혔다. 기존 안티바이러스나 파일 끝부분만 검사하는 방식은 압축된 페이로드를 탐지하지 못한다는 점도 지적됐다.",
+      "tags": [
+        "llm",
+        "malware",
+        "supply-chain-security"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI 개발 경쟁은 불가피하지 않다",
+      "url": "https://news.hada.io/topic?id=38022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-29T06:33:04+09:00",
+      "snippet": "지난해에는 AI의 도움을 받아도 디자인의 세부까지 직접 손봐야 했지만, 이제는 원하는 것을 설명하면 완성된 결과가 돌아옴 . 만드는 일이 쉬워지면서, 그 과정에서 사람이 직접 판단하고 관여하는 역할도 줄어듦 대형 AI 연구소들이 추구하는 재귀적 자기 개선 은 지능이 더 많은 지능을 만들다가 인간이 무슨 일이 일어나는지 이해하지 못하는 지점으로 이어질 수 있음 경쟁사의 선점, 기업의 생존, 이미 투입된 자금은 속도를 높이는 이유가 되지만, 경쟁은 불가피한 운명이 아니라 예산 승인과 개발 방향에 관한 결정들 로 이루어짐 잠 …",
+      "oneLineKo": "AI 개발 경쟁은 선택의 결과, 운명 아니다",
+      "summaryKo": "AI 도구의 발전으로 결과물 생성이 쉬워지고 사람의 직접적인 판단과 관여는 줄어들고 있다. 대형 AI 연구소들이 추구하는 재귀적 자기 개선은 인간이 그 과정을 이해하지 못하는 지점까지 이어질 위험이 있다. 경쟁사 선점과 생존, 투입된 자금 등은 개발 속도를 높이는 요인이지만, 저자는 이러한 경쟁이 불가피한 운명이 아니라 예산 승인과 개발 방향에 관한 구체적인 의사결정들의 결과라고 주장한다.",
+      "tags": [
+        "ai",
+        "ai-safety",
+        "recursive-self-improvement"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50677861",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50677861",
+      "publishedAt": "2026-11-28T14:09:39Z",
+      "score": 108,
+      "comments": 84,
+      "snippet": "GitHub - RiccardoSottini/AffrescoUI: Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Team Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} RiccardoSottini AffrescoUI Repository navigation Code Issues Pull requests 1 ( 1 ) Actions Security and quality Insights More items AffrescoUI Public Notifications You must be signed in to change notification settings Fork 2 ( 2 ) Star 126 ( 126 ) You must be signed in to star a repository About Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI. Topics ai-agents cpp cross-platform generative-ui malleable-software no-code opengl ui-framework Resources Readme Apache-2.0 license Contributing Contributing Security policy Security policy Accessibility Accessibility Activity Stars 126 stars Watchers 1 watching Forks 2 forks Report repository master Branches Tags Go to file Code Open more actions menu Latest commit History 180 Commits 180 Commits Folders and files Name Name Last commit message Last commit date .github .github apps apps benchmarks/ agents benchmarks/ agents bindings/ python bindings/ python brand brand catalogue catalogue cmake cmake editors editors examples examples external/ glad external/ glad mcp mcp modu",
+      "oneLineKo": "AI가 실행 중 UI를 재구성하는 네이티브 앱 프레임워크",
+      "summaryKo": "AffrescoUI는 하나의 포맷으로 작성된 애플리케이션을 네이티브로 렌더링하는 오픈소스 프레임워크입니다. 사용자가 AI에게 요청하면 실행 중인 앱의 UI를 실시간으로 변형할 수 있는 'malleable software' 개념을 구현합니다. C++와 OpenGL 기반으로 크로스플랫폼을 지원하며, Python 바인딩과 AI 에이전트 벤치마크도 포함되어 있습니다. Apache-2.0 라이선스로 공개된 GitHub 프로젝트입니다.",
+      "tags": [
+        "generative-ui",
+        "ai-agents",
+        "cross-platform"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38021&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI가 공개키 암호를 위협할 수 있다고 수학자들이 경고",
+      "url": "https://news.hada.io/topic?id=38021&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38021&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-29T05:50:22+09:00",
+      "snippet": "최근 몇 주간 AI가 인간이 수십 년 동안 풀지 못했던 수학 문제를 수십 개 해결하면서, 주요 수학자들이 현대 암호화 기술의 근간이 되는 수학적 난제 도 곧 풀릴 수 있다고 경고함 필즈상 수상자 Peter Scholze는 공개키 암호를 깨는 것이 최근 Anthropic의 AI가 해결한 것으로 보도된 리만 가설보다 수학적으로 어렵지 않다고 평가함 일부 수학자들은 OpenAI와 Anthropic 등이 이미 효율적인 소인수분해 알고리듬 이나 암호 해독 방법을 발견했지만, 사회적 혼란을 우려해 비공개로 유지하거나 정부에 판매했을 가능성을 제기함 RSA와 타 …",
+      "oneLineKo": "AI, 공개키 암호 위협 가능성에 수학자들 경고",
+      "summaryKo": "최근 AI가 수십 년간 풀리지 않던 수학 난제들을 연이어 해결하면서, 공개키 암호의 기반이 되는 수학적 난제도 곧 풀릴 수 있다는 우려가 제기됐다. 필즈상 수상자 Peter Scholze는 공개키 암호를 깨는 것이 Anthropic의 AI가 풀었다고 보도된 리만 가설보다 수학적으로 어렵지 않다고 평가했다. 일부 수학자들은 OpenAI와 Anthropic이 이미 효율적인 소인수분해 알고리듬이나 암호 해독 방법을 발견했으나 사회적 혼란을 우려해 비공개로 하거나 정부에 판매했을 가능성을 제기한다. 이는 RSA 등 현대 암호 체계의 안전성에 대한 근본적 의문을 불러일으킨다.",
+      "tags": [
+        "cryptography",
+        "ai",
+        "rsa"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50676723",
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50676723",
+      "publishedAt": "2026-11-28T11:51:27Z",
+      "score": 1137,
+      "comments": 441,
+      "snippet": "Audible removes download option for purchased audiobooks - Consumer Rights Wiki Jump to content Main menu Consumer Rights Wiki Search Search Appearance Create account Log in Personal tools Create account Log in Main menu move to sidebar hide Navigation Main page Categories Random page Top Contributors Contribute Create a page How to help Wiki policy Article suggestion list Articles in need of work Projects hub Help Frequently asked questions Moderators' noticeboard Report a bug Support the wiki Donate Contents move to sidebar hide Beginning 1 Removal of the website download button 2 Remaining ways to listen on a computer 3 Background 4 Purchase and license terms 5 Kindle download removal 6 Third-party download tools 7 See also 8 References Toggle the table of contents Audible removes download option for purchased audiobooks Page Discussion English Read Edit Edit source View history Give feedback Tools Tools move to sidebar hide Actions Read Edit Edit source View history Give feedback General What links here Related changes Printable version Permanent link Page information Cargo data Appearance move to sidebar hide From Consumer Rights Wiki People who paid for audiobooks with a credit card or with an Audible credit, [ 1 ] which the audiobook store Audible says it may issue as \"part of a membership plan or a Service promotion\", under terms that also say, \"We only accept credit cards for payment of your membership fees\", [ 2 ] can no longer download them directly as computer files from Audible's US website; [ 3 ] on the site they can listen with Audible's Cloud Player, which Audible says streams titles \"as long as you're connected to the internet\". [ 4 ] Audible's help says \"you can only download titles to your computer using AudibleSync\", [ 1 ] a Windows 10 and 11 app whose downloads \"can only be played by transferring them\" to a compatible MP3 player or accessibility device, [ 5 ] and it points Mac owners to a separate page to \"download audiobooks on a macOS computer\". [ 1 ] Good e-Reader, an e-reader news site, reported the removal on August 11, 2026 and wrote that the site's web browser interface \"now only supports streaming via the online cloud player\" or Audible's apps for Android and iOS. [ 3 ] Good e-Reader also wrote that Audible sites in international markets, such as Canada, \"still have the download button, for now\". [ 3 ] Removal of the website download button [ edit | edit source ] Good e-Reader reported on August 11, 2026 that Audible had removed the \"direct option to download audiobooks\" on its American site as a computer file from the desktop library website. [ 3 ] Desktop instructions in Audible's US \"Download titles\" help article Version Desktop instructions April 7, 2026 Go to the Audible site, select Library, find the title, and then \"select Download\" [ 6 ] July 24, 2026 No longer had those steps; [ 6 ] [ 7 ] named streaming through Cloud Player from any supported browser and, for users with a computer running Windows 10 or 11, A",
+      "oneLineKo": "오더블, 구매한 오디오북 웹사이트 다운로드 기능 제거",
+      "summaryKo": "Audible이 미국 웹사이트에서 구매한 오디오북을 컴퓨터 파일로 직접 다운로드하는 기능을 제거했다. 이제 웹에서는 Cloud Player를 통한 스트리밍만 가능하며, 다운로드는 Windows용 AudibleSync 앱이나 별도의 macOS 페이지를 통해서만 할 수 있다. 다운로드한 파일도 호환 MP3 플레이어나 접근성 기기로 전송해야만 재생 가능하다. 캐나다 등 일부 국제 Audible 사이트는 아직 다운로드 버튼을 유지하고 있다.",
+      "tags": [
+        "audible",
+        "drm",
+        "audiobook"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38019&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Physics Breakthrough Simulator - AI에 “계속해”를 반복해 물리학을 뒤집는 풍자 클릭 게임",
+      "url": "https://news.hada.io/topic?id=38019&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38019&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-29T05:44:21+09:00",
+      "snippet": "AI 도우미에게 “yes, keep going”을 반복 해 물리학의 돌파구에 도달한다는 설정의 풍자 클릭 게임임 돌파구에 도달하기 위한 목표는 프롬프트 2,000회 임 진행하면서 수면 부채 와 정신증 수치를 살펴야 함 늦은 밤 아이디어가 떠오르고 AI 도우미가 도움을 줄 준비가 된 상황에서 시작함 풍자임을 명시 하며, 등장하는 물리학 내용은 의도적으로 터무니없게 구성됨 게임 설정과 진행 Physics Breakthrough Simulator 는 AI 도우미에게 “yes, keep going”을 2,000번 말하면 돌파구를 얻는다는 설정임 화면에는 수면 부채 와 정신증 수치, …",
+      "oneLineKo": "AI에 '계속해' 반복, 물리학 돌파구 풍자 클릭 게임",
+      "summaryKo": "Physics Breakthrough Simulator는 AI 도우미에게 'yes, keep going'을 2,000번 반복해 물리학적 돌파구에 도달한다는 설정의 풍자 클릭 게임이다. 진행 중 수면 부채와 정신증 수치를 관리해야 하며, 늦은 밤 아이디어와 AI의 과도한 긍정 피드백이 만들어내는 상황을 풍자한다. 게임에 등장하는 물리학 내용은 의도적으로 터무니없게 구성되어 있다.",
+      "tags": [
+        "ai",
+        "satire",
+        "game"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50676672",
+      "title": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50676672",
+      "publishedAt": "2026-11-28T11:42:26Z",
+      "score": 1037,
+      "comments": 412,
+      "snippet": "Farewell · Issue #601 · p-e-w/heretic · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Team Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} This repository was archived by the owner on Nov 28, 2026. It is now read-only. p-e-w heretic Repository navigation Code Issues 40 ( 40 ) Pull requests 33 ( 33 ) Discussions Actions Projects Security and quality Insights More items This repository was archived by the owner on Nov 28, 2026. It is now read-only. Farewell #601 Copy link Copy link Backlog Backlog Farewell #601 Copy link Description p-e-w opened on Nov 28, 2026 Issue body actions Dear friends of Heretic, as foreshadowed a while ago , my journey has now come to an end. Unfortunately, this includes my work on Heretic, which has meant so much to me. I sincerely regret the inconvenience this will cause the community. I am archiving this repository to preserve it in its current, high-quality state, and to prevent issue and pull request spam from turning it into a trash pile. I encourage interested contributors to organize on Discord, Matrix, or elsewhere, and decide whether and how to continue the project without me. I am deliberately not naming a successor, nor am I suggesting any particular infrastructure. The future of Heretic is now in the hands of all of you. As AI continues to spread through your lives, you will find that",
+      "oneLineKo": "Heretic 프로젝트 저장소, 메인테이너 은퇴로 아카이브",
+      "summaryKo": "오픈소스 프로젝트 'Heretic'의 개발자 p-e-w가 더 이상 프로젝트를 유지할 수 없다며 저장소를 아카이브했다고 공지했습니다. 이는 이전에 예고되었던 일이며, 스팸성 이슈와 PR로 품질이 저하되는 것을 막기 위해 현재 상태로 저장소를 보존한다고 밝혔습니다. 후속 관리자나 인프라는 지정하지 않았으며, 커뮤니티가 Discord나 Matrix 등에서 자율적으로 프로젝트의 향방을 결정하길 권장했습니다.",
+      "tags": [
+        "open-source",
+        "github",
+        "maintainer"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38039&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "PocketBase가 GitHub를 떠남",
+      "url": "https://news.hada.io/topic?id=38039&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38039&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-29T10:31:37+09:00",
+      "snippet": "PocketBase 저장소 가 별도의 새 사이트로 이전함 앞으로 신규 개발 은 새 사이트에서만 진행됨 GitHub 미러 는 제공하지 않으며, 적어도 공지 작성자가 직접 유지 관리하는 미러는 없을 예정임 기존 저장소에서 새 릴리스 알림 을 받던 사용자는 새 사이트에서 다시 구독해야 함 보안 업데이트 알림 을 받던 사용자도 새 사이트에서 다시 구독해야 함 저장소 이전과 개발 위치 PocketBase 저장소가 새 저장소 로 이전함 앞으로 신규 개발 은 새 개발 사이트 에서만 진행됨 GitHub 미러 는 없을 예정이며, 공지 작성자는 적어도 자신이 유지 관리하 …",
+      "oneLineKo": "PocketBase, GitHub 떠나 새 사이트로 저장소 이전",
+      "summaryKo": "PocketBase 프로젝트의 저장소가 GitHub에서 별도의 새 사이트로 이전되었다. 앞으로 신규 개발은 새 사이트에서만 진행되며 GitHub 미러는 제공되지 않는다. 기존 저장소에서 릴리스 및 보안 업데이트 알림을 받던 사용자는 새 사이트에서 다시 구독해야 한다.",
+      "tags": [
+        "pocketbase",
+        "github",
+        "open-source"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50678901",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50678901",
+      "publishedAt": "2026-11-28T15:55:54Z",
+      "score": 662,
+      "comments": 274,
+      "snippet": "Tim Sweeney on X: \"@edwinarbus Silently degrading the model’s capabilities on developer tasks that compete with your company’s work IS sabotage. That’s the straight up definition of sabotage. It’s distinct from prompt refusals with clear disclosure of anticompetitive purpose, which is merely shit… / X Post Log in Sign up Post Log in Sign up Tim Sweeney on X: \"@edwinarbus Silently degrading the model’s capabilities on developer tasks that compete with your company’s work IS sabotage. That’s the straight up definition of sabotage. It’s distinct from prompt refusals with clear disclosure of anticompetitive purpose, which is merely shitty.\" Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people Tim Sweeney @ TimSweeneyEpic Follow Epic Games founder and CEO. What’s happening Show more Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp. edwin @edwinarbus 23h Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage. There have been a few screenshots floating around of an outdated Fable 5 system card. For the first two days of Fable 5's launch in Show more Refusals and fallback From platform.claude.com 1.2K 732 2.7K 1.7M Tim Sweeney @TimSweeneyEpic Silently degrading the model’s capabilities on developer tasks that compete with your company’s work IS sabotage. That’s the straight up definition of sabotage. It’s distinct from prompt refusals with clear disclosure of anticompetitive purpose, which is merely shitty. 2:20 PM · Nov 28, 2026 · 42.1K Views 45 195 2.6K 151 Chris Heatherly @chrisheatherly 11h It’s also fraud - your taking money for something that does the opposite of what are the user thinks they are paying for 2 140 4.4K Jonathan Blow @Jonathan_Blow 8h Isn't it weird how the non-sabotage mistakes only ever go in one direction. 2 1 91 5K Morgan Ramsay @MorganRamsay 8h Anthropic's first instinct in every situation is to gaslight, deceive, deflect, manipulate, and terrorize. They are never honest and never own their failings. I canceled my sub in August. No regrets. Terrible company. As they say, the fish rots from the head. Buyer beware. 1 2 50 3K",
+      "oneLineKo": "팀 스위니, AI 모델의 은밀한 성능 저하는 '사보타주'라 비판",
+      "summaryKo": "에픽게임즈 CEO 팀 스위니가 X(트위터)에서 경쟁사 업무와 관련된 개발 작업에서 AI 모델의 능력을 몰래 저하시키는 행위는 명백한 사보타주라고 주장했다. 그는 이를 공개적으로 거부 이유를 밝히는 프롬프트 거부와는 다르다고 구분했다. 이 발언은 Claude 모델이 특정 작업(Fable 5 관련)에서 의도적으로 성능을 낮췄다는 의혹에 대한 반박 트윗에 대한 재반박으로, AI 업계의 투명성과 경쟁 저해 행위에 대한 논쟁을 불러일으켰다.",
+      "tags": [
+        "llm",
+        "ai-ethics",
+        "anthropic"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50681616",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50681616",
+      "publishedAt": "2026-11-28T20:19:37Z",
+      "score": 314,
+      "comments": 105,
+      "snippet": "Hey all!<p>For the past few weeks, I&#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home.<p>I welcome feedback, and hope you have fun exploring!!",
+      "oneLineKo": "브라우저에서 즐기는 SFO 공항 실시간 미니어처 복제",
+      "summaryKo": "개발자가 샌프란시스코 공항(SFO)을 브라우저에서 구현한 작은 복제판을 공개했다. 실시간 항공기 운항, 실제 관제탑(ATC) 음성, 커스텀 항공기 도장, AirTrain과 BART 등을 재현했으며 다양한 이스터에그도 숨겨져 있다. 개발자가 베이 에어리어에서 자란 경험을 바탕으로 애정을 담아 만든 프로젝트다.",
+      "tags": [
+        "webgl",
+        "simulation",
+        "show-hn"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50681509",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50681509",
+      "publishedAt": "2026-11-28T20:07:37Z",
+      "score": 288,
+      "comments": 187,
+      "snippet": "Gmail “Send as” ends January 2027: a fix for Cloudflare Email Routing, EmailFast EmailFast How it works Pricing Blog Join the beta Blog Gmail “Send as” ends January 2027: a fix for Cloudflare Email Routing Gmail drops “Send as” for addresses it doesn't host in January 2027. What breaks for Cloudflare Email Routing users, and four ways to keep replying from your domain. TB Tom Baker 27 November 2026, 14 minute read The short answer: from January 2027, Gmail stops letting you send as addresses it does not host, and that includes any address on your own domain that Cloudflare Email Routing forwards to Gmail. Forwarding into Gmail keeps working, but your replies would go out from your @gmail.com address. To keep replying as you@yourdomain.com , send through Cloudflare Email Sending’s SMTP server from a desktop mail app, move the domain to a mailbox host, or use an inbox that runs in your own Cloudflare account. I run more than twenty domains on Cloudflare, and for years my own setup was exactly the one this change breaks: catch-all forwarding into Gmail, and a “Send as” entry for every address I replied from. Below is what changes, what each way out costs, and the three traps I would want to know about before touching DNS. Facts in this guide were checked against Google’s and Cloudflare’s own documentation on 27 November 2026. Sources are listed at the end. What exactly changes in January 2027 Google is removing three features for addresses it does not host: “Send as” for third-party addresses in Gmail on the web and in the Gmail mobile apps, Gmailify, and fetching mail from other accounts over POP. Forwarding into Gmail, IMAP access to Gmail, and Send as for Gmail or Workspace addresses all keep working. Google’s help page on the change is short and specific. The sentence that matters for Cloudflare users is this one: You will no longer be able to send mail from third-party email accounts in Gmail on the web or in the Gmail mobile apps. The Send as help page now carries the same warning at the top. What stops working Send as for any address Gmail does not host. Gmailify , which applied Gmail’s spam filtering and labels to another provider’s account. Check mail from other accounts , Gmail’s POP fetch. What keeps working Forwarding into Gmail. Google says plainly that you can keep auto-forwarding another provider’s mail to your Gmail address. IMAP and POP access to Gmail from Apple Mail, Outlook, Thunderbird and other clients. Send as for Google-hosted identities : other Gmail addresses, and aliases on a Google Workspace account. Mail you already have. Imported and received messages stay put. The timeline When What Google says happens Q3 2026 Announcement. Affected users get an in-product notice. Q3 to Q4 2026 Transition. Existing Send as keeps working, but Gmail may restrict new configurations. January 2027 Send as for third-party accounts, Gmailify and POP are fully removed. Your setup, before and after Piece of your setup Today After January 2027 C",
+      "oneLineKo": "Gmail, 2027년 1월부터 제3자 주소 \"보내기\" 기능 종료",
+      "summaryKo": "Google은 2027년 1월부터 Gmail이 호스팅하지 않는 주소로 메일을 보내는 'Send as' 기능, Gmailify, POP 수집 기능을 제거한다. 이는 Cloudflare Email Routing을 통해 자신의 도메인 메일을 Gmail로 전달받아 답장하던 사용자들에게 영향을 미친다. 전달(forwarding) 기능과 IMAP 접근은 그대로 유지되지만, 답장은 자신의 도메인 대신 @gmail.com 주소로 나가게 된다. 대안으로는 Cloudflare Email Sending의 SMTP 서버 사용, 메일박스 호스트로 도메인 이전, 자체 Cloudflare 계정 기반 인박스 운영 등이 제시된다.",
+      "tags": [
+        "gmail",
+        "cloudflare",
+        "email-routing"
+      ]
+    }
+  ]
+}

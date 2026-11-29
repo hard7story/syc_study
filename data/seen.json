@@ -1,125 +1,5 @@
 [
   {
-    "id": "https://news.hada.io/topic?id=36197",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "news.hada.io/topic?id=36197",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50275626",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "surgehq.ai/blog/dayjob-tax",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "t3_1xhpagj",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "reddit.com/r/programming/comments/1xhpagj/making_simd_code_scale_to_any_vector_width",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36195",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "news.hada.io/topic?id=36195",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50271640",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "emudhra.we-have-a-problem.com/apple.html",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "t3_1xhl1jb",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "reddit.com/r/programming/comments/1xhl1jb/a_faster_way_to_compute_signed_64bit_floor",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36191",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "news.hada.io/topic?id=36191",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36188",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "news.hada.io/topic?id=36188",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50208960",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "vertex.degree",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36138",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "news.hada.io/topic?id=36138",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50276940",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "apple.com/macbook-pro/proled-xdr-display",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36200",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "news.hada.io/topic?id=36200",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50243060",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "circuithub.com/post/unveiling-the-grid",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50273171",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "technologyreview.com/2026/10/20/1145399/emacs-turns-50",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50274409",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "carmelitegothic.com/cnc-stone-carving",
-    "date": "2026-10-29"
-  },
-  {
     "id": "https://news.hada.io/topic?id=36213",
     "date": "2026-10-30"
   },
@@ -3710,5 +3590,117 @@
   {
     "id": "cr.yp.to/proofs/falseccp.html",
     "date": "2026-11-28"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38033&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "news.hada.io/topic?id=38033",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50676390",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "xinyadu.github.io/blog/claude-code-sabotage.html",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38029&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "news.hada.io/topic?id=38029",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50676752",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "malspark.com/blog/malicious-gguf-models-hugging-face",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "news.hada.io/topic?id=38022",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50677861",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "github.com/RiccardoSottini/AffrescoUI",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38021&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "news.hada.io/topic?id=38021",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50676723",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38019&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "news.hada.io/topic?id=38019",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50676672",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "github.com/p-e-w/heretic/issues/601",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38039&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "news.hada.io/topic?id=38039",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50678901",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50681616",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "tinysfo.com",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50681509",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "date": "2026-11-29"
   }
 ]
