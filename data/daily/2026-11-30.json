@@ -1,0 +1,247 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T03:02:49.537Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38090&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI보다 잘하는 일이 하나는 있어야 한다",
+      "url": "https://news.hada.io/topic?id=38090&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38090&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-30T09:20:02+09:00",
+      "snippet": "AI가 코드를 저렴하게 작성하는 시대에는 같은 일을 AI에 맡겼을 때보다 내가 더 잘할 수 있는 일이 무엇인지 가 엔지니어의 가치를 가름함 고난도 전문 기술만으로 우위를 유지하기는 어려우며, 현재 더 주목할 영역은 코드베이스에 대한 깊은 이해 와 기술 커뮤니케이션 임 코딩 에이전트는 시스템 맥락을 몰라 기존 기능을 재구현하거나 불필요한 방어 코드를 추가하므로, 이를 잡아내고 에이전트에 자신 있게 반대할 판단력 이 필요함 좋은 글은 자동 채점하기 어렵고 AI 연구소도 소통보다 문제 해결 능력에 집중해 왔으므로, 기술 내용 …",
+      "oneLineKo": "AI 시대, 엔지니어는 코드 이해와 소통 역량으로 차별화해야",
+      "summaryKo": "AI가 코드 작성을 저렴하게 대체하는 시대에는 AI보다 더 잘할 수 있는 영역을 갖추는 것이 엔지니어의 가치를 결정한다. 단순한 고난도 기술력만으로는 우위를 유지하기 어렵고, 코드베이스에 대한 깊은 이해와 기술 커뮤니케이션 능력이 더 중요해지고 있다. 코딩 에이전트는 시스템 맥락을 모르기 때문에 기존 기능을 재구현하거나 불필요한 방어 코드를 추가하는 문제가 있어, 이를 판별하고 에이전트에 반대할 수 있는 판단력이 필요하다. 좋은 글쓰기는 자동 평가가 어렵고 AI 연구소들도 소통보다 문제 해결에 집중해왔기 때문에, 기술적 소통 역량이 상대적으로 희소한 경쟁력이 된다.",
+      "tags": [
+        "ai",
+        "software-engineering",
+        "coding-agent"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50693649",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50693649",
+      "publishedAt": "2026-11-29T23:39:37Z",
+      "score": 168,
+      "comments": 80,
+      "snippet": "<a href=\"https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;amateur-astronomers-and-ai-spot-a-potential-dwarf-planet&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;amateur-astronome...</a>",
+      "oneLineKo": "Claude AI 활용해 왜소행성 후보 발견",
+      "summaryKo": "저자는 AI 모델 Claude의 도움을 받아 왜소행성 후보 천체를 발견했다고 밝혔다. 이는 아마추어 천문가와 AI가 협력해 천체를 탐지한 사례로 소개된다. 관련 내용은 Scientific American 기사에서도 다뤄졌다.",
+      "tags": [
+        "claude",
+        "astronomy",
+        "ai"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38078&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "TrojanMaxxing: 가중치 공간 프로그래밍으로 VLM 백도어를 한 번에 주입하기",
+      "url": "https://news.hada.io/topic?id=38078&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38078&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-30T04:43:11+09:00",
+      "snippet": "TrojanMaxxing 은 LLM 에이전트가 비전 언어 모델(VLM)의 가중치를 직접 검사하고 수정해, 학습이나 경사 기반 최적화 없이 시각적 백도어를 삽입하는 기법임 Claude Opus 5.5와 Mythos 5.2 에이전트가 눈에 띄지 않는 시각적 트리거와 가중치 수정을 함께 설계함. 텍스트 프롬프트는 바꾸지 않고 트리거가 포함된 이미지만으로 공격자가 원하는 출력을 유도함 실험에서 정상 입력 성능을 유지하면서 콘텐츠 모더레이션 공격 성공률 93~100%, OCR 공격 성공률 78~100% 를 기록함 비활성 또는 약하게 활성화되는 뉴런을 재활용해 정상 동작 …",
+      "oneLineKo": "가중치 직접 조작으로 VLM에 시각적 백도어 삽입",
+      "summaryKo": "TrojanMaxxing은 LLM 에이전트가 비전 언어 모델(VLM)의 가중치를 학습이나 경사 기반 최적화 없이 직접 검사·수정해 시각적 백도어를 삽입하는 기법이다. Claude Opus 5.5와 Mythos 5.2 에이전트가 눈에 띄지 않는 시각적 트리거와 가중치 수정을 함께 설계했으며, 텍스트 프롬프트 변경 없이 트리거 이미지만으로 공격자가 원하는 출력을 유도한다. 실험 결과 정상 입력 성능을 유지하면서 콘텐츠 모더레이션 공격 성공률 93~100%, OCR 공격 성공률 78~100%를 기록했으며, 비활성 또는 약하게 활성화되는 뉴런을 재활용해 정상 동작을 보존한다.",
+      "tags": [
+        "vlm",
+        "backdoor-attack",
+        "llm-security"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50690685",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50690685",
+      "publishedAt": "2026-11-29T18:35:02Z",
+      "score": 694,
+      "comments": 325,
+      "snippet": "Why I can't sell you a €1 email inbox Skip to main content Jannis Fedoruk-Betschki Insights of an Entrepreneurial Web Developer Home About Why I can't sell you a €1 email inbox Nov 29, 2026 by Jannis Fedoruk-Betschki 11 min read For the past few days, I've been building something I was really excited about: email inboxes for Magic Pages customers. Nothing fancy. Just an address at your own domain, an inbox you can open on your phone, with servers running in Europe, for €1 a month. The idea came from something that has bugged me for a while. Ghost can send your newsletter from your own domain, but it can't receive email. For me, that's just how email works. Sending and receiving are two different things. But if you're a publisher and simply want to write, it's confusing. Your readers see hello@yourdomain.com on every newsletter. So why can't they respond there? When customers ask us about it, we usually recommend Proton or mailbox.org . But whenever I look at where those same customers actually end up running their email, it's mostly Google and Microsoft, with a bit of Zoho. For a company that has been about privacy-focused, European hosting since I started it in 2023, that always felt like a gap. Publishing your thoughts shouldn't require an IT degree. Or a Google account. So in mid-November, we asked our customers. I put a small survey on the billing page of the Magic Pages customer portal, and 23 customers said they'd pay for an inbox, somewhere between €1 and €3 a month. The majority wanted to pay €1. Not a huge number. But I had never advertised the idea, so to me that read like \"please build this\". So, I did. Right now it's sitting on a server at Hetzner in Falkenstein. It's working well. I can send emails. I can receive them. I have a way of provisioning inboxes for customers. But I can't sell it. The reason is a European law. And while I support the idea of it, the implementation is far from the reality of the European tech landscape. Why small publishers need European email But let's quickly take a look at why this matters so much to me. Because frankly, nobody gets rich from €1 inboxes. The customers that responded positively to the survey would have barely covered the infrastructure cost on our end. But for me, Magic Pages is bigger than making everything profitable. We have a healthy subscription business that covers our salaries, infrastructure, and the time it takes to think about little things like these. And where small publishers' email ends up matters to me. Both personally, and ideologically from the perspective of Magic Pages as a business. Some of our publishers write about local politics, privacy or press freedom. They write about sensitive topics, receive confidential information from their readers, or simply want to have conversations with their readers that are truly private. Yet the majority of their inboxes sit with US companies, which are all subject to their dystopian \"national security\" laws. There's a case from last ",
+      "oneLineKo": "유럽 법규로 인해 1유로 이메일 서비스 출시 좌절",
+      "summaryKo": "Magic Pages 운영자는 Ghost 기반 뉴스레터 발행자를 위해 자체 도메인에서 작동하는 저렴한 유럽산 이메일 인박스(월 1유로)를 개발했다. 고객 설문 결과 다수가 관심을 보였고 기술적으로도 Hetzner 서버에서 정상 작동했지만, 특정 유럽 법률(규제) 때문에 실제로 서비스를 판매할 수 없는 상황에 처했다. 저자는 개인정보 보호와 언론 자유를 중시하는 발행자들이 미국 기업의 '국가안보법' 적용을 받는 현실에 대한 우려를 배경으로 설명한다. 좋은 취지의 규제라도 유럽 기술 생태계의 현실과 괴리가 있다는 점을 지적한다.",
+      "tags": [
+        "email",
+        "privacy",
+        "eu-regulation"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38076&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "디자인 도구 호버 영역의 철저한 비교",
+      "url": "https://news.hada.io/topic?id=38076&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38076&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-30T03:32:09+09:00",
+      "snippet": "선택 상자의 호버 영역 을 조사한 결과, 디자인 도구마다 모서리와 가장자리의 크기 조절 영역, 회전 영역의 형태와 배치가 상당히 달랐음 Claude Code와 Hammerspoon 으로 마우스를 50×50 격자 위에서 움직이며 위치별 커서를 기록하고, 결과를 PNG로 만들어 눈에 보이지 않는 상호작용 영역을 비교함 크기 조절 영역 은 가장자리와 모서리의 폭을 같게 맞춘 도구부터 원형, 물방울형, 끝이 가늘어지는 형태까지 다양했으며, 일부 도구에서는 영역이 겹쳤음 회전 조작 도 모서리 바깥의 사각형이나 원호 영역을 사용하는 방식과 별도 회전 손 …",
+      "oneLineKo": "디자인 도구별 선택 상자 호버 영역 비교 분석",
+      "summaryKo": "여러 디자인 도구의 선택 상자 호버 영역을 Claude Code와 Hammerspoon을 활용해 분석했다. 마우스를 50×50 격자 위에서 움직이며 위치별 커서 변화를 기록하고 이를 PNG로 시각화해 눈에 보이지 않는 상호작용 영역을 비교했다. 크기 조절 영역은 도구마다 사각형, 원형, 물방울형 등 형태가 다양했고 일부는 영역이 겹치기도 했다. 회전 조작 영역 역시 모서리 바깥의 사각형, 원호, 별도 손잡이 방식 등으로 도구마다 차이를 보였다.",
+      "tags": [
+        "ui-ux",
+        "design-tools",
+        "interaction-design"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50689816",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50689816",
+      "publishedAt": "2026-11-29T17:02:54Z",
+      "score": 312,
+      "comments": 83,
+      "snippet": "If you want failover to work, use it often • Benjamin Cane Skip to content Benjamin Cane Articles Notes Topics Talks Newsletter RSS All notes Reliability If you want failover to work well, use it often. By Benjamin Cane · November 25, 2026 · 4 min read Copy link Share LinkedIn Hacker News Reddit X WhatsApp Telegram Email Share using device Markdown version Subscribe by email Newsletter Get new notes and articles by email. Subscribe by email On this page Warm Standby Might Look Ready, But Is It? Active-Active Isn’t a Silver Bullet Make Failover Part of Normal Operations Frequent Failover Exposes Architectural Opportunities Final Thoughts There is an old saying about backups: “Your backups are only as good as the last time you restored them.” The same applies to failover. If you don’t use it frequently enough, it might not work when you need it to. Warm Standby Might Look Ready, But Is It? # Let’s imagine you've got a warm standby environment. The application is running, the infrastructure is provisioned, and health checks are passing. Everything looks ready for traffic, right? Maybe, maybe not. When you start an environment, the application establishes connections to dependencies like databases and caches. Everything works fine at startup, but what happens when that environment sits idle for months? If you use persistent database connections without appropriate idle timeouts or maximum connection lifetimes, those connections could become stale without your application realizing it. When a system is idle, dependencies can change, firewall rules can be modified, and credentials can expire without you knowing. Health checks might show the system is working fine, but unless they exercise the same dependencies, network paths, and credentials as real traffic, they might miss important problems. So when you finally move production traffic to that environment, you might discover problems that have been sitting there for a long time, undetected. It’s never a great feeling finding these problems during an outage. Active-Active Isn’t a Silver Bullet # The easy answer might be to run active-active. Yes, having both environments process traffic avoids most of the scenarios I mentioned in passive environments. But distributing your traffic across 2 or more environments doesn’t instantly solve all challenges. During normal operations, your traffic is distributed across multiple environments, and everything seems great. But what happens when traffic grows? Maybe each environment handles its share just fine, but when you fail over, the remaining environment suddenly needs to handle significantly more traffic. Can it actually handle that volume? You might have planned for this capacity, but having a plan and having it execute in production are two different things. I usually see this with teams running three or more environments. Their normal failover takes them down to two, but sometimes they unexpectedly need to run on just one. And that remaining environment mig",
+      "oneLineKo": "페일오버는 자주 실행해야 실전에서 작동한다",
+      "summaryKo": "백업처럼 페일오버도 자주 테스트하지 않으면 실제 장애 시 제대로 작동하지 않을 수 있다. 웜 스탠바이 환경은 헬스체크를 통과해도 유휴 상태에서 DB 연결, 인증 정보, 네트워크 경로 등이 변질될 수 있다. 액티브-액티브 구성도 만능은 아니며, 트래픽 증가 시 남은 환경이 갑자기 더 많은 부하를 감당할 수 있는지 검증되지 않으면 위험하다. 저자는 페일오버를 일상적인 운영 프로세스에 포함시켜 자주 실행함으로써 숨겨진 아키텍처 문제를 미리 발견해야 한다고 제안한다.",
+      "tags": [
+        "reliability",
+        "failover",
+        "infrastructure"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38101&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Claude와 내가 왜소행성 후보를 발견했다",
+      "url": "https://news.hada.io/topic?id=38101&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38101&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-30T11:31:58+09:00",
+      "snippet": "Claude와 함께 발견한 왜소행성 후보 는 크기 추정치 기준으로 태양, 행성, 위성을 포함한 태양계의 알려진 천체 중 약 50번째, 소행성체 중 약 27번째로 큼 칠레 Rubin Observatory의 2025년 관측 자료 에서 처음 흔적을 찾았으며, 분석 도중 출시된 Claude 모델 Fable 5.2 가 궤도 코드의 버그를 찾아 과거 관측 자료와 연결할 수 있었음 과거 공개 망원경 영상에 약 500억 개 궤도 를 대조해 관측과 맞는 하나를 찾았고, 2013~2019년 영상 13장과 2025년 관측을 잇는 12년 궤적 을 확보함 지름의 최선 추정치는 약 590km 이며 유력한 범위는 …",
+      "oneLineKo": "Claude AI 도움으로 새 왜소행성 후보 발견",
+      "summaryKo": "칠레 Rubin Observatory의 2025년 관측 자료에서 처음 흔적을 발견한 천체가 크기 추정 기준 태양계 내 약 50번째로 큰 천체로 추정됐다. 분석 과정에서 Claude 모델이 궤도 코드의 버그를 찾아내 과거 관측 자료와 연결하는 데 기여했다. 약 500억 개의 궤도를 대조해 2013~2019년 영상 13장과 2025년 관측을 잇는 12년치 궤적을 확보했으며, 지름은 약 590km로 추정된다.",
+      "tags": [
+        "astronomy",
+        "llm",
+        "claude"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50693315",
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50693315",
+      "publishedAt": "2026-11-29T23:02:27Z",
+      "score": 304,
+      "comments": 136,
+      "snippet": "bannedfromgoogle — Replace the Google services you depend on bannedfromgoogle . Service List Sign-in audit Data export Prepare ahead Account help ↗ Independent guide · no account access needed Google account banned? Replace what you depend on. An appeal is worth filing, but it is not a continuity plan. bannedfromgoogle gives you step-by-step migration paths for Gmail, sign-in, passwords, photos, and every other Google dependency — whether you are already locked out or planning ahead. I’ve been banned I’m planning ahead Browse all 19 service guides → Tier 1 · Identity First steps: recover what matters most These five dependencies decide whether you keep control of email, logins, and your phone number. Start here before anything else. Tier 1 · Identity Google Authenticator The app that generates your 6-digit sign-in codes. If it is your only second factor, losing it can lock you out of accounts you still own. Recovery steps Full guide → Tier 1 · Identity Sign in with Google The “Continue with Google” button on third-party sites. If your Google account is gone, every app that only trusts that login can lock you out. Recovery steps Full guide → Tier 1 · Identity Gmail Your primary email is usually the recovery address for everything else — losing it can cascade into losing other accounts. Recovery steps Full guide → Tier 1 · Identity Chrome passwords If your passwords only live in Chrome synced to Google, losing the account can mean losing the keys to everything else. Recovery steps Full guide → Tier 1 · Identity Google Voice Your Google Voice number may be tied to SMS recovery and two-factor codes across other accounts — losing it can cascade. Recovery steps Full guide → Tooling Plan the move, not just the replacement Sign-in audit List every account that relies on Google sign-in or your Gmail address, and decide what each one moves to. Open → Data export Use Google Takeout and per-service exports to build independent backups while you still have access. Open → Prepare ahead A layered checklist that reduces how much of your life depends on a single Google account. Open → Account help Only Google can review an appeal. No recovery service — including this one — can guarantee restoration. Work or school account? Contact your administrator. Disabled account ↗ Can’t sign in? ↗ bannedfromgoogle . An independent guide for a difficult moment. Not affiliated with Google. Checklists and your plan stay in this browser — nothing is uploaded or synced. Product names belong to their respective owners. Sources reviewed 2026-11-29.",
+      "oneLineKo": "구글 계정 정지 대비 대체 서비스 마이그레이션 가이드",
+      "summaryKo": "bannedfromgoogle은 구글 계정이 정지되거나 접근 불가능해졌을 때 Gmail, 로그인, 비밀번호, 사진 등 구글 의존 서비스를 대체할 수 있도록 단계별 마이그레이션 경로를 제공하는 독립 가이드이다. Google Authenticator, Sign in with Google, Gmail, Chrome 비밀번호, Google Voice 등 우선순위가 높은 5가지 Identity 관련 서비스부터 시작할 것을 권장한다. 또한 Sign-in audit, Data export(Google Takeout 활용), Prepare ahead 체크리스트 등 사전 대비 도구도 함께 제공한다. 구글과 제휴되어 있지 않으며, 체크리스트 데이터는 브라우저 내에만 저장되고 외부로 전송되지 않는다.",
+      "tags": [
+        "google",
+        "account-recovery",
+        "data-migration"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI가 바꾸는 일터에서 살아남기",
+      "url": "https://news.hada.io/topic?id=38092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-30T09:31:01+09:00",
+      "snippet": "AI로 반복 업무를 더 싸게 처리할 수 있게 되면, 그 일을 해온 사람은 일감과 수입부터 줄어들 수 있음. 경력을 지키려면 고객이 내 판단을 믿고 결과까지 맡기는 일을 늘려야 함 AI 도입에 따른 격차는 기술 접근성뿐 아니라 실험할 시간과 자율성 에서도 벌어짐. 납기 압박 속에서는 도구를 한 번 써 보고 결과가 미흡하면 학습을 포기하기 쉬움 앞으로는 인건비 절감에 따른 노동 조건 악화, 반복 업무와 신뢰 기반 업무의 양극화, 소규모 사업의 확산이라는 세 가지 미래 가 가능하며, 직업과 처지에 따라 동시에 뒤섞일 수도 있음 AI로 …",
+      "oneLineKo": "AI 시대, 반복업무 대신 신뢰 기반 일로 경력 전환해야",
+      "summaryKo": "AI가 반복 업무를 저렴하게 대체하면서 해당 업무를 해오던 사람들의 일감과 수입이 줄어들 위험이 커지고 있다. 경력을 지키려면 고객이 결과까지 믿고 맡기는 신뢰 기반 업무로 영역을 넓혀야 한다는 주장이다. AI 도입 격차는 기술 접근성뿐 아니라 실험할 시간과 자율성에서도 발생하며, 납기 압박 속에서는 도구 학습을 쉽게 포기하게 된다. 향후 노동 조건 악화, 업무의 양극화, 소규모 사업 확산이라는 세 가지 미래가 동시에 나타날 수 있다고 전망한다.",
+      "tags": [
+        "ai",
+        "future-of-work",
+        "labor"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50665337",
+      "title": "The Math Behind Counter-Strike Surfing",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50665337",
+      "publishedAt": "2026-11-27T10:47:20Z",
+      "score": 302,
+      "comments": 50,
+      "snippet": "The Math Behind Counter-Strike Surfing — Andrew Healey Andrew Healey Articles Projects Notes GitHub Twitter RSS The Math Behind Counter-Strike Surfing Nov 2026 In the Counter-Strike series, surf maps (e.g. surf_egypt ) are made of steep ramps that you slide along and then strafe from ramp to ramp. Surfing is a little bit like riding a bike in that it's hard to explain to people who have no experience with it. However, I'll try my best to make my technical explanations palatable to both surfers and surf-nots. And at the end I'll show you how my surfing bot works. This smooth run is the world record for surf_utopia (53.6 s, Oct 2025) by saze (rendered live btw). The speed and the feel of surfing were born from a handful of physics primitives that were released in Quake back in 1996 but we'll take that historical detour in a little bit. First we need to cover a little bit of math. The velocity vector is like an arrow: where it points is where you're going, and its length defines the speed. For every game tick (usually 66 or 100 per second), the game moves you along your velocity. In Counter-Strike, we measure speed in units per second (u/s). A unit being the map editor's grid unit (roughly an inch at character scale). A player is 72 units tall, and walking with a knife is 250 u/s (roughly 6 m/s, like a fast jog). If you look closely, you'll see that velocity catches up to where the player is looking. It's not an instant force. There's a certain \"weight\" to the feeling of movement in Quake-descended games. In Quake and Source engine movement, there's another vector called the wish direction which represents the direction a player wishes to move in. The keys (WASD) pick the direction relative to where you're looking. So the wish here is: I'd like to go this way at 250 u/s. And then each tick, you're given some speed towards that wish. In the graphic above, you can see the speed bulge over 250 u/s before coming back down. The Source engine's Accelerate() function doesn't cap your overall speed but it caps how much of your speed can point in the direction you're pressing. This helps explain some of the bulge we saw earlier. Say you're heading 250 u/s north and wish to swing to the east. The game routine asks: how much of your speed already points east? The answer is zero, so there's lots of room. As you turn towards your wished direction, you're granted some eastern speed which brings your total speed slightly over 250 u/s. This is the premise we'll be building on: existing velocity, combined with specific wish directions, allows a player to build speed beyond the intended game limits. On the ground, the bulge is tiny and brief because friction runs every tick and pulls it back to 250. In the air, a similar function runs, called AirAccelerate() . The differences are: There's no friction in the air so you can keep whatever speed you already have. The wish speed is cut down to 30 u/s (from 250) so you can't just hold a key and build speed forever. So if y",
+      "oneLineKo": "CS 서핑 물리학: Quake 엔진 가속 공식 분석",
+      "summaryKo": "이 글은 Counter-Strike 시리즈의 서핑 맵에서 플레이어가 경사로를 타고 빠르게 이동하는 원리를 Quake 엔진의 물리 공식으로 설명한다. 속도 벡터와 wish 방향, Source 엔진의 Accelerate()·AirAccelerate() 함수가 어떻게 상호작용해 공중에서 속도를 제한 이상으로 늘릴 수 있는지를 다룬다. 지면에서는 마찰로 속도가 금방 250 u/s로 돌아오지만 공중에서는 마찰이 없어 속도를 유지·증가시킬 수 있다는 점이 핵심이다. 마지막에는 저자가 직접 만든 서핑 봇의 작동 방식도 소개한다.",
+      "tags": [
+        "game-physics",
+        "counter-strike",
+        "quake-engine"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38084&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "소프트웨어는 죽었거나, 죽어가거나, 사망 예고를 받았다",
+      "url": "https://news.hada.io/topic?id=38084&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38084&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-11-30T07:17:29+09:00",
+      "snippet": "AI로 내게 맞는 앱을 직접 만드는 시대 가 오면, 범용 앱 시장과 소프트웨어 엔지니어라는 직업 자체도 사라질 것으로 전망함 Claude Apps 로 Claude Artifacts를 시작 메뉴나 독에 놓을 수 있게 되면서, 개인용 소프트웨어를 만드는 진입장벽이 사실상 없어진 것으로 봄 5명 미만이 쓰는 소프트웨어 는 구매보다 AI로 원하는 동작을 직접 만드는 쪽으로 이동할 수 있음. 기존 앱의 사용법을 배우거나 예상과 다른 동작에 맞출 필요가 없기 때문임 조직 내부용 기업 소프트웨어 에는 여러 사용자의 요구를 조율하고 시스템을 관찰, 유지, 적응 …",
+      "oneLineKo": "AI가 개인 맞춤 앱을 직접 만들어주는 시대, 범용 소프트웨어 종말론",
+      "summaryKo": "AI를 통해 누구나 자신에게 맞는 앱을 직접 만들 수 있는 시대가 오면서 범용 앱 시장과 소프트웨어 엔지니어라는 직업 자체가 사라질 것이라는 전망을 다룬다. Claude Apps에서 Claude Artifacts를 시작 메뉴나 독에 바로 등록할 수 있게 되면서 개인용 소프트웨어 제작의 진입장벽이 사실상 사라졌다고 설명한다. 5명 미만이 사용하는 소규모 소프트웨어는 기존 앱을 구매해 사용법을 익히기보다 AI로 원하는 동작을 직접 구현하는 방향으로 이동할 것으로 예상한다. 반면 조직 내부에서 사용하는 기업용 소프트웨어는 여러 사용자의 요구를 조율하고 시스템을 관찰·유지·적응시켜야 하는 특성상 다른 양상을 보일 수 있다고 언급한다.",
+      "tags": [
+        "ai",
+        "software-engineering",
+        "llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50691466",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50691466",
+      "publishedAt": "2026-11-29T19:54:02Z",
+      "score": 262,
+      "comments": 195,
+      "snippet": "Andrew Curran on X: \"Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum… / X Post Log in Sign up Post Log in Sign up Andrew Curran on X: \"Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialists sitting on a Day 1 panel on 'Responsible (Non)Disclosure.' On Day 2 at noon, the schedule listed a thirty-minute panel titled 'Understanding the Anthropic results.' That line has now been scrubbed and simply reads 'Discussion.' I will post screenshots below. Yesterday, a brand-new 21-member body called the Cryptography Incident Review Group (screenshot below) went live with a single placeholder URL: 'Forthcoming statement.' Every single academic organizer, host, and speaker named on the MIT workshop schedule - 14 of 14 - is a founding member of this new group. Anthropic engineer Steve Weis (the same researcher who used Claude in September to factor an 896-bit RSA test key) was the one of the first to share the site here on X. One of the hosts of the MIT workshop, Professor Vinod Vaikuntanathan, posted a thread here on X this morning that has already been picked up by the press. In it, he wrote: 'Cryptography relies on the assumption that some mathematical problems, such as factoring large numbers, are computationally very hard. Since we had no way to prove that statement, we instead relied on the failure of human attempts to break cryptosystems as a major part of the evidence for their security.' He then added: 'The future of cryptography cannot depend solely on the hope that our existing assumptions survive AI.' Indeed, they shall not. What this implies to me is that Claude has found an advance in lattice or related cryptanalysis that shifts the state of the art without yet yielding a practical attack upon deployed systems. Given how closely the frontier labs have been mirroring each other lately - and how rapidly their discoveries converge - I'm sure OpenAI has similar findings as well. Perhaps it will even be a joint announcement. I think crypto, for now, is safe - but this upcoming announcement, which I expect will arrive as early as Monday, will be intended as a warning that this safety is ephemeral. Because it is. This will be the first announcement from this new group, but it will not be the last. Many assumptions about the world that we took to be as solid as stone are about to collapse. We are leaving that world together - the old world - and our ship has long since set sail. We have been at sea for years now, you should feel the deck shifting beneath you. Friends in crypto, I bear y",
+      "oneLineKo": "Anthropic, AI 활용 격자 암호해독 돌파 주장 확산",
+      "summaryKo": "X(트위터) 게시물에 따르면 지난 11월 17일 MIT CSAIL에서 비공개로 열린 'Lattice Frontier Workshop'에서 Anthropic이 이론 암호해석 분야의 주요 돌파구를 발표했다는 주장이 제기됐다. NIST 포스트퀀텀 표준 전문가들도 참석했으며, 'Cryptography Incident Review Group'이라는 21인 신규 조직이 발족해 공식 성명을 예고하고 있다. 게시물은 이를 Claude가 격자 기반 암호체계에 대한 새로운 공격 기법을 발견했을 가능성으로 해석하지만, 아직 실제 배포된 시스템에 대한 실질적 공격으로 이어지지는 않았다고 추정한다. 해당 내용은 공식 확인 없이 개인 트위터 계정의 추측성 게시물에 기반한 것이다.",
+      "tags": [
+        "cryptography",
+        "anthropic",
+        "llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50690625",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50690625",
+      "publishedAt": "2026-11-29T18:28:11Z",
+      "score": 240,
+      "comments": 101,
+      "snippet": "Four DOJ Cases Trace Nvidia Chip Smuggling to China Skip to content Menu New Theme ? Sunday, November 29, 2026 · 21:48:46 EST Sun, Nov 29 · 21:48 EST MCP AI is about people, and what they've been up to lately. Latest Right Now Columns Comics The Signal Upcoming Agents Tutorials Skills Search / Lately founding Guodong Zhang → to Epochal as Co-founder · Nov 24 acquihire Dean Leitersdorf → to Amazon as Founder joining Annapurna Labs chip team · Nov 23 hire Jensen Huang → to Nvidia as President, Chief Executive Officer and Director · Nov 23 hire Jasjeet Sekhon → to Anthropic as Researcher · Nov 16 acquihire Fei-Fei Li → to AMD as Executive Vice President and Chief Scientist · Nov 16 acquihire Ondrej Vlcek → to Cohere as Senior Vice President, Cohere Cyber · Nov 13 board Harvey Jones → to Nvidia as Chair of the Board · Nov 12 departure Jensen Huang → to Departure as Departed · Nov 12 founding Guodong Zhang → to Epochal as Co-founder · Nov 24 acquihire Dean Leitersdorf → to Amazon as Founder joining Annapurna Labs chip team · Nov 23 hire Jensen Huang → to Nvidia as President, Chief Executive Officer and Director · Nov 23 hire Jasjeet Sekhon → to Anthropic as Researcher · Nov 16 acquihire Fei-Fei Li → to AMD as Executive Vice President and Chief Scientist · Nov 16 acquihire Ondrej Vlcek → to Cohere as Senior Vice President, Cohere Cyber · Nov 13 board Harvey Jones → to Nvidia as Chair of the Board · Nov 12 departure Jensen Huang → to Departure as Departed · Nov 12 Rules & Risk Column → Geopolitics Analysis Prosecutors Map Nvidia's Smuggling Route to China Four federal cases this year trace shell companies and false paperwork moving hundreds of millions in Nvidia chips to China. Ryan Elliott Dennis , Founder and Editor Edited by Ryan Elliott Dennis November 29, 2026 5 min read · 1,093 words · 11 sources “ A Tampa company carried a real estate name and collected $3.89 million in wire payments for Nvidia GPUs bound for China. Does a shell address beat America's export control system? ” Four federal cases filed in the past year describe the same route for Nvidia's banned chips. A shell company buys the hardware. Forged papers hide its true buyer. The boxes pass through a port in Southeast Asia before they land in China. The Export Control Reform Act already binds any firm that resells Nvidia's restricted chips. A violation carries up to 20 years in prison, plus separate smuggling and money laundering counts 1 3 5 7 . Prosecutors have charged eleven people under those counts since November 2025, naming roughly $974 million in diverted chips and servers. A California reseller's name joined the list on Oct. 1, 2026, the newest case so far 7 . Prosecutors opened the oldest one against a Tampa company that posed as a real estate office 1 . Four Cases, One Playbook Each case follows three steps. A front company buys the chips under a legal-sounding name. Paperwork names a buyer who skips the hardware entirely. A broker in Southeast Asia reroutes the boxes to Chin",
+      "oneLineKo": "美 법무부, 엔비디아 칩 9.74억달러 중국 밀수 경로 적발",
+      "summaryKo": "미국 법무부가 올해 제기한 4건의 연방 사건을 통해 엔비디아의 수출 통제 대상 칩과 서버 약 9억 7400만 달러 상당이 중국으로 밀반출된 경로를 공개했다. 유령회사가 합법적인 이름으로 칩을 구매한 뒤, 허위 서류로 실제 구매자를 숨기고 동남아시아 항구를 거쳐 중국으로 재배송하는 동일한 수법이 반복됐다. 2025년 11월 이후 11명이 수출통제개혁법 위반 등으로 기소됐으며, 가장 최근 사건은 2026년 10월 1일 캘리포니아 리셀러를 대상으로 제기됐다. 위반 시 최대 20년 징역형과 별도의 밀수·자금세탁 혐의가 적용될 수 있다.",
+      "tags": [
+        "nvidia",
+        "export-control",
+        "china"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50680841",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50680841",
+      "publishedAt": "2026-11-28T18:57:47Z",
+      "score": 232,
+      "comments": 144,
+      "snippet": "“This message has been on the screen for almost two hours now.” – Unsung Software craft and quality Home Newsletter + RSS About + Contact Random post Newsletter Get a newsletter digest every Friday: Subscribe Other ways to follow Subscribe via RSS Follow on Mastodon Follow on Bluesky Get a newsletter digest every Friday: Subscribe Subscribe via RSS Other ways to follow Contact Send me feedback, tips, bug reports, and anything else: Email Mastodon Bluesky About me and the blog My name is Marcin Wichary (he/him). I’ve worked as a UX designer, typographer, front-end person, and manager at Google, Medium, and Figma . I’ve also written a book about keyboards and typing , gave talks, and published essays about design, typography, and technology. Unsung is my blog about software craft and quality. More info about Unsung Send me feedback, tips, bug reports, and anything else: Email Mastodon Bluesky More info about Unsung “This message has been on the screen for almost two hours now.” IBM’s mainframe computers in the 1970s sported particularly distinctive red power buttons: = 2x) and (width >= 700px)\" srcset=\"_media/this-message-has-been-on-the-screen-for-almost-two-hours-now/1.2096w.avif\" type=\"image/avif\"> = 3x) or (width >= 700px)\" srcset=\"_media/this-message-has-been-on-the-screen-for-almost-two-hours-now/1.1600w.avif\" type=\"image/avif\"> = 2x) and (width >= 700px)\" srcset=\"_media/this-message-has-been-on-the-screen-for-almost-two-hours-now/2.2096w.avif\" type=\"image/avif\"> = 3x) or (width >= 700px)\" srcset=\"_media/this-message-has-been-on-the-screen-for-almost-two-hours-now/2.1600w.avif\" type=\"image/avif\"> = 2x) and (width >= 700px)\" srcset=\"_media/this-message-has-been-on-the-screen-for-almost-two-hours-now/3.2096w.avif\" type=\"image/avif\"> = 3x) or (width >= 700px)\" srcset=\"_media/this-message-has-been-on-the-screen-for-almost-two-hours-now/3.1600w.avif\" type=\"image/avif\"> These were rooted in computers still occasionally being close to industrial machinery – high vacuum, high voltages, memory tanks filled to the brim with mercury, punch cards flying through the system with astonishing speeds – but at some point, as we domesticated the machines and put them on our office and home desks, those power toggles became more of a branding element than anything else: = 2x) and (width >= 700px)\" srcset=\"_media/this-message-has-been-on-the-screen-for-almost-two-hours-now/4.2096w.avif\" type=\"image/avif\"> = 3x) or (width >= 700px)\" srcset=\"_media/this-message-has-been-on-the-screen-for-almost-two-hours-now/4.1600w.avif\" type=\"image/avif\"> = 2x) and (width >= 700px)\" srcset=\"_media/this-message-has-been-on-the-screen-for-almost-two-hours-now/5.2096w.avif\" type=\"image/avif\"> = 3x) or (width >= 700px)\" srcset=\"_media/this-message-has-been-on-the-screen-for-almost-two-hours-now/5.1600w.avif\" type=\"image/avif\"> = 2x) and (width >= 700px)\" srcset=\"_media/this-message-has-been-on-the-screen-for-almost-two-hours-now/6.2096w.avif\" type=\"image/avif\"> = 3x) or (width >= 700",
+      "oneLineKo": "1970년대 메인프레임 전원 버튼과 UI 메시지의 역사적 변천사",
+      "summaryKo": "IBM 메인프레임의 빨간 전원 버튼이 산업용 기계의 고전압·수은 탱크 시절을 상징하던 데서 출발해, 컴퓨터가 가정과 사무실에 보급되며 점차 브랜딩 요소로 변해간 과정을 다룬다. 글쓴이는 UX 디자이너 경력을 바탕으로 소프트웨어의 메시지와 인터페이스가 시대에 따라 어떻게 변화했는지 시각 자료와 함께 설명한다. 전원 버튼의 디자인 변천을 통해 컴퓨터 산업의 역사와 사용자 경험의 진화를 조명한다.",
+      "tags": [
+        "ux",
+        "hardware-history",
+        "design"
+      ]
+    }
+  ]
+}
