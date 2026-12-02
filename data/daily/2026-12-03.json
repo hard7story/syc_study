@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T17:07:22.071Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38227&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: vibe-check: 내 2026년 Claude Code / Codex 사용패턴 결산을 영수증 한 장으로 뽑아드립니다!",
+      "url": "https://news.hada.io/topic?id=38227&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38227&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-02T14:48:21+09:00",
+      "snippet": "사이트의 프롬프트를 붙여 넣으면 에이전트가 내 로컬에 있는 Claude Code와 Codex 사용 기록을 집계해 영수증으로 만들어 줍니다. 영수증에는 지금까지 보낸 프롬프트 개수, 잔디밭, 사용 패턴, '아니'나 욕이 포함된 프롬프트 비율, 칭호 등등이 포함되며, 사이트에서 실제로 제가 올해 사용한 기록으로 만든 예시 영수증을 보실 수 있습니다. 저는 올해 약 2만개의 프롬프트를 보냈고 욕설이 포함된 프롬프트 비율이 6.4%입니다.. 에이전트가 집계한 통계를 정해진 규칙에 맞춰서 Github Pages에서 호스팅되는 정적 영수증 생성기 페이 …",
+      "oneLineKo": "Claude Code·Codex 사용기록을 영수증으로 결산해주는 도구",
+      "summaryKo": "사이트에 제공된 프롬프트를 붙여넣으면 에이전트가 로컬의 Claude Code와 Codex 사용 기록을 집계해 영수증 형태로 정리해준다. 영수증에는 보낸 프롬프트 개수, 사용 패턴, 욕설 포함 비율, 칭호 등이 담기며 제작자는 올해 약 2만 개의 프롬프트를 보냈고 욕설 비율이 6.4%였다고 밝혔다. 집계 결과는 정해진 규칙에 따라 GitHub Pages에서 호스팅되는 정적 영수증 생성기로 만들어진다.",
+      "tags": [
+        "claude-code",
+        "codex",
+        "developer-tools"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50724017",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50724017",
+      "publishedAt": "2026-12-02T01:56:11Z",
+      "score": 388,
+      "comments": 182,
+      "snippet": "Code-driven AI illustrations are more useful than images from dedicated image models Simon Willison’s Weblog Newsletter Sponsored by: Greptile &mdash; Review code faster with Greptile’s new PR inbox. It puts everything you need to understand a change and merge it on one screen. Try it for free Code-driven AI illustrations are more useful than images from dedicated image models 28th November 2026 An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you’re very likely to get a useful result, and you may even get one that’s aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster design with Gemini 4 Neon Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt: Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design It took some iteration, partly because AI Studio doesn’t render SVGs, so the models there can’t spot visual mistakes without assistance. Make the kakapo a bit more realistic, especially the face (image search for references) Then: [IMAGE] The text here doesn't fit the pill, fix it And: [IMAGE 2], [IMAGE 3] Also these Here’s the full transcript , exported from AI Studio as Markdown because I couldn’t find a way to share a session that didn’t require a Google login to view. The end result is pretty solid: AI Studio ran Google searches to find those numbers—I’ve checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season . Whether or not you like the poster, the key thing about it is that everything is editable . You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually. It’s not just SVG I have a well documented fondness for SVG generation, but it’s not the only game in town. A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities—generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent. One of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets—3D models, textures, sprites, etc—entirely through writing code. Building them with code means that twe",
+      "oneLineKo": "코드 기반 AI 일러스트, 이미지 모델보다 편집 용이성에서 우위",
+      "summaryKo": "2026년 하반기 등장한 최신 LLM들은 시각적 추론과 디자인 능력이 크게 향상되어, SVG나 코드로 이미지를 생성하는 데 강점을 보인다. 저자는 Gemini 4 Neon을 이용해 카카포 복원 프로젝트 포스터를 SVG로 제작한 사례를 소개하며, 텍스트-이미지 모델과 달리 코드로 생성된 이미지는 텍스트 수정이나 Inkscape 같은 툴로 직접 편집이 가능하다는 점을 강조한다. SVG 외에도 HTML/CSS, Canvas, Blender 스크립트, WebGPU 셰이더 등 코드로 표현 가능한 모든 이미지 형식이 코딩 에이전트의 대상이 될 수 있으며, 이는 최근 바이브 게임 개발 붐의 원동력이 되고 있다.",
+      "tags": [
+        "llm",
+        "svg",
+        "ai-generation"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38223&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: lmux - 가볍고 한글 입력이 안 깨지는 Claude Code·Codex용 macOS 터미널",
+      "url": "https://news.hada.io/topic?id=38223&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38223&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-02T11:15:10+09:00",
+      "snippet": "Claude Code와 Codex를 여러 세션 띄워 놓고 일하다가, 터미널이 갈수록 무거워져서 직접 만든 macOS 터미널입니다. libghostty 위에 Swift로 처음부터 짠 네이티브 앱이고, macOS 14 이상 Apple silicon 전용, MIT 라이선스입니다. brew install --cask sooftware/tap/lmux 나 GitHub Releases의 dmg로 설치하면 바로 써 볼 수 있습니다. 만든 이유 그전에는 cmux를 썼음. 좋은 앱인데 가만히 둬도 CPU를 7~8% 씀 (M4 Pro 기준) 내장 브라우저나 SSH 워크스페이스는 쓸 일이 없었음 그래서 그런 기능은 빼고 매일 쓰는 것만 남긴 다음, …",
+      "oneLineKo": "Claude Code·Codex 전용 경량 macOS 터미널 'lmux' 공개",
+      "summaryKo": "기존에 사용하던 cmux가 유휴 상태에서도 CPU를 7~8% 소모하는 등 무거워 직접 libghostty 기반으로 Swift 네이티브 앱 lmux를 만들었다. macOS 14 이상 Apple silicon 전용이며 MIT 라이선스로 공개되었다. 내장 브라우저나 SSH 워크스페이스 같은 불필요한 기능은 제거하고 한글 입력이 깨지지 않도록 개선한 것이 특징이다. brew 또는 GitHub Releases의 dmg로 설치할 수 있다.",
+      "tags": [
+        "macos",
+        "terminal",
+        "swift"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50729515",
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50729515",
+      "publishedAt": "2026-12-02T14:34:39Z",
+      "score": 354,
+      "comments": 486,
+      "snippet": "Objections to \"AI\" - Eugen Rochko Photography of Eugen Rochko. All rights reserved. Follow me on Mastodon . Objections to \"AI\" This is a living document of my personal objections to using (and consuming) \"AI\". Whenever I talk about \"AI\", I use quotation marks because it is simply the term currently in use by \"AI\" companies to market their product as something more than it is. The actual target of this document is the technology of Large Language Models. To give a bit of context about myself, I have a B.Sc. in Computer Science with a minor in Philosophy. I took an elective on neural networks and built my own Markov chain bots for fun. I started programming when I was 12. I spent a decade building and leading Mastodon, prior to stepping down in 2025. I'm also a photographer, but over the years I have dabbled in painting, music, and writing. I divide my objections in three broad categories: From an ethical perspective LLMs are trained on stolen works. Individual motivations differ, but in broad strokes, people share their work online to be seen by other people, to get praise and feedback, and in a way to contribute back to a pool of knowledge from which they themselves emerged. The industrial scale strip-mining of creative works for the purposes of replacing all human workers is really not what anyone putting their work out into the world has had in mind. The chilling effects can be observed already as creators are sharing less openly and putting up more paywalls to protect themselves. LLMs are an irresponsible use of energy in a world actively experiencing the effects of climate change. By their design, they use much more computing power to arrive at results that could be accomplished by more traditional means. They are also unreliable, meaning that not only is this energy used in the process of generating a result, but the result itself could be meaningless, and more energy is required to verify it. LLMs move power (in the more direct sense, economic power, by the means of having an income that can be used to live and buy things; but economic power also translates into political power; in a different sense, the literal power to make independent decisions which requires critical thinking and access to information) from the hands of most people into a number of billionaires that own the new \"means of production\" (which are now also \"the means of information\"). LLMs cause digital pollution, making genuine information more difficult to find. Art, music, and photography all reflect the real world in some way. Even fictional writing and abstract art provide a view of the real world refracted through a living and breathing person's mind. LLM-generated works on the other hand are a randomized mimicry through which the real world cannot be learned. LLM-generated pictures of \"baby peacocks\" mislead you about what real baby peacocks look like, LLM-generated cat videos mislead you about real anatomy and body language of animals. All of this competes with real",
+      "oneLineKo": "Mastodon 창립자, LLM 반대 이유 정리",
+      "summaryKo": "Mastodon 창립자 Eugen Rochko가 자신의 개인 웹사이트에 'AI'(대형언어모델)에 대한 반대 의견을 정리한 문서를 공개했다. 윤리적으로는 창작물 도용과 에너지 낭비, 권력 집중 문제를 지적하며, LLM이 생성한 콘텐츠가 실제 세계를 왜곡하여 '디지털 오염'을 일으킨다고 비판한다. 그는 LLM이 소수 빅테크 기업에 경제적·정치적 권력을 집중시키고 창작자들의 공개 공유 문화를 위축시킨다고 주장한다. 이 글은 저자의 개인 의견을 지속적으로 업데이트하는 '살아있는 문서' 형태로 작성되었다.",
+      "tags": [
+        "llm",
+        "ai-ethics",
+        "mastodon"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38242&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: Blyck - AI가 열려 있는 터미널·SSH·DB 화면을 직접 보고 명령을 실행하는 데스크톱 작업대",
+      "url": "https://news.hada.io/topic?id=38242&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38242&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-02T18:07:33+09:00",
+      "snippet": "Blyck은 터미널·SSH·DB·편집기를 한 창에 두고, AI 채팅(Claude 또는 Codex)이 지금 열려 있는 칸을 직접 읽고 필요한 명령이나 SQL을 실행하는 Windows·macOS 앱입니다. blyck.dev에서 받아 설치하면 카드 등록 없이 14일 체험이 시작되고, 앱 안의 예시 DB(작은 가게 주문 장부)에 \"지난달 가장 많이 팔린 상품 5개\"처럼 물어보면 흐름을 바로 볼 수 있습니다. Blyck을 만들고 있는 이종민입니다. AI에게 서버 문제를 물을 때마다 터미널 출력과 DB 결과를 복사해 붙여 넣는 일이 번거로워서 시작했습니다. 만들면서 가장 신경 쓴 것은 AI에게 맡겨도 되돌릴 수 없는 사고가 나지 않게 하는 것입니다. …",
+      "oneLineKo": "AI가 터미널·SSH·DB 화면 보고 명령 실행하는 앱",
+      "summaryKo": "Blyck은 터미널, SSH, DB, 편집기를 한 화면에 모아두고 AI 채팅(Claude 또는 Codex)이 현재 열린 창의 내용을 직접 읽어 필요한 명령어나 SQL을 실행해주는 Windows·macOS 데스크톱 앱입니다. 카드 등록 없이 14일 무료 체험이 가능하며, 예시 DB로 자연어 질의를 바로 테스트해볼 수 있습니다. 개발자는 AI에게 서버 문제를 물을 때마다 터미널 출력과 DB 결과를 복사해 붙여넣는 번거로움을 해결하기 위해 이 앱을 만들었으며, AI 작업 중 되돌릴 수 없는 사고를 방지하는 데 가장 신경을 썼다고 밝혔습니다.",
+      "tags": [
+        "ai-agent",
+        "desktop-app",
+        "devtools"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50727922",
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50727922",
+      "publishedAt": "2026-12-02T11:52:13Z",
+      "score": 257,
+      "comments": 222,
+      "snippet": "The Bitter Lesson Ate Your AI Factory - Stanislav Zmiev's blog Stanislav Zmiev’s blog blog appearances about Theme Light Auto Auto Dark Oct 26, 2026 The Bitter Lesson Ate Your AI Factory - Stanislav Zmiev’s blog For every AI workflow we define, the next model makes it useless. What’s worse: most of us keep clinging to the outdated workflows for months after they’ve outlived their usefulness. Remember how everyone was excited about AI code completion? How about prompt engineering? Harness engineering? Spec-driven development? Loop engineering? Software factory? Dark factory? They are all dead because of the bitter lesson . To summarize it: no matter what \"domain knowledge\", \"harness\", or \"workflow\" you try to integrate above your AI model, it will be outshone by just a larger, smarter model. This happened in chess when the program that beat Kasparov in 1997 won with massive, deep search, not with the human understanding of chess that most researchers had spent years encoding. And it keeps happening to us today. That’s why whenever somebody tries to build yet another factory or a really constraining skill, I roll my eyes since modern models perform worse with these tools. There are even benchmark runs showing that: Dan Luu tried 26 testing instructions and a few popular testing skills on agents implementing Zstd , and plain \"no additional instructions\" did well above average while the popular skills underperformed; Kun Chen measured that asking agents to do TDD makes them worse . On DeepSWE, near-bare mini-swe-agent did as well as or better than Claude Code and Codex CLI. Every time I discuss outdated and over-engineered AI workflows, I find it useful to remember what problem the workflow is used to solve and what model made it unnecessary: OpenAI o1 made \"few-shot\", \"chain-of-thought\", etc. prompting irrelevant because of reasoning Sonnet 3.5 gave birth to vibe coding Sonnet 3.7 made meticulously crafted prompts irrelevant and moved many people from tab-complete to generating whole functions and modules Opus 4 with Claude Code made real agentic coding viable for weekend projects; Opus 4.5 made it viable for work. At that point many people from my bubble started writing 70-80% of code with it, which finished off any hope for AI tab-complete and \"compact-your-codebase-into-one-prompt\" tools GPT-5.4 kept track of a long-running list of tasks without the help of a plan mode, spec-driven development or a Ralph loop, making all three unnecessary. The only part of spec-driven that’s still useful is getting requirements from a user, which is better accomplished by the /grill-with-docs skill Fable 5 caught up in terms of not losing track of work and showed us that sufficiently smart models could make good decisions on their own, lowering our need for a variety of guardrails and checks. But it was still too expensive for most people to use as a driver, so \"reviewer\" workflows got popular: a cheaper model does the work and asks Fable for decisions GPT-5.6 So",
+      "oneLineKo": "쓴 교훈: AI 워크플로는 더 큰 모델에 금세 도태된다",
+      "summaryKo": "저자는 'bitter lesson' 개념을 빌려 프롬프트 엔지니어링, spec-driven development, 소프트웨어 팩토리 등 각종 AI 코딩 워크플로가 더 강력한 모델 등장과 함께 빠르게 쓸모없어졌다고 주장한다. 체스에서 방대한 탐색이 인간의 전문 지식을 이긴 것처럼, 복잡한 하네스나 스킬보다 단순히 더 크고 똑똑한 모델이 성능을 앞선다는 벤치마크 사례(Zstd 테스트, TDD 지시, DeepSWE 등)를 제시한다. OpenAI o1부터 GPT-5.6까지 모델 세대별로 어떤 워크플로가 불필요해졌는지 구체적으로 나열하며, 복잡한 AI 워크플로에 집착하기보다 모델 발전 자체를 신뢰해야 한다고 결론짓는다.",
+      "tags": [
+        "llm",
+        "ai-agents",
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "코드 기반 AI 일러스트레이션은 이미지 모델이 만든 이미지보다 더 유용함",
+      "url": "https://news.hada.io/topic?id=38246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-02T20:33:57+09:00",
+      "snippet": "AI가 SVG나 HTML/CSS로 그림을 만들면 문구, 글꼴, 배치 같은 요소를 각각 수정할 수 있음. 포스터나 설명용 도표처럼 만든 뒤에도 손볼 일이 많은 작업에 유용함 Gemini 4 Neon으로 카카포 보호 포스터 를 만든 사례에서는 여러 차례 수정이 필요했지만, 결과물이 SVG 여서 Inkscape나 Illustrator에서도 직접 편집할 수 있었음 코딩 에이전트 와 연결하면 SVG뿐 아니라 HTML/CSS, Canvas, Blender 스크립트, WebGPU 셰이더 등으로 이미지를 생성하고, 코드로 수정하거나 재사용할 수 있음 비트맵 이미지 모델은 편집 능력이 발전했지만, 세 …",
+      "oneLineKo": "코드 기반 AI 일러스트, 이미지 모델보다 수정 용이",
+      "summaryKo": "AI가 SVG나 HTML/CSS 같은 코드 형태로 그림을 생성하면 문구, 글꼴, 배치 등 요소별 수정이 가능해 포스터나 도표 작업에 유용하다. Gemini 4 Neon으로 만든 카카포 보호 포스터 사례에서 여러 차례 수정이 필요했지만 결과물이 SVG여서 Inkscape나 Illustrator로 직접 편집할 수 있었다. 코딩 에이전트와 연결하면 SVG뿐 아니라 HTML/CSS, Canvas, Blender 스크립트, WebGPU 셰이더 등 다양한 형식으로 이미지를 만들고 코드로 재수정·재사용할 수 있다. 반면 비트맵 이미지 모델은 편집 능력이 발전했지만 세밀한 요소별 제어에는 한계가 있다.",
+      "tags": [
+        "svg",
+        "generative-ai",
+        "coding-agent"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50729675",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50729675",
+      "publishedAt": "2026-12-02T14:48:05Z",
+      "score": 116,
+      "comments": 96,
+      "snippet": "AI-Assisted Contributions in GameMaker Showcase Tutorials Community Blog Download AI-Assisted Contributions in GameMaker Russell Kay 1st December 2026 GameMaker News As we increase the availability of GameMakers source code to the wider community it is important to all of our users that we address the evolving adoption of Generative AI and LLM tools within the industry. We want developers to help shape the future of GameMaker but we also need to ensure that the core codebase remains as stable and maintainable as possible. We believe that human developers should be at the forefront of software development. Humans should be the first and last stop for contributions in GameMaker. This means all architecture, planning, bug fixes and approval must have human eyes on them. We do not believe in the “No more hand-written code” that has been mandated by others. We also feel strongly about not forcing AI assisted workflows onto GameMaker users. We’re not going to be removing editors and replacing them with chatbots. We believe strongly in the human creative process, the decision of how high your character jumps isn’t something that should be automated, experimentation and failure with code, art and audio is part of that process. As with the early days of code compilers, it is undeniable that AI tools have changed the way that software is being built. In the right hands, AI can be used as an effective tool to streamline repetitive tasks, trackdown elusive issues, and is able to highlight areas that are easily overlooked. Now while it can bring some good it has also massively lowered the barriers to entry and unfortunately made it very easy for anyone to create low effort contributions without understanding the underlying architecture or complications that may arise from blind adoption. To help us mitigate the potential overwhelming task of managing a Source Available product in the world of AI and to establish clear expectations, GameMaker is formally adopting the AI contribution guidelines that have been established by the Godot Engine project . The open source community around Godot has done an excellent job in creating a pragmatic standard for balancing AI assistance and human accountability. We see that aligning with these guidelines ensures a little bit of consistency across the game development industry in a time of great uncertainty and divisive opinions, we hope that this will also help us to protect the quality of our core engine and give our users a bit of peace of mind that we are committed to quality over speed of development. Guidelines for Contributors If you are using AI tools (Claude, ChatGPT, Copilot, or similar LLMs) when contributing to GameMaker you must adhere to the following guidelines: Do not use AI-generated text in human-to-human communication Engage with your contributions and have an actual discussion if anyone replies to you. We do have automated checks that run on contributions so some replies or comments you get from us may be",
+      "oneLineKo": "게임메이커, 고도엔진 AI 기여 정책 그대로 채택",
+      "summaryKo": "게임메이커(GameMaker)가 소스코드 공개 확대에 따른 AI 기여 가이드라인으로 고도엔진(Godot Engine)의 정책을 공식 채택했다고 밝혔습니다. 핵심 원칙은 모든 아키텍처 설계, 버그 수정, 승인 과정에 반드시 인간의 검토가 있어야 한다는 것이며, AI를 금지하진 않지만 사람 간 소통에 AI 생성 텍스트 사용을 금지하는 등 구체적 규칙을 제시했습니다. 이는 AI로 인해 진입장벽이 낮아지면서 아키텍처 이해 없는 저품질 기여가 늘어난 문제를 완화하고, 게임 개발 업계 전반에 일관된 기준을 세우기 위한 조치입니다.",
+      "tags": [
+        "gamemaker",
+        "godot",
+        "ai-policy"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38239&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: Kubeast - 내 권한 안에서만 읽고 바꾸는 AI가 들어간 쿠버네티스 멀티 클러스터 웹 콘솔(Opensource)",
+      "url": "https://news.hada.io/topic?id=38239&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38239&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-02T16:50:09+09:00",
+      "snippet": "Kubeast는 쿠버네티스 클러스터 여러 개를 웹 콘솔 하나에서 보고 관리하는 오픈소스예요. 콘솔 안의 AI 어시스턴트에게 클러스터 상황을 물어볼 수도 있어요. 위 링크의 체험판에서 설치나 가입, 메일 입력 없이 콘솔 화면 여덟 개를 바로 눌러 볼 수 있습니다. 화면은 예시 데이터로 채웠고, 체험판에는 모델이 없어서 AI 채팅엔 미리 준비한 대화가 나와요. 컴퓨터에서 보시면 편해요. 제가 혼자 만들고 있는 개인 프로젝트이고, MIT 라이선스로 공개했어요. 왜 만들었나, 무엇이 다른가 실제 클러스터에 붙여도 안심하고 쓸 수 있는 …",
+      "oneLineKo": "권한 기반 AI 탑재 쿠버네티스 멀티클러스터 콘솔 공개",
+      "summaryKo": "Kubeast는 여러 쿠버네티스 클러스터를 하나의 웹 콘솔에서 관리할 수 있는 오픈소스 프로젝트로, 사용자의 권한 범위 내에서만 읽고 수정 가능한 AI 어시스턴트가 내장되어 있다. 체험판에서는 설치나 가입 없이 예시 데이터로 채워진 콘솔 화면을 바로 둘러볼 수 있으며, AI 채팅은 미리 준비된 대화로 제공된다. 개발자가 개인 프로젝트로 혼자 만들었으며 MIT 라이선스로 공개했다.",
+      "tags": [
+        "kubernetes",
+        "opensource",
+        "ai-assistant"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50718402",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50718402",
+      "publishedAt": "2026-12-01T17:52:30Z",
+      "score": 1697,
+      "comments": 664,
+      "snippet": "<a href=\"https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;amazon-releases-its-first-...</a><p><a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;Amazon-FMR&#x2F;Ergo\" rel=\"nofollow\">https:&#x2F;&#x2F;huggingface.co&#x2F;Amazon-FMR&#x2F;Ergo</a>, <a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;collections&#x2F;Amazon-FMR&#x2F;amazon-ergo\" rel=\"nofollow\">https:&#x2F;&#x2F;huggingface.co&#x2F;collections&#x2F;Amazon-FMR&#x2F;amazon-ergo</a>",
+      "oneLineKo": "아마존, 첫 오픈 웨이트 모델 'Ergo' 공개",
+      "summaryKo": "아마존이 빠르고 비용 효율적인 오픈 웨이트 언어 모델 'Ergo'를 공개했다. 이는 아마존의 첫 오픈 웨이트 모델로, Hugging Face를 통해 가중치와 관련 컬렉션이 공개되었다. TechCrunch 보도에 따르면 기업의 데이터 활용(enterprise exhaust) 보호를 목적으로 한 모델로 소개되고 있다.",
+      "tags": [
+        "llm",
+        "open-weights",
+        "amazon"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38236&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "보안 취약점이 나올 때마다 비상사태처럼 홍보해야 할까?",
+      "url": "https://news.hada.io/topic?id=38236&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38236&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-02T16:38:36+09:00",
+      "snippet": "AI는 매우 찾기 어렵고 복잡한 취약점을 발견할 수 있지만, 대규모 침해로 이어지기 어려운 취약점 까지 매번 대대적으로 홍보하는 행태에는 절제가 필요함 과도한 취약점 홍보는 방어 담당자의 피로 를 키우며, 실제로 인터넷 전반에 큰 피해를 줄 취약점이 등장했을 때 대응이 느려질 수 있다는 우려가 있음 긴급 대응 여부는 대규모 악용 위험 과 악용 용이성 을 기준으로 판단해야 하며, 악용 가능성이 있다는 사실만으로 모든 취약점을 같은 수준의 비상사태로 취급해서는 안 됨 Log4Shell처럼 악용이 쉽고 대규모 피해로 이어질 수 있는 …",
+      "oneLineKo": "취약점마다 비상사태식 홍보는 피로만 키운다",
+      "summaryKo": "AI가 찾기 어려운 복잡한 취약점을 발견할 수 있지만, 모든 취약점을 대대적으로 홍보하는 행태는 절제할 필요가 있다는 주장이다. 과도한 취약점 홍보는 방어 담당자들의 피로를 누적시켜, 실제 인터넷 전반에 큰 피해를 줄 수 있는 심각한 취약점이 등장했을 때 오히려 대응이 느려질 위험이 있다. 긴급 대응 여부는 대규모 악용 위험과 악용 용이성을 기준으로 판단해야 하며, 단순히 악용 가능성이 있다는 이유만으로 모든 취약점을 같은 수준의 비상사태로 취급해서는 안 된다는 것이다. Log4Shell처럼 악용이 쉽고 대규모 피해로 이어질 수 있는 사례와 그렇지 않은 사례를 구분해야 한다는 점을 강조한다.",
+      "tags": [
+        "security",
+        "vulnerability",
+        "devops"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50716305",
+      "title": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50716305",
+      "publishedAt": "2026-12-01T15:37:49Z",
+      "score": 723,
+      "comments": 396,
+      "snippet": "<a href=\"https:&#x2F;&#x2F;www.fastcompany.com&#x2F;91650570&#x2F;chaotic-rollout-anthropic-cryptographic-breakthrough\" rel=\"nofollow\">https:&#x2F;&#x2F;www.fastcompany.com&#x2F;91650570&#x2F;chaotic-rollout-anthrop...</a>",
+      "oneLineKo": "Anthropic 암호학적 발견, 혼란스러운 공개 과정 논란",
+      "summaryKo": "이 글은 Anthropic이 발표한 암호학 관련 돌파구와 그 공개 과정이 혼란스러웠다는 점을 다룬 Fast Company 기사를 링크하고 있습니다. 제목 'Cryptopocalypse'는 암호화 체계 붕괴 가능성을 암시하는 표현으로 쓰였습니다. 본문 내용은 제공되지 않아 구체적인 기술적 세부사항은 확인할 수 없습니다.",
+      "tags": [
+        "cryptography",
+        "anthropic",
+        "ai"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50717444",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50717444",
+      "publishedAt": "2026-12-01T16:55:20Z",
+      "score": 684,
+      "comments": 152,
+      "snippet": "ty 1.0: an extremely fast Python type checker and language server Tools Docs Blog Company Get Started G Back to blog December 1, 2026 ty 1.0 Charlie Marsh @ charliermarsh TL;DR: ty is an extremely fast Python type checker and language server, written in Rust, and designed as an alternative to tools like mypy, Pyright, and Pyrefly. Today, we're announcing the 1.0 release of ty . ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . We’re ready to recommend it for production use, for all users. At Astral, we build high-performance developer tools for the Python ecosystem. We're best known for uv , our Python package manager, and Ruff , our linter and formatter. Today, we're announcing the 1.0 release of ty , an extremely fast Python type checker and language server, written in Rust. You can install ty today with uv tool install ty@latest , or via our VS Code extension . Type checking performance # Like the rest of the Astral toolchain, ty was built with an obsessive focus on performance. Mean time to type check each project on the command-line, without caching ( M3 Max ). Show 14 more projects In our benchmarks, ty was the fastest type checker on 16 out of 18 ecosystem projects: 1.46x faster than Pyrefly and 3.56x faster than Zuban (both written in Rust), by geometric mean. ty’s architecture is built around \"incrementality\", which makes live updates extremely fast in the context of an editor or long-lived process. (In the future, we plan to leverage this incrementality to power workflows beyond the editor.) Mean time to update diagnostics for open files after an edit ( M3 Max ). Show 13 more projects In our editor benchmarks, ty was the fastest language server on 14 out of 17 ecosystem projects (7.73x faster than Pyrefly, and 3.22x faster than Zuban). Type checker adoption # ty has grown rapidly over the past few months (despite its Beta status), with adoption in widely used projects like FastAPI and tox . ty’s PyPI downloads grew 29x between October 2025 and October 2026 Distribution file downloads in October 2025 and October 2026, from PyPI’s public dataset . In a November audit of the 25,000 most-downloaded PyPI packages, 11.6% of repositories with a type checker used ty, placing it third behind mypy and Pyright. Among those repositories created in the last year, 22.6% used ty, 26.0% used Pyright, and 62.9% used mypy. Type checking in practice # ty takes a novel approach to Python typing based on gradual and set-theoretic typing. It’s our belief that this foundation will enable us to build more than a “faster type checker.” We want to build a better type checker, and one that can co-evolve with Python’s type system. On the Python typing conformance suite, an imperfect proxy for real-world correctness, ty now records just 14 false positives and 13 false negatives, ",
+      "oneLineKo": "Astral, Rust 기반 Python 타입체커 'ty' 1.0 정식 출시",
+      "summaryKo": "Astral이 Rust로 작성한 초고속 Python 타입 체커 겸 언어 서버 ty의 1.0 버전을 출시했다. ty는 OpenAI에서 기본 타입 체커로 채택되어 수백만 줄 규모 코드베이스에서 median 24배 속도 향상과 메모리 사용량 73% 감소를 달성했다. 벤치마크에서 ty는 18개 프로젝트 중 16개에서 가장 빨랐으며, Pyrefly보다 1.46배, Zuban보다 3.56배 빠른 성능을 기록했다. PyPI 다운로드 수가 1년간 29배 증가하며 mypy, Pyright에 이어 세 번째로 많이 쓰이는 타입 체커로 자리잡았다.",
+      "tags": [
+        "python",
+        "type-checker",
+        "rust"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50698717",
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50698717",
+      "publishedAt": "2026-11-30T11:52:50Z",
+      "score": 658,
+      "comments": 644,
+      "snippet": "Advent of Code 2026 Advent of Code [About] [Events] [Shop] [Log In] {'year': 2026 } [Calendar] [AoC++] [Sponsors] [Leaderboards] [Stats] Our sponsors help make Advent of Code possible: Sentry - Sentry helps developers find and fix broken code fast. - _|| - __ - /////// ///////// # /__\\ /__\\ - /////// ///////// #@ 1 * * .--_T |_n| /\\ |_n| /////// ///////// ### 'o-OO\\IIIII/__\\IIIIIIIIIIIIIIIIIIIIIIIIIIIIIII/## ||_ * |n_| - ////////// ____ ###H## /__\\ | - - ////////// /|XX|\\ ##H## 2 * * |_n| /\\ ////////// |_[]_| #@H@# /__\\ ###@####@###H## |__| IIIIIIIIIIIII\\## #######@###@###@ 3 #@#####",
+      "oneLineKo": "어드벤트 오브 코드 2026 공식 페이지 공개",
+      "summaryKo": "매년 12월 진행되는 프로그래밍 퍼즐 이벤트 'Advent of Code'의 2026년판 공식 사이트가 공개되었습니다. 캘린더, 리더보드, 통계, 스폰서 정보 등 기존과 동일한 구성을 유지하고 있습니다. 구체적인 문제나 시작 일정에 대한 상세 내용은 아직 본문에 포함되어 있지 않습니다.",
+      "tags": [
+        "advent-of-code",
+        "programming-puzzle"
+      ]
+    }
+  ]
+}

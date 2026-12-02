@@ -1,261 +1,5 @@
 [
   {
-    "id": "https://news.hada.io/topic?id=36332&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "news.hada.io/topic?id=36332",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50319510",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "karpathy.bearblog.dev/hacker-tube",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "t3_1xka27q",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "reddit.com/r/programming/comments/1xka27q/beating_the_compiler_at_signed_32bit_division",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36347&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "news.hada.io/topic?id=36347",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50313661",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "vitalik.eth.limo/general/2026/10/31/digital_minimalism.html",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "t3_1xjiofl",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "reddit.com/r/programming/comments/1xjiofl/how_curl_was_accidentally_turingcomplete_for_nine",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36304&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "news.hada.io/topic?id=36304",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50314699",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "parameter.ai/labs/we-found-a-gap-at-openai",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36358&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "news.hada.io/topic?id=36358",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50314666",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "piefed.world/post/1503394",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36354&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "news.hada.io/topic?id=36354",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50319143",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "atlasum.net/blog/cve-2026-98432-linux-ipv4-tcp-uaf",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36353&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "news.hada.io/topic?id=36353",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50261253",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "aatishb.com/myriad/lets-build-a-brain",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50314085",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "xoranth.net/gcc-switch",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50319358",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "twitter.com/jiahaoshao1/status/2116475922190922088",
-    "date": "2026-11-01"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36384&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "news.hada.io/topic?id=36384",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50323088",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "nolanlawson.com/2026/10/28/the-ai-cost-of-javascript-frameworks",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "t3_1xl8d57",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "reddit.com/r/programming/comments/1xl8d57/jepsen_on_particledb_we_tested_versions_114",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36377&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "news.hada.io/topic?id=36377",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50330456",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "techcrunch.com/2026/10/25/ai-delivers-zero-financial-payoff-to-most-companies-according-to-apollo-economist",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "t3_1xl5irk",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "reddit.com/r/programming/comments/1xl5irk/the_case_against_makefiles",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36415&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "news.hada.io/topic?id=36415",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50326821",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "hackerbooks.org",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36388&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "news.hada.io/topic?id=36388",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50325253",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "github.com/ivankovic/omnidiff",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36406&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "news.hada.io/topic?id=36406",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50320963",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "smithsonianmag.com/science-nature/italian-farmer-found-unknown-seeds-attic-with-nothing-lose-planted-them-result-biblical-180989644",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36393&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "news.hada.io/topic?id=36393",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50326099",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "reddit.com/r/technology/comments/1xl2pr3/lenovos_encrypted_fingerprint_usb_drive_is_just",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50327650",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "vox.com/politics/508526/patrick-stewart-jean-luc-picard-star-trek-liberalism",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50328251",
-    "date": "2026-11-02"
-  },
-  {
-    "id": "terrytao.wordpress.com/2026/11/01/mathematics-has-changed-lets-act-like-it",
-    "date": "2026-11-02"
-  },
-  {
     "id": "https://news.hada.io/topic?id=36491&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-11-03"
   },
@@ -3702,5 +3446,117 @@
   {
     "id": "newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
     "date": "2026-12-01"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38227&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "news.hada.io/topic?id=38227",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50724017",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38223&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "news.hada.io/topic?id=38223",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50729515",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "eugenrochko.com/robots",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38242&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "news.hada.io/topic?id=38242",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50727922",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "news.hada.io/topic?id=38246",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50729675",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "gamemaker.io/en/blog/gamemaker-ai-contributions",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38239&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "news.hada.io/topic?id=38239",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50718402",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "aboutamazon.com/amazon-ergo",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38236&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "news.hada.io/topic?id=38236",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50716305",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "argmin.net/p/cryptopocalypse",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50717444",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "astral.sh/blog/ty-1.0",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50698717",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "adventofcode.com",
+    "date": "2026-12-03"
   }
 ]
