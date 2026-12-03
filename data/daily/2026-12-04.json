@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T21:16:48.851Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38303&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: session-hub - OpenCode·Codex·Claude Code 세션을 한곳에서 찾아 이어서 실행",
+      "url": "https://news.hada.io/topic?id=38303&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38303&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-03T19:24:13+09:00",
+      "snippet": "OpenCode, Codex, Claude Code의 세션을 한 터미널 목록에서 찾아 이어서 실행할 수 있는 도구를 만들었습니다. 제목이나 프로젝트명으로 검색하고 마지막 질문을 미리 본 뒤 Enter를 누르면, 그 세션이 원래 작업하던 디렉터리에서 새 창으로 열립니다. 여러 코딩 에이전트를 번갈아 쓰다 보면 작업 내용은 기억나는데 어느 도구에서 했는지 헷갈릴 때가 있습니다. 그때마다 각 도구의 세션 목록을 뒤지는 대신, 기억나는 단어로 한 번에 찾고 싶었습니다. 파이썬 표준 라이브러리만 사용하는 단일 파일이고, 각 도구의 로컬 세션 기록은 읽기 전용으로 열어 봅니다. Linux에서 테스트했고, tmux 안에서는 새 tmux 창으로, 밖에서는 xdg-terminal-exec로 엽니다. 저장소 README에 설치 방법과 데모 GIF를 넣어뒀습니다. …",
+      "oneLineKo": "여러 코딩 에이전트 세션 통합 검색·재실행 도구 공개",
+      "summaryKo": "OpenCode, Codex, Claude Code 등 여러 코딩 에이전트의 세션을 한 터미널 목록에서 검색하고 이어서 실행할 수 있는 도구 session-hub가 공개되었습니다. 제목이나 프로젝트명으로 검색해 마지막 질문을 미리 보고 Enter를 누르면 원래 작업 디렉터리에서 새 창으로 세션이 열립니다. 파이썬 표준 라이브러리만 사용하는 단일 파일로 구현되었으며, 각 도구의 로컬 세션 기록은 읽기 전용으로 접근합니다. Linux에서 테스트되었고 tmux 환경과 xdg-terminal-exec를 지원합니다.",
+      "tags": [
+        "cli",
+        "developer-tools",
+        "llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50730738",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50730738",
+      "publishedAt": "2026-12-02T15:52:27Z",
+      "score": 2691,
+      "comments": 1268,
+      "oneLineKo": "NSA, 양자내성암호 즉시 전환 권고",
+      "summaryKo": "미국 국가안보국(NSA)이 양자컴퓨터 위협에 대비해 포스트 퀀텀 암호화(post-quantum cryptography)로의 즉각적인 전환을 권고했다. 국가 안보 시스템 보호를 위한 조치로 발표되었다. 본문 세부 내용은 제공되지 않아 제목 수준의 정보만 확인 가능하다.",
+      "tags": [
+        "post-quantum-cryptography",
+        "security",
+        "nsa"
+      ]
+    },
+    {
+      "source": "yozm",
+      "id": "https://yozm.wishket.com/magazine/detail/4043",
+      "title": "AI 코딩 세션 10개를 동시에 관리하는 개발 워크플로우",
+      "url": "https://yozm.wishket.com/magazine/detail/4043",
+      "publishedAt": "2026-11-19T00:00:00+09:00",
+      "snippet": "AI 코딩 세션을 여덟 개에서 열 개까지 동시에 돌려본 기록입니다. 아무런 규칙 없이 세션만 늘렸던 시기에는 오히려 개발 속도가 더 느려졌는데, 병목은 코드 작성이 아니라 결정·검토·병합을 챙기는 사람에게서 생겼다고 하죠. 이슈 생성 규칙과 관제 세션·개발 세션의 분리, 시작과 종료 패턴을 맞추는 스킬로 워크플로우를 정형화하자 주간 PR 머지가 29건에서 211건까지 늘었다고 합니다. CI 프로세스와 문서화까지 클로드 코드(Claude Code)와 코덱스(Codex) 두 도구에 똑같이 적용해 장애 대비와 병렬 처리 효과를 높인 과정도 정리했습니다.",
+      "oneLineKo": "AI 코딩 세션 10개 병렬 관리로 PR 머지 7배 증가",
+      "summaryKo": "AI 코딩 세션을 8~10개까지 동시에 운영한 경험을 공유한 글입니다. 규칙 없이 세션만 늘리던 초기에는 코드 작성보다 결정·검토·병합을 담당하는 사람이 병목이 되어 오히려 속도가 느려졌습니다. 이슈 생성 규칙, 관제 세션과 개발 세션 분리, 시작·종료 패턴 표준화 등으로 워크플로우를 정형화한 결과 주간 PR 머지 건수가 29건에서 211건으로 늘었습니다. 이 과정을 Claude Code와 Codex 두 도구에 동일하게 적용해 CI와 문서화까지 정리했습니다.",
+      "tags": [
+        "claude-code",
+        "codex",
+        "devops"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38289&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Laravel, Rust와 Go 기반 풀스택 웹 프레임워크 공개",
+      "url": "https://news.hada.io/topic?id=38289&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38289&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-03T12:16:01+09:00",
+      "snippet": "Laravel의 창시자 Taylor Otwell이 Laravel Rust(12/1)와 Laravel Go(12/2)의 첫 베타 버전을 공개 기존 PHP 버전의 개발 생산성과 설계 철학을 유지하면서 각 언어의 타입 시스템과 실행 모델을 활용하도록 재설계 ORM, 라우팅, 인증, 세션, 유효성 검사, DB 마이그레이션, Queue, WebSocket, Durable Workflow 등 풀스택 프레임워크 기능을 기본 제공 Inertia를 통한 React/Vue/Svelte 프런트엔드 통합 지원 공통 Laravel CLI에서 laravel new 실행 시 PHP/Rust/Go 선택 가능 개발 배경 AI 코딩 에이전트의 발전으로 코드 작성 편의성보 …",
+      "oneLineKo": "Laravel, Rust·Go 기반 풀스택 웹 프레임워크 베타 공개",
+      "summaryKo": "Laravel 창시자 Taylor Otwell이 Laravel Rust와 Laravel Go의 첫 베타 버전을 공개했다. 기존 PHP Laravel의 개발 생산성과 설계 철학을 유지하면서도 각 언어의 타입 시스템과 실행 모델에 맞게 재설계되었으며, ORM·라우팅·인증·세션·유효성 검사·DB 마이그레이션·Queue·WebSocket·Durable Workflow 등 풀스택 기능을 기본 제공한다. Inertia를 통한 React/Vue/Svelte 프런트엔드 통합도 지원하며, 공통 Laravel CLI에서 laravel new 실행 시 PHP/Rust/Go 중 선택할 수 있다. 개발 배경에는 AI 코딩 에이전트의 발전이 영향을 준 것으로 언급된다.",
+      "tags": [
+        "laravel",
+        "rust",
+        "golang"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50744748",
+      "title": "I wish we’d stop talking about how we’re going to cure cancer",
+      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50744748",
+      "publishedAt": "2026-12-03T12:40:15Z",
+      "score": 1185,
+      "comments": 701,
+      "oneLineKo": "암 치료 과장 홍보에 대한 과학계 비판",
+      "summaryKo": "기사는 과학 및 기술 분야에서 '암을 정복하겠다'는 식의 과장된 홍보 발언이 반복되는 것에 대한 문제의식을 다룬다. 제목만 제공되어 구체적인 사례나 주장의 세부 내용은 알 수 없다. 과학적 성과를 부풀려 전달하는 관행에 대한 비판적 시각이 담긴 것으로 보인다.",
+      "tags": [
+        "science-communication",
+        "healthcare"
+      ]
+    },
+    {
+      "source": "yozm",
+      "id": "https://yozm.wishket.com/magazine/detail/4050",
+      "title": "AI 에이전트로 유튜브 댓글 추천 서비스 만들기(프롬프트와 하네스 차이)",
+      "url": "https://yozm.wishket.com/magazine/detail/4050",
+      "publishedAt": "2026-11-25T00:00:00+09:00",
+      "snippet": "결과물은 금방 나오고 그럴듯한데, 막상 돌려 보면 동작하지 않는 경험, 바이브 코딩을 해본 사람이라면 한 번쯤 겪었을 겁니다. 프롬프트는 그때그때 하는 부탁이고, 하네스는 에이전트가 매번 돌아와 일하는 작업장이라면, 결과의 안정성은 그 작업장이 얼마나 잘 갖춰졌는지에 달린 셈이죠. 댓글 1만 2천여 개를 모아 유튜브 시청자가 반응할 '맛있는 댓글'을 추천하는 에이전트를 4개월간 만들며, 완료 기준과 비교 기준선 없이는 그럴듯함과 진짜를 가를 수 없다는 것을 배웠습니다.",
+      "oneLineKo": "AI 에이전트 개발, 프롬프트보다 하네스가 안정성 좌우",
+      "summaryKo": "유튜브 댓글 1만 2천여 개를 분석해 '맛있는 댓글'을 추천하는 AI 에이전트를 4개월간 개발한 경험을 공유하는 글이다. 바이브 코딩처럼 결과물이 그럴듯해 보여도 실제로는 동작하지 않는 문제를 겪으며, 프롬프트는 일회성 부탁이고 하네스는 에이전트가 반복적으로 작업하는 환경이라는 차이를 강조한다. 명확한 완료 기준과 비교 기준선 없이는 결과물이 진짜 좋은지 판단할 수 없다는 교훈을 얻었다.",
+      "tags": [
+        "ai-agent",
+        "prompt-engineering",
+        "llm"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38308&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "에이전트 하네스에도 eBPF가 필요하다",
+      "url": "https://news.hada.io/topic?id=38308&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38308&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-03T22:36:32+09:00",
+      "snippet": "ext 는 에이전트가 하네스 코드를 직접 수정하는 대신, 제한된 인터페이스로 실행 정책을 작성하고 검증을 통과한 정책만 적용하는 실험적 시스템임 eBPF식 보호 모델 을 채택해 토큰 집계와 비용 제한 같은 핵심 메커니즘은 하네스가 소유하고, 에이전트는 컨텍스트 압축 시점, 출력 보존, 추론 강도 등을 결정함 Z3 검증기 가 정책 적용 전에 모델링된 모든 유효 입력에서 기본 규칙과 운영자 규칙을 만족하는지 확인하며, 별도의 556회 실행 감사에서도 검사 대상 규칙 위반은 발견되지 않음 Claude Code 기반 실험에서 장기 작업의 반복 …",
+      "oneLineKo": "AI 에이전트 하네스에 eBPF식 정책 검증 시스템 도입",
+      "summaryKo": "에이전트가 하네스 코드를 직접 수정하는 대신, 제한된 인터페이스로 실행 정책을 작성하고 검증을 통과한 정책만 적용하는 실험적 시스템이 소개되었다. eBPF식 보호 모델을 채택해 토큰 집계와 비용 제한 같은 핵심 메커니즘은 하네스가 소유하고, 에이전트는 컨텍스트 압축 시점이나 출력 보존, 추론 강도 등을 결정한다. Z3 검증기가 정책 적용 전 모든 유효 입력에서 기본 규칙과 운영자 규칙을 만족하는지 확인하며, 556회 실행 감사에서도 규칙 위반이 발견되지 않았다. Claude Code 기반 실험을 통해 장기 작업에서의 안전성이 검증되었다.",
+      "tags": [
+        "ebpf",
+        "ai-agent",
+        "z3"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50744609",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50744609",
+      "publishedAt": "2026-12-03T12:26:38Z",
+      "score": 663,
+      "comments": 369,
+      "snippet": "Cloudflare will be fully post-quantum in 2027 | Cloudflare Blog Skip to content All Categories AI Developers Radar Product News Security Policy & Legal Zero Trust Speed & Reliability Life at Cloudflare Partners Switch Site Language English Deutsch Español Español (Latinoamérica) Français Italiano 日本語 한국어 繁體中文 简体中文 Português Русский Bahasa Indonesia ภาษาไทย Tiếng Việt Polski العربية עברית Svenska Nederlands Türkçe Login Dashboard Contact Sales Blog Cryptography Post-Quantum Cryptography Security 3 Tags Show 3 tags Post Tags Cryptography Post-Quantum Cryptography Security All tags Matching tags No tags found 1.1.1.1 2FA Abuse Access Access Control Lists (ACLs) Accessibility Account Takeover Acquisitions Addressing Advanced Certificate Manager Advanced DDoS Advertising Aegis AEO Africa Afroflare Agent Cloud Agent Development Lifecycle Agent Readiness Agents Agents Week Agents Week 2026 AI AI Bots AI Gateway AI Search AI WAF AI Week AI-SPM Alertmanager Always Online AMD AMP Analytics Anonymous Anti Malware Anycast API API Gateway API Security API Shield APJC Apple Application Security Application Services Area 1 Security Argo Smart Routing ASCII Asia Athenian Project Atlassian Attacks Audit Logs Austin Australia Authentication Authy Auto Rag Automatic HTTPS Automatic Platform Optimization Automation AutoMinify Awards AWS Baidu Bandwidth Alliance Bandwidth Costs Best Practices Beta Better Internet BGP Billing Birthday Week Black Friday Blackbird Bot Fight Mode Bot Management Botnet Bots BPF Brand Brand Protection Brazil Browser Insights Browser Rendering Browser Run Bug Bounty Bugs BYOIP Cache Cache Purge Cache Reserve Cache Rules California Canada Cap'n Proto CAPTCHA Careers CASB Categories CDN CDNJS Certificate Authority Certificate Pinning Certificate Transparency Certification CFSSL Challenge Page ChatGPT China China Network Christmas Chrome CIO Week CISA Claire CLI ClickHouse Clientless Clientless Web Isolation Cloud Connector Cloud Email Security Cloudflare Access Cloudflare Apps Cloudflare Area 1 Cloudflare Calls Cloudflare Email Service Cloudflare for Campaigns Cloudflare for SaaS Cloudflare for Startups Cloudflare Gateway Cloudflare History Cloudflare Images Cloudflare Media Platform Cloudflare Meetups Cloudflare Network Cloudflare One Cloudflare One Client Cloudflare One User Risk Score Cloudflare One Week Cloudflare OS Cloudflare Pages Cloudflare Polish Cloudflare Queues Cloudflare Realtime Cloudflare Stream Cloudflare Tunnel Cloudflare TV Cloudflare Workers Cloudflare Workers (PT) Cloudflare Workers KV Cloudflare Workers KV (ES) Cloudflare Zero Trust Cloudforce One Cloudy Code Orange Coinbase Colombia Community Compliance Compression Config Rules Configuration Management Congestion Control Connectivity Connectivity Cloud Consumer Services Containers Content Independence Day Content Scanning Context Core COVID-19 Crawler Hints CrowdStrike Crypto Week Cryptography CSAM Reporting Customer Success Customer Zero Customers CVE CVE-2023-50387 Cyb",
+      "oneLineKo": "Cloudflare, 2027년까지 완전한 포스트 양자 암호 전환 발표",
+      "summaryKo": "Cloudflare가 자사 네트워크와 서비스 전반에 걸쳐 포스트 양자 암호화(Post-Quantum Cryptography)를 완전히 적용하는 'Project Quantum Leap' 계획을 공개했다. 목표 시점은 2027년으로, 양자 컴퓨터의 암호 해독 위협에 대비해 TLS 등 핵심 프로토콜을 양자 내성 알고리즘으로 전환한다. 이는 Cloudflare가 이전부터 추진해온 포스트 양자 보안 로드맵의 연장선으로, 전체 트래픽과 인프라에 적용 범위를 확대하는 것이 핵심이다.",
+      "tags": [
+        "post-quantum-cryptography",
+        "cloudflare",
+        "security"
+      ]
+    },
+    {
+      "source": "yozm",
+      "id": "https://yozm.wishket.com/magazine/detail/4054",
+      "title": "AI로 만든 거 안 쓰고 있나요? : 계속 쓰게 만드는 방법 4가지",
+      "url": "https://yozm.wishket.com/magazine/detail/4054",
+      "publishedAt": "2026-11-20T00:00:00+09:00",
+      "snippet": "신나게 만든 AI 자동화, 지금도 쓰고 계신가요? 만들 때는 분명 맞았던 도구에 왜 지금은 손이 안 가는지, 계속 쓰이는 도구는 무엇이 다른지 한 번은 따져 볼 때입니다. 보안이 엄격한 회사에서 자동화 도구 열여섯 개를 반나절 만에 실사한 작가부터, 슬랙봇으로 시작한 사내 데이터 에이전트를 웹으로 옮긴 개발자, 열한 명이 함께 쓰는 사내 플랫폼을 만든 개발자까지, 요즘IT에 실린 일곱 편을 분석해 다시 쓰게 만든 방법을 네 가지로 정리했습니다. 처음 선택이 틀렸다기보다, 쓰는 사람과 상황이 달라진 경우가 많았다는 것이죠.",
+      "oneLineKo": "AI 자동화 도구, 계속 쓰게 만드는 4가지 방법 정리",
+      "summaryKo": "만들 당시엔 적합했던 AI 자동화 도구가 시간이 지나면서 외면받는 이유를 분석한 글입니다. 보안 도구 실사, 슬랙봇에서 웹으로 전환, 다수가 함께 쓰는 사내 플랫폼 구축 등 요즘IT에 실린 일곱 편의 사례를 바탕으로, 처음 선택이 틀린 게 아니라 사용자와 상황 변화가 문제였다는 점을 짚습니다. 이를 토대로 AI 도구를 지속적으로 쓰이게 만드는 네 가지 방법을 제시합니다.",
+      "tags": [
+        "ai-automation",
+        "internal-tools",
+        "productivity"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38306&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI 킬 체인의 해부",
+      "url": "https://news.hada.io/topic?id=38306&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38306&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-03T21:34:59+09:00",
+      "snippet": "전쟁에서 표적을 찾아 공격하고 결과를 평가하기까지의 과정 을 ‘킬 체인’이라고 함. Airwars와 AI Now는 각 단계에서 AI가 내놓은 판단이 다음 단계의 근거로 쓰일 때, 작은 오류가 어떻게 민간인 피해로 이어질 수 있는지 가상의 사례로 보여줌 가상의 공격 시나리오 에서 이상 탐지, 자동 번역, 위험 점수 산정의 오류가 누적되면서 민간 구호 활동이 군사적 위협으로 오인됨. 시나리오는 허구지만 등장하는 기술은 우크라이나, 가자, 이란 등에서 실제 사용 중임 위협이 임박했다고 판단한 분석관에게 증거 검토 시간은 3분 뿐이며, 이런 시간 압박은 AI 출력을 비판적으로 검증하지 않고 따르는 자동화 편향 을 키움 …",
+      "oneLineKo": "AI 킬체인의 오류 누적이 민간인 오폭으로 이어지는 위험",
+      "summaryKo": "Airwars와 AI Now가 공개한 보고서는 전쟁에서 표적 탐지부터 공격, 평가에 이르는 '킬 체인' 각 단계에서 AI 판단 오류가 누적될 경우 발생할 수 있는 위험을 가상 시나리오로 분석했다. 이상 탐지, 자동 번역, 위험 점수 산정 과정의 작은 오류가 겹치면서 민간 구호 활동이 군사적 위협으로 오인되는 사례를 제시했다. 시나리오는 허구지만 실제 우크라이나, 가자, 이란 등에서 사용 중인 기술들이 등장한다. 촉박한 시간 압박 속에서 분석관이 AI 출력을 검증 없이 따르는 '자동화 편향' 문제도 지적됐다.",
+      "tags": [
+        "ai-safety",
+        "military-ai",
+        "automation-bias"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50749376",
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50749376",
+      "publishedAt": "2026-12-03T17:32:51Z",
+      "score": 492,
+      "comments": 117,
+      "snippet": "Prelude 9B: the first open model from OpenEuroLLM 🎶 | OpenEuroLLM Results Deliverables Explore MultiSynt Publications Prelude 9B Blog Results Deliverables MultiSynt Publications Prelude 9B Blog Prelude 9B: the first open model from OpenEuroLLM 🎶 We're proud to announce Prelude 9B , the first official model from the OpenEuroLLM consortium: a dense, text-only base model and the opening note of a new model family . Fully open, end to end This release includes the base model, pre-anneal and post-anneal checkpoints (instruct pending), intermediate checkpoints, the training data, the training configuration and code, W&B training logs, and evaluation results — all under Apache 2.0. Built on Leonardo Prelude closely follows the Qwen 3 architecture (36 layers, dense decoder-only, untied embeddings, RoPE, WSD). It was trained on the European supercomputer Leonardo (CINECA) with 1,024 GPUs on approximately 10 trillion tokens, with a 256k SentencePiece BPE tokenizer we trained ourselves for European languages (a 128k variant is also available). It was trained with a context length of 4K which was extended to support 256k tokens. A European data mix The training data spans 35 languages with a strong European flavour, drawn from DCLM, Nemotron-CC, FinePDFs, HPLT 3.0, MultiSynt/MT, Starcoder, Olmo-mix, MegaMath and FineMath. The top-level mix is 80% English, math and code, with the remaining 20% spread across the other languages. Competitive results On multilingual benchmarks, including Belebele, Global MMLU, INCLUDE, MultiBLiMP, xHellaSwag and more, Prelude ranks consistently among the strongest of the open models evaluated. On decontaminated English benchmarks, Prelude is broadly competitive with other fully open models at similar scale. We also report in-depth evaluations for German, Norwegian and Finnish. A base model, not an assistant Prelude has not been instruction-tuned, aligned, or safety-filtered. It performs next-token prediction, has no refusal behaviour or conversational ability, and should not be deployed as a chatbot without further fine-tuning and safety mitigations. Performance is strongest in high-resource languages; fluency should not be mistaken for accuracy. It has a knowledge cutoff of end-2025 and no real-time access or tool use. It is intended as a research foundation for downstream fine-tuning, not for high-stakes decisions. We will be releasing a post-trained version in the next few weeks. Get Started Prelude works out of the box with transformers, vLLM and SGLang. The model card, checkpoints, data, code, logs and scores are linked below. 🔗 Models: prelude-base · prelude-pre-anneal · prelude-post-anneal · prelude-instruct (WIP, coming soon) 🔗 Code & logs: oellm-autoexp · W&B project ( 9B run) 🔗 Data: training-data-catalogue · training-data-collection * · training-data-packer · data visualizations 🔗 Evaluation: dashboards · scores · oellm-eval framework · JudgeArena · evals visualization *Data available for pre-annealing phase, st",
+      "oneLineKo": "OpenEuroLLM, 완전 공개 유럽산 9B 언어모델 'Prelude' 공개",
+      "summaryKo": "OpenEuroLLM 컨소시엄이 Qwen 3 아키텍처 기반의 밀집 디코더형 베이스 모델 Prelude 9B를 Apache 2.0 라이선스로 공개했다. 유럽 슈퍼컴퓨터 Leonardo에서 1,024개 GPU로 약 10조 토큰을 학습했으며, 35개 언어를 포괄하는 유럽 중심 데이터 믹스와 자체 제작한 256k BPE 토크나이저를 사용했다. 학습 데이터, 코드, 체크포인트, 평가 결과까지 전 과정을 공개했으며, 다국어 벤치마크에서 비슷한 규모의 오픈 모델 중 상위권 성능을 보였다. 아직 instruct 튜닝이 되지 않은 베이스 모델로, 조만간 post-trained 버전이 별도로 공개될 예정이다.",
+      "tags": [
+        "llm",
+        "open-source",
+        "multilingual"
+      ]
+    },
+    {
+      "source": "yozm",
+      "id": "https://yozm.wishket.com/magazine/detail/4059",
+      "title": "웹 개발자가 AI 에이전트와 처음 만든 VR 게임, 어디서 막혔나",
+      "url": "https://yozm.wishket.com/magazine/detail/4059",
+      "publishedAt": "2026-12-02T00:00:00+09:00",
+      "snippet": "6년 차 웹 프론트엔드 개발자가 AI 에이전트와 함께 처음 VR 게임을 만들며 품은 질문은 하나였습니다. '지난 6년 동안 내가 쌓아 온 건 뭐였을까?' 그 답을 찾으러 2026 AI·가상융합(XR) 경진대회에 뛰어들었고, '웹 프로토타입을 Unity로 옮겨 줘'라는 한 문장이 프로젝트 구조를 통째로 흔들었습니다. 겪어 보니 에이전트의 실력이 갑자기 늘어난 게 아니라 질문이 달라진 거였고, Meshy·Blender로 에셋을 다듬고 헤드셋을 쓴 채 밸런스를 맞추는 과정까지 이어졌습니다.",
+      "oneLineKo": "웹 개발자, AI 에이전트와 VR 게임 제작 중 겪은 시행착오",
+      "summaryKo": "6년 차 웹 프론트엔드 개발자가 AI 에이전트와 함께 2026 AI·가상융합(XR) 경진대회에 도전하며 처음으로 VR 게임을 제작한 경험을 다룹니다. 'Unity로 옮겨 줘'라는 한 문장의 지시가 프로젝트 구조 전체를 뒤흔드는 계기가 되었고, 이는 에이전트의 성능 문제가 아니라 개발자의 질문 방식이 달라져야 함을 깨닫는 과정이었습니다. 이후 Meshy와 Blender로 3D 에셋을 다듬고 VR 헤드셋을 착용한 채 직접 게임 밸런스를 맞추는 과정까지 소개합니다.",
+      "tags": [
+        "ai-agent",
+        "vr",
+        "unity"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38300&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다",
+      "url": "https://news.hada.io/topic?id=38300&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38300&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-03T18:35:14+09:00",
+      "snippet": "Gas Town을 만든 스티브 예게는 20년 된 게임 커뮤니티를 운영하며 AI 에이전트로 개발을 자동화하는 ‘소프트웨어 공장’ 을 여섯 번째로 다시 만들었음. 가동하는 Claude 계정을 22개에서 11개로 줄이고도 이전보다 더 많은 일을 처리한다고 밝힘 모델이 똑똑해질수록 소프트웨어 공장 인프라 는 뒤로 사라지고, 사용자는 개발 생명주기 도구를 직접 다루기보다 에이전트 팀과 대화하며 방향을 잡게 될 것으로 전망함 구현 능력이 높아진 공장의 마지막 병목은 인간의 주의력 임. 에이전트의 구현이 빨라지자 사람의 판단이나 승인을 기다리는 작업만 수백 건 남게 됨 …",
+      "oneLineKo": "AI 에이전트 '소프트웨어 공장' 효율화, 병목은 인간 주의력",
+      "summaryKo": "Gas Town을 만든 스티브 예게가 AI 에이전트로 개발을 자동화하는 소프트웨어 공장을 여섯 번째로 재구축했다. Claude 계정을 22개에서 11개로 줄였음에도 더 많은 작업을 처리하는 데 성공했다. 모델이 똑똑해질수록 인프라는 보이지 않게 되고, 사용자는 도구를 직접 다루기보다 에이전트 팀과 대화하며 방향을 설정하게 될 것으로 전망된다. 에이전트의 구현 속도가 빨라지면서 이제 마지막 병목은 인간의 판단과 승인을 기다리는 작업들, 즉 인간의 주의력이 되었다.",
+      "tags": [
+        "ai-agent",
+        "automation",
+        "claude"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50746447",
+      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "url": "https://www.grilled.media/feed-a-bee/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50746447",
+      "publishedAt": "2026-12-03T14:43:06Z",
+      "score": 445,
+      "comments": 141,
+      "snippet": "Bayer's 'Feed a Bee' campaign was used to fight bee protections Skip to content About Subscribe pesticides Bayer's 'Feed a Bee' campaign was used to fight bee protections Consultants hired by the pesticide giant boasted of plans to \"own the conversation online,\" documents reveal By Zach Boren 3 Dec 2026 6 min read Reporting with Public relations firms helped German pesticide giant Bayer stall regulation in the US by crafting a multi-million-dollar 'bee care' campaign to soothe public fears over falling pollinator numbers. Consultants said Bayer's bee health program helped to \"combat anti-Ag laws\" in multiple states and cast evidence on the harms of neonicotinoids – pesticides linked to plunging bee numbers – as \"junk science,\" documents obtained by GRILLED and DeSmog show. \"Bayer's program was a cynical public relations effort to keep the profits flowing from neonicotinoids and to beat back legislative efforts to restrict them,\" said Gary Ruskin from US Right to Know, a non-profit newsroom focused on public health. The PR push included Bayer's \"feed a bee\" campaign, which asked members of the public to pledge to plant flowers. It also included awards for researchers, beekeepers, and \"community leaders\" on bee health, and events for children and parent bloggers about the topic. These efforts were widely promoted online, as the company sought to ease public concerns over growing evidence of the role of pesticides in decimating populations of birds and pollinators. The campaign, which ran from 2012 till 2019, was crafted with PR firms Porter Novelli and BBDO, subsidiaries of New York-based ad giant Omnicom, as well as independent company Mastermind Marketing. They aimed to protect Bayer’s \"license to operate\" – an industry term for retaining enough public support to continue with business as usual – and \"court and neutralize\" critics of pesticides, according to the documents, submissions for two prestigious PR awards. Bayer, the world's second largest pesticides company by revenue, reported 8.7 million \"social impressions\" with its campaign in 2015 alone, the documents state, even as it and its trade group lobbied against proposed pesticide restrictions in multiple US states, public records show. Sign up for Grilled Investigating the meat industry Subscribe Email sent! Check your inbox to complete your signup. No spam. Unsubscribe anytime. The findings come as the Trump administration weakens laws on harmful pesticides across the country, as part of a broader assault on environmental and climate regulations. Last year, US beekeepers reported record bee deaths, losing more than half of their colonies over winter. Bayer is facing multiple lawsuits with claims worth billions of dollars. Consumers and farmers say that its products have caused cancer and damaged vast areas of cropland, native plants , and bee numbers – allegations the company denies. The firm pioneered the development of neonicotinoids in the 1990s, a type of insecticide widely used on c",
+      "oneLineKo": "바이엘 '꿀벌 먹이주기' 캠페인, 규제 저지용 PR 전략 폭로",
+      "summaryKo": "바이엘이 네오니코티노이드 살충제 규제를 막기 위해 '피드 어 비(Feed a Bee)' 캠페인을 홍보 전략으로 활용했다는 문서가 공개됐다. 포터노벨리, BBDO 등 PR 회사들은 이 캠페인을 통해 '온라인 여론을 장악'하고 살충제 반대 과학을 '사이비 과학'으로 몰아가려 했다고 밝혔다. 2012~2019년 진행된 이 캠페인은 미국 내 여러 주에서 반농업법 저지에 활용됐으며, 바이엘은 현재 암 유발 및 꿀벌 개체수 감소 관련 소송에 직면해 있다.",
+      "tags": [
+        "pesticides",
+        "public-relations",
+        "environment"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38312&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI 도입은 조직 설계의 문제다",
+      "url": "https://news.hada.io/topic?id=38312&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38312&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-04T00:35:16+09:00",
+      "snippet": "AI 사용 강제보다 조직 구조의 변화 가 중요함. 기존 업무 방식과 책임 배분을 그대로 둔 채 AI만 도입하면, 직원의 자율성과 충돌하거나 병목이 다른 단계로 옮겨갈 수 있음 토큰 사용량이 아니라 실제 성과 에 보상을 연결해야 함. 명목상 도입률보다 납품 속도, 품질, 사업 가치가 개선됐는지가 의미 있는 도입의 기준임 클라우드 전환 은 참고할 만한 선례임. 개발팀의 책임 확대와 플랫폼, DevEx, DevOps, SRE의 발전처럼 기술과 조직 구조가 함께 진화해야 새로운 역량을 활용할 수 있음 소수 팀에서 실험하고 효과를 검증한 뒤 확산 하 …",
+      "oneLineKo": "AI 도입 성공은 조직 구조 변화에 달려있다",
+      "summaryKo": "AI를 단순히 강제 도입하는 것보다 조직 구조 자체를 바꾸는 것이 중요하다는 주장이다. 토큰 사용량 같은 명목상 지표보다 납품 속도, 품질, 사업 가치 등 실제 성과에 보상을 연결해야 한다. 클라우드 전환 시기처럼 기술과 조직 구조가 함께 진화해야 새로운 역량을 제대로 활용할 수 있다는 선례가 있다. 소수 팀에서 먼저 실험하고 효과를 검증한 뒤 점진적으로 확산하는 방식이 바람직하다.",
+      "tags": [
+        "ai",
+        "devops",
+        "organization"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50749139",
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50749139",
+      "publishedAt": "2026-12-03T17:20:53Z",
+      "score": 397,
+      "comments": 164,
+      "snippet": "Rex is now available to everyone — Superlogical Rex is now available to everyone Alasdair Monk 3 December 2026 Today we're opening Rex up to everyone and removing the waitlist. No invite or account needed. You can download it now . We call Rex a “magical” terminal because it combines a terminal frontend with a powerful multiplexer backend. It's the first milestone on our journey to build a multiplexer for all work. Two months in beta We started public testing on 5 October. Since then we've sent invitations to just under 140,000 people who signed up for early access. Before that, about 50 people had been using Rex every day in private for months. We knew a bigger audience would find new edge cases, and it did. Your bug reports and feature requests led to hundreds of improvements. Thank you to everyone who tried Rex early and took the time to tell us what was broken or missing. Rex is much better because of you. Rex is now a daily driver for tens of thousands of people. It's stable, and it's time to let everyone in. What is available Rex for macOS. Our flagship native app runs its own Rex server and can also connect to any other Rex server. It can replace your current terminal or multiplexer setup straight away. Rex for iPhone, iPhone Duo and iPad. Connect to any Rex server from your phone or tablet to check on a long-running job or answer an agent that's waiting on you. Rex Server for Linux, Windows and FreeBSD. Run Rex on the machines where your work happens, like a dev box, a build server or a homelab, and connect to them from the Mac app over SSH or Tailscale. A beautiful, native terminal Rex for macOS, like all our clients, is built to feel native to its platform. Splits, tabs and transitions animate smoothly. It's built for speed, so every keystroke lands instantly, however much output is streaming. A command palette puts every action a few keystrokes away, and deep integrations with macOS tie it into the rest of your Mac. Make it yours with custom keybindings and 41 built-in themes. And when you're juggling a dozen processes at once, Activity Mode groups them into working, waiting on you and done, with rich notifications, so a blocked agent never goes unnoticed. Make any machine feel like localhost We've been particularly focused on making any machine connected to Rex feel local. Your sessions run on a Rex server, so they keep going when you disconnect, and any device picks them up right where they are. After a server update, a crash or a reboot, your editor, REPL or agent comes back exactly where it left off. Our custom protocol is built for multiplexing from the ground up, to keep latency low. Connect over SSH, Unix sockets or Tailscale. You can copy text or images on one machine and paste on any other. Built to be driven by agents and scripts Rex is a terminal your agents and scripts can drive. The Rex CLI allows low level access to all sorts of terminal interaction, such as starting a command in a new pane on any host, waiting for it to ",
+      "oneLineKo": "터미널 멀티플렉서 Rex, 대기자 명단 없이 전체 공개",
+      "summaryKo": "Superlogical이 개발한 터미널 겸 멀티플렉서 앱 Rex가 초대나 계정 없이 누구나 다운로드 가능하도록 공개되었다. 10월 5일부터 약 14만 명을 대상으로 베타 테스트를 진행했으며, 그 전에는 약 50명이 수개월간 비공개로 사용해왔다. macOS용 네이티브 앱, iPhone/iPad 앱, Linux·Windows·FreeBSD용 Rex 서버를 제공하며 SSH나 Tailscale로 원격 머신 연결이 가능하다. 세션이 서버에서 유지되어 재접속·재부팅 후에도 작업 상태가 그대로 복원되며, CLI를 통해 에이전트나 스크립트가 터미널을 직접 제어할 수 있다.",
+      "tags": [
+        "terminal",
+        "multiplexer",
+        "macos"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50748168",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50748168",
+      "publishedAt": "2026-12-03T16:22:57Z",
+      "score": 354,
+      "comments": 293,
+      "snippet": "How Far Behind Are Open-Weight Models? | Sebastian Raschka, PhD Skip to main content Sebastian Raschka --> 🌙 Search this website Submit search Home Blog Blog --> Books AI Newsletter --> Courses LLM Gallery LLMs From Scratch Reasoning Models Talks More From Scratch Blog Archive Research About Contact --> More --> How Far Behind Are Open-Weight Models? RSS Feed Subscribe via Email Dec 3, 2026 by Sebastian Raschka With today’s cryptography announcements, I got curious about how far open-weight models are behind the proprietary frontier and wanted to back this up with some numbers. So I plotted the open-weight lag from May 2024 to December 2026. The Artificial Analysis Intelligence Index is useful for comparing new releases, and the evaluations it uses change between versions. To compare models over time on a common scale, I used the Artificial Analysis Progress Index v1 . How to read this chart below? For each major pen-weight model release listed there, it takes the day its weights became public and then looked back to the first day a (publicly available) proprietary model matched or exceeded its score. The difference between those dates is the lag at release. To give a concrete example using Kimi K3.1 Pro , the day it was released it was on par with Claude Fable 5.1, which was released 64 days ago. Several flagship open-weight releases were roughly 2 to 6 months behind at launch. Llama 3.1 405B was 71 days behind, DeepSeek-R1 was 130 days behind, Kimi K3 was 95 days behind, and Amazon Ergo was 175 days behind. The stepped line tracks the best publicly available proprietary score. Each dot marks the day an open-weight model's weights became public. Its horizontal line goes back to the first proprietary model to reach that score. Click the figure to enlarge it. 64 days in the plot is the lag when Kimi’s weights became public on November 4. 93 days in the table is the lag as of December 3, 29 days after the weights release. On December 3, 2026, Claude Fable 5.2 led the proprietary frontier with a score of 368. How far back do we have to go to find the scores of the open-weight leaders? Kimi K3.1 Pro led open-weight models overall with a score of 337, a level Claude Fable 5.1 had reached 93 days earlier (about 3 months). The gap was 64 days when Kimi’s weights came out on November 4. Amazon Ergo led US open-weight models with a score of 323, a level Claude Fable 5 had reached 177 days earlier (about 6 months). The gap was 175 days when Ergo’s weights came out on December 1. That puts the Chinese and US open-weight leaders about 3 months apart by this measure. Labs may have reached these scores earlier with private models. (Source: I originally posted this on LinkedIn .) RSS Subscribe via Email Have feedback on this post? I would love to hear it. Let me know and send me a tweet or email . --> © 2013-2026 Sebastian Raschka",
+      "oneLineKo": "오픈웨이트 모델, 프론티어 모델보다 약 2~6개월 뒤처져",
+      "summaryKo": "Sebastian Raschka는 Artificial Analysis Progress Index를 활용해 2024년 5월부터 2026년 12월까지 오픈웨이트 모델이 독점(proprietary) 프론티어 모델에 비해 얼마나 뒤처지는지 분석했다. Llama 3.1 405B는 71일, DeepSeek-R1은 130일, Kimi K3는 95일, Amazon Ergo는 175일 뒤처진 것으로 나타났다. 2026년 12월 기준 Kimi K3.1 Pro는 Claude Fable 5.1 수준에 약 93일(3개월) 늦게 도달했고, Amazon Ergo는 Claude Fable 5 수준에 177일(6개월) 늦게 도달해, 중국과 미국의 오픈웨이트 선두 모델 간에도 약 3개월의 격차가 존재한다고 설명한다.",
+      "tags": [
+        "llm",
+        "open-weight-models",
+        "ai-benchmark"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50747624",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50747624",
+      "publishedAt": "2026-12-03T15:52:34Z",
+      "score": 326,
+      "comments": 108,
+      "snippet": "GitHub - MiniMax-AI/MiniMax-M4 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} MiniMax-AI MiniMax-M4 Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items MiniMax-M4 Public Notifications You must be signed in to change notification settings Fork 10 ( 10 ) Star 275 ( 275 ) You must be signed in to star a repository About No description, website, or topics provided. Resources Readme Activity Custom properties Stars 275 stars Watchers 0 watching Forks 10 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 8 Commits 8 Commits Folders and files Name Name Last commit message Last commit date docs docs figures figures README.md README.md View all files Repository files navigation README More items MiniMax-M4 Release Status We will release the weights soon. Introducing MiniMax M4. MiniMax-M4 Technical Report (PDF) We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To con- tinue scaling model intelligence, we maximize compute efficiency through deep model–system co- design while expanding our usable compute capacity across a bro",
+      "oneLineKo": "MiniMax-M4, 2.74T 파라미터 오픈 MoE 멀티모달 모델 공개 예고",
+      "summaryKo": "MiniMax-AI가 공개한 MiniMax-M4는 오픈 가중치 기반의 네이티브 멀티모달 Mixture-of-Experts(MoE) 모델이다. 총 2.74T 파라미터 중 토큰당 66B 파라미터가 활성화되며, 100만 토큰 컨텍스트 윈도우를 지원한다. 모델과 시스템 공동 설계를 통해 컴퓨트 효율성을 극대화했다고 밝혔으며, 가중치는 추후 공개될 예정이다.",
+      "tags": [
+        "moe",
+        "multimodal",
+        "llm"
+      ]
+    }
+  ]
+}
