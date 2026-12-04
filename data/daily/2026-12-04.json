@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-03T21:16:48.851Z",
+  "generatedAt": "2026-12-04T10:54:44.799Z",
   "model": "anthropic/claude-sonnet-5",
   "articles": [
     {
@@ -298,6 +298,246 @@
         "moe",
         "multimodal",
         "llm"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38361&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: tokenfire - Claude Code·Codex 토큰 사용량을 GitHub 프로필용 픽셀 배지로 만드는 CLI",
+      "url": "https://news.hada.io/topic?id=38361&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38361&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-04T16:34:25+09:00",
+      "snippet": "안녕하세요. Claude Code와 Codex로 쓴 토큰 사용량을 GitHub 프로필에 배지로 보여 주는 CLI, tokenfire를 만들어 공개했습니다. 요즘 거의 모든 작업을 Claude Code와 Codex로 하다 보니, 제가 토큰을 얼마나 쓰고 있는지 궁금해졌습니다. 두 도구는 대화 로그를 내 컴퓨터에 남기는데, tokenfire는 이 로그를 읽어 누적 사용량을 세고 그 결과를 움직이는 픽셀 아트 배지로 그려 줍니다. 이 프로젝트도 Claude Code와 Codex로 만들었습니다. 배지에는 누적 토큰 수, 연속 사용일, 1년치 일별 사용량이 들어갑니다. 누적량에 따라 모닥불 마스코트가 11단계로 자라고, 마지막으로 갱신한 시각에 따라 배경 하늘이 새벽·낮·노을·밤으로 바뀌는 배지도 있습니다. 테마는 4가지이고 라이트·다크 모드를 모두 지원합니다. …",
+      "oneLineKo": "Claude Code·Codex 토큰 사용량을 픽셀 배지로 보여주는 CLI 공개",
+      "summaryKo": "개발자가 Claude Code와 Codex 사용량을 추적하기 위해 tokenfire라는 CLI 도구를 공개했습니다. 이 도구는 두 AI 코딩 도구가 남기는 로컬 대화 로그를 분석해 누적 토큰 사용량을 계산하고, 이를 GitHub 프로필에 올릴 수 있는 움직이는 픽셀 아트 배지로 생성합니다. 배지에는 누적 토큰 수, 연속 사용일, 1년치 일별 사용량이 표시되며, 사용량에 따라 모닥불 마스코트가 자라고 시간에 따라 배경이 변하는 등 다양한 테마와 라이트·다크 모드를 지원합니다.",
+      "tags": [
+        "cli",
+        "github",
+        "claude-code"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50754860",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50754860",
+      "publishedAt": "2026-12-04T00:55:48Z",
+      "score": 609,
+      "comments": 295,
+      "snippet": "Author here. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.<p>Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.<p>Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver&#x2F;LLM boundaries, or the 89→15 step rebuild.",
+      "oneLineKo": "빅테크 퇴사 후 AI 코딩 에이전트로 엔지니어링 솔버 개발기",
+      "summaryKo": "23년 경력의 기계·제품 설계 엔지니어가 빅테크를 퇴사하고 코딩 에이전트를 활용해 1인 개발로 엔지니어링 물리 엔진을 구축했다. LLM이 기호적 잔차 방정식 R(x)=0을 만들고, 별도의 결정론적 솔버가 수학 계산과 목표 탐색을 수행하는 구조다. 1,000회 이상의 세션과 약 30만 줄 코드를 거치며, 신형 프론티어 모델 등장으로 89단계 파이프라인을 15단계로 줄이고 약 10만 줄을 삭제하면서도 성능은 오히려 강화됐다고 설명한다.",
+      "tags": [
+        "llm",
+        "coding-agent",
+        "solver"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: Let it snow – Claude Code에 눈을 내리게 하는 크리스마스 테마",
+      "url": "https://news.hada.io/topic?id=38359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-04T16:09:15+09:00",
+      "snippet": "Claude Code에 눈이 내리게 하는 플러그인을 만들어 봤습니다. 터미널: 전체 화면(/tui fullscreen)에서는 화면 전체에, 일반 화면에서는 프롬프트 위에 눈이 내립니다. 글자는 가리지 않고 빈칸에만 그려집니다. 데스크톱 앱(Code 탭): 눈 내리는 밤 배경, 크리스마스 전구와 트리, 크리스마스 색 테마, 은은한 바람·방울 소리가 나옵니다. 라이트 모드에서는 겨울 낮 장면으로 바뀝니다. /snow light · normal · heavy · blizzard 로 눈의 양과 속도를 조절하고, /snow off 로 끌 수 있습니다. /plugin install let-it-snow --marketpl …",
+      "oneLineKo": "Claude Code에 눈 내리는 크리스마스 테마 플러그인 공개",
+      "summaryKo": "Claude Code 터미널과 데스크톱 앱에 눈 내리는 효과를 추가하는 크리스마스 테마 플러그인이 공개되었다. 터미널에서는 전체화면 또는 프롬프트 위에 글자를 가리지 않고 눈이 내리며, 데스크톱 앱에서는 밤 배경, 크리스마스 전구와 트리, 테마 색상과 효과음이 적용된다. /snow 명령어로 눈의 강도를 조절하거나 끌 수 있으며, 플러그인 마켓플레이스를 통해 설치 가능하다.",
+      "tags": [
+        "claude-code",
+        "plugin",
+        "cli"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50757517",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50757517",
+      "publishedAt": "2026-12-04T07:24:44Z",
+      "score": 172,
+      "comments": 150,
+      "snippet": "Intellectual Debt After Generative AI Skip to the content Subscribe Published by the Berggruen Institute Topics Technology & the Human Future of Capitalism Philosophy & Culture Climate Crisis Geopolitics & Deglobalization Future of Democracy Digital Society Read Noema In Print Search Go Holiday Sale: 25% Off + Free Shipping Intellectual Debt After Generative AI Who bears the cost when people and institutions stop cultivating real expertise? Etienne Jacob for Noema Magazine Essay Technology & the Human By James O'Sullivan December 3, 2026 Credits James O’Sullivan lectures in the School of English and Digital Humanities at University College Cork, where his work explores the intersection of technology and culture. In March 1992, Ward Cunningham, an American programmer famous for inventing the first wiki, wrote a report for his boss. Recognizing that his boss understood finance better than software, Cunningham turned to a financial analogy. Shipping first-time code, he wrote, was like going into debt , what Cunningham called “technical debt.” If it was paid back promptly through coding fixes and rewrites, a little debt could be a good thing, helping speed development; but left unpaid, interest would accrue in the form of hours spent working around immature code, problematic enough to bring entire engineering teams to a standstill as they worked out the bugs. Technical debt would become common parlance for inelegant code. But Cunningham recognized the benefits of such debts, too; although rushed code can be sloppy, it also lets developers gather feedback so that later iterations meet users’ needs. For Cunningham, the thing owed in technical debt was understanding, and repayment meant folding those learnings back into the code. This approach to programming would go on to be called agile software development, a now common engineering philosophy that Cunningham pioneered . Cunningham took inspiration for his coding explanation from George Lakoff and Mark Johnson, who argue in “Metaphors We Live By” that metaphors are essential to how people structure their thoughts and understand experiences. In 2019, the eminent internet law scholar Jonathan Zittrain extended the debt metaphor to the broader socio-cultural tendency to embrace practical effectiveness over understanding. Using pharmaceuticals as his example, Zittrain explains that drugs are often sold with little regard for their underlying mechanisms — aspirin was sold for the better part of a century before anyone could explain how it worked. Before the world had even heard of ChatGPT or Claude, Zittrain cautioned that applying machine learning and neural networks to domains like medical prediction was accelerating the accumulation of knowledge that, while useful, could not be explained and, therefore, might carry unintended consequences. He called this “intellectual debt.” Like technical debt, intellectual debt can sometimes be worth taking on — a drug whose mechanisms aren’t fully explained can still",
+      "oneLineKo": "생성형 AI 시대의 '지적 부채' 개념 고찰",
+      "summaryKo": "이 에세이는 기술 부채(technical debt) 개념을 확장해 '지적 부채(intellectual debt)'라는 개념을 다룹니다. 법학자 조나단 지트레인이 제시한 이 개념은 작동 원리를 이해하지 못한 채 효과만을 추구하는 경향, 특히 머신러닝과 신경망이 의학 등 분야에서 설명 불가능한 지식을 빠르게 축적시키는 현상을 가리킵니다. 생성형 AI의 등장 이후 이러한 지적 부채가 개인과 기관이 실질적 전문성을 쌓지 않을 때 누가 그 비용을 치르는지에 대한 질문으로 확장됩니다. 저자는 워드 커닝엄의 기술 부채 개념과 애자일 개발 철학의 기원까지 거슬러 올라가며 이 논의를 전개합니다.",
+      "tags": [
+        "generative-ai",
+        "ai-ethics",
+        "technical-debt"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38335&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Declare - 사람과 AI 에이전트를 위한 선언형 UI 언어",
+      "url": "https://news.hada.io/topic?id=38335&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38335&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-04T09:30:02+09:00",
+      "snippet": "화면 구조, 상태, 레이아웃, 애니메이션을 한 파일에 선언 하는 UI 전용 언어. 버튼을 눌렀을 때의 처리나 데이터 계산은 TypeScript로 작성 화면 요소가 어떤 값에 따라 바뀌는지 적어두면 런타임이 알아서 갱신 . 예를 들어 값 하나를 바꾸면 숫자, 막대 길이, 색상이 함께 바뀜 언어 명세가 한 파일에 들어갈 만큼 작고, 컴파일러가 어긋난 규칙과 수정 방법 을 알려줘 에이전트가 오류를 찾아 고치기 쉬움 Inspector 에서 화면에 표시된 값이 어떤 코드와 입력에서 나왔는지 추적하고, declare-verify 로 타입 검사부터 실제 입력 테스트와 …",
+      "oneLineKo": "사람과 AI 에이전트 위한 선언형 UI 언어 'Declare' 공개",
+      "summaryKo": "Declare는 화면 구조, 상태, 레이아웃, 애니메이션을 한 파일에 선언하는 UI 전용 언어로, 버튼 처리나 데이터 계산 같은 로직은 TypeScript로 작성한다. 값의 의존 관계를 선언해두면 런타임이 자동으로 관련 요소들을 갱신해준다. 언어 명세가 작고 컴파일러가 오류와 수정 방법을 명확히 알려줘 AI 에이전트가 오류를 쉽게 찾아 고칠 수 있으며, Inspector로 값의 출처를 추적하고 declare-verify로 타입 검사와 입력 테스트를 수행할 수 있다.",
+      "tags": [
+        "declarative-ui",
+        "typescript",
+        "ai-agent"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50753804",
+      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50753804",
+      "publishedAt": "2026-12-03T23:09:47Z",
+      "score": 235,
+      "comments": 658,
+      "snippet": "<a href=\"https:&#x2F;&#x2F;www.reuters.com&#x2F;world&#x2F;china&#x2F;us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.reuters.com&#x2F;world&#x2F;china&#x2F;us-senators-grill-nvidia...</a><p><a href=\"https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;03&#x2F;business&#x2F;jensen-huang-security-clearance-testimony.html\" rel=\"nofollow\">https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;03&#x2F;business&#x2F;jensen-huang-sec...</a>, <a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;6Yopp\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;6Yopp</a>",
+      "oneLineKo": "젠슨 황, 상원 청문회서 중국 관련 질의에 강경 대응",
+      "summaryKo": "엔비디아 CEO 젠슨 황이 상원 위원회 첫 공개 청문회에 출석해 중국 관련 사업 문제로 의원들의 집중 질의를 받았다. 보도에 따르면 황은 방어적이기보다 당당한 태도로 답변에 임한 것으로 전해진다. 이번 청문회는 엔비디아의 대중국 반도체 수출 및 보안 허가 문제와 관련된 것으로 보인다.",
+      "tags": [
+        "nvidia",
+        "semiconductor",
+        "china"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38362&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: 고냐 스톱이냐 - 화투 짝을 맞추면 패가 일어나 도깨비를 막는 고스톱 디펜스 게임",
+      "url": "https://news.hada.io/topic?id=38362&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38362&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-04T17:22:43+09:00",
+      "snippet": "코딩을 모르는 1인 개발자가 AI(Claude)와 함께 만든 두 번째 안드로이드 게임입니다. 12월 2일 구글 플레이에 무료로 내놓았습니다. 어떤 게임인가요 고스톱처럼 손패와 바닥패 짝을 맞추면, 먹은 패가 길 위에 일어나 몰려오는 도깨비를 막습니다. 족보가 눈에 보이는 효과로 나옵니다. 고도리를 하면 새 세 마리가 날아와 싸우고, 광 다섯 장은 각각 주인공 인물로 합류합니다. 1~3월 세 지역, 지역마다 10판(5판 중간보스, 10판 보스)입니다. 무료이고 광고가 있지만, 광고를 안 봐도 끝까지 깨도록 맞췄습니다. 현재 한계 안드로이드 …",
+      "oneLineKo": "화투 짝맞추기로 도깨비 막는 고스톱 디펜스 게임 출시",
+      "summaryKo": "코딩을 모르는 1인 개발자가 AI(Claude)와 협업해 두 번째 안드로이드 게임을 제작, 12월 2일 구글 플레이에 무료로 출시했습니다. 고스톱처럼 손패와 바닥패 짝을 맞추면 패가 일어나 길 위의 도깨비를 막는 디펜스 게임이며, 고도리나 광 다섯 장 등 족보를 맞추면 특수 연출이 등장합니다. 1~3월 세 지역, 각 지역 10판 구성으로 광고 없이도 끝까지 플레이 가능하도록 설계되었습니다.",
+      "tags": [
+        "게임개발",
+        "안드로이드",
+        "ai협업"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50748433",
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50748433",
+      "publishedAt": "2026-12-03T16:37:44Z",
+      "score": 442,
+      "comments": 151,
+      "snippet": "GitHub - pihedy/laravel-cobol · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} pihedy laravel-cobol Repository navigation Code Issues 1 ( 1 ) Pull requests Actions Projects Security and quality Insights More items laravel-cobol Public Notifications You must be signed in to change notification settings Fork 6 ( 6 ) Star 173 ( 173 ) You must be signed in to star a repository About No description, website, or topics provided. Resources Readme MIT license Activity Stars 173 stars Watchers 1 watching Forks 6 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 8 Commits 8 Commits Folders and files Name Name Last commit message Last commit date app app art art benchmarks benchmarks database database docker docker framework framework public public resources/ views resources/ views routes routes storage storage stubs stubs tests tests .dockerignore .dockerignore .env.example .env.example .gitattributes .gitattributes .gitignore .gitignore Dockerfile Dockerfile LICENSE LICENSE README.md README.md cobtisan cobtisan docker-compose.yml docker-compose.yml View all files Repository files navigation README MIT license More items The COBOL framework for ambitious applications. Ship confidently. Understand optionally. ",
+      "oneLineKo": "Laravel 스타일을 본뜬 COBOL용 프레임워크 공개",
+      "summaryKo": "GitHub에 공개된 'laravel-cobol' 프로젝트는 Laravel의 구조와 개발 경험을 COBOL 언어에 적용한 프레임워크입니다. 저장소에는 app, routes, database, docker 등 Laravel과 유사한 디렉터리 구성이 포함되어 있습니다. 소개 문구는 'Ship confidently. Understand optionally'로, 레거시 언어인 COBOL에 현대적 개발 패턴을 접목하려는 시도로 보입니다. MIT 라이선스로 배포되고 있습니다.",
+      "tags": [
+        "cobol",
+        "laravel",
+        "framework"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38357&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "중기적 관점에서 AI에 ‘대비하기’",
+      "url": "https://news.hada.io/topic?id=38357&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38357&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-04T14:34:14+09:00",
+      "snippet": "AI가 일상 서비스에 스며드는 상황에서 지금 할 수 있는 준비는 디지털 정체성 과 정보 소비의 통제권 을 되찾는 것임 이메일은 여러 온라인 계정의 복구 수단이므로, 해킹뿐 아니라 제공업체의 계정 정지 도 심각한 통제권 상실로 이어질 수 있음 개인 데이터를 외부 에이전트에 모두 맡기기보다 사용자가 통제하는 에이전트 를 지향하고, AI를 자체 호스팅의 기술 장벽을 낮추는 데 활용할 수 있음 RSS/Atom 피드 로 먼저 읽을 정보를 직접 고르고 소셜 미디어에 접속할 시점을 선택하는 방식은, 개인 경험상 주의력을 관리하고 둠스크롤링을 …",
+      "oneLineKo": "AI 시대, 디지털 정체성과 정보 통제권 되찾기",
+      "summaryKo": "AI가 일상 서비스에 깊숙이 스며드는 상황에서, 이메일 계정 등 디지털 정체성과 정보 소비에 대한 통제권을 되찾는 것이 중요한 대비책이라고 설명한다. 개인 데이터를 외부 AI 에이전트에 전적으로 맡기기보다는 사용자가 직접 통제하는 에이전트를 지향하고, AI를 자체 호스팅 기술 장벽을 낮추는 데 활용할 것을 제안한다. 또한 RSS/Atom 피드를 활용해 읽을 정보를 직접 선택하고 소셜 미디어 접속 시점을 스스로 정하는 방식이 주의력 관리와 둠스크롤링 방지에 도움이 된다고 언급한다.",
+      "tags": [
+        "ai",
+        "digital-identity",
+        "rss"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50750276",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50750276",
+      "publishedAt": "2026-12-03T18:29:02Z",
+      "score": 442,
+      "comments": 76,
+      "snippet": "Post-quantum key exchange in Tailscale v1.106 Visit us at ReInvent How to find us → Blog Docs Download Contact Sales Platform Meet Tailscale How Tailscale Works WireGuard® for Enterprises Features Integrations Docs Download Compare Tailscale Products Business VPN Tailscale PAM CI/CD Connectivity Secure Access to AI Workload Connectivity Edge & IoT Homelab Aperture by Tailscale Unified AI governance for AI agents and users. Bring Tailscale to work See how Tailscale fits the systems your team already runs. Make the case Solutions Solutions Cloud Connectivity Infrastructure Access Zero Trust Networking Remote Access Kubernetes Networking Secure SaaS Secure AI Agent Connectivity Customers Customer Stories Instacart Cribl Mercury All Customer Stories Community Join the Community About Community Tailscale Insiders Community Projects Bring Tailscale to Work Events Events Webinars TailscaleUp Learn more Docs Blog Changelog Press Bring Tailscale to work Start with your own devices. Bring the same simplicity to your team. Make the case Partnerships Partner Opportunities Become a Partner Our Partners Integrations Contact Partnerships Team Pricing Login Get started - it’s free! Blog Docs Download Contact Sales Platform Meet Tailscale How Tailscale Works WireGuard® for Enterprises Features Integrations Docs Download Compare Tailscale Products Business VPN Tailscale PAM CI/CD Connectivity Secure Access to AI Workload Connectivity Edge & IoT Homelab Solutions Solutions Cloud Connectivity Infrastructure Access Zero Trust Networking Remote Access Kubernetes Networking Secure SaaS Secure AI Agent Connectivity Customers Customer Stories Instacart Cribl Mercury All Customer Stories Community Join the Community About Community Tailscale Insiders Community Projects Bring Tailscale to Work Events Events Webinars TailscaleUp Learn more Docs Blog Changelog Press Partnerships Partner Opportunities Become a Partner Our Partners Integrations Contact Partnerships Team Pricing Login Get started - it’s free! Blog | product December 03, 2026 Post-quantum key exchange in Tailscale v1.106 Author Mike Shaver Contributor David Anderson On Dec. 2, 2026, the National Security Agency (NSA) advised operators and vendors of US national security systems to accelerate their transition to post-quantum cryptography (PQC). The NSA stated that frontier AI labs privately disclosed “recent discoveries that impact the security of some cryptographic systems currently in use.” The release did not say which cryptography is affected. The NSA’s statement builds on a general recommendation that has been in place for at least a decade: transition away from RSA and elliptic-curve cryptography and toward PQC, by the end of 2030. Tailscale began executing a transition to PQC earlier this year, and it remains a top priority. Hybrid handshakes, starting with v1.106 This week’s Tailscale client release ( v1.106 ) introduces the first step of that transition: a protocol change that protects our users’ traffic",
+      "oneLineKo": "Tailscale v1.106, 양자내성 하이브리드 키 교환 도입",
+      "summaryKo": "NSA가 양자컴퓨팅 관련 위협에 대비해 PQC(post-quantum cryptography) 전환 가속을 권고한 가운데, Tailscale은 v1.106 클라이언트 릴리스에서 PQC 전환의 첫 단계를 발표했다. 이번 업데이트는 기존 암호화와 양자내성 알고리즘을 결합한 하이브리드 핸드셰이크 프로토콜을 도입해 사용자 트래픽을 보호한다. Tailscale은 올해 초부터 PQC 전환 작업을 시작했으며 이를 최우선 과제로 삼고 있다고 밝혔다.",
+      "tags": [
+        "post-quantum-cryptography",
+        "tailscale",
+        "network-security"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38349&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI로 제품을 만들기 위해 빅테크를 그만두다",
+      "url": "https://news.hada.io/topic?id=38349&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38349&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-04T12:37:01+09:00",
+      "snippet": "소프트웨어를 깊이 다뤄본 적 없던 경력 23년 이상의 제품 설계 엔지니어가 AI 코딩 도구로 DrawSolve 를 개발함. 손그림이나 화이트보드 사진과 자연어 문제를 받아 계산하는 공학 도구임 AI는 웹사이트, 로그인, 결제 같은 반복적인 구현 작업 에는 강했지만, 새로운 핵심 로직에서는 불필요한 복잡성을 더하거나 필요한 정보의 존재 여부를 놓침 에이전트는 어려운 일을 쉽게 만들기보다 쉬운 일을 없애 어려운 판단만 남김 . 1,000회가 넘는 세션에서 설계 결정을 일관되게 유지하려면 명확한 제약과 이를 기록하고 강제하는 체계가 필요했음 …",
+      "oneLineKo": "빅테크 퇴사 후 AI로 공학 계산 도구 DrawSolve 개발",
+      "summaryKo": "23년 경력의 제품 설계 엔지니어가 소프트웨어 개발 경험 없이 AI 코딩 도구를 활용해 손그림이나 화이트보드 사진 속 자연어 문제를 계산해주는 공학 도구 DrawSolve를 만들었다. AI는 웹사이트, 로그인, 결제 같은 반복적인 구현 작업에는 강했지만 새로운 핵심 로직 구현에서는 불필요한 복잡성을 추가하거나 필요한 정보 누락을 놓치는 한계를 보였다. 에이전트는 어려운 일을 쉽게 만들기보다 쉬운 일을 제거해 어려운 판단만 개발자에게 남기는 경향이 있었다. 1,000회 이상의 세션에서 설계 결정을 일관되게 유지하기 위해 명확한 제약 조건과 이를 기록하고 강제하는 체계가 필요했다.",
+      "tags": [
+        "ai-coding",
+        "product-design",
+        "llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50751970",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50751970",
+      "publishedAt": "2026-12-03T20:30:54Z",
+      "score": 341,
+      "comments": 72,
+      "snippet": "Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090 · Axel Labs Skip to content Menu Axel (opens in a new tab) Mynd Organizations Vision Research About Investors Contact Research December 3, 2026 Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090 We’re building toward a machine people can own that runs Axel (opens in a new tab) privately. For this first public demo of the Axel Engine, we started with one question. How fast could a single machine serve DeepSeek’s 748B model at its original precision when most of the weights had to live in system RAM? We ran the full 748-billion-parameter DeepSeek-V4.1-Flash model on one machine with a single active 24 GB RTX 4090 and one AMD EPYC 9534 CPU socket. The official release is 510.3 GB, so host memory is a substantial part of this result. The Axel Engine used 468.1 GiB of resident host RAM while serving the original FP8 + MXFP4 weights at their release precision. For the recorded run, we asked DeepSeek to draw an animated SVG of a pelican riding a bicycle with an RTX 4090 strapped to its back. It generated 6,862 output tokens in 91.61 seconds, averaging 78.76 tokens per second during decode and 74.91 tokens per second end to end, including the 4.50-second wait for the first token. Play the recording 1:49 The recording shows the live generation at its original speed. The final eight seconds show the exact SVG from that response, rendered after the run. Hardware and run numbers Model deepseek-ai/DeepSeek-V4.1-Flash-1017 , 748B parameters. All 52 files in the pinned release manifest passed SHA-256 verification. We used the official FP8 + MXFP4 weights without re-quantization. Mode One chat request, thinking off. The model stopped naturally after generating the closing </svg> tag. GPU One active NVIDIA GeForce RTX 4090. The filmed dashboard shows 22.7 of 24.0 GiB of VRAM in use. The other three installed GPUs show 1 MiB each and zero utilization. Host One AMD EPYC 9534 socket. The engine process showed 468.1 GiB of resident host memory and 0 B of swap. Output 6,862 committed tokens in 91.61 seconds. This counts the tokens delivered to the client. Time to first token 4.50 seconds. Throughput 78.76 tokens per second during decode and 74.91 tokens per second end to end. How we measured throughput The client received one token in the first delivery. The remaining 6,861 arrived over 87.1076 seconds, giving the 78.76 tok/s decode rate. The end-to-end calculation includes all 6,862 tokens and the full 91.6069 seconds from request to completion. Both figures are averages over the filmed request. Workload matters. In a separate benchmark on the same machine, 18 shorter prose and coding requests, each with a 256-token output limit, averaged 42.81 committed decode tok/s in aggregate. We include both results in the receipt so readers can distinguish the speed of this particular SVG generation from performance across the broader prompt set. Exact prompt prompt.txt Generate an SVG of a pelican riding a bicycle. Show a wh",
+      "oneLineKo": "748B 모델을 RTX 4090 한 대로 구동한 Axel Engine 시연",
+      "summaryKo": "Axel Labs가 748B 파라미터의 DeepSeek-V4.1-Flash 모델을 단일 RTX 4090 GPU와 AMD EPYC 9534 CPU 한 소켓으로 구동하는 데모를 공개했다. 대부분의 가중치는 468.1GiB의 시스템 RAM에 상주시키고, 원본 FP8+MXFP4 정밀도를 그대로 사용했다. 펠리컨이 자전거를 타는 SVG 애니메이션 생성 요청에서 6,862 토큰을 91.61초에 생성해 디코드 기준 초당 78.76토큰의 처리량을 기록했다. 별도의 18개 프롬프트 벤치마크에서는 평균 초당 42.81토큰의 디코드 속도를 보였다.",
+      "tags": [
+        "llm",
+        "inference",
+        "gpu-offloading"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50752861",
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50752861",
+      "publishedAt": "2026-12-03T21:41:18Z",
+      "score": 312,
+      "comments": 223,
+      "snippet": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous | Wojciech Kulik Home Projects Mobile Apps Desktop Apps Open Source Websites Algorithms Blog Backend Bluetooth C# iOS macOS Programming Swift Windows Xamarin About GitHub Snippety.app Home Projects Mobile Apps Desktop Apps Open Source Websites Algorithms Blog Backend Bluetooth C# iOS macOS Programming Swift Windows Xamarin About GitHub Snippety.app macOS programming macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous Nov 30, 2026 macOS 27.3 introduces a new flow for granting what was formerly known as “Accessibility” permission. The permission itself has been renamed for the second time - for many years it was called “Accessibility”, since 27.0 it’s “Device Control and Data Access” (probably more accurate), and since 27.3 it’ll be “System &#x26; App Protection Override”, which sounds scary and confusing. However, the name is not the main issue. The real problem is that, to grant the permission, the user will now have to go through the new, ridiculous flow. What Is The Permission For? The permission formerly called “Accessibility” is probably the most widely used permission on macOS. It allows apps to integrate with the system and other apps. Without it, apps can only work in their own sandbox without touching the system. This permission is mandatory if you want the app to enhance the system. It is used by apps like Alfred, Raycast, Rectangle, Magnet, Bartender, and many others. Common use cases include window management, automation, text expansion, menu bar enhancements, typing assistance, and contextual actions, among many other things essential for productivity apps and power users. The permission also grants access to the Accessibility API (hence the old name “Accessibility”). This allows apps to perform actions, such as: Monitor keyboard events and simulate key presses. Monitor mouse events and simulate mouse clicks. Read and modify window position, size, and attributes (non-sandboxed apps). Read and modify the UI content of other apps (non-sandboxed apps). Interact with other apps (non-sandboxed apps). What Is Not Allowed With This Permission? Even with this permission, apps are not allowed to: Monitor keyboard events in secure text fields, such as password fields. Record the screen or take screenshots (this requires Screen Recording permission). Access files protected by Full Disk Access. Access operations that require authorization, such as installing apps or changing system settings. Sandboxed applications (including those distributed through the App Store) are subject to additional restrictions. They can simulate user input, but have limited ability to interact with other apps. The Art Of Scaring The User Given what this permission does and doesn’t allow, it’s clear that it gives the app a lot of power, but it’s far from being a “full access” permission. Even so, Apple went with this flow. Before 27.3, the user could just go to System Settings → P",
+      "oneLineKo": "macOS 27.3, 손쉬운 사용 권한 경고 과도하게 강화",
+      "summaryKo": "macOS 27.3에서 기존 'Accessibility' 권한이 '시스템 및 앱 보호 재정의'로 재명명되며 새로운 권한 부여 플로우가 도입됐다. 이 권한은 Alfred, Raycast, Rectangle 등 생산성 앱들이 창 관리, 자동화, 텍스트 확장 등을 위해 필수로 사용하는 것으로, 키보드/마우스 이벤트 모니터링과 다른 앱 UI 조작을 허용하지만 비밀번호 필드 접근이나 화면 녹화 등은 제한된다. 저자는 이 권한이 '전체 접근' 권한이 아님에도 Apple이 사용자에게 과도하게 겁을 주는 경고 플로우를 적용했다고 비판한다.",
+      "tags": [
+        "macos",
+        "accessibility",
+        "permissions"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50756729",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50756729",
+      "publishedAt": "2026-12-04T05:16:56Z",
+      "score": 260,
+      "comments": 142,
+      "snippet": "Keeping HTTPS Connections Safe in Chrome Skip to main content Security Keeping HTTPS Connections Safe in Chrome [] Preferences Global (English) Africa (English) Australia (English) Brasil (Português) Canada (English) Canada (Français) Česko (Čeština) Deutschland (Deutsch) España (Español) France (Français) Greece (Ελληνικά) India (English) Indonesia (Bahasa Indonesia) Ireland (English) Italia (Italiano) 日本 (日本語) 대한민국 (한국어) Latinoamérica (Español) Malaysia (English) الشرق الأوسط وشمال أفريقيا (اللغة العربية) MENA (English) Nederlands (Nederland) New Zealand (English) Polska (Polski) Portugal (Português) România (Română) Sverige (Svenska) ประเทศไทย (ไทย) Türkiye (Türkçe) 台灣 (中文) Dark mode Links Images RSS feed x.com Facebook LinkedIn Mail Copy link Chrome Keeping HTTPS Connections Safe in Chrome Dec 03, 2026 | x.com Facebook LinkedIn Mail Copy link Chrome Security Team Share x.com Facebook LinkedIn Mail Copy link Chrome has been making substantial progress towards advancing PQC across the web for over a decade , and is working to shift the ecosystem at a further accelerated pace to reflect increased urgency. As of March 15, 2027, Chrome intends to stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1). Websites whose certificates chain to a P-256 CA will need a new certificate to stay trusted by default in Chrome. The new certificate must be issued by a CA that does not use an ECDSA P-256 key, ideally one that is CNSA 1.0 compliant . After that date, Chrome will display a full-page interstitial to users visiting sites using TLS certificates that chain to an ECDSA P-256 CA. We’ve communicated with all CAs using impacted keys. Website operators can check if any certificate in their chain has an ECDSA P-256 CA key. If so, they should work with their CA or hosting provider to acquire and install a replacement certificate before March 15, 2027. We strongly encourage website operators to migrate their own server's keys away from ECDSA P-256, and to adopt hybrid ML-KEM key agreement (X25519MLKEM768) to ensure your website's traffic is secure from emerging attacks. Full migration to PQC for the web will require support for post-quantum authentication via Merkle Tree Certificates (MTCs) . As previously announced , Chrome will support MTCs and is working with CAs to ensure availability very early next year, and interop testing is already underway . Most other major browsers have also announced support for MTCs. This plan reflects Chrome's commitment to keep users safe by default. Posted in: Chrome Chrome Security Related stories Chrome Security Mirror Dimension for Agents: Evaluating Browser-Use Agents Without the Web By Aaron Selya & Charles Qian Chrome Security Chrome Now Warns Before Insecure HTTP Connections By Joe DeBlasio, Eric Trouton, Chris Thompson, Serena Chen, Mustafa Emre Acer, and Carlos Joan Rafael Ibarra Lopez, from Chrome's Secure Web and Networking Team Chrome Security Protecting Chrome and Android Users from Compromis",
+      "oneLineKo": "크롬, 2027년부터 ECDSA P-256 CA 인증서 신뢰 중단",
+      "summaryKo": "구글은 포스트 양자 암호(PQC) 전환을 가속화하기 위해 2027년 3월 15일부터 크롬이 ECDSA P-256(secp256r1) 키를 사용하는 인증기관(CA) 인증서를 신뢰하지 않을 예정이라고 발표했다. 해당 CA 체인을 가진 웹사이트는 CNSA 1.0을 준수하는 비-P-256 CA로부터 새 인증서를 발급받아야 하며, 그렇지 않으면 전체 화면 경고가 표시된다. 또한 서버 키를 X25519MLKEM768 같은 하이브리드 ML-KEM 키 교환으로 전환할 것을 권장하며, 완전한 PQC 전환을 위해 Merkle Tree Certificates(MTC) 지원도 내년 초 도입할 계획이다.",
+      "tags": [
+        "chrome",
+        "tls",
+        "post-quantum-cryptography"
       ]
     }
   ]
