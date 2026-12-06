@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T02:53:09.229Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "기업을 위한 코딩 에이전트 보안 가이드",
+      "url": "https://news.hada.io/topic?id=38441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-06T10:10:02+09:00",
+      "snippet": "코딩 에이전트 보안은 모델의 위험 판단에만 맡기지 않고, 실행 전 검사와 격리 환경, 중앙 정책을 겹쳐 잘못된 행동의 가능성과 피해 범위 를 함께 줄여야 함 프롬프트 인젝션에 속은 에이전트도 정상 권한으로 행동하므로, 개발자 전체 권한 대신 작업별 최소 권한과 짧은 수명의 자격 증명이 필요함 Claude Code의 판단 계층은 의심스러운 입력과 행동을 검사하고, 권한 규칙과 훅, 샌드박스, 외부 통신 허용 목록은 실행 가능한 행동의 경계를 제한함 기본 설정을 배포하는 것과 개발자가 바꿀 수 없도록 잠그는 것은 다르며, 클라우드 …",
+      "oneLineKo": "코딩 에이전트의 기업용 보안 가이드: 최소권한과 샌드박스",
+      "summaryKo": "코딩 에이전트 보안은 모델의 자체 위험 판단에만 의존하지 않고, 실행 전 검사·격리 환경·중앙 정책을 겹겹이 적용해 오작동 가능성과 피해 범위를 줄여야 한다. 프롬프트 인젝션에 속은 에이전트도 정상 권한으로 동작하므로 개발자 전체 권한 대신 작업별 최소 권한과 짧은 수명의 자격 증명이 필요하다. Claude Code는 의심스러운 입력과 행동을 검사하는 판단 계층과, 권한 규칙·훅·샌드박스·외부 통신 허용 목록으로 실행 가능한 행동의 경계를 제한한다. 기본 보안 설정을 배포하는 것과 개발자가 변경 불가능하도록 강제 잠금하는 것은 다르며, 기업 환경에서는 후자가 중요하다.",
+      "tags": [
+        "security",
+        "coding-agent",
+        "claude-code"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50774578",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50774578",
+      "publishedAt": "2026-12-05T15:38:36Z",
+      "score": 340,
+      "comments": 119,
+      "snippet": "Mistral Vibe (formerly Le Chat) - AI chat and coding agent Skip to content Get in touch Menu Research Sovereign AI Cloud Customers Company Get in touch Try Vibe Why Sovereign AI Products Method Sovereign AI in practice Inference Compute Energy & utilities Manufacturing Financial services Public sector Cybersecurity All customers Blog Docs About us Careers Research Sovereign AI Cloud Customers Company Why Sovereign AI Products Method Sovereign AI in practice Inference Compute Energy & utilities Manufacturing Financial services Public sector Cybersecurity All customers Blog Docs About us Careers Get in touch --> Start building Studio Vibe Pricing Vibe The coding agent for chonky codebases. Vibe The coding agent for chonky codebases. Your AI agent for long-horizon tasks, fluent in your knowledge and tools. Download for macOS Download for Windows Coming soon Download for iOS Download for Android macOS Windows Linux Coming soon iOS Android Try Vibe now Vibe The coding agent for chonky codebases. Your AI agent for long-horizon tasks, fluent in your knowledge and tools. Download for macOS Download for Windows Coming soon Download for iOS Download for Android macOS Windows Linux Coming soon iOS Android Try Vibe now Mistral Large 4 Vibe work code New chat New session Apps Context Scheduled Chats Red team SSRF on preview service Context Extensions Sessions Fix SSRF in preview fetcher NE My org Hello . Let's build something! Our document-preview service runs on EC2 and fetches any URL a user pastes, to render thumbnails. The red team just reported they pulled the service's IAM role credentials out of it. What's the most likely attack chain, how do I confirm it in our logs, and what do I fix first? Thought for 7s A service that fetches user-supplied URLs is an SSRF surface by design. On EC2 the only secrets reachable from inside the box are the role credentials in the metadata service, so the chain almost certainly ends at 169.254.169.254. The team will expect their egress allowlist to have stopped this, and it wouldn't have: metadata traffic is link-local and never crosses the NIC, and if the allowlist resolves domains at build time, rebinding flips the answer at fetch time. I want the current IMDSv2 defaults before I answer, and I should check whether GuardDuty would have flagged the credential use, because if it didn't, they have a detection gap beyond this one service. Searched the web aws instance metadata protection IMDSv2 enforcement default AWS docs SSRF prevention bypass egress allowlist DNS rebinding OWASP cheat sheet cloud instance metadata API attack technique MITRE ATT&CK T1552.005 The chain they most likely used has four steps. Entry through the preview fetcher. The service renders thumbnails of URLs users paste. That's server-side fetching of arbitrary input, so an SSRF is built in. They pasted a URL on a domain they control, or one that redirects to a target of their choosing. Getting past the egress allowlist. It didn't help, for two reasons",
+      "oneLineKo": "Mistral이 대형 코드베이스용 코딩 에이전트 'Vibe' 출시",
+      "summaryKo": "Mistral AI가 기존 Le Chat을 발전시킨 'Vibe'라는 코딩 에이전트 제품을 공개했다. Vibe는 장기 작업(long-horizon tasks)을 처리하며 대규모 코드베이스와 사용자의 도구·지식 베이스에 맞춰 작동하도록 설계되었다. macOS와 Windows용 다운로드가 제공되며 Linux, iOS, Android 버전은 추후 지원 예정이다. 예시 데모에서는 EC2 기반 서비스의 SSRF 취약점을 분석하고 IAM 자격 증명 탈취 공격 체인을 추적하는 등 보안 분석 작업 수행 능력을 보여준다.",
+      "tags": [
+        "coding-agent",
+        "mistral-ai",
+        "llm"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38428&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: thrift-mode – Claude Code 서브에이전트 잔일을 Haiku·Sonnet에 자동으로 넘기는 플러그인",
+      "url": "https://news.hada.io/topic?id=38428&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38428&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-06T02:41:20+09:00",
+      "snippet": "Claude Code로 혼자 회사를 굴리고 있습니다. 세션 하나가 계획·검토를 맡고, 나머지 세션이 만들고 보고하는 식입니다. 이렇게 쓰다 보니 한도가 빨리 닳았고, 들여다보니 파일 찾기·목록 세기 같은 잔일까지 가장 비싼 모델이 하고 있었습니다. thrift-mode는 서브에이전트 호출을 보고 이렇게 나눕니다. 찾기·목록·세기 → Haiku(읽기 전용) 이동·이름 바꾸기·집계·서식 → Sonnet 판단·설계·검토·구현·글쓰기 → 지금 모델 그대로 판단 낱말이 하나라도 있으면 비싼 쪽에 둡니다. 틀려도 품질 쪽으로 틀리게 했습니다. 모델을 직접 …",
+      "oneLineKo": "Claude Code 서브에이전트 잔일 자동 분배 플러그인",
+      "summaryKo": "thrift-mode는 Claude Code로 운영되는 서브에이전트 호출을 작업 성격에 따라 자동으로 분류해 더 저렴한 모델에 할당하는 플러그인입니다. 파일 찾기·목록·세기 같은 단순 작업은 Haiku(읽기 전용)로, 이동·이름 변경·집계·서식 작업은 Sonnet으로 넘기고, 판단·설계·검토·구현·글쓰기처럼 복잡한 작업은 기존 고비용 모델을 그대로 사용합니다. 작업 설명에 판단이 필요한 단어가 하나라도 포함되면 비용보다 품질을 우선해 비싼 모델에 배정하도록 설계되었습니다. 이를 통해 API 사용 한도를 절약하면서도 작업 품질 저하를 최소화하는 것을 목표로 합니다.",
+      "tags": [
+        "claude-code",
+        "llm",
+        "automation"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50777949",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50777949",
+      "publishedAt": "2026-12-05T21:20:56Z",
+      "score": 165,
+      "comments": 57,
+      "oneLineKo": "브라질, 유튜브 가짜 AI 의사 영상에 구글 책임 추궁",
+      "summaryKo": "브라질 당국이 유튜브에 유포된 가짜 AI 의사 관련 콘텐츠에 대해 구글에 책임을 묻고 있다는 내용이다. 제목만 제공되어 구체적인 조치나 금액 등 세부 사항은 확인되지 않는다. AI를 활용한 허위 의료 정보 확산과 플랫폼 책임 문제가 쟁점으로 보인다.",
+      "tags": [
+        "youtube",
+        "ai",
+        "misinformation"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
+      "url": "https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-06T05:32:55+09:00",
+      "snippet": "Mistral의 Vibe 는 기존 Le Chat을 계승해 업무용 AI 채팅 어시스턴트와 코딩 에이전트를 하나로 통합한 제품임 Le Chat의 대화, 설정, 요금제는 그대로 이어짐 팀의 지식과 도구를 활용해 장시간 작업을 수행하고, 코드 작성부터 테스트와 배포까지 지원함 코딩 작업에서는 여러 파일에 걸친 기능 을 테스트, 타입, 문서와 함께 만들 수 있음 기존 패턴과 프레임워크에 맞는 테스트를 생성하고 실행함 비동기 에이전트 가 팀이 오프라인인 동안 코드를 작성하고 테스트한 뒤 PR을 열 수 있음 서비스, API, 모듈 간 구조와 팀의 코딩 규칙을 …",
+      "oneLineKo": "Mistral, 대규모 코드베이스용 코딩 에이전트 Vibe 출시",
+      "summaryKo": "Mistral이 기존 Le Chat을 계승해 AI 채팅 어시스턴트와 코딩 에이전트를 통합한 Vibe를 공개했다. Le Chat의 대화, 설정, 요금제가 그대로 이어지며 팀의 지식과 도구를 활용해 장시간 작업을 수행한다. 여러 파일에 걸친 기능을 테스트, 타입, 문서와 함께 생성하고 기존 패턴과 프레임워크에 맞는 테스트를 작성·실행한다. 비동기 에이전트는 팀이 오프라인인 동안 코드를 작성, 테스트하고 PR을 열 수 있다.",
+      "tags": [
+        "mistral",
+        "coding-agent",
+        "llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50773867",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50773867",
+      "publishedAt": "2026-12-05T14:23:49Z",
+      "score": 119,
+      "comments": 48,
+      "oneLineKo": "AI가 주도하는 사기 경제: 설득 지식과 소비자 취약성",
+      "summaryKo": "이 논문은 AI 기술이 사기(스캠) 경제를 어떻게 변화시키는지 다룹니다. 설득 지식(persuasion knowledge)과 소비자 취약성(consumer vulnerability) 관점에서 AI가 사기 수법을 고도화하거나 반대로 소비자 대응력을 강화하는 측면을 논의하는 것으로 보입니다. 본문 내용은 제공되지 않아 제목을 기반으로 한 범위에서만 서술합니다.",
+      "tags": [
+        "ai",
+        "scam",
+        "consumer-protection"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38425&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스",
+      "url": "https://news.hada.io/topic?id=38425&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38425&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-06T01:32:51+09:00",
+      "snippet": "Freehand 는 작업 방식과 도구 사용, 메모리 관리를 모델이 직접 결정하게 하는 범용 에이전트 하네스로, 최상위 모델 평가에서 개발사 공식 하네스보다 높은 점수와 낮은 비용을 기록함 5개 영역, 3개 최상위 모델 계열의 11개 평가 설정 모두에서 공식 하네스인 Codex, Claude Code, Gemini CLI보다 점수가 높았으며, 평균 5.1점 향상과 비용 49% 절감 을 달성함 통제된 조건에서 나란히 재실행한 비교에서도 평균 실행 시간이 가장 짧았으며, 다른 하네스는 각각 17~62% 더 오래 걸림 기존 하네스는 모델이 작업을 보기 전에 프롬프트로 …",
+      "oneLineKo": "모델에 작업 판단 맡기는 범용 에이전트 하네스 Freehand 공개",
+      "summaryKo": "Freehand는 셸과 메모리만 제공하고 작업 방식, 도구 사용, 메모리 관리를 모델이 직접 결정하도록 설계된 범용 에이전트 하네스이다. 5개 영역, 3개 최상위 모델 계열의 11개 평가 설정 모두에서 Codex, Claude Code, Gemini CLI 같은 공식 하네스보다 평균 5.1점 높은 점수와 49% 낮은 비용을 기록했다. 통제된 비교에서도 실행 시간이 가장 짧았으며, 다른 하네스들은 17~62% 더 오래 걸렸다. 기존 하네스가 프롬프트로 작업을 미리 규정하는 방식과 달리, 모델 자율성을 극대화한 접근이 더 나은 성능을 보였다.",
+      "tags": [
+        "ai-agent",
+        "llm",
+        "devtools"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50772169",
+      "title": "Your Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50772169",
+      "publishedAt": "2026-12-05T10:41:53Z",
+      "score": 1060,
+      "comments": 445,
+      "snippet": "Your attention costs $100k | Tornike Onoprishvili Skip to content Home Projects Research Blogs ← All posts December 5, 2026 Your attention costs $100k If you use X, chances are you’ve seen each of these posts at the top of your feed at some point. Four recent AI launches on X: TypeSafe AI (Jev) , Tavus (Griffin) , Tacit , and Truffle . Screenshots from doomers.ai . It looks like someone built a great demo and went viral on their own. In reality, they paid Doomers AI $100,000 (actually $200,000 now) to organize it. All four of these are listed on Doomers AI’s homepage as their client launches. What it costs When TypeSafe AI announced an $870M raise in October 2026, a Hacker News commenter ( cootsnuck ) pointed out that Doomers AI ran the Jev launch and linked to their agency pricing guide, noting that TypeSafe paid at least $100K for the “organic” buzz. Comment by cootsnuck on Hacker News (Oct 10, 2026) linking to Doomers AI's case study and pricing guide. I dug into this, and it seems very real. You can just buy your way to the top of everyone else’s feed. There is no magic sauce. The magic sauce is cold, hard cash. If you open that same pricing guide on doomers.ai today, the starting price has doubled. It now says: “Doomers AI launches start at $200,000 and are scoped to the announcement.” From doomers.ai/guides/ai-marketing-agency (captured Dec 5, 2026). Their B2B creator rates guide lists the going rates. Technical creators on X charge $40 to $50 per thousand views: $250 to $5,000 per post for 10K to 50K followers, $500 to $5,000+ for 50K to 250K, and $2,000 to $10,000+ above 250K. Published X creator rate benchmarks from doomers.ai/guides/b2b-creator-rates . On the TypeSafe AI launch page , Doomers AI says they seeded the post to 80 to 100 accounts in the first hour. At a few hundred to a few thousand dollars a post, plus the agency fee and a produced video, you reach $100K or $200K fast. How the launch works Tech buyers pay for X Premium to hide ads, and small accounts get almost no reach on their own (I saw this firsthand when crossposting from fresh accounts brought in almost zero clicks ). Agencies like Doomers AI get around both by paying accounts your buyers already follow. From their launch page and playbook , here is what happens: Pick a claim people will react to. Two weeks before launch, they boil the product down to one checkable claim: a benchmark, a speed multiplier, or a founder credential (like “co-invented ChatGPT”). Book a creator list. They pick accounts by median views and audience fit instead of follower count. The client can strike anyone from the list before anyone is briefed. Brief different angles. Each creator writes their own post from a separate angle so it doesn’t look copy-pasted and get muted. Doomers AI’s FAQ says every paid post carries X’s Paid Partnership label. Compress launch day into one hour. The founder posts first from their personal account, usually with a 2+ minute demo video. Fifteen minutes later, W",
+      "oneLineKo": "AI 스타트업, X 바이럴 런칭에 10만~20만 달러 지불",
+      "summaryKo": "AI 스타트업들이 X(트위터)에서 자연스러운 바이럴처럼 보이는 제품 런칭 게시물을 위해 Doomers AI 같은 에이전시에 10만~20만 달러를 지불하는 실태가 드러났다. 에이전시는 런칭 한 시간 내 80~100개 계정을 섭외해 각기 다른 각도로 게시물을 작성하게 하고, 유료 파트너십 라벨을 부착한다. 기술 크리에이터들의 게시물 단가는 팔로워 규모에 따라 수백~1만 달러 이상으로, 이를 합산하면 쉽게 10만 달러를 넘긴다. X Premium 가입으로 광고를 숨길 수 있어 이런 유료 바이럴 전략이 더욱 효과적으로 작동한다.",
+      "tags": [
+        "marketing",
+        "social-media",
+        "startup"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38423&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Make Me a Million-Bench: AI가 현실에서 회사를 만드는 벤치마크",
+      "url": "https://news.hada.io/topic?id=38423&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38423&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-06T00:35:15+09:00",
+      "snippet": "Andon Labs가 AI 모델 3종에 각각 5개 사업을 맡기고, 사업당 초기 자금 1,000달러로 77시간 동안 실제 고객에게 판매해 이익을 극대화 하도록 평가함 15개 사업 모두 적자였으며, GPT-6.2 Astra는 매출 없이 지출을 최소화해 손실이 가장 적었고 Claude Fable 5.2는 11건을 판매해 약 698달러의 매출을 올림 모델들은 제품 개발과 주문 이행까지 수행했지만, 고객 확보 비용과 전환율, 위험 감수 성향, 지시를 해석하는 방식에서 큰 차이를 보임 유료 주문 12건은 모두 이행됐으나, 모델당 사업이 5개뿐이고 평가 기간이 짧아 장기 수익성 …",
+      "oneLineKo": "AI 모델에 창업 맡겨 수익성 평가한 벤치마크 결과",
+      "summaryKo": "Andon Labs가 AI 모델 3종에 각각 5개 사업, 사업당 1,000달러 초기 자금을 주고 77시간 동안 실제 고객에게 판매해 이익을 극대화하도록 평가했다. 15개 사업 모두 적자를 기록했으며, GPT-6.2 Astra는 지출을 최소화해 손실이 가장 적었고 Claude Fable 5.2는 11건 판매로 약 698달러 매출을 올렸다. 모델들은 제품 개발부터 주문 이행까지 수행했지만 고객 확보 비용, 전환율, 위험 감수 성향에서 큰 차이를 보였다. 다만 모델당 사업 수가 적고 평가 기간이 짧아 장기 수익성 판단에는 한계가 있다.",
+      "tags": [
+        "ai",
+        "benchmark",
+        "llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50775641",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50775641",
+      "publishedAt": "2026-12-05T17:22:31Z",
+      "score": 933,
+      "comments": 676,
+      "snippet": "<a href=\"https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...</a>",
+      "oneLineKo": "Anthropic·OpenAI, 암호학 발전 관련 공동성명 발표",
+      "summaryKo": "Anthropic과 OpenAI가 최근 암호학 분야의 발전에 관한 공동 성명을 발표했다. 두 회사는 각각 자사 블로그를 통해 동일한 내용의 성명을 게재했다. 본문 세부 내용은 제공되지 않아 구체적인 기술적 논의 내용은 확인할 수 없다.",
+      "tags": [
+        "cryptography",
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38442&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "P-256은 아마도 안전하지 않을 것이다",
+      "url": "https://news.hada.io/topic?id=38442&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38442&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-06T10:33:31+09:00",
+      "snippet": "P-256의 보안 강도가 기대했던 128비트보다 크게 낮을 가능성 이 있지만, 이를 설명하는 공개 논문은 없으며 현재 근거는 암시와 간접 전언에 머물러 있음 OpenAI의 암호 해독 관련 연구 자제 지시 보도와 주요 기업의 공동 성명이 이어지면서, 양자컴퓨터뿐 아니라 AI를 활용한 고전적 공격 에 대한 우려가 커짐 암호학적 ‘해독’은 실용적인 키 탈취와 같지 않음 . 공격 연산량이 크게 줄어도 여전히 실행하기 어려울 수 있으며, 실제 공격 비용과 필요한 조건은 알려지지 않음 Curve25519와 다른 ECC 기법까지 영향을 받는지 도 불분명하 …",
+      "oneLineKo": "P-256 타원곡선 암호, 보안 강도 저하 우려 제기",
+      "summaryKo": "P-256 타원곡선 암호의 실제 보안 강도가 기대했던 128비트보다 낮을 수 있다는 우려가 제기되고 있으나, 이를 입증하는 공개 논문은 없고 근거는 암시와 간접 전언 수준에 머물러 있다. OpenAI의 암호 해독 연구 자제 지시 보도와 주요 기업들의 공동 성명으로 양자컴퓨터뿐 아니라 AI를 활용한 고전적 공격에 대한 경계가 커지고 있다. 다만 암호학적 해독과 실제 키 탈취는 다른 문제이며, 공격 비용과 필요 조건은 아직 불명확하다. Curve25519 등 다른 ECC 기법도 영향을 받는지 여부 역시 밝혀지지 않았다.",
+      "tags": [
+        "cryptography",
+        "ecc",
+        "security"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50772977",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50772977",
+      "publishedAt": "2026-12-05T12:51:07Z",
+      "score": 561,
+      "comments": 287,
+      "snippet": "<a href=\"https:&#x2F;&#x2F;www.undeadly.org&#x2F;cgi?action=article;sid=20261205121940\" rel=\"nofollow\">https:&#x2F;&#x2F;www.undeadly.org&#x2F;cgi?action=article;sid=202612051219...</a><p><a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261205154533&#x2F;https:&#x2F;&#x2F;www.undeadly.org&#x2F;cgi?action=article;sid=20261205121940\" rel=\"nofollow\">https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261205154533&#x2F;https:&#x2F;&#x2F;www.undea...</a>",
+      "oneLineKo": "OpenSSH, 기본 키 타입 ECDSA NISTP384로 전환",
+      "summaryKo": "OpenSSH의 커밋에서 기본적으로 생성되는 키 타입을 ECDSA NISTP384로 변경한다는 내용이 확인됩니다. 이는 ssh-keygen 등에서 별도 옵션 없이 키를 생성할 때 적용되는 기본값 변경으로 보입니다. 제공된 본문에는 관련 기사 링크만 포함되어 있어 구체적인 배경이나 사유는 확인되지 않습니다.",
+      "tags": [
+        "openssh",
+        "ecdsa",
+        "cryptography"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50777628",
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50777628",
+      "publishedAt": "2026-12-05T20:43:01Z",
+      "score": 303,
+      "comments": 200,
+      "snippet": "Anthropic is not living up to its ideals — LessWrong x This website requires javascript to properly function. Consider activating javascript to get access to all site functionality. LESSWRONG LW Login AI Community Frontpage 573 Anthropic is not living up to its ideals by So8res 19th Nov 2026 Linkpost for so8res.substack.com 7 min read 71 573 I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comms is slimy; and about what it might look like if they were living up to their own ideals. It includes embedded video clips to drive the point home, and I don't know how to add those here, so I'll mostly leave this as a linkpost. Below are some excerpts around the main arguments: Leaders of AI companies regularly acknowledge a sizable chance that superintelligent machines would destroy humanity. Their excuse for pursuing it anyway is that while they can’t stop the train , they can race more safely than the competition . Is it moral to build a technology that threatens everyone’s life, if you think you can do the job safer than the competition? Does it change the moral equation if you get paid billions of dollars along the way? I don’t have a confident answer about what the right thing to do is under these dire circumstances. But I am confident of this: if you wish to take the responsibility of building superintelligence onto your own shoulders, it comes with an even greater responsibility to do everything in your power to change the circumstances. [...] When asked by Anderson Cooper in September, “Do you earnestly believe that AI could kill all humans?”, Dario changed the topic to insisting that Jacob Coxon (who had recently resigned) wasn’t primarily expressing concerns about Dario’s organization (a claim disavowed by Coxon almost immediately). The closest Dario comes to answering Anderson’s question is to claim that the “chance that things go wrong” is “not all that high”, which seems to fly in the face of Dario’s statements elsewhere . [...] Imagine that, when Anderson Cooper asked “Do you earnestly believe that AI could kill all humans?”, Dario answered: Yes. Yes, I’ve been trying to raise the alarm about this for a decade, and I’m relieved that people are finally listening. I think that AI could bring some great benefits if we navigate it well, but if we navigate it poorly then it really does risk killing every human on the planet. I feel like we’re kind of trapped in a race here, where we at Anthropic think we can do it more safely than our other competitors, both domestic and abroad. But it’s an insane race, because we’re taking on an incredible amount of risk. We’re taking on far, far more risk than NASA takes on for a crewed shuttle flight, except instead of risking seven volunteers, we’re risking the entirety of humanity. [...] Here’s Dario’s testimony to congress on existential risks: However, the abstract and distant nature of long-term risks makes the",
+      "oneLineKo": "\"Anthropic, AI안전 수사와 실제 행동 사이 괴리 비판\"",
+      "summaryKo": "이 글은 Anthropic의 리더십이 초지능 AI의 인류 멸종 위험을 공개적으로 인정하면서도, 경쟁에서 이기기 위해 개발을 계속하는 모순을 지적한다. 저자는 Dario Amodei가 Anderson Cooper와의 인터뷰에서 위험성에 대한 질문을 회피한 사례를 들며 Anthropic의 커뮤니케이션 방식을 비판한다. 또한 회사가 스스로 내세운 안전 원칙에 진정으로 부합하려면 어떤 모습이어야 하는지에 대한 대안적 답변 예시를 제시한다. 전반적으로 AI 기업의 공언과 실제 행동 사이의 괴리, 그리고 그에 따른 윤리적 책임 문제를 다루고 있다.",
+      "tags": [
+        "ai-safety",
+        "anthropic",
+        "ai-ethics"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50778105",
+      "title": "RSS Still Works",
+      "url": "https://toolbox.rss.here.now/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50778105",
+      "publishedAt": "2026-12-05T21:37:19Z",
+      "score": 261,
+      "comments": 89,
+      "snippet": "The RSS Universe — Readers, Tools & Standards RSS Universe Updated Dec 5, 2026 Contents Dark RSS still works. Here's what's out there. A running list of RSS readers, feed generators, monitoring tools, directories, and standards. Short descriptions, pricing notes, and direct links to help you find something useful. 152 apps & tools 14 categories 100% links verified live A living directory, independently maintained. Updated Dec 5, 2026. Contents Close contents What's new Web & hosted readers Self-hosted readers Desktop & mobile readers Podcast readers Feed generation & conversion Monitoring & alerts Social cross-posting Search & discovery Standards & formats Libraries, APIs & dev tools Browser extensions Curated lists & directories Read-it-later Mastodon & fediverse A practical index, not a ranking. Every entry earned its place. What's new 1 addition in the Dec 5, 2026 update — click through to the entry. 1 addition &middot; Dec 5, 2026 Lede Desktop & mobile readers Dec 5 01 Web & hosted readers Nothing to install — read in the browser, sync everywhere. Feedly SaaS free tier The biggest hosted reader. Clean, fast, and AI-assisted (Leo) for monitoring and research. Free up to 100 sources. feedly.com Inoreader SaaS free tier The power-user pick: rules, keyword alerts, global full-text search, and newsletter-to-RSS. Free tier supports up to 150 sources. inoreader.com NewsBlur open source Hosted reader with social layers: train your feed with a learning filter, share stories, and read the original site view. newsblur.com Feedbin open source paid A fast, calm, well-designed paid reader ($5/mo). Bonus: it mints an email address that turns newsletters into RSS. feedbin.com BazQux paid Quiet, fast, reliable hosted reader with RSS/Atom/JSON feed support, comments, and full-text extraction. bazqux.com The Old Reader free tier Google Reader's spiritual heir: folders, star, share, and a social following model without the algorithm. theoldreader.com Birchfeed SaaS paid New sync service (Aug 2026) that speaks Google Reader, FreshRSS and Fever, so the app you already use just keeps working — plus a keyboard-first web reader, automations, and newsletter-to-RSS. 14-day trial, then $29–39/yr. birchfeed.app Readwise Reader SaaS paid Read-later and RSS in one app, with serious highlighting, search, and AI note-taking on top of your feeds. readwise.io/read Folo paid AI-native reader from the RSSNext crew, built to pair with RSSHub. Roughly $1/mo — an \"info aquarium\" of one stream. folo.is Glanced SaaS free tier Newer cross-platform reader (web, desktop, iOS, Android) that pulls feeds, newsletters and podcasts into one library, with AI summaries and duplicate-story merging. glanced.io CommaFeed open source free tier Lightweight Google Reader-style reader — use the hosted instance or run it yourself with Docker. commafeed.com Syndicator free Ranked daily-sweep reader: groups repeated stories, learns from what you open, and installs as a PWA. Your public profile doubles a",
+      "oneLineKo": "RSS 리더·도구 152종을 정리한 온라인 디렉토리",
+      "summaryKo": "이 글은 'RSS는 여전히 유효하다'는 주제로 RSS 생태계 전반을 정리한 디렉토리 사이트를 소개한다. 웹·호스티드 리더, 셀프호스팅 리더, 데스크톱/모바일 앱, 팟캐스트 리더, 피드 생성·변환 도구, 모니터링, 표준 등 14개 카테고리에 걸쳐 152개의 앱과 툴을 검증된 링크와 함께 수록했다. Feedly, Inoreader, NewsBlur, Feedbin, BazQux 등 주요 서비스의 특징과 가격 정보를 간략히 비교해준다. 지속적으로 업데이트되는 독립 운영 목록으로, 최근에는 Birchfeed, Glanced 등 신규 서비스도 추가됐다.",
+      "tags": [
+        "rss",
+        "feed-reader",
+        "self-hosting"
+      ]
+    }
+  ]
+}
