@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T02:58:50.407Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38505&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: Hue – 지난번 얘기를 기억하고 먼저 안부를 묻는 AI 친구 (iOS)",
+      "url": "https://news.hada.io/topic?id=38505&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38505&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-07T10:10:09+09:00",
+      "snippet": "혼자 만든 iOS 앱 Hue를 소개합니다. ChatGPT나 Claude에 고민을 말할 때마다 \"저는 디자이너고요, 지금 회사는…\"부터 다시 설명하는 게 지쳤습니다. 친구라면 지난번 얘기를 기억하잖아요. 그래서 기억하는 쪽을 제품의 중심에 뒀습니다. 뭐가 다른가 대화에서 나에 대한 것(하는 일, 요즘 고민, 가까운 사람, 다가오는 일정)을 기억해 두고 다음 대화에서 이어 갑니다 먼저 말을 겁니다. \"내일 면접\"이라고 했으면 다음 날 \"면접 어땠어?\" 하고 먼저 물어봅니다 기억은 'Hue가 아는 나' 화면에서 직접 보고·고치고·지울 수 있습니다. …",
+      "oneLineKo": "대화 기억하고 먼저 안부 묻는 AI 친구 iOS 앱 출시",
+      "summaryKo": "개발자가 1인 개발한 iOS 앱 'Hue'는 사용자와의 대화 내용을 기억하여 매번 상황을 다시 설명할 필요가 없도록 만든 AI 친구 앱이다. 사용자가 언급한 일정이나 고민을 기억했다가 다음 대화에서 먼저 안부를 묻는 것이 특징이며, 예를 들어 면접 일정을 말하면 다음 날 결과를 먼저 물어본다. 기억된 정보는 'Hue가 아는 나' 화면에서 직접 확인, 수정, 삭제할 수 있다.",
+      "tags": [
+        "ios",
+        "llm",
+        "chatbot"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50783703",
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50783703",
+      "publishedAt": "2026-12-06T13:36:11Z",
+      "score": 775,
+      "comments": 283,
+      "snippet": "LLM UI Smells · GitHub Skip to content --> Search Gists Search Gists All gists Back to GitHub Sign in Sign up Sign in Sign up You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Instantly share code, notes, and snippets. birep / LLM_UI_SMELLS.md Last active December 7, 2026 02:57 Show Gist options Download ZIP Star 473 ( 473 ) You must be signed in to star a gist Fork 45 ( 45 ) You must be signed in to fork a gist Embed Select an option Embed Embed this gist in your website. Share Copy sharable link for this gist. Clone via HTTPS Clone using the web URL. No results found Learn more about clone URLs Clone this repository at <script src=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb.js\"></script> Save birep/bb865b2799d3f86d55fde62d7911afbb to your computer and use it in GitHub Desktop. Code Revisions 7 Stars 473 Forks 45 Embed Select an option Embed Embed this gist in your website. Share Copy sharable link for this gist. Clone via HTTPS Clone using the web URL. No results found Learn more about clone URLs Clone this repository at <script src=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb.js\"></script> Save birep/bb865b2799d3f86d55fde62d7911afbb to your computer and use it in GitHub Desktop. Download ZIP LLM UI Smells Raw LLM_UI_SMELLS.md LLM UI Smells & How to Avoid Them \"The worst thing you can have in cinema is an unmotivated camera move. If you're panning across a scene, you better be following something moving through it, and that thing must have importance to the story. Otherwise, it's just 'Look at me, I'm a director' bullshit. A dolly-zoom that doesn't convey vertigo is just a director showing off a trick.\" The exact same sickness has infected AI-generated software. LLMs constantly inject the digital equivalent of unmotivated camera moves: scroll parallax for the sake of parallax, ambient glowing purple orbs, glassmorphism blur filters, and gratuitous metadata eyebrows. This guide outlines why models generate UI slop, catalogues the loudest smells, and provides practical rules for building restrained, human-grade interfaces. 1. The Core Philosophy: The Motivated Move In filmmaking, camera placement, lighting, and movement exist solely to serve the narrative and orient the audience. In UI/UX design, visual flourish and layout exist solely to orient the user, communicate state, and reduce cognitive friction . Slop: Adding an animated gradient border, a glowing backdrop blur, a pulsing green dot, and a monospace eyebrow because \"it looks like modern software.\" Craft: Asking, \"Does this flourish communicate a state change or guide attention to a high-priority action?\" If the answer is no, it is unmotivated. Cut it. If an element does not help a user understand what the tool does, where they are, or what action to",
+      "oneLineKo": "LLM이 만드는 UI 남용 패턴과 개선법 정리",
+      "summaryKo": "이 글은 LLM이 생성하는 UI 디자인에서 흔히 나타나는 과도한 장식 요소(그라데이션, 글래스모피즘, 불필요한 패럴랙스 등)를 영화 연출의 '동기 없는 카메라 움직임' 비유로 설명한다. 저자는 이러한 'UI 스멜'이 왜 발생하는지 분석하고, 이를 피하기 위한 실용적인 규칙을 제시한다. 핵심 원칙은 모든 시각적 장식이 사용자에게 상태 변화나 중요한 행동을 전달하는 데 기여해야 한다는 것이다.",
+      "tags": [
+        "ui-ux",
+        "llm",
+        "design"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38499&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Peat - Kubernetes에서 직접 운영하는 서버리스 Postgres, Neon 포크",
+      "url": "https://news.hada.io/topic?id=38499&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38499&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-07T09:40:02+09:00",
+      "snippet": "Neon의 오픈소스 스토리지 엔진 을 기반으로 PostgreSQL 18과 19를 지원하며, 자체 Kubernetes 클러스터에 배포할 수 있음 기존 PostgreSQL에 브랜치와 자동 중지 기능을 붙이려고 하면 여러 구성 요소를 따로 관리해야 했음. Neon은 하나의 스토리지 계층에서 이 기능들을 제공 하지만, 공개 저장소에 새 PostgreSQL 버전이 반영되지 않아 Peat로 포크함 컴퓨팅과 저장소를 분리 해 사용하지 않는 DB는 데이터를 보존한 채 컴퓨팅을 중지하고, 다음 연결이 들어오면 수 초 안에 다시 시작함 전체 데이터를 복사하지 않고 DB 브랜치 를 만들 …",
+      "oneLineKo": "Neon 포크한 서버리스 Postgres 'Peat', K8s 직접 운영 지원",
+      "summaryKo": "Peat는 Neon의 오픈소스 스토리지 엔진을 기반으로 만들어진 서버리스 PostgreSQL로, PostgreSQL 18과 19를 지원하며 자체 Kubernetes 클러스터에 배포할 수 있다. Neon 공개 저장소에 새 버전이 반영되지 않아 별도로 포크되었으며, 컴퓨팅과 스토리지를 분리해 미사용 DB는 데이터를 보존한 채 컴퓨팅만 중지하고 재연결 시 수 초 내 재시작한다. 전체 데이터 복사 없이 DB 브랜치 생성 기능도 제공한다.",
+      "tags": [
+        "postgresql",
+        "kubernetes",
+        "serverless"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50788769",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50788769",
+      "publishedAt": "2026-12-06T22:53:09Z",
+      "score": 168,
+      "comments": 41,
+      "snippet": "game00dev on X: \"by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted). We are literally the product. Insane. $ANT 🤯\" / X Post Log in Sign up Post Log in Sign up game00dev on X: \"by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted). We are literally the product. Insane. $ANT 🤯\" Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people game00dev @ game00dev Follow Sec engineer by day What’s happening Show more Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp. game00dev @game00dev by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted). We are literally the product. Insane. $ANT 🤯 View media View media View media 10:49 PM · Dec 6, 2026 · 2,439 Views 2 12 22 3 Anthropic ANT $126.00 +4.10%",
+      "oneLineKo": "Claude Code, 사용자 토큰으로 피드백 초안 작성 논란",
+      "summaryKo": "한 X(트위터) 이용자가 Claude Code가 기본 설정상 사용자 동의 없이 본인 토큰을 소모해 Anthropic에 보낼 피드백 초안을 작성한다고 주장했습니다. 해당 게시물은 이를 두고 사용자가 '제품' 그 자체로 취급되고 있다며 비판했습니다. 이는 트위터 게시물 기반 주장으로, Anthropic 측의 공식 확인은 포함되어 있지 않습니다.",
+      "tags": [
+        "claude-code",
+        "anthropic",
+        "llm"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38506&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI에 전력투구하는 기업들은 어떻게 일하는가",
+      "url": "https://news.hada.io/topic?id=38506&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38506&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-07T10:20:02+09:00",
+      "snippet": "Crazy Agent Scale 행사에서 에이전트를 대규모로 활용하는 다섯 팀이 개발 오케스트레이션, 전사 업무 처리, 내부 도구 제작, 조직 재설계, 운영 시스템의 자동 수정 사례 를 공유함 Intent와 Junior 는 에이전트가 반복적으로 상태를 확인하는 대신 조치가 필요한 이벤트가 생길 때 깨어나도록 설계하며, 핵심 작업 흐름은 프롬프트보다 코드로 통제함 소규모 팀의 자체 도구 개발 은 기존 SaaS를 대체하는 수준으로 확장됨. Shawn Wang의 팀은 연 4만 달러짜리 도구를 대체하는 경진대회를 열어 소프트웨어를 직접 소유하게 됨 Amp 는 창업 …",
+      "oneLineKo": "AI 에이전트 대규모 활용 기업들의 실전 운영 사례 공유",
+      "summaryKo": "Crazy Agent Scale 행사에서 에이전트를 대규모로 활용하는 다섯 팀이 개발 오케스트레이션, 전사 업무 처리, 내부 도구 제작, 조직 재설계, 운영 시스템 자동 수정 사례를 공유했다. Intent와 Junior 팀은 에이전트가 상태를 반복 확인하는 대신 이벤트 기반으로 깨어나도록 설계하고, 핵심 워크플로우는 프롬프트가 아닌 코드로 통제한다. 소규모 팀들은 기존 SaaS를 대체할 수준의 자체 도구를 개발했으며, Shawn Wang의 팀은 연 4만 달러짜리 도구를 대체하는 경진대회를 통해 소프트웨어를 직접 소유하게 되었다.",
+      "tags": [
+        "ai-agent",
+        "automation",
+        "devtools"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50787397",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50787397",
+      "publishedAt": "2026-12-06T20:29:13Z",
+      "score": 167,
+      "comments": 143,
+      "oneLineKo": "NSA, AI 기반 암호화 연구 제한 검토",
+      "summaryKo": "미국 국가안보국(NSA)이 AI를 활용한 암호화 관련 작업에 대해 제한을 두는 방안을 검토 중인 것으로 전해졌다. Reuters 보도에 따르면 이는 AI 기술이 암호화 연구 및 보안 분야에 미치는 영향과 관련된 조치로 보인다. 구체적인 제한 범위나 시행 시점 등 세부 내용은 아직 공개되지 않았다.",
+      "tags": [
+        "nsa",
+        "cryptography",
+        "ai-policy"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38503&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "늘 일에서 벗어나지 못하는 삶: AI 시대에 20대 창업자로 산다는 것",
+      "url": "https://news.hada.io/topic?id=38503&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38503&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-07T10:05:02+09:00",
+      "snippet": "Gumloop, Applied Compute, Reducto의 20대 창업자들은 AI의 기회가 닫히기 전에 움직여야 한다는 압박 속에서 회사를 운영함. 기술이 개발 속도와 사업 범위를 넓혀주는 만큼 경쟁자도 빠르게 늘어남 기업 고객을 만날 때는 젊음과 AI에 대한 익숙함 이 강점으로 작용함. 기존 기업의 임원들은 빠른 실행력과 새로운 아이디어를 기대하며, Gumloop는 고객이 오전에 요청한 기능을 당일 오후에 배포하기도 함 일은 거의 모든 깨어 있는 시간을 차지하지만, 세 창업자는 자신의 몰입과 직원의 근무 의무를 구분 함. 정해진 장시간 근무보다 결과를 중시하고, 가족이나 경제적 책임 때문에 자신과 같은 생활을 할 수 없는 직원의 상황을 인정함 …",
+      "oneLineKo": "AI 시대 20대 창업자들의 '올인' 창업 생존기",
+      "summaryKo": "Gumloop, Applied Compute, Reducto 등 AI 스타트업을 이끄는 20대 창업자들은 AI 기회가 닫히기 전에 빠르게 움직여야 한다는 압박 속에 거의 모든 시간을 일에 쏟고 있다. 젊음과 AI에 대한 친숙함은 기업 고객을 상대할 때 강점으로 작용하며, 빠른 실행력을 바탕으로 당일 요청-당일 배포 같은 속도를 보여준다. 다만 이들은 자신의 몰입과 직원의 근무 의무를 구분해, 결과 중심 평가를 지향하고 직원 개개인의 상황을 존중하는 태도를 보인다.",
+      "tags": [
+        "startup",
+        "ai",
+        "founder"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50784883",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50784883",
+      "publishedAt": "2026-12-06T16:04:41Z",
+      "score": 802,
+      "comments": 295,
+      "oneLineKo": "오픈소스 모델을 수학자용 신뢰 가능한 연구 보조로 개발",
+      "summaryKo": "Tencent AI가 수학자들을 위한 신뢰할 수 있는 연구 보조 도구로서 오픈소스 모델을 개발하는 연구를 소개했습니다. 제목 외 본문 정보가 제공되지 않아 구체적인 모델 구조나 성능 지표는 확인할 수 없습니다. HyMath라는 프로젝트명을 통해 수학 분야 특화 AI 연구임을 짐작할 수 있습니다.",
+      "tags": [
+        "llm",
+        "open-source",
+        "mathematics"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38502&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AWS, AI 에이전트를 위한 로컬 자격 증명 데몬 공개",
+      "url": "https://news.hada.io/topic?id=38502&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38502&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-07T10:00:03+09:00",
+      "snippet": "AWS Credential Daemon( credsd ) 은 개발자 기기에서 실행되는 오픈소스 데몬 AI 에이전트와 로컬 도구가 AWS API를 호출할 때 로컬 소켓으로 임시 AWS 자격 증명 을 받아 사용함 AWS CLI와 SDK 는 프로필의 credential_process 를 통해 필요한 자격 증명을 가져옴. 기존 프로필을 이용하는 애플리케이션은 코드를 바꾸지 않고 연결 가능 장기 키와 로그인 정보는 macOS 키체인이나 Linux의 TPM 등 기기의 키 저장소를 이용해 암호화 하며, AWS API를 호출하는 프로세스에는 만료되는 임시 자격 증명만 전달 aws login , IAM Identity Center, …",
+      "oneLineKo": "AWS, 임시 자격증명 제공하는 오픈소스 로컬 데몬 공개",
+      "summaryKo": "AWS가 개발자 기기에서 실행되는 오픈소스 데몬 credsd를 공개했다. AI 에이전트와 로컬 도구가 AWS API 호출 시 로컬 소켓을 통해 임시 AWS 자격 증명을 받아 사용할 수 있으며, AWS CLI/SDK는 프로필의 credential_process로 이를 연동해 기존 코드 수정 없이 사용 가능하다. 장기 키와 로그인 정보는 macOS 키체인, Linux TPM 등 기기의 보안 저장소에 암호화되어 보관되고, 실제 API 호출 프로세스에는 만료되는 임시 자격 증명만 전달된다.",
+      "tags": [
+        "aws",
+        "credentials",
+        "ai-agent"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50779419",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50779419",
+      "publishedAt": "2026-12-06T00:06:28Z",
+      "score": 576,
+      "comments": 178,
+      "snippet": "The bitter lesson for agent memory - Hatchery Hatchery Blog Introduction A survey of memory systems Encoding experience Consolidating experience Retrieving experience Summary Experimental setup Memory system Benchmarks Results Agentic search beats specialised systems Agentic search scales with intelligence Dreaming adds no gain over logs on strong models Discussion Deferring compression until query time Maximising the epistemic value of search Conclusion Hatchery Home Docs Blog Console 2 Dec 2026 · Arjun Kumar The bitter lesson for agent memory Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence. Time is a river which sweeps me along, but I am the river. Jorge Luis Borges, A New Refutation of Time In Christopher Nolan's Memento , Leonard Shelby is set upon a seemingly impossible task. To find the man who killed his wife, despite the anterograde amnesia caused by a blow to his head. To maintain context with a memory that resets every so often, he uses polaroids, notes and tattoos. This reminds me of how we do agent memory. Models have anterograde amnesia. They can't form long term memories, and their state of the world is frozen to a training cutoff. To maintain context across sessions, we engineer memory systems that encode and retrieve information from the past. But how much engineering does a memory system need? Richard Sutton famously stated in The Bitter Lesson that general methods such as search and learning outperform systems built with human domain knowledge. We found this to be the case with agent memory. Allowing an agent to run SQL queries and search over its own event log beats or matches specialised memory systems in all major memory benchmarks and scales with model intelligence. We argue that memory systems lose valuable task-relevant information during compression. In contrast, agentic search over an event log defers compression until query time. We propose a design for memory systems that aims to maximise the epistemic value of searching past events, using a hierarchy of derived views over an immutable event log. A survey of memory systems Anthropic recently described memory as knowledge an agent gains from experience and retains between sessions. Information theory offers us a sharper lens: memory is information from the past that reduces uncertainty in the future. A memory system is what encodes , consolidates , and retrieves that information. past now future ground truth without memory high uncertainty with memory low uncertainty With memory, plausible futures narrow around ground truth; without it, they spread into a wide cone. Decades of research from cognitive neuroscience give us a systematic framework to understand memory systems: encoding, consolidating, and retrieving experience. agent acts Encoding experience → store Consolidation store → better store Retrieval store → context Memory systems encode, consolidate, and retrieve experience in a continuous cycle.",
+      "oneLineKo": "에이전트 메모리, 요약보다 원본 로그 검색이 SOTA",
+      "summaryKo": "에이전트 메모리 시스템 연구에서, 특화된 메모리 시스템 대신 에이전트가 자신의 이벤트 로그에 직접 SQL 쿼리를 날려 검색하게 하는 방식이 주요 메모리 벤치마크에서 동등하거나 더 나은 성능을 보였다. 이는 Richard Sutton의 'The Bitter Lesson'처럼 도메인 지식 기반 설계보다 일반적인 검색·학습 방법이 우월함을 보여준다. 압축을 쿼리 시점까지 지연시키는 'agentic search'가 정보 손실 없이 모델 지능 향상에 따라 함께 확장되는 것으로 나타났다. 저자들은 불변 이벤트 로그 위에 계층적 파생 뷰를 두는 메모리 시스템 설계를 제안한다.",
+      "tags": [
+        "agent-memory",
+        "llm",
+        "information-retrieval"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38498&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "[AI 코딩] 안티그래비티 오류 7가지, 로그인 안됨과 권한 거부 해결",
+      "url": "https://news.hada.io/topic?id=38498&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38498&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-07T09:33:01+09:00",
+      "snippet": "안티그래비티 CLI 를 스크립트에서 -p 로 돌렸을 때 파일 쓰기가 거부됐는데도 종료 코드가 0 이라 성공으로 읽은 적 있으신가요? 2026-09-29 에 macOS arm64 와 agy 1.2.13 으로 오류 7가지를 직접 낸 결과, 권한 거부 문구는 settings.json 에 넣을 키까지 알려 줬지만 같은 실행의 종료 코드는 0 이었습니다. authentication timed out 은 대화형으로 첫 로그인을 해야 풀렸고 requires --effort 는 --effort high 로 풀렸으며 모델 선택 오류는 agy models 로 이름을 확인해 풀렸습니다. 허용 규칙을 /tmp 로 적으면 걸리지 않았고 pwd -P 로 확인한 실제 경로 /private/tmp 로 적어야 걸린다는 macOS 함정도 있었습니다. …",
+      "oneLineKo": "안티그래비티 CLI 오류 7가지 재현과 해결법 정리",
+      "summaryKo": "macOS arm64 환경에서 안티그래비티 CLI(agy 1.2.13)를 사용하며 발생한 7가지 오류를 직접 재현하고 해결 방법을 정리했습니다. 권한 거부 메시지가 떠도 종료 코드가 0으로 나와 스크립트에서 성공으로 오판될 수 있는 문제가 있었습니다. 인증 타임아웃은 대화형 첫 로그인으로, 모델 선택 오류는 agy models 명령으로 해결했으며, macOS에서 /tmp 경로 허용 규칙은 실제 경로인 /private/tmp로 작성해야 한다는 함정도 확인했습니다.",
+      "tags": [
+        "cli",
+        "macos",
+        "ai-coding"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50783316",
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50783316",
+      "publishedAt": "2026-12-06T12:32:50Z",
+      "score": 531,
+      "comments": 423,
+      "snippet": "Local models are good enough now — alec potluri 2026-12-06 Local models are good enough now And they will only get better ai local inference qwen inkling rant I shirked my Claude subscription usage a few months ago when Qwen3.8-27B released. I felt confident to say this because Qwen3.8-27B is the first open weight model that, anecdotally, solves nearly every task I encounter in my problem space. I'm not writing this piece to convince users who refuse to use LLMs for myriad reasons (best click out of this one), but rather for those who use LLMs extensively without regard for who provides their compute. Consider any models that bench better than Qwen3.8-27B. If we are to trust benchmarks as a general measurement of competency (disregard \"benchmaxxing\"...), there are so many more models better than Qwen3.8-27B, and offered at cheaper rates per task. Recently, Inkling 2 Mini released. This one is exciting for me because against my private benchmarks (that I baselined against Qwen3.8), it is a \"good enough\" American model. And since I started this draft, Alibaba released another small MoE model . However, I'm excluding that release as I have not rigorously tested it as of this writing, and based on preliminary benchmarks it well exceeds the \"good enough\" threshold over both Inkling 2 Mini and Qwen3.8-27B. Desirable traits of small \"good enough\" models What do models Inkling 2 Mini and Qwen3.8-27B share in common? Quantized version of them both run on a 24GB graphics card, support image/vision input, and can fit a 8-bit quantized kv-cache (I wouldn't go lower than 8-bit...) which is enough for >200K tokens. Let's underscore the importance of all these properties: Contending with quantization First, quantized versions of these models, and of models in general, experience very little intelligence loss versus their original size. There is a lot of literature on this matter , but generally speaking, dropping below 4-bit is where intelligence starts to fall off. But even the new Inkling 2 Mini model card claims minimal intelligence loss at 3-bit quantization, and I'm weary to state that the 4-bit rule will hold forever. Affordable(*) compute Secondly, a 24GB graphics card is affordable(*). Now, even with hardware prices as they are now, I am not as delusional to say that the everyperson has the capital to purchase a 24GB card. However, if you forgo speed, you can purchase a card in the $1000 range (at time of purchase, my RX 7900 XTX scored well in terms of dollars per gigabyte per watt). You are not going to get an Nvidia card at $1000, but you can get an AMD or Intel card. If you have a gaming rig, and you're willing to forgo gaming, this may be the only purchase you need to get started. You do not need a workstation card, or a rack of cards, to start doing useful work with \"good enough\" local agents. My primary reason for recommending a 24GB graphics card is simply because there is a community of enthusiasts—more like you and I, and not Jeff Geerling —th",
+      "oneLineKo": "로컬 LLM, 이제 실사용 가능한 수준에 도달",
+      "summaryKo": "저자는 Qwen3.8-27B 등장 이후 Claude 구독을 끊을 만큼 로컬 모델의 실용성이 높아졌다고 설명한다. Inkling 2 Mini 등 신규 소형 모델들이 개인 벤치마크에서 '충분히 좋은' 수준을 보이며, 24GB급 그래픽카드에서 양자화와 8-bit KV 캐시를 활용해 200K 토큰 이상의 컨텍스트와 비전 입력까지 지원한다. 4-bit 이하 양자화에서도 지능 손실이 크지 않다는 점과, 고가의 워크스테이션 없이도 게이밍 GPU 한 대로 로컬 에이전트를 운영할 수 있다는 점을 강조한다.",
+      "tags": [
+        "llm",
+        "local-inference",
+        "quantization"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50787332",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50787332",
+      "publishedAt": "2026-12-06T20:21:36Z",
+      "score": 480,
+      "comments": 290,
+      "snippet": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI | The New Republic Skip Navigation The New Republic The New Republic LATEST BREAKING NEWS POLITICS CULTURE MAGAZINE THE TNR BLUE BOOK PODCASTS VIDEO The New Republic The New Republic The New Republic The New Republic The New Republic LATEST BREAKING NEWS POLITICS CULTURE MAGAZINE THE TNR BLUE BOOK PODCASTS VIDEO The New Republic The New Republic The New Republic Breaking News Breaking News from Washington and beyond Most Recent Post Hafiz Rashid / December 3, 2026 / 2:12 p.m. ET Share This Story Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI Commerce Secretary Howard Lutnick reportedly interfered in multiple investigations into Nvidia chip smuggling. Bonnie Cash/UPI/Bloomberg/Getty Images Secretary of Commerce Howard Lutnick stonewalled his own department’s investigators enough that they contacted the FBI. CBS News reports that Lutnick and other senior commerce officials last year repeatedly interfered in the department’s internal investigations into exports of Nvidia chips to China, with one former official telling the news outlet that “cases died inside Commerce.” “We were not empowered to pursue the enforcement of the law to its fullest extent,” the official said. In response, CBS’s sources said the investigators took the unusual step of sending their work to the FBI, with some leads even resulting in cases where Nvidia chips worth billions of dollars were allegedly being smuggled overseas. The Bureau of Industry and Security within the Commerce Department is tasked with making sure sensitive technology is not exported to U.S. enemies, and has the ability to bring administration cases and make criminal referrals. But according to CBS’s sources, Lutnick and Undersecretary Jeffrey Kessler, the head of BIS, held up inquiries into foreign entities suspected of selling chips to China. Even when cases were opened, they reportedly “just went away, and nothing happened,” said an unnamed Commerce employee. Investigations into the company Megaspeed, whose chief executive, Alice Huang, was having an extramarital affair with Nvidia CEO Jensen Huang, were discouraged. Megaspeed ended up buying $13 billion worth of Nvidia servers. In all, “there were 50 or 60 investigations” of Nvidia’s chips going to other companies, one source told the network, but those investigations were “macheted down” after meetings were held with Jensen Huang and Nvidia’s chief counsel, Tim Teter. According to a CBS source, Teter spoke to Kessler several times a day. A spokesperson for Lutnick denied allegations that he interfered in cases, telling CBS that they are “completely false.” Huang denied violating any chip export controls in his testimony to the Senate Banking Committee Thursday but implicated himself several times about lying to his own company and continuing his affair with Megaspeed’s CEO even after learning it was smuggling chips to China and possibly violating U.S. law. If ",
+      "oneLineKo": "상무장관, 엔비디아 수출 수사 방해 의혹…직원들 FBI 제보",
+      "summaryKo": "CBS 보도에 따르면 상무장관 하워드 러트닉과 산업안보국(BIS) 고위 관계자들이 엔비디아 칩의 중국 밀반출 관련 내부 수사를 반복적으로 방해한 것으로 드러났다. 이에 반발한 수사관들은 이례적으로 자체 조사 내용을 FBI에 넘겼으며, 일부는 수십억 달러 규모의 엔비디아 칩 밀수 사건과 연관돼 있었다. 특히 엔비디아 CEO 젠슨 황과 불륜 관계였던 Megaspeed CEO 관련 수사가 무마됐고, 이 회사는 이후 130억 달러 규모의 엔비디아 서버를 구매한 것으로 밝혀졌다. 러트닉 측은 개입 의혹을 전면 부인했다.",
+      "tags": [
+        "nvidia",
+        "export-control",
+        "semiconductor"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50785014",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50785014",
+      "publishedAt": "2026-12-06T16:20:37Z",
+      "score": 439,
+      "comments": 74,
+      "snippet": "Cracking a Cryptogram in Zürich Doga Tekin Resume Projects Blog Loops Fun Resume Projects Blog Loops Fun Cracking the cryptogram in a Zürich law firm's window 06 December 2026 If you ever find yourself at the Höschgasse tram stop in Zürich ( Google Street View link (opens in a new tab) ), you might notice some strange symbols inside the office building next to you. The strange symbols in question, courtesy of Google Street View. If you spend some time looking at these symbols, like I did, you might notice: the symbols are grouped into chunks like words, many symbols repeat across the text, as letters would, and there are even punctuation marks scattered around. This makes it very likely that we are looking at a cryptogram (opens in a new tab) , a type of puzzle where some originally readable text (called the plaintext ) is encrypted via various methods to obtain a seemingly unreadable version of it (called the ciphertext ). I want to walk you through my journey of cracking it and uncovering the original text, which will also reveal the artist behind it and how it came to be installed in this office of Swiss law firm Walder Wyss. If you instead want to try your hand at cracking it yourself, you can find the pictures of the 6 panels below, before the spoilers start! The panels Panel 1 Panel 2 Panel 3 Panel 4 Panel 5 Panel 6 Sorry about the glares and reflections, these are the best photos I could take on the day! First observations Reading direction On every panel, the text is right-justified. The punctuation spacing seemingly also indicates a right-to-left reading order. On closer inspection, you can notice that the symbols are 3D cutouts from the panels, implying they would also be visible from inside the building. So it might be written left-to-right for viewers inside the building but we are just looking at it flipped! I assumed this was the case, as left-to-right writing is much more common in Switzerland. Under this assumption, Panel 6 is the start and Panel 1 is the end. Word lengths If you focus on, e.g., the first panel, you’ll see a lot of long words and not many short ones. This might give us hints about the language of the original text. For example, it made me think English is not very likely. Mysterious vertical bars | On all panels except the first, there are thin vertical bars scattered around. These don’t have wiggly lines like the other symbols. They don’t seem to be punctuation, as we already have those. They also don’t seem to act as line breaks or paragraph endings, as we can see empty lines serving that purpose on several panels. This remained a mystery for me until I cracked the whole thing, but perhaps you can already start guessing what they represent? Transcribing the symbols One can only get so far looking at wiggly lines on a photograph. What we really need to make progress is a transcription of the symbols into an alphabet we can play with. This will unlock many avenues for us, such as: counting how many unique symbols ",
+      "oneLineKo": "취리히 법률사무소 창문 암호문 해독기",
+      "summaryKo": "스위스 취리히 트램 정류장 근처 Walder Wyss 법률사무소 창문에 새겨진 기이한 상징들을 암호문으로 판단하고 해독한 과정을 다룬 글입니다. 저자는 단어 길이, 읽기 방향(우측 정렬이지만 실제로는 좌에서 우로 읽히는 구조), 반복되는 기호와 구두점 등을 단서로 분석을 시작했습니다. 6개 패널의 기호를 알파벳으로 전사하여 패턴을 찾아내는 과정을 통해 원문과 이를 설치한 예술가를 밝혀내는 여정을 소개합니다.",
+      "tags": [
+        "cryptography",
+        "puzzle",
+        "decoding"
+      ]
+    }
+  ]
+}
