@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T07:23:29.262Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38571&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Java는 기존 코드를 깨뜨리지 않고 어떻게 진화하는가 [영상]",
+      "url": "https://news.hada.io/topic?id=38571&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38571&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-08T09:31:02+09:00",
+      "snippet": "Oracle의 Java 언어 아키텍트 Brian Goetz 가 람다, 레코드, 패턴 매칭 등을 사례로 Java에 새 기능을 넣을 때 무엇을 검토하고 어떤 제안을 포기하는지 짚음 메서드 매개변수를 기본적으로 final 로 만들면 기존 코드가 깨짐. 람다에만 적용해도 선언 위치에 따라 규칙이 달라져, 작은 개선이 언어 전체를 더 복잡하게 만들 수 있음 람다를 단일 메서드 인터페이스에 연결 해 Runnable , Comparator 를 받던 기존 라이브러리에서도 람다를 쓸 수 있게 함 문법, 명세, 바이트코드 설계는 함께 검토 해야 함. Java 8의 디폴트 메서드도 이미 컴파 …",
+      "oneLineKo": "Java 언어 설계자가 말하는 하위 호환성 유지 전략",
+      "summaryKo": "Oracle의 Java 언어 아키텍트 Brian Goetz가 람다, 레코드, 패턴 매칭 등의 사례를 통해 새 기능 도입 시 고려 사항을 설명합니다. 메서드 매개변수를 기본적으로 final로 만들면 기존 코드가 깨지는 등, 작은 개선도 언어 전체의 복잡성을 높일 수 있음을 지적합니다. 람다를 단일 메서드 인터페이스에 연결해 기존 Runnable, Comparator 라이브러리에서도 활용 가능하게 한 설계 사례를 소개합니다. 문법, 명세, 바이트코드 설계를 함께 검토해야 하며, Java 8의 디폴트 메서드 역시 이런 고민의 산물임을 강조합니다.",
+      "tags": [
+        "java",
+        "language-design",
+        "backward-compatibility"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50796504",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50796504",
+      "publishedAt": "2026-12-07T15:39:06Z",
+      "score": 289,
+      "comments": 265,
+      "snippet": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn&#x27;t really even exist.<p>I think the user&#x27;s domain knowledge and the model&#x27;s ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example).  But wikis, graph dbs, project management frameworks, skills etc. don&#x27;t really tip the scales in terms of final output.<p>This is not to say workflows don&#x27;t matter at all but they are kind of personal in terms of how people like to work, tasks they need to repeat a lot, etc. and they are not really able to push output quality past what you get from user domain knowledge and model ability.",
+      "oneLineKo": "\"AI 스킬은 무의미한가?\" 토론 제기",
+      "summaryKo": "한 HN 사용자가 직장 내 AI 워크플로 공유 세션 경험을 바탕으로, 'AI 스킬'이라는 것이 사실상 존재하지 않거나 무의미하다는 의견을 제시했다. 최종 결과물의 품질은 사용자의 도메인 지식과 모델 자체의 능력이 거의 전적으로 결정하며, 위키·그래프 DB·프로젝트 관리 프레임워크 같은 도구나 스킬은 큰 영향을 주지 않는다고 주장한다. 다만 기본적인 컨텍스트 제공에 실패하는 등 AI 도구를 아예 잘못 쓰는 경우는 예외로 언급했다. 워크플로는 개인 취향이나 반복 작업 효율성 측면에서는 의미가 있지만, 출력 품질 자체를 도메인 지식과 모델 성능 이상으로 끌어올리지는 못한다는 결론이다.",
+      "tags": [
+        "llm",
+        "ai-workflow",
+        "productivity"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38572&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "문화의 획일화, AI 시대로 접어들다",
+      "url": "https://news.hada.io/topic?id=38572&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38572&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-08T09:31:31+09:00",
+      "snippet": "2010년대 소셜 미디어의 확산으로 세계 각지의 카페, 숙박시설, 공유 오피스가 비슷한 미적 양식을 갖추게 된 현상을 AirSpace 라고 명명했으며, 10년이 지난 지금 문화적 획일화는 더욱 심화됨 Instagram에서 TikTok과 X로 이어지는 알고리듬 기반 추천 은 유행하고 익숙한 콘텐츠를 증폭시키며 개인의 취향과 개성을 약화시킴 생성형 AI는 문화적 획일화의 새로운 매개체로, Claude와 ChatGPT가 특정 소설을 공통으로 추천하거나 AI 모델들이 흰색 티셔츠 추천 요청의 94%에서 Uniqlo를 제안하는 현상이 나타남 디지털 플랫폼의 영향력이 …",
+      "oneLineKo": "생성형 AI가 문화적 획일화를 심화시킨다는 분석",
+      "summaryKo": "2010년대 소셜 미디어 확산으로 카페나 숙박시설 등이 비슷한 미적 양식을 띠게 된 현상을 'AirSpace'라 명명했는데, 10년이 지난 지금 이러한 문화적 획일화가 더욱 심화되고 있다. Instagram, TikTok, X 등의 알고리듬 기반 추천 시스템은 유행하는 콘텐츠를 증폭시켜 개인의 취향과 개성을 약화시키는 역할을 해왔다. 여기에 생성형 AI가 새로운 획일화 매개체로 등장했는데, Claude와 ChatGPT 같은 AI 모델들이 특정 소설을 공통으로 추천하거나 흰색 티셔츠 추천 요청의 94%에서 Uniqlo를 제안하는 등의 현상이 나타나고 있다.",
+      "tags": [
+        "generative-ai",
+        "culture",
+        "algorithm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50797973",
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50797973",
+      "publishedAt": "2026-12-07T17:37:36Z",
+      "score": 576,
+      "comments": 500,
+      "snippet": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.<p>I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could &quot;clone it with AI&quot; in 25 minutes.<p>They came back 5 minutes later with said clone, and although it was extremely broken and I know from experience that its the last 10% of a project that really takes the most time, it got under my skin.<p>It also just has me thinking now that if AI continues developing at its current pace and _can_ eventually just one shot entire apps in a single day (which by the rate things are going, doesn&#x27;t seem all that far fetched when looking 5-10 years into the future) what&#x27;s the point in learning these things?<p>If someone like me is looking to build skills that they hope will be marketable in the future, what are we supposed to focus on now? How are we supposed to know what won&#x27;t just be made obsolete by a smarter computer?<p>The reason the time tracker I built took me so long is I did things wrong many times and had to go back and rebuild them. I learned about time zones, handling offline + syncing across devices, indexedDB, matching up state across tabs, web locks, lots of cool tech and it was all interesting and fun, but I was also hoping these skills I spent time on would contribute to a career down the road.<p>Now I&#x27;m not so sure. And I don&#x27;t know what to focus on next. I like learning, but I also need to make money to survive. Do I start a poop scooping business or something?<p>How am I supposed to know what to invest my time into career-wise when things are changing so quickly?",
+      "oneLineKo": "AI 발전 속에 개발 학습의 가치를 묻는 HN 질문글",
+      "summaryKo": "한 개발자가 3년간 3100시간을 들여 만든 타이머 앱을 공개했는데, 누군가 AI로 25분 만에 비슷한 걸 만들었다고 주장하며 자존심을 건드렸다는 사연을 소개한다. 글쓴이는 AI가 계속 발전해 결국 앱을 하루 만에 '원샷'으로 만들 수 있게 된다면, 타임존 처리·오프라인 동기화·IndexedDB 같은 기술을 배우는 것이 커리어에 의미가 있는지 의문을 제기한다. 빠르게 변화하는 환경에서 무엇에 시간을 투자해야 할지 HN 커뮤니티에 조언을 구하는 글이다.",
+      "tags": [
+        "ai",
+        "career",
+        "learning"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38568&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Sans AI는 AI가 읽는 데 문제없지만, 나는 전혀 읽을 수 없다",
+      "url": "https://news.hada.io/topic?id=38568&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38568&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-08T09:02:29+09:00",
+      "snippet": "RMIT의 Sans AI 는 문자를 무작위 코드로 바꾸고 전용 폰트로 원래 모양을 그려 AI의 텍스트 수집을 막으려 하지만, 화면낭독기가 읽을 텍스트도 없앰 샘플 PDF를 VoiceOver 로 읽는 테스트에서는 빈 문서라는 안내나 침묵만 돌아온 반면, Claude 는 렌더링된 페이지를 이미지로 보고 아홉 문단 전체를 몇 초 만에 읽음 텍스트 대안 없이 글자 모양만 남기는 방식은 WCAG의 비텍스트 콘텐츠 및 텍스트 이미지 기준 에 어긋나며, RMIT 자체 디지털 접근성 절차와도 충돌함 OCR이나 AI 인식 에 의존하는 우회는 원문과 문서 구조에 대한 접근을 …",
+      "oneLineKo": "AI 차단 기술 'Sans AI', 스크린리더 접근성 파괴 논란",
+      "summaryKo": "RMIT가 개발한 Sans AI는 문자를 무작위 코드로 바꾸고 전용 폰트로 원래 모양을 그려 AI의 텍스트 수집을 막으려는 기술이다. 그러나 이 방식은 화면낭독기가 읽을 실제 텍스트까지 없애버려, VoiceOver 테스트에서는 빈 문서로 인식되거나 침묵만 돌아왔다. 반면 Claude 같은 AI는 렌더링된 페이지를 이미지로 인식해 전체 내용을 손쉽게 읽어내 기술의 목적을 무색하게 했다. 이는 WCAG의 비텍스트 콘텐츠 및 텍스트 이미지 기준과 RMIT 자체 접근성 절차에도 위배된다는 지적이다.",
+      "tags": [
+        "accessibility",
+        "wcag",
+        "ai"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50802424",
+      "title": "Beyond the Theorem Economy",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50802424",
+      "publishedAt": "2026-12-07T23:56:19Z",
+      "score": 83,
+      "comments": 22,
+      "snippet": "Previous writing by David Bessis includes his article “The fall of the theorem economy” (https:&#x2F;&#x2F;davidbessis.substack.com&#x2F;p&#x2F;the-fall-of-the-theorem-economy) which was widely shared in mathematical circles.<p>In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessis one of the few people who doesn’t embellish and isn’t histrionic (in either the pro- or anti-AI directions), but who actually articulates very well what many mathematicians think and value, and why, without shying away from the hard questions we face as a profession. He’s a very good writer too.",
+      "oneLineKo": "AI 시대 수학자의 역할 재정의를 논한 후속 에세이",
+      "summaryKo": "수학자 David Bessis가 전작 'The fall of the theorem economy'에 이어 AI가 수학계에 가져온 격변을 다룬 글을 발표했다. 그는 친AI나 반AI 어느 한쪽으로 치우치지 않고, 수학자들이 실제로 중요하게 여기는 가치와 직업적 고민을 과장 없이 짚어낸다는 평가를 받는다. 이 글은 수학 공동체에서 AI 시대 수학 연구와 정리(theorem) 생산 방식의 변화를 성찰하는 내용으로 보인다.",
+      "tags": [
+        "ai",
+        "mathematics",
+        "academia"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38592&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: ZUZ - AI가 잘 맞는 사람을 찾아 연결하는 앱",
+      "url": "https://news.hada.io/topic?id=38592&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38592&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-08T14:55:39+09:00",
+      "snippet": "안녕하세요, 콕탈의 옥창훈입니다. AI가 세상에 나온 때부터, AI가 사람과 사람을 이어 줄 수 있을지 고민해 왔습니다. 그 고민 끝에 ZUZ를 드디어 출시했습니다. ZUZ는 AI가 사람을 평가하고, 잘 맞는 상대를 판단해 연결합니다. 시간 되실 때 한번 봐 주신다면 더 바랄 것이 없겠습니다. App Store: https://apps.apple.com/app/id6832963317 소개: https://zuz.kr",
+      "oneLineKo": "AI 기반 매칭 앱 'ZUZ' 출시",
+      "summaryKo": "콕탈의 옥창훈님이 AI가 사람을 평가해 잘 맞는 상대를 연결해주는 앱 ZUZ를 출시했습니다. AI가 사람과 사람을 이어줄 수 있을지에 대한 고민에서 출발한 프로젝트입니다. App Store를 통해 iOS 앱으로 제공되며, 소개 페이지도 함께 공개되었습니다.",
+      "tags": [
+        "ai",
+        "matching-app",
+        "show-gn"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50798828",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50798828",
+      "publishedAt": "2026-12-07T18:46:09Z",
+      "score": 876,
+      "comments": 95,
+      "snippet": "Six years ago, the HN comment <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624</a> inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had been away from formal education for 15 years.  I took up the study of mathematics as a hobby, without any particular plans to complete a degree.<p>One module led to another and earlier this year I completed my Master&#x27;s in Mathematics with Distinction.<p>I&#x27;ve written a blog post about my experience over these six years, including a very high-level overview of the topics I studied:<p><a href=\"https:&#x2F;&#x2F;susam.net&#x2F;msc-maths.html\" rel=\"nofollow\">https:&#x2F;&#x2F;susam.net&#x2F;msc-maths.html</a><p>Thank you, HN, and in particular @EliRivers, whose comment got me started on what turned out to be a very rewarding six-year hobby project!",
+      "oneLineKo": "HN 댓글이 계기, 6년간 독학으로 수학 석사 취득 후기",
+      "summaryKo": "한 개발자가 6년 전 HN 댓글에서 영감을 받아 영국 Open University의 수학 모듈을 취미로 시작했다. 정규 학위를 목표로 하지 않았지만 한 과목씩 이어가며 공부를 계속했고, 올해 우수한 성적(Distinction)으로 수학 석사 학위를 마쳤다. 저자는 블로그 글을 통해 6년간의 학습 과정과 공부한 주제들을 고수준으로 정리해 공유했다.",
+      "tags": [
+        "mathematics",
+        "self-study",
+        "education"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Longitudinal simulations for evaluating AI health agents",
+      "url": "https://news.hada.io/topic?id=38588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-08T14:18:19+09:00",
+      "snippet": "Longitudinal simulations for evaluating AI health agents",
+      "oneLineKo": "AI 헬스 에이전트 평가용 장기 시뮬레이션 기법 소개",
+      "summaryKo": "이 글은 AI 건강 에이전트(AI health agents)의 성능을 평가하기 위한 종단적(longitudinal) 시뮬레이션 방법을 다룹니다. 제목 정보만으로는 구체적인 구현 방식이나 실험 결과는 확인할 수 없습니다. 장기간에 걸친 사용자 상호작용을 시뮬레이션하여 AI 건강 관리 에이전트의 신뢰성과 효과를 검증하는 접근으로 추정됩니다.",
+      "tags": [
+        "ai",
+        "healthcare",
+        "simulation"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50800677",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50800677",
+      "publishedAt": "2026-12-07T21:06:26Z",
+      "score": 554,
+      "comments": 127,
+      "snippet": "oss-security - CVE-2026-143532: Linux TCP port hijack by unprivileged users (4.11 to 7.4-rc3, any configuration) Products Openwall GNU/*/Linux server OS Linux Kernel Runtime Guard John the Ripper password cracker Free & Open Source for any platform in the cloud Pro for Linux Pro for macOS Wordlists for password cracking passwdqc policy enforcement Free & Open Source for Unix Pro for Windows (Active Directory) yescrypt KDF & password hashing yespower Proof-of-Work (PoW) crypt_blowfish password hashing phpass ditto in PHP tcb better password shadowing Pluggable Authentication Modules scanlogd port scan detector popa3d tiny POP3 daemon blists web interface to mailing lists msulogin single user mode login php_mt_seed mt_rand() cracker Services Publications Articles Presentations Resources Mailing lists Community wiki Source code repositories (GitHub) File archive & mirrors How to verify digital signatures OVE IDs What's new Follow @Openwall on Twitter for new release announcements and other news [<prev] [next>] [thread-next>] [day] [month] [year] [list] Message-ID: <20261207201113.10424-1-juanagusnicco@gmail.com> Date: Mon, 7 Dec 2026 15:11:13 -0500 From: Juan Agustin Niccolini <juanagusnicco@...il.com> To: oss-security@...ts.openwall.com Subject: CVE-2026-143532: Linux TCP port hijack by unprivileged users (4.11 to 7.4-rc3, any configuration) Hello everyone, I am writing to inform you about CVE-2026-143532, a vulnerability in the Linux kernel TCP implementation that allows unprivileged users to hijack ports belonging to other users. The flaw was introduced in v4.11 (2017) by a performance optimization that skipped conflict checks under certain circumstances; the fix keeps the optimization and is available on all supported stable releases. A deterministic proof of concept of the attack is available below. All unpatched kernels are affected no matter the configuration they use. Impact ------ An unprivileged user, process, or sandboxed app can hijack a port in use by another process and get all of its traffic. No special configuration is needed to be vulnerable. Ports using TCP and listening on 0.0.0.0 are affected. CVSS: 7.8 High - CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H Source: kernel CNA - https://git.kernel.org/pub/scm/linux/security/vulns.git/tree/cve/published/2026/CVE-2026-143532.cvss Affected versions ----------------- Introduced in: v4.11 (2017-04-30) with commit 637bc8bbe6c0a288a596edfdcdd5657c72a848db Fixed in: v7.4-rc4 (2026-11-22) with commit f675070191f202010b010160b509a543dd232ae6 The fix is available in the following stable releases: 6.1.194, 6.6.164, 6.12.121, 6.18.67, and 7.3.8 Source: kernel CNA - https://lore.kernel.org/linux-cve-announce/2026120708-CVE-2026-143532-876d@gregkh/ Mitigation ---------- There is no general mitigation for this issue that can be applied without side effects. Restricting unprivileged port binding or limiting which ports each service may bind can prevent exploitation, but it requires configuration spec",
+      "oneLineKo": "리눅스 커널 TCP 포트 하이재킹 취약점(CVE-2026-143532) 공개",
+      "summaryKo": "2017년 v4.11에 도입된 성능 최적화 코드로 인해 발생한 커널 취약점으로, 비권한 사용자가 다른 프로세스가 사용 중인 TCP 포트를 탈취하여 트래픽을 가로챌 수 있다. 0.0.0.0에서 리스닝하는 TCP 포트가 설정과 무관하게 영향을 받으며 CVSS 7.8 High로 평가됐다. v7.4-rc4 및 6.1.194, 6.6.164, 6.12.121, 6.18.67, 7.3.8 등 안정 버전에서 패치가 적용됐으며, 일반적인 우회 완화책은 없고 포트 바인딩 제한 설정이 필요하다.",
+      "tags": [
+        "linux-kernel",
+        "cve",
+        "network-security"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38581&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Ask HN: AI \"활용 능력\"은 별 의미가 없을까요?",
+      "url": "https://news.hada.io/topic?id=38581&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38581&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-08T10:35:49+09:00",
+      "snippet": "지난달 직장에서 여러 목적의 AI 작업 방식 을 공유한 뒤, AI 활용 능력은 별 의미가 없거나 아예 존재하지 않을 수도 있다는 생각이 강해짐 작업 품질은 사용자의 분야 지식 과 모델의 능력 이 거의 전적으로 결정한다는 생각임 다만 기본적인 맥락을 제공하지 못하는 등 AI 도구를 매우 미숙하게 사용하는 경우 는 예외로 둠 위키, 그래프 데이터베이스, 프로젝트 관리 프레임워크, 스킬 등은 최종 결과물의 품질 을 크게 좌우하지 않는다고 봄 작업 방식 은 개인의 선호나 반복 작업에 따라 의미가 있지만, 분야 지식과 모델 능력으로 얻는 …",
+      "oneLineKo": "AI 활용법보다 분야 지식과 모델 성능이 품질 좌우",
+      "summaryKo": "한 개발자가 직장에서 AI 작업 방식을 공유한 후, AI 활용 능력(스킬) 자체는 큰 의미가 없을 수 있다는 의견을 제시했습니다. 결과물의 품질은 사용자의 도메인 지식과 AI 모델의 성능이 거의 전적으로 결정한다는 주장입니다. 위키, 그래프 DB, 프로젝트 관리 프레임워크 등 작업 방식은 선호나 반복 작업 효율에는 영향을 주지만 최종 결과물 품질에는 큰 영향을 미치지 않는다고 봅니다. 단, AI 도구에 기본적인 맥락조차 제공하지 못하는 미숙한 사용은 예외로 둡니다.",
+      "tags": [
+        "ai",
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50793983",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50793983",
+      "publishedAt": "2026-12-07T11:35:17Z",
+      "score": 546,
+      "comments": 148,
+      "snippet": "TV-2026-1017 Skip to main content Products Personal use and SMB TeamViewer Remote Fast and secure remote access and IT support. Learn more Remote support Support multiple devices Remote management Access and control your device View plans and pricing ENTERPRISES TeamViewer Tensor Platform solution built for scale, productivity, and security. Learn more Remote IT support Secure, flexible, integrated Operational technology Remote shop floor access REAL-TIME TROUBLESHOOTING TeamViewer DEX Resolve issues before they affect users. Learn more Endpoint Troubleshooting Identify and resolve issues Endpoint Automation Automate routine IT tasks Connected worker TeamViewer Frontline Drive efficiency with industrial augumented reality Learn more Logistics and warehousing Hands-free material handling Training and onboarding Fast onboarding and upskilling TeamViewer ONE Get the full power of TeamViewer, unified in one platform. Learn more KEY INTEGRATIONS Microsoft Intune ServiceNow Freshworks Jira Salesforce Slack Microsoft Teams View all integrations ONE Platform TeamViewer ONE Platform Proactively manage and optimize your digital workplace combined in one platform. For lean IT teams Proactive device management Frictionless experience Smooth and uninterrupted digital experience Seamless IT operations Proactive remediations and exceptional service Talk to our team Ready to transform? For lean IT teams Proactive device management Frictionless experience Smooth and uninterrupted digital experience Seamless IT operations Proactive remediations and exceptional service Talk to our team Ready to transform? Explore the platform Core capabilities TeamViewer AI Remote support Digital Employee Experience Asset Management TeamViewer AI Remote support Digital Employee Experience Asset Management View all capabilities Gartner Report 2026 TeamViewer named a leader in DEX TeamViewer named a Leader in 2026 Gartner® Magic Quadrant™ DEX tools. Key integrations Microsoft Intune ServiceNow Freshworks Jira Salesforce Zendesk Slack Microsoft Teams View all Integrations Solutions Popular use cases Remote access and support Manage people, devices, and applications – from anywhere. Digital employee experience (DEX) Proactively solve IT issues before they impact productivity. Other use cases Remote Access Improve access with secure connection Remote control Control device platform-independent Remote desktop Enhance productivity from anywhere Wake-on-LAN Enable remote device activation Screen sharing Real-time visual communication Smart Service Streamline after-sales operations By need Personal use Access devices from anywhere Small businesses Simplify remote access and support Large businesses Scale and secure enterprise IT Freelancers and digital nomads Work securely from any location Managed service providers Manage and maintain client IT OEMs Streamline support and operations Non-profit and education 30% discount on TeamViewer technology By industries Automotive Logistics Retail Fin",
+      "oneLineKo": "TeamViewer 클라이언트에서 치명적 취약점 체인 발견",
+      "summaryKo": "TeamViewer가 자사 보안 공지를 통해 클라이언트 소프트웨어에서 발견된 치명적인 취약점 체인(TV-2026-1017)을 발표했습니다. 해당 공지는 TeamViewer의 공식 Trust Center 보안 게시판에 게재되었으며, 구체적인 기술적 세부사항은 본문에서 확인되지 않았습니다. 사용자들은 보안 패치 적용 여부를 확인할 필요가 있어 보입니다.",
+      "tags": [
+        "teamviewer",
+        "vulnerability",
+        "security"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50793627",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50793627",
+      "publishedAt": "2026-12-07T10:46:20Z",
+      "score": 538,
+      "comments": 175,
+      "snippet": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut | Jakob Maier Jakob Maier Home Articles Projects Contact Home Articles Projects Contact Dec 6, 2026 No Internet, No Problem: LoRa for an Off-Grid Alpine Hut electronics · software My family owns a small hut in the Austrian Alps that has no internet connection and is powered only by solar panels. I want to install sensors for temperature, solar output, and battery status and send their readings to a dashboard, but I need a way to communicate with the house. Luckily, my parents&rsquo; house is only around 3 km from the hut in a straight line. Using a small Python script and a digital elevation model (DEM), I was able to verify that there is indeed a direct line of sight, ideal for radio communication. Path profile shows direct line of sight Enter LoRa , a low-power, long-range wireless radio modulation technique for IoT devices. It is perfect for sending small amounts of data, such as sensor readings, over several kilometers. I chose the EBYTE E32 868 MHz module, which allows communication at a range of up to about 3 km according to the manufacturer. Combined with an ESP32-C3 Super Mini and a small OLED display, it gives me a system that can communicate over several kilometers and send data to an MQTT broker for use in a dashboard. Eventually the system will consist of a module at the hut that receives sensor data from other ESP32 devices over ESP-NOW and forwards it to the ESP32 at my parents&rsquo; house over LoRa. The ESP32 at my parents&rsquo; house is connected to Wi-Fi, so it can publish the data to an MQTT broker, where it can be visualized. Cable management Both nodes assembled for testing That all sounds great in theory, but how will it perform in practice? The ground station At the hut I wrote a simple Arduino sketch that sends pings between the two nodes every 5 minutes, which should give me a good assessment of how reliable the connection is. The first tests looked very promising, as I immediately started receiving pings as soon as I plugged in the device to a powerbank. The sky was clear at the hut, while dense clouds hung over my parents&rsquo; house and between the two locations. I initially thought I would need to install the antennas outside in elevated positions, but both nodes worked perfectly while inside near windows along the line of sight. After having now proven that the LoRa link works reliably, the next steps will be connecting actual sensors as well as mounting the nodes in a way so that they can be powered permanently. My view while testing Impressum & Datenschutzerklärung Edit this page on GitHub Site last updated on Dec 7, 2026 at 11:51 UTC &copy; 2026 Jakob Maier",
+      "oneLineKo": "LoRa로 오프그리드 알프스 산장 센서 데이터 전송 구축",
+      "summaryKo": "인터넷이 없는 오스트리아 알프스 산장에 태양광 발전, 온도 등 센서 데이터를 전송하기 위해 LoRa 통신을 활용한 프로젝트입니다. 3km 떨어진 부모님 집과의 가시선을 DEM으로 확인한 뒤, EBYTE E32 868MHz 모듈과 ESP32-C3를 이용해 장거리 무선 링크를 구성했습니다. ESP-NOW로 센서 데이터를 수집한 노드가 LoRa를 통해 부모님 집으로 데이터를 전달하고, 이곳에서 Wi-Fi로 MQTT 브로커에 게시해 대시보드로 시각화할 계획입니다. 초기 테스트 결과 창문 근처에 설치해도 안정적인 통신이 가능함을 확인했습니다.",
+      "tags": [
+        "lora",
+        "esp32",
+        "iot"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50797510",
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50797510",
+      "publishedAt": "2026-12-07T17:00:54Z",
+      "score": 524,
+      "comments": 293,
+      "snippet": "They are vibecoding in the field — fig.blue fig.blue Posts About They are vibecoding in the field Dec 6, 2026 Written by a human. My day job is helping ocean scientists see the ocean better. Today I’m at Reef Futures, where underpaid and overworked reef conservationists from around the world have hung up their wetsuits to spend the week sharing grief and swapping notes on what to try next. (Seriously, they are like surgeons stepping out of the operating room for a break, trying to figure out how the hell to save their patients. It is bleak and I respect them so much for work they do that goes largely unseen.) I have picked up on an interesting trend: A lot of field workers are using AI agents to build software. You have to understand that many of these people barely have electricity where they live and work. Most have never written a line of code in their life and have zero support staff; some are completely self-funded volunteers just trying to save the reefs that sustain their coastal communities. I’ll learn more as the week goes on, but I’ve already seen examples of custom tagging and annotation systems for tracking coral health over time, fundraising and merchandising sites for supporting their work, and integrating software that used to require git and package management experience. Now when someone at a random university publishes something like a disease classification model on GitHub, ecologists on a beach with cell service and a laptop can just ask Claude to use it on the GoPro footage from that day’s dive. These people are scrappy problem solvers, so of course they figured this out. But so are a lot of people. Most moms I know are also scrappy solvers fighting problems that are largely unseen. So expect your mom to be vibecoding like a reef ecologist soon: building software tailored to a problem only she understands, for a hyper local user base. The relationship between users and engineers is changing. My initial takeaway is that it’s more important than ever to go to your users and ensure you are building the right thing, or they will just go to Claude or whatever and get something that’s good enough. My second takeaway is that being the system of record with a good API is also probably more important than ever: everyone is building user interfaces now, but they need to pull in data to be useful. Agents will be steering people towards APIs that are cheap and accessible. Users won’t even ask for “APIs”. They will just say “Can you overlay weather data?” and the agent will figure out the rest. And if you want to help, consider donating to CRF (not affiliated) or any of the many other organizations trying to save the reefs. ← All posts © 2026 Nathan RSS",
+      "oneLineKo": "산호초 보존 활동가들의 AI 에이전트 코딩 활용 사례",
+      "summaryKo": "저자는 Reef Futures 행사에서 코딩 경험이 전혀 없는 산호초 보존 활동가들이 AI 에이전트를 이용해 산호 건강 추적, 모금 사이트, 질병 분류 모델 활용 등 자체 소프트웨어를 만드는 사례를 목격했다. 이는 사용자와 엔지니어의 관계가 변화하고 있음을 보여주며, 제대로 된 제품을 만들지 않으면 사용자들이 직접 AI로 해결책을 만들어버릴 수 있다는 점을 시사한다. 또한 좋은 API를 갖춘 '시스템 오브 레코드'가 되는 것이 AI 에이전트 시대에 더욱 중요해졌다고 강조한다.",
+      "tags": [
+        "ai-agent",
+        "vibecoding",
+        "api"
+      ]
+    }
+  ]
+}
