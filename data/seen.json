@@ -1,133 +1,5 @@
 [
   {
-    "id": "https://news.hada.io/topic?id=36781&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "news.hada.io/topic?id=36781",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50407882",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "t3_1xov21m",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "reddit.com/r/programming/comments/1xov21m/modern_java_at_stripe_language_upgrades_as_a",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36780&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "news.hada.io/topic?id=36780",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50406563",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "hunch.net?p=13764006",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "t3_1xqklmx",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "reddit.com/r/programming/comments/1xqklmx/unified_grid_how_we_rearchitected_slack_for_our",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36775&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "news.hada.io/topic?id=36775",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50403052",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "nfsu2.xyz",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36772&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "news.hada.io/topic?id=36772",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50403097",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "8rank.ai/game/apple-intelligence-personal-knowledge-graph",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36771&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "news.hada.io/topic?id=36771",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50406111",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "theguardian.com/technology/2026/nov/06/struggling-to-spell-male-chauvinist-pig-apple-grey-list-means-your-iphone-wont-help-you",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36768&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "news.hada.io/topic?id=36768",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50406670",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "blog.bosscher.ch/posts/openstick",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50401867",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "asahilinux.org/2026/11/progress-report-7-3",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50403066",
-    "date": "2026-11-08"
-  },
-  {
-    "id": "decoded.legal/blog/2026/11/running-a-law-firm-on-free-software-2026-edition",
-    "date": "2026-11-08"
-  },
-  {
     "id": "https://news.hada.io/topic?id=36852&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-11-09"
   },
@@ -3662,5 +3534,117 @@
   {
     "id": "fig.blue/posts/they-are-vibecoding-in-the-field",
     "date": "2026-12-08"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38658&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "news.hada.io/topic?id=38658",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50806994",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "blog.klabbet.com/2026/12/07/local-llm-development-is-here",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "news.hada.io/topic?id=38642",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50813672",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "web.eecs.umich.edu/~paulgrub/essay.html",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38635&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "news.hada.io/topic?id=38635",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50811663",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38637&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "news.hada.io/topic?id=38637",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50808749",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "news.ycombinator.com/item?id=50808749",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38657&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "news.hada.io/topic?id=38657",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50809071",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38651&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "news.hada.io/topic?id=38651",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50807594",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50810899",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "openrouter.ai/state-of-ai/2026",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50812260",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "twitter.com/ID_AA_Carmack/status/2130364067005251907",
+    "date": "2026-12-09"
   }
 ]
