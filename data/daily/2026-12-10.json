@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T10:05:12.489Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38708&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "mirroir-mcp - AI 에이전트가 내 아이폰을 조작하는 MCP 서버",
+      "url": "https://news.hada.io/topic?id=38708&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38708&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-10T09:30:02+09:00",
+      "snippet": "Claude Code, Codex, Cursor 같은 에이전트가 Mac의 아이폰 미러링 을 통해 실제 아이폰에서 앱을 열고, 화면을 읽고, 탭하거나 글자를 입력 이미 로그인해 둔 앱을 그대로 사용 하며, 아이폰에 별도 앱을 설치하거나 개발자 모드를 켤 필요가 없음 기본은 Mac에서 OCR로 화면의 글자와 위치를 파악 하고, 필요하면 AI 이미지 인식으로 아이콘과 스위치 상태도 읽음. macOS 26부터는 앱에서 재생되는 음성을 Mac에서 텍스트로 변환 에이전트가 수행한 절차를 SKILL.md 로 저장 하고, 실행용으로 변환하면 LLM 호출 없이 반복 실행 할 수 있음 아 …",
+      "oneLineKo": "AI 에이전트로 아이폰 미러링 자동 조작하는 MCP 서버",
+      "summaryKo": "mirroir-mcp는 Claude Code, Codex, Cursor 같은 AI 에이전트가 Mac의 아이폰 미러링 기능을 통해 실제 아이폰 앱을 열고 화면을 읽고 조작할 수 있게 해주는 MCP 서버입니다. 아이폰에 별도 앱 설치나 개발자 모드 활성화 없이, 이미 로그인된 앱을 그대로 사용할 수 있습니다. 기본적으로 Mac에서 OCR로 화면 텍스트와 위치를 인식하고 필요시 AI 이미지 인식으로 아이콘과 스위치 상태까지 파악하며, macOS 26부터는 앱 내 음성도 텍스트로 변환합니다. 수행한 작업 절차를 SKILL.md로 저장해 이후 LLM 호출 없이 반복 실행도 가능합니다.",
+      "tags": [
+        "mcp",
+        "ai-agent",
+        "ios"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50820868",
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50820868",
+      "publishedAt": "2026-12-09T10:29:58Z",
+      "score": 368,
+      "comments": 228,
+      "snippet": "In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers.<p>Search is no longer useful, assuming it hasn&#x27;t been replaced with AI already, as many articles and examples are now AI-generated content or people using AI to edit, which poisons them towards the same problems.<p>For anyone that doesn&#x27;t want to write like Claude, and needs to be able to present information in a comprehensive and understandable way, what are the books &#x2F; courses &#x2F; sites &#x2F; etc. that you would recommend ?<p>Short of going into education, and with the knowledge that &#x27;reading a lot&#x27; and &#x27;writing often&#x27; all help improve, where should we look to learn the &#x27;old ways&#x27; ?",
+      "oneLineKo": "AI 시대, 좋은 글쓰기 학습 자료 추천 요청",
+      "summaryKo": "한 Hacker News 사용자가 AI 생성 콘텐츠가 범람하는 환경에서 기술 문서 작성 실력을 키울 수 있는 신뢰할 만한 자료를 찾고 있다고 질문했다. 검색 결과 대부분이 AI로 작성되거나 편집된 글이라 참고하기 어렵다는 문제를 제기한다. 'Claude처럼 쓰지 않으면서' 엔지니어, 이해관계자, 일반 독자에게 명확하게 정보를 전달하는 법을 배울 수 있는 책, 강의, 사이트를 추천해달라는 내용이다.",
+      "tags": [
+        "writing",
+        "ai",
+        "technical-writing"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38720&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: Simple Issue Tracker - JIRA 대용, 팀과 AI 에이전트가 함께 쓰는 자체 호스팅 이슈 트래커",
+      "url": "https://news.hada.io/topic?id=38720&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38720&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-10T15:16:48+09:00",
+      "snippet": "직접 만들어 쓰고 있는 이슈 트래커입니다. 완전 무료이고, 개인이든 회사든 마음대로 가져다 쓰고 고쳐 쓰셔도 됩니다. 팔지만 마세요. ^^ 써 보는 방법 서버로: 저장소를 받아 docker compose up --build 하면 웹·API·DB·파일 저장소가 함께 뜹니다. 처음 가입한 계정이 관리자가 되고, 샘플 프로젝트와 안내 문서가 같이 만들어집니다. 서버 없이: macOS·Windows 데스크톱 앱을 설치하고 단독버전을 켜면 가입·로그인 없이 내 컴퓨터에서만 돕니다. https://github.com/TypoStudio/issue-tracker-desktop/releases/latest 무엇이 다른 …",
+      "oneLineKo": "JIRA 대안, AI 에이전트와 함께 쓰는 자체 호스팅 이슈 트래커 공개",
+      "summaryKo": "개발자가 직접 만들어 사용 중인 이슈 트래커를 무료로 공개했다. docker compose로 서버를 띄우면 웹, API, DB, 파일 저장소가 함께 구성되며 첫 가입 계정이 관리자가 된다. 서버 없이도 macOS·Windows용 데스크톱 앱으로 가입 없이 로컬에서 단독 사용할 수 있다. 팀과 AI 에이전트가 함께 사용하는 것을 목표로 설계되었다.",
+      "tags": [
+        "issue-tracker",
+        "self-hosted",
+        "opensource"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50833479",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50833479",
+      "publishedAt": "2026-12-10T04:24:35Z",
+      "score": 333,
+      "comments": 224,
+      "snippet": "%PDF-1.7 %���� 1 0 obj > endobj 2 0 obj > endobj 3 0 obj > endobj 113 0 obj (Identity) endobj 114 0 obj (Adobe) endobj 115 0 obj [-1000 -216 1000 891] endobj 116 0 obj 1000 endobj 117 0 obj >stream x��} `\u0014E��[}�}g�I��L��}B�drq�KAI\u0010$ 7\u0004�U\u0014%\u001ex\u0004\u0015t���\u0015\\o�u�\u0000\u000e跢���x_�+�x�.�� ����\u0010tͿ��/��t�����:��\u0003\u0004\u0000\u001cH\u0002����\u001f���J\u0007q�\u0011����8aҼ��] �/S�����I��\b7>�\u0005�/\u0000�~1f��\u0011���K ~�\u0001��6v�Q�T� �.\u001d��>aR~�}ɤ�\u00008%�7O�\u001d;�鵋?\u0004����v�\u0019u�\u001a�\u0007�]\u0002pƝ\u0000�\u001bf.jY����\u0015��Gq��� t��\u001aэE�\u001aݩ�P���\u0016���4\u0018�3 �n �\u0007�\u000f![X\u000e~\\\u001fE��|�|*d�z\u0000�\u0014�����G4\u001e�\u0005X�3p��Ў��q[�ά�\u0006��\u001b�Y0܅ǹ���\u001a��!t���50Z��7�@[��\u001f�i&��)�thw%741\u0013�M�~ � ׵��q���>�^�6���\u0014��hZ ���\u0001�W�m���{pg�\u001d�*tft��膡� ���h:�_#� \u0018>��%C� \u00192d�8�`^� �� 묳�\u0003œ[��|z�@�L�b��\u000fo̦��׿'\u0019Ƣ\u0006��2Np��9�1$��?��� \u00192dȐq��|�O|�,�q�cׇ��$�%m�3$x\u0005/���,RHr�,>H���;�\u0015���\u001f=H�\u0018T�dȐq\u001c�\u0007�����C�p���*\u0013�\u0004e�\u0007T�FV3ր&q\b��E�1փ\u000eـ|\u0010�`@616�\u0011ق� �� � fd\u001b� ۑ�\u0005\u000e�\";���b�\u0006G�k�� 9�q\u001a����A�!�\u0013���\u001c\u0000/r\u0010|�����\u0010���\u0010@�`� 鉯 B��\u0010F�@\u0006r\u000ed&��\\�B΃l�|�\u0005\u0010I|� ��\\\u0004��ŌK ?�w(�\u0002�2��P� \u0015F%�\u0004��\u0018�I�'C\u0003��06�G8\u0003�!Oa�\b\u0013��`\"�T85�\u0019��x\u001a�� ��Ќ�\u0006-ȋ\u0018� ���`1�D^\u0002����l�e0'�\u000f��\\�\u0015�W� �0�!��x\u0015�!�\u000f��/��\u0013\u001f�j�\u0017�\u0012�`)�\u001a���\u001d�!_ ˑ/�\u0015ȗ���^� �A^ �\"_\u000e�!_��\u0007��U�W�\u0005�\u001d�����{p5\\�| \\�|-��О�\u0003l�����K��g�3�\u0014�\u0006�,�{�\u0011�\"o�ˑ\u000eW�^7��\u0018{3�_�Uȷ�:�[�jL�KƷ�5ț�Z��ȿ��a\u0003��:�;�z�;�߅��g�w� ���F�{�߁������M�[�f ��p ��\u001anE~�q ~�� �%ކ.؄� ��������W��`;܁�0�8܉�\u0003�N� ;\u0019?\u0002� ? �\"�\u0017ܗx\u0003~��1؂� \u001e@~\u001c\u001eL�\u000eO0�o�5�\u0010C~ �5�-t\"? ����V�g\u0019?\u0007�\u0012���\u001d�\u0005x\u0018�E�#�\u0004;\u0012��n؉�2�W�\u0011�W�����\u001a�\u0006�u�h\u0005�+�\u001bނǑ�f�\u000e�7��d�%�\u001d���S���\"�\u0007O'^�=� �^x\u0016�}x\u000e�\u0003x>�\u0002|�x\u001f���\u0011���1�O`w�y�\u0014^F�\u000f� ����Z�9�\u0013��|\u0000�@�3���ȟ�[�����\u0006� �\u001d�M ������c��!��\u000f���4�C��\u001f0M��i�\u0007L�?`��>�������4�}��{���e���i�^��{���a���i�\u001e��{����4�=��� ���ԫ��\u001c����4�m��o3M�i��L��f��6�������4�-��o1M�i��L��d��&��7����4�u��3M�i��L�_c��\u001a��ט���4�U��2M�i��L�_a�� ��W����4�\u0015��0M�i�+L�_f��2�������4}7���L�w3M��4�%��/1M�i�KL�_b��\"��\u0017����4�\u0005���3M�i��Lӟg�� �\u0004�; �G2d|\u0007����0\u0014\u0003g�O\u000eDc\u001bl\u0013dȐ!C��~�l�O�N�Qtsd $p\\���O\u0012$�-\u0012�P�$\u0015]�� ��?i�j�J�ֈ�F��hT\u001a�R���1P\u0004Q��\u000et&�W�\u001a�N�pm@�2H�#3NJ\u0015��N#�?����(�h��Y�\u0003gH\u001bl\u0013dȐ!C��~�b|�t\u001a����\u0004t\\ĠT�}�*�N���\u001f�\u0015\u0012}�D�Pӟ��\u0012:�Ry�{\u000en��o�Ie\u0018T�dȐq����R��? �\u0000�>��?i4*�F#JZ�^�Ui�tˠa�O�� �I(�����5���\u0001�2Jґ�'�cA��O\u0003��\u0013\u001c��Ӡ�3�\u0006�\u0004\u00192dȐ!�\u001f$[{y�IƏ �D\u0007Gl4%1\u001f\u001d���T:�Ru��&J\u001cP��'�Vɉ;�$�\u0003�qPM�!C�� S@��R��}K��?�� ��?i4Z�J�\u0015\u0015Z�A�Uk5*�Vc�jԇ矘�*EQ)�PC��BL~�|@l���Oj�m�����G2d|\u0007G�D˟N����\u0002�m� \u00192dȐ�\u000f��O'K�Q�:N��u�_�UI*%[T�Z�W�qM�T��t�I�V�\u0004J�J�îc>��7��6 �I2d�8~a \u001b�cOJP���?�����'!�\u001c�:�F��I �ƨ��\u0006C�\u0018(��D�U���'I\u0005��W��jI)���\u000e�\u0017t,xؾ�-6����H}$C�wp\u0014M����\u001f\u000f�% ���\u0007��J�@c\u0019T�dȐq�mL�?i���e�� ��AJ �^�7�\u0006��4h�\u0006�֠���Eo�*@�j�B)U)�jIRKF�\u0006�T)Q%�_���'��}�OZ�m��i��Ӏ :ɐ��K�jtz�Z���:�A���*�^k�i��w���=U�\u0003�cPM�!C�� w��>��\u0006\u001dX�>��P)��N���� ��s8N��m���\u001a���w��ng���\u000e��6-hQ-�f\\�f�JeV�ҏEi�j��m6\u0019\u0007�f �d\u0002+��~�N�׀�\u000f�䗕�ܞ4�=-UoLs����in�+5-#-ͩ\u0007=��%�l5�6�ƪ��R�V�QkMI�Z\u0006� :�f �=Xe�#��= 3{@>>%�\u0004�Q�D$:�ǃ�=y�M�!C� \u00192�����ǜA���\u001d�\u0013\u001e)�\u0014s�Ś�b��)l�j��A{ЖbsX�N�V����l�\u0014��o�ڎ�d�����\u001f8�\u0007�$\u00192d\u001c�ț�N\u001f{2�\u001d�����\u001a�`�C�\u0002��y�\u001e��o0�=Y~���u��|\u0011��c\u0000\u0003��՞b�\u0018l6�֦ �lv�Ѭ��|vۀ|A'Ϛr�;\u0007}H�{/J�^Ā��'�\u0004�Q�D$:�ǃ�7m�M�!C� \u00192�A�צ��G˓�=�\u0013\u001e6�-Ŗb�Q��h��m��ZOF�\u0019v؜n����\u001a\\�T���p�l.{��~���\u000f�쩮\u001f��\u0006�$\u00192d\u001c�(����\u0001)��0���Τ����B�l��~�ם�n�\u0004�r��=�~�7==/==�\u0004&;j,J���th�Nm��r:M\u0016�B%=��",
+      "oneLineKo": "미 하원, 프론티어 AI 연방 감독 법안 발의",
+      "summaryKo": "Sara Jacobs 하원의원 홈페이지에 'Safe AI Act'로 명명된 프론티어 AI 모델에 대한 연방 차원의 감독 체계를 마련하는 법안 PDF가 게시되었습니다. 해당 문서는 PDF 바이너리 형태로 제공되어 본문 텍스트 추출이 어려우며, 구체적인 규제 내용이나 적용 대상 등은 확인되지 않았습니다. 제목을 통해 프론티어 AI에 대한 연방 정부 차원의 감독·규제를 목표로 하는 법안이라는 점만 파악할 수 있습니다.",
+      "tags": [
+        "ai-regulation",
+        "frontier-ai",
+        "policy"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38700&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Olo - BeOS의 정신을 이어받은 Linux 데스크톱 환경",
+      "url": "https://news.hada.io/topic?id=38700&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38700&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-10T08:25:05+09:00",
+      "snippet": "Olo는 BeOS의 노란 창 탭과 Deskbar를 살린 Linux 데스크톱 환경 임. Wayland 컴포지터부터 기본 앱까지 Rust로 만들었으며, 7가지 창 타일링 배치와 창을 열어둔 채 업그레이드하는 기능을 지원함 에이전트는 사용자와 별도의 데스크톱에서 작업 함. 버튼과 입력란을 이름으로 찾아 조작하고, 사용자는 작업을 실시간으로 보거나 직접 제어권을 넘겨받을 수 있음 Olo Agent Armada 는 로컬이나 원격 Linux 호스트에서 Claude Code, Codex, Antigravity, Pi 세션을 한곳에서 관리하고, 자리를 비워도 작업을 계속 실행함. Olo를 설치하지 않아도 Linux Wayland용 AppImage 로 실행할 수 있음. …",
+      "oneLineKo": "BeOS 감성 되살린 Rust 기반 Linux 데스크톱 환경 Olo",
+      "summaryKo": "Olo는 BeOS의 노란 창 탭과 Deskbar 디자인을 계승한 Linux 데스크톱 환경으로, Wayland 컴포지터부터 기본 앱까지 전부 Rust로 작성되었다. 7가지 창 타일링 배치와 창을 열어둔 채 시스템을 업그레이드하는 기능을 지원한다. 에이전트는 사용자와 별도의 데스크톱에서 UI 요소를 이름으로 찾아 조작하며, 사용자는 실시간으로 지켜보거나 제어권을 넘겨받을 수 있다. Agent Armada 기능을 통해 로컬/원격 Linux 호스트에서 Claude Code, Codex, Antigravity, Pi 세션을 한곳에서 관리할 수 있으며, Olo 설치 없이 AppImage로도 실행 가능하다.",
+      "tags": [
+        "linux",
+        "rust",
+        "wayland"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50826306",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50826306",
+      "publishedAt": "2026-12-09T18:16:47Z",
+      "score": 1077,
+      "comments": 422,
+      "snippet": "The Internet Needs New Locks. Don't Let NSA Pick Them. Skip to content Christopher Soghoian Privacy, cybersecurity & national security Services Research About For Journalists Blog Search Contact The Internet Needs New Locks. Don't Let NSA Pick Them. December 9, 2026 In this post What NSA said, and what it didn't Locking down the research will push it onto foreign AI Choosing encryption is a bet on the future AI means encryption needs a bigger crumple zone After Snowden, the industry chose safer, bulk encryption NSA drops hints, and the market doesn't listen NSA has sabotaged an encryption standard before NSA's quantum-resistant encryption pick is fast, but not the safest bet Signatures: NSA skips the safest option Europe can set its own course Build the crumple zone now AI has just exposed cracks in the encryption that protects the internet, and companies and governments everywhere now have to replace it. Upgrading will cost a fortune, and as AI speeds up codebreaking, it won't be the last time. Choosing the strongest options now can make future emergency replacements far less frequent. But the most influential advice on what to choose comes from NSA, an agency with a long history of staying quiet about weaknesses it knows about, and of planting its own . Its warnings come as hints, its current picks are often not the safest available, and it is now moving to keep the research behind them out of public view. Companies should look past NSA's list to the options independent cryptographers trust most. Updated December 9 to include new details reported by The New York Times . What NSA said, and what it didn't On December 2, 2026, the NSA advised an immediate transition to post-quantum cryptography , after AI companies briefed the U.S. government on weaknesses in deployed cryptography. On December 5, OpenAI and Anthropic confirmed that their researchers had found weaknesses in some of the cryptography that protects the internet. No US government agency has named which algorithms are vulnerable, only which ones are still safe. Press reports have started to fill in some of the gaps. According to The New York Times , Anthropic researchers believe that it would cost hundreds of millions to billions of dollars to carry out the attack. NSA's list of approved algorithms only includes elliptic curves that are 384 bits or more, which cryptographers now widely read as a sign that 256-bit curves are broken or much weaker than we thought. Mozilla says it understands there has been a substantial advance in codebreaking of at least one widely deployed public-key system, and names the most common 256-bit curve as weaker. Google announced that Chrome will stop trusting website encryption certificates that use that curve on March 15, 2027. The signs were there as far back as 2015. Researchers said then that NSA might have a faster way to work out the secret keys behind 256-bit elliptic-curve encryption, but without a smoking gun, few took the possibility seriously. Al",
+      "oneLineKo": "AI가 드러낸 암호 취약점, NSA 권고 대신 독립 암호학자 선택 신뢰해야",
+      "summaryKo": "2026년 12월, AI 기업들이 인터넷 암호화 시스템의 취약점을 발견했다고 미국 정부에 보고했고, NSA는 즉각적인 포스트 양자 암호화 전환을 권고했다. 그러나 NSA는 어떤 알고리즘이 취약한지 명확히 밝히지 않았고, 384비트 이상 타원곡선만 승인 목록에 올려 256비트 곡선이 깨졌음을 암시했다. Mozilla와 Google 등은 이를 근거로 일부 인증서 신뢰를 중단하기로 했으며, 저자는 NSA가 과거에도 암호 표준을 약화시킨 전력이 있다며 기업들이 NSA 목록 대신 독립 암호학자들이 신뢰하는 옵션을 선택해야 한다고 주장한다.",
+      "tags": [
+        "cryptography",
+        "post-quantum",
+        "nsa"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38724&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "오픈 웨이트 AI 모델 공개를 제한할 수 있는 미국 법안 초안 [pdf]",
+      "url": "https://news.hada.io/topic?id=38724&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38724&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-10T16:35:11+09:00",
+      "snippet": "SAFE AI Act 초안은 프런티어 AI 개발사에 연방 최소 안전 기준을 충족하는 안전 프레임워크를 요구하고, 정부 권한 아래 독립적인 평가와 지속적인 검사를 도입하려 함 기본 규제 대상은 누적 학습 연산량이 10^26회 이상 인 모델을 학습했거나 학습 중이며, 계열사 합산으로 최근 12개월간 AI 모델 학습에 1억 달러 이상 지출한 개발사임 프런티어 모델을 미세 조정하거나 증류한 파생 모델 도 원칙적으로 프런티어 모델에 해당하며, 해당 모델 제작에 1,000만 달러 이상 쓴 개발사에는 별도의 적용 기준을 둠 모델을 회수할 수 없는 형태 …",
+      "oneLineKo": "미국, 오픈 웨이트 AI 공개 제한 법안 초안 공개",
+      "summaryKo": "SAFE AI Act 초안은 프런티어 AI 개발사에 연방 최소 안전 기준을 충족하는 안전 프레임워크 마련을 요구하고 독립적 평가와 지속적 검사를 도입하려 한다. 규제 대상은 누적 학습 연산량 10^26회 이상이거나 최근 12개월간 AI 모델 학습에 1억 달러 이상 지출한 개발사다. 프런티어 모델을 미세 조정하거나 증류한 파생 모델도 원칙적으로 규제 대상에 포함되며, 제작 비용 1,000만 달러 이상인 경우 별도 기준이 적용된다. 모델 공개 후 회수가 불가능한 오픈 웨이트 배포 방식에 대한 규제 강화가 핵심 쟁점이다.",
+      "tags": [
+        "ai-regulation",
+        "open-weight",
+        "policy"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50826766",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50826766",
+      "publishedAt": "2026-12-09T18:43:50Z",
+      "score": 971,
+      "comments": 533,
+      "snippet": "Anthropic CEO Approved Torrenting Pirated Books for AI Training / X Trending Log in Sign up Trending Log in Sign up Anthropic CEO Approved Torrenting Pirated Books for AI Training Last updated 2 hours ago In a December 4, 2026, filing in California federal court, publishers like Universal Music Publishing Group accused Anthropic leaders of using BitTorrent to grab about five million books from the LibGen pirate library in June 2021. CEO Amodei confirmed in writing that he approved the plan after talks with co-founder Benjamin Mann, who handled the downloads. The suit seeks over $107 million for 714 specific works and aims to hold Amodei personally liable, spotlighting tensions over AI training data sources amid the company's public push for regulation. This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs. Related Trending Stories on X Sony and Warner Sue Anthropic Over AI Music Copyright Theft News · 2.4K posts Sony and Warner Sue Anthropic Over AI Training on Copyrighted Songs News · 4.3K posts Anthony Ronning @anthonyronning 17h Never forget. View media International Cyber Digest @IntCyberDigest 22h View media +1 ‼️ BREAKING: Anthropic CEO Dario Amodei admitted he personally approved torrenting the pirate book library LibGen, music publishers say In written answers in their lawsuit, Amodei and co-founder Benjamin Mann both admitted Amodei \"approved obtaining LibGen by torrenting.\" Mann 51 1.6K 9.7K 299K International Cyber Digest @IntCyberDigest 22h ‼️ BREAKING: Anthropic CEO Dario Amodei admitted he personally approved torrenting the pirate book library LibGen, music publishers say In written answers in their lawsuit, Amodei and co-founder Benjamin Mann both admitted Amodei \"approved obtaining LibGen by torrenting.\" Mann then pulled about 5 million pirated books in June 2021, the filing says. View media View media 217 982 4.8K 1M Julia Turc @juliarturc 12h Remember Aaron Swartz? The world lost him in 2013, because he wanted to make academic publications freely accessible to everyone. The result? > 13 felony counts > 35 years in prison Now let's see how the story plays out when you torrent books to make yourself a billionaire. A slap on the wrist perhaps. International Cyber Digest @IntCyberDigest 22h ‼️ BREAKING: Anthropic CEO Dario Amodei admitted he personally approved torrenting the pirate book library LibGen, music publishers say In written answers in their lawsuit, Amodei and co-founder Benjamin Mann both admitted Amodei \"approved obtaining LibGen by torrenting.\" Mann View media View media 73 1.9K 9K 169K Alexey Fateev @superalesha 21h Dario Amodei just got CAUGHT in court filings admitting he PERSONALLY approved torrenting ~5 MILLION pirated books from LibGen, and at OpenAI he even pushed a commit labeled \"register libgen\" Turns out the same Dario Amodei who is currently drafting AI safety legislation for US Show more View media View media 111 645 2.9K 188K i²cjak @i2cjak 13h Cool, th",
+      "oneLineKo": "Anthropic CEO, LibGen 서적 토렌트 승인 소송 폭로",
+      "summaryKo": "2026년 12월 캘리포니아 연방법원 소송 문건에 따르면 Anthropic CEO 다리오 아모데이가 2021년 6월 공동창업자 벤자민 만과 논의 후 LibGen 해적 도서관에서 약 500만 권의 책을 BitTorrent로 다운로드하는 계획을 직접 승인했다고 서면으로 인정했다. Universal Music Publishing Group 등 출판사들은 714개 작품에 대해 1억 700만 달러 이상의 손해배상을 청구하며 아모데이 개인에게도 책임을 묻고자 한다. 이번 사건은 AI 학습 데이터 출처를 둘러싼 논란과 Anthropic의 AI 규제 옹호 활동 사이의 모순을 부각시키고 있다.",
+      "tags": [
+        "anthropic",
+        "copyright",
+        "ai-training"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38722&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: 브라우저에서 AI 에이전트를 직접 만들어보는 Agent Canvas를 만들었습니다",
+      "url": "https://news.hada.io/topic?id=38722&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38722&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-10T15:56:01+09:00",
+      "snippet": "브라우저는 웹페이지를 보는 것 외에도 자료를 읽고 검색하거나 정보를 비교하고 메일을 작성하는 등 다양한 작업을 처리하는 공간입니다. 이런 작업을 AI 에이전트가 브라우저 안에서 직접 처리할 수 있다면 어떨까 하는 생각에서 시작한 프로젝트입니다. 단순히 웹페이지를 요약하거나 질문에 답하는 기능을 넘어 여러 작업을 블록으로 연결하고 실행할 수 있는 크롬 확장 프로그램 Agent Canvas를 만들었습니다. 예를 들어 페이지를 읽고 필요한 정보를 추출한 뒤 다른 에이전트가 결과를 검토하도록 구성할 수 있습니다. 질문 유형에 …",
+      "oneLineKo": "브라우저에서 AI 에이전트 조합하는 크롬 확장 Agent Canvas 공개",
+      "summaryKo": "브라우저 안에서 AI 에이전트가 웹페이지 읽기, 검색, 정보 비교, 메일 작성 등 다양한 작업을 직접 처리하도록 만든 크롬 확장 프로그램 Agent Canvas가 공개되었습니다. 단순 요약이나 질문 응답을 넘어 여러 작업을 블록 형태로 연결해 실행할 수 있는 것이 특징입니다. 예를 들어 한 에이전트가 페이지에서 정보를 추출하면 다른 에이전트가 그 결과를 검토하는 식의 워크플로우 구성이 가능합니다.",
+      "tags": [
+        "ai-agent",
+        "chrome-extension",
+        "browser-automation"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50828982",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50828982",
+      "publishedAt": "2026-12-09T21:16:45Z",
+      "score": 597,
+      "comments": 288,
+      "snippet": "After Oakland installed classroom air purifiers, kids missed less school Close ♥ Donate NEWSLETTERS Sign In Search for: Search Latest News Thao Trial Arts & Community Business Events Food Housing Immigration Politics Public Safety Roads & Transit Schools Sports Nosh New Restaurants Nosh Features About us Get in touch Advertise Instagram TikTok Facebook Apple Podcast Close Skip to content About us Get in touch Advertise Instagram TikTok Facebook Apple Podcast The Oaklandside The Oaklandside. Journalism for Oakland. ♥ Donate NEWSLETTERS Sign In Open Search Search for: Search ♥ Donate Menu Sign In Latest News Thao Trial Arts & Community Business Events Food Housing Immigration Politics Public Safety Roads & Transit Schools Sports Nosh New Restaurants Nosh Features Nosh Logo (Highlight Menu) Nosh Posted in Education Equity After Oakland installed classroom air purifiers, kids missed less school The results led the district to place purifiers at every preschool, special education classroom, nurse’s office and main office. by Ashley McBride Dec. 4, 2026, 3:20 p.m. Dec. 4, 2026, 3:20 p.m. Share this: Email a link to a friend (Opens in new window) Email Print (Opens in new window) Print Share on Reddit (Opens in new window) Reddit Share on Facebook (Opens in new window) Facebook Share on Bluesky (Opens in new window) Bluesky Add The Oaklandside as a Preferred Source on Google so you never miss our reporting when you search.🔍 Kindergarten students gather for an activity on the first day of school at Garfield Elementary School in Oakland on Aug. 10, 2026. Credit: Sarahbeth Maney for The Oaklandside This article is free to read because we think every Oaklander deserves access to quality local journalism. Readers like you make that possible through their support. Can you join over 3,600 Oaklandside members with a gift today? Donate to our year-end campaign and your gift will be doubled thanks to a generous match. After air purifiers were installed in classrooms and common spaces at two Oakland schools, the impact was dramatic, a study has found. Bacteria in the air decreased, and students had fewer absences due to illness. The results of the study, conducted in January and February 2025, were presented Wednesday night to Oakland Unified School District’s facilities committee. The district partnered with Protect/ED, an Ohio-based company that provides air purifiers to school districts. “We started partnering [with Protect/ED] during the pandemic, when all the districts were scrambling to try to get air filtration units across their school system,” Preston Thomas, OUSD’s chief of systems and services, said during Wednesday’s facilities meeting. “Protect/ED was our partner and was able to actually mobilize very quickly for Oakland. So we were one of the first districts to get air filtration units like this in our schools.” Never miss a story. Sign up for The Oaklandside’s free daily newsletter. Sign up The study paired two schools in West Oakland and two schoo",
+      "oneLineKo": "오클랜드 교실 공기청정기 설치 후 결석률 감소",
+      "summaryKo": "오클랜드 통합 교육구가 2025년 1~2월 두 학교 교실과 공용공간에 공기청정기를 설치한 결과, 공기 중 박테리아가 감소하고 학생들의 질병 결석이 줄어든 것으로 나타났다. 이 연구는 팬데믹 시기부터 협력해온 오하이오 기반 업체 Protect/ED와 함께 진행되었으며, 결과는 교육구 시설위원회에 보고되었다. 이에 따라 교육구는 모든 유치원, 특수교육 교실, 보건실, 행정실에 공기청정기를 배치하기로 결정했다.",
+      "tags": [
+        "air-quality",
+        "public-health",
+        "education"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38715&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "GPUI, 독립 저장소로 분리",
+      "url": "https://news.hada.io/topic?id=38715&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38715&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-10T12:32:35+09:00",
+      "snippet": "Zed의 화면을 그려 온 Rust UI 프레임워크 GPUI 가 Zed 저장소에서 분리돼, Apache 2.0 라이선스의 독립 저장소와 새로운 crates.io 릴리스로 제공됨 게임 엔진처럼 GPU 셰이더에 데이터를 공급하는 구조 로 설계됐으며, 키 입력에 한 프레임 안에 반응하는 편집기를 만들기 위해 처음부터 개발됨 Zed의 후속 제품인 Delta 를 개발하면서 웹으로 이식됐고, 데스크톱 화면을 그리는 동일한 Rust 코드가 WebAssembly 로 컴파일돼 브라우저에서도 실행됨 Rust 코딩 에이전트의 발전 과 GPUI를 채택하는 팀의 증가가 분리의 계기가 됐으며, 독립 저 …",
+      "oneLineKo": "Zed의 Rust UI 프레임워크 GPUI, 독립 저장소로 분리",
+      "summaryKo": "Zed 에디터의 화면 렌더링을 담당하던 Rust UI 프레임워크 GPUI가 Zed 저장소에서 분리되어 Apache 2.0 라이선스의 독립 저장소와 새로운 crates.io 릴리스로 제공된다. GPUI는 게임 엔진처럼 GPU 셰이더에 데이터를 공급하는 구조로 설계되어 키 입력에 한 프레임 안에 반응하는 빠른 편집기를 목표로 개발되었다. Zed의 후속 제품 Delta 개발 과정에서 동일한 Rust 코드가 WebAssembly로 컴파일되어 브라우저에서도 실행되도록 웹으로 이식되었다. Rust 코딩 에이전트의 발전과 GPUI를 채택하는 팀의 증가가 이번 분리의 계기가 되었다.",
+      "tags": [
+        "rust",
+        "gpui",
+        "webassembly"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50827884",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50827884",
+      "publishedAt": "2026-12-09T19:55:07Z",
+      "score": 570,
+      "comments": 221,
+      "snippet": "LibreOffice downloads and donations surge as Europe grows wary of US tech Jump to main content Search TOPICS Security All Security Cyber-crime Patches Research CSO Off-Prem All Off-Prem Edge and IoT Channel PaaS and IaaS SaaS On-Prem All On-Prem Systems Storage Networks HPC Personal Tech Cx0 Public Sector Software All Software AI and ML Applications Databases DevOps OS Platforms Virtualization Offbeat All Offbeat Columnists BOFH Legal Site News About Us Special Features All Special Features SC 26 Supercomputing Month 2026 Nvidia GTC Berlin 2026 Cybersecurity Month 2026 VMware Explore 2026 Cloud Infrastructure Month 2026 HPE: AI Explainers Agentic AI The Future of the Datacenter Nvidia GTC Computex 2026 AI Infrastructure Month 2026 The State of Storage 2026 RSA Conference Vendor Voice All Vendor Voice Modernizing Financial Services with FIS and AWS Barco Infinidat Everpure Rubrik Make it real with Capgemini and AWS Money Movement Hub ZTE Nutanix: Scale Kubernetes. Not Chaos. AWS New Horizon Digicert Netscout Resources Intelligence Webinars & Events Newsletters Search Sign in AI Security Software Microsoft DevOps Open Source BOFH Who, Me? On Call Podcasts REG AD software LibreOffice downloads and donations surge as Europe grows wary of US tech Maybe threats, tariffs, and capricious policies aren't great for business Thomas Claburn Thomas Claburn AI AND SOFTWARE REPORTER Published tue 8 Dec 2026 // 20:42 UTC Make us preferred on Google READ MORE Windows Subsystem for macOS: A cheeky new way to run Mac apps on Windows 15 hours ago OpenWrt shrinks security support window, citing its small and part-time team 1 day ago Disgruntled Claude user gins up benchmark to nab nerfing AIs 1 day ago Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic 1 day ago SQLite 3.55.0 ends the database's entirely human-written run 1 day ago LibreOffice, a well-regarded FOSS productivity suite, has seen its popularity and donations surge as digital sovereignty gains momentum. \"The slow but steady growth in downloads and donations, which had been ongoing for years, experienced a surge that was in some ways unexpected, yet in others entirely consistent with the rising interest in open-source software, open standards and digital sovereignty sparked by the global geopolitical landscape,\" said Italo Vignoli, a founding member of The Document Foundation and the LibreOffice project, in a blog post . \"Forty years of mistakes – which left total control over the Western world’s digital infrastructure in the hands of a few US-based companies – have all come to light at once, leading an ever-wider audience to realize that those wrong choices could be rectified by moving in the very direction we have been consistently advocating for almost thirty years.\" REG AD Vignoli said that downloads of LibreOffice, which were close to 4 million per month in July and August, reached 4.5 million in September, 5.5 million in October, and nearly 6 million in November. REG AD",
+      "oneLineKo": "유럽 디지털 주권 관심 속 LibreOffice 다운로드·기부 급증",
+      "summaryKo": "오픈소스 오피스 스위트 LibreOffice의 다운로드와 기부가 최근 몇 달간 크게 증가했다. The Document Foundation 창립 멤버 Italo Vignoli는 이를 미국 기업에 의존해온 서구 디지털 인프라에 대한 반성과 오픈소스·오픈스탠다드·디지털 주권에 대한 관심 증가에 따른 결과라고 설명했다. 다운로드 수는 7~8월 월 약 400만 건에서 9월 450만, 10월 550만, 11월 약 600만 건으로 급증했다.",
+      "tags": [
+        "libreoffice",
+        "open-source",
+        "digital-sovereignty"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50823377",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50823377",
+      "publishedAt": "2026-12-09T14:59:58Z",
+      "score": 554,
+      "comments": 179,
+      "snippet": "Introducing Theta Weight Space Labs · Research Release · December 8, 2026 Introducing Theta. The first foundation model of neural networks. Today's neural networks learn from text, images, or code. Theta learns from the networks themselves by encoding and decoding model weights directly. Boris Knyazev 1* Urban Lutz 1* Damian Falk 2* David Jin 1* Aron Asefaw 2 Léo Meynent 2 Moritz Grävinghoff 2 Tobias Ettling 2 Konstantinos Tzevelekakis 2 Rico Städeli 2 Damian Borth 1,2 1 Weight Space Labs 2 University of St.Gallen * Equal contribution GitHub code 🤗 Hugging Face weights 3.2M+ open-weight models in the initial pool 50,000 curated training models 170B training weight tokens 3B parameters in Theta TL;DR In short Theta is the first-of-its-kind foundation model trained on neural network weights directly. It is the first step toward a new paradigm for training, adapting, and using AI at inference. Theta builds on Weight Space Learning , the machine learning research area that treats network weights as a data modality. Theta is trained at a scale that has never been done before on weights. It is a 3B-parameter model trained on 50,000 curated open-weight neural networks from a pool of 3.2M+ Hugging Face models. It encodes any network into a compact latent embedding and decodes embeddings back into functional weights. Theta's latent space is smooth and differentiable. Stable Diffusion and FLUX do not generate or edit pixels directly: they work in the latent space of an autoencoder, where moving a little changes the image in meaningful ways. Theta offers such a latent space for neural networks. You can move a network through it with gradients, in seconds, on one GPU. In Weight Space Programming , by contrast, an LLM reads weights written out as text and edits them by reasoning about them; that costs millions of tokens per model, and each edit is a discrete guess. Theta is pretrained with an unsupervised objective, similarly to the first pretrained language models (e.g., GPT-1 ). Despite only being pretrained with a standard objective, it already shows multiple capabilities out of the box: Embed models: we use Theta to embed 50,000 Hugging Face models and show that related ones fall together in the latent space. Embedding more models with Theta could change the way we store, retrieve, and infer the lineage of models. Reconstruct and refine: Theta reconstructs networks it never saw while compressing them 2×. As an example, a reconstructed ImageNet ResNet-50 achieves a top-1 accuracy of 60.4%, and 67.4% after just 10 refinement steps in the latent space (original 76.3%). As Theta is a variational autoencoder, sampling functional networks from the latent may make training of neural networks practically obsolete. Latent optimization: Theta lets you train a network by moving through its latent space . For example, a small CIFAR-10 CNN reaches 66% test accuracy in 2.8× fewer steps than with Adam on its weights. Theta was never trained for this. For contrast, writ",
+      "oneLineKo": "신경망 가중치를 직접 학습하는 파운데이션 모델 Theta 공개",
+      "summaryKo": "Weight Space Labs가 신경망 가중치 자체를 학습하는 최초의 파운데이션 모델 Theta를 공개했다. 3.2M개 이상의 Hugging Face 오픈 모델 중 선별한 5만 개로 학습된 30억 파라미터 모델로, 네트워크를 압축된 잠재 임베딩으로 인코딩하고 다시 기능적 가중치로 디코딩한다. Stable Diffusion이 픽셀 대신 잠재 공간에서 작동하듯, Theta는 신경망을 위한 매끄럽고 미분 가능한 잠재 공간을 제공해 모델 임베딩, 네트워크 재구성·정제, 잠재 공간 내 학습 등을 가능하게 한다. 예를 들어 CIFAR-10 CNN은 Adam 최적화 대비 2.8배 적은 스텝으로 66% 정확도에 도달했다.",
+      "tags": [
+        "weight-space-learning",
+        "foundation-model",
+        "neural-network"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50829167",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50829167",
+      "publishedAt": "2026-12-09T21:29:44Z",
+      "score": 429,
+      "comments": 211,
+      "snippet": "Olo Desktop: a desktop for Linux in the spirit of BeOS Skip to the page Olo Olo Light Dark Night Agent view The desktop Two readers Agents Measured Apps Looks Install User’s Guide Terminal: olo-screen tree Back to the Page User’s Guide The Olo Book Releases Source Beta For Fedora 44 and 45, on x86_64 A Linux desktop in the spirit of BeOS. A Wayland window server and 24 native apps, all written in Rust on one shared kit. No background polling, no wasted frames, and every window is directly readable by AI agents. Install on Fedora User’s Guide Source on GitHub Installs beside GNOME without changing it. MIT License. The desktop Yellow tabs, a Deskbar, and a menu bar in every window. Olo builds on BeOS's windowing model with built-in tools for coding agents and remote hosts, seven tiling layouts, five looks, and in-place upgrades that keep every window open. 1 2 5 4 6 3 The whole desktop, at half its size. The whole desktop, small. Every other screenshot on this page renders at 1:1 native pixels. The tab. Every window puts its title on a top-left tab, highlighted yellow when active. Fan Out (⌃⌘/) lines all tabs up side by side so none stay hidden. A menu bar in every window. Like BeOS, each window keeps its own menus right above its content. The desktop. Managed by Tracker, showing your disks, Home folder, and desktop files. Deskbar. The Olo menu, the clock with your next events, the tray, live meters, and this workspace's windows. Olo Agent Armada. Persistent multi-agent fleets (Claude Code, Codex, Antigravity and Pi), verified resume, a shared Vault and remote hosts. Tracker. Spatial folders, Quick Look for images, PDFs, video, and archives, and built-in archive browsing. The command palette ( ⌘Space ). Search apps, the active window's menu commands, individual settings, open windows, Agent Armada lanes, passwords, calendar events, and calculations, ranked by a small model trained locally on your choices. Main and Stack Halves Columns Rows Grid Spiral Scrolling Seven tiling layouts per workspace, or floating windows like BeOS. Every Olo app adapts down to a half, third, or quarter of the screen. Tracker previews images, PDFs, video, documents, spreadsheets, and archives in-process with Quick Look. Windows group under shared tabs, and each folder remembers its own view. Two readers Everything you can see, an agent can read. Every Olo window has a tree of named controls and their screen coordinates. Agents inspect and drive them by name via the CLI on a screen of their own, without touching your pointer or guessing from pixels. What You See What It Reads 1000 ÷ 120 = 8.3 ms, Olo's frame budget at 120 Hz. Point at a line of the tree or a calculator key to highlight its match. Tap “What It Reads” to see the boxes the tree names. Turn on Agent view in Deskbar to inspect this page the same way. An agent's terminal $ olo-screen tree agent window 1 \"DeskCalc\" (olo.deskcalc) focused Window \"DeskCalc\" at 53,66 266x238 Button \"7\" at 69,134 42x34 Button \"8\" at",
+      "oneLineKo": "BeOS 영감의 Rust 기반 Linux 데스크톱, Olo 공개",
+      "summaryKo": "Olo는 BeOS의 철학을 계승한 Linux용 데스크톱 환경으로, Wayland 윈도우 서버와 24개의 네이티브 앱 모두 Rust로 작성되었다. 일곱 가지 타일링 레이아웃, 다섯 가지 테마, 창을 유지한 채 인플레이스 업그레이드 등을 지원하며 GNOME과 공존 가능하다. 특히 모든 창의 UI 요소를 이름과 좌표로 트리화해 AI 에이전트가 픽셀 추측 없이 직접 제어할 수 있는 CLI 기능이 특징이다. 현재 Fedora 44/45(x86_64)용 베타가 MIT 라이선스로 공개되어 있다.",
+      "tags": [
+        "linux-desktop",
+        "rust",
+        "wayland"
+      ]
+    }
+  ]
+}
