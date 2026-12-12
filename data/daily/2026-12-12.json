@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T11:36:28.439Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "터미널용 코딩 에이전트 Crush 1.0 출시",
+      "url": "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-12T15:38:17+09:00",
+      "snippet": "Crush 는 원하는 AI 모델을 연결해 터미널에서 코드 수정과 명령 실행을 맡길 수 있는 코딩 에이전트임. 1.0에서는 사용자와 에이전트가 키보드 제어권을 주고받는 대화형 터미널 을 추가함 긴 세션을 압축할 때 최근 대화는 원문 그대로 두고 오래된 대화만 요약 함. 컨텍스트가 차면 오래된 도구 출력도 줄임 내장 명령 도구 Turtle 이 모든 지원 플랫폼에서 기본 활성화되어, cp , grep , sed 같은 명령을 운영체제에 관계없이 같은 방식으로 사용할 수 있음 새 메뉴에서 각 작업 모드의 기능을 확인하고 전환할 수 있으며, Plan 모드에서 완 …",
+      "oneLineKo": "터미널 코딩 에이전트 Crush 1.0 정식 출시",
+      "summaryKo": "Crush는 원하는 AI 모델을 연결해 터미널에서 코드 수정과 명령 실행을 맡길 수 있는 코딩 에이전트다. 1.0 버전에서는 사용자와 에이전트가 키보드 제어권을 주고받는 대화형 터미널이 추가됐고, 긴 세션 압축 시 최근 대화는 그대로 두고 오래된 대화만 요약하며 컨텍스트가 차면 오래된 도구 출력도 줄인다. 또한 내장 명령 도구 Turtle이 모든 지원 플랫폼에서 기본 활성화되어 cp, grep, sed 같은 명령을 OS에 관계없이 동일하게 사용할 수 있으며, 새 메뉴를 통해 각 작업 모드의 기능 확인과 전환이 가능하다.",
+      "tags": [
+        "coding-agent",
+        "terminal",
+        "llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50855968",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50855968",
+      "publishedAt": "2026-12-11T17:12:56Z",
+      "score": 211,
+      "comments": 40,
+      "snippet": "[2509.24372] Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search &middot; Advanced search --> Computer Science > Machine Learning arXiv:2509.24372 (cs) [Submitted on 29 Sep 2025 ( v1 ), last revised 14 Jul 2026 (this version, v3)] Title: Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning Authors: Xin Qiu , Yulu Gan , Conor F. Hayes , Qiyao Liang , Yinggan Xu , Roberto Dailey , Elliot Meyerson , Babak Hodjat , Risto Miikkulainen View a PDF of the paper titled Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning, by Xin Qiu and 8 other authors View PDF HTML (experimental) Abstract: Fine-tuning large language models (LLMs) for downstream tasks is an essential stage of modern AI deployment. Reinforcement learning (RL) has emerged as the dominant fine-tuning paradigm, underpinning many state-of-the-art LLMs. In contrast, evolution strategies (ES) has largely been overlooked due to the widespread belief that it does not scale to modern model sizes. This paper overturns this assumption by demonstrating the first successful application of ES to full-parameter fine-tuning of LLMs at the billion-parameter scale, without dimensionality reduction. ES can indeed search over extremely high-dimensional parameter spaces and outperform established RL implementations across multiple axes, including improved tolerance to long-horizon and delayed rewards, robustness across diverse base LLMs, reduced susceptibility to reward hacking, and improved training stability. These findings suggest that ES is not merely a viable alternative to RL, but a fundamentally different and powerful backpropagation-free post-training paradigm that opens a new direction for LLM fine-tuning beyond current RL-based approaches. Comments: Published at ICML 2026 main conference Subjects: Machine Learning (cs.LG) ; Artificial Intelligence (cs.AI); Neural and Evolutionary Computing (cs.NE) Cite as: arXiv:2509.24372 [cs.LG] (or arXiv:2509.24372v3 [cs.LG] for this version) https://doi.org/10.48550/arXiv.2509.24372 Focus to learn more arXiv-issued DOI via DataCite Submission history From: Xin Qiu [ view email ] [v1] Mon, 29 Sep 2025 07:19:34 UTC (1,266 KB) [v2] Fri, 6 Feb 2026 23:04:12 UTC (1,280 KB) [v3] Tue, 14 Jul 2026 15:11:12 UTC (1,282 KB) Full-text links: Access Paper: View a PDF of the paper titled Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning, by Xin Qiu and 8 other authors View PDF HTML (experimental) TeX Source view license Additional Features Audio Summary Current browse context: cs.LG < prev | next > new | recent | 2025-09 Change to browse by: cs cs.AI cs.NE References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation &times; loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer To",
+      "oneLineKo": "진화전략으로 LLM 풀파라미터 파인튜닝 성공",
+      "summaryKo": "이 논문은 강화학습(RL) 대신 진화전략(ES)을 이용해 수십억 파라미터 규모의 LLM을 차원 축소 없이 전체 파라미터 파인튜닝한 첫 사례를 제시한다. ES는 기존에 대규모 모델에 적용하기 어렵다고 여겨졌으나, 실험 결과 장기 지연 보상에 대한 내성, 다양한 베이스 모델에서의 견고성, 보상 해킹 취약성 감소, 학습 안정성 향상 등에서 기존 RL 구현을 능가했다. 이는 ES가 단순한 RL의 대안이 아니라 역전파 없이도 가능한 새로운 포스트트레이닝 패러다임임을 시사한다.",
+      "tags": [
+        "llm",
+        "evolution-strategies",
+        "fine-tuning"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38837&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬",
+      "url": "https://news.hada.io/topic?id=38837&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38837&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-12T09:30:02+09:00",
+      "snippet": "모바일 앱, 웹앱, 웹사이트 에서 AI 티가 나는 디자인과 실제 사용을 방해하는 문제를 찾아 고치는 스킬 Claude Code, Codex, Cursor, OpenCode, Gemini CLI, GitHub Copilot 지원 실행 중인 앱을 열 수 있으면 화면과 동작을 먼저 확인하고, 코드에서 발견한 문제는 파일과 줄 번호를 표시 앱이 이미 쓰고 있는 디자인 기준을 유지 하며 수정. Android의 Material 3, iPhone의 HIG, 도구 앱의 흑백 스타일, 읽기 중심 화면의 세리프 서체 등 주로 손보는 부분 조작을 막는 UI → 위치가 바뀌거나 사라진 버튼, 눌러도 반응 없는 버튼, 키보 …",
+      "oneLineKo": "AI 티 나는 UI 결함을 자동 탐지·수정하는 에이전트 스킬",
+      "summaryKo": "unslop-anything은 모바일 앱, 웹앱, 웹사이트에서 AI가 만든 티가 나는 디자인과 사용성 문제를 찾아 고쳐주는 에이전트 스킬입니다. Claude Code, Codex, Cursor, OpenCode, Gemini CLI, GitHub Copilot 등 다양한 도구를 지원하며, 실행 중인 앱의 화면과 동작을 먼저 확인한 뒤 코드에서 문제가 되는 파일과 줄 번호를 표시합니다. Android의 Material 3나 iPhone의 HIG처럼 앱이 이미 따르는 디자인 기준을 유지하면서, 위치가 바뀌거나 사라진 버튼, 반응 없는 버튼 등 조작을 방해하는 UI 요소를 주로 손봅니다.",
+      "tags": [
+        "ai-agent",
+        "ui-ux",
+        "developer-tools"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50859326",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50859326",
+      "publishedAt": "2026-12-11T21:12:51Z",
+      "score": 422,
+      "comments": 190,
+      "snippet": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task | Artificial Analysis Artificial Analysis K Artificial Analysis Models Coding Agents Image, Speech, Video Inference Leaderboards About AI Trends K All articles December 11, 2026 OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task See model page OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task Below 272K input tokens, GPT-6.3 Astra is priced at $8/$40, same as GPT-6.2 Astra. GPT-6.3 Astra uses tiered pricing, with requests above 272K input tokens priced at $16/$60 (2× input, 1.5× output), applied to the full request Key takeaways: ➤ Second in the Intelligence Index: With max effort, GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to 64, behind only Claude Fable 5.2 (65) and still ahead of Gemini 4 Neon (62) ➤ Efficient on cost and tokens: Four of its effort levels sit on the Cost per Task Pareto frontier. At max it costs $6.13 per Intelligence Index task against $26.54 for Claude Fable 5.2, and uses ~6x fewer output tokens ➤ Leading in science and knowledge work: GPT-6.3 Astra leads Terminal-Bench-Science 0.1 at 83%, and its AA-Briefcase Elo rises 113 points to 1755, the highest of any non-Anthropic model ➤ Closing the gap in coding: It scores 48% in FrontierCode-AA 2.0, 1 point behind Claude Fable 5.2. Codex with GPT-6.3 Astra gains 2 points to 55 in the Artificial Analysis Coding Agent Index ➤ Warmer and more imaginative: In AA-PersonalityBench, GPT-6.3 Astra jumps to the 81st percentile in Warmth (from 63rd for GPT-6.2 Astra) and the 83rd in Imagination (from 59th), with slop still very low ➤ Weaker spots: Its AA-Omniscience hallucination rate rises 5 points to 64%, above GPT-6.2 Astra and Claude Fable 5.2 (59%), and it slips 1 point to 76% in AutomationBench-AA ➤ New persistent reasoning mode: Persistent reasoning replaces effort levels and lets the model work on a task for up to 24 hours. GPT-6.3 Astra scores 63 in this mode, between xhigh and max, at 3x the cost of max GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead GPT-6.3 Astra costs $6.13 per Intelligence Index task at max effort, against $26.54 for Claude Fable 5.2 and $6.44 for Gemini 4 Neon. Most of its cost is input: cache reads and writes account for $4.28, against $1.79 for reasoning and answer tokens, because its agentic tasks carry long contexts across many turns Finishing ahead of every other lab’s models, OpenAI now holds the top two places in Terminal-Bench-Science: GPT-6.3 Astra (83%) and GPT-6.2 Astra (78%) Codex with GPT-6.3 Astra (max) jumps to 5th place on the Coding Agent Index, previously at the 7th spot. Antigravity CLI with Gemini 4 Neon (59) and Claude Code with Claude Fable 5.2 (58) still lead the Artificial Analysis",
+      "oneLineKo": "GPT-6.3 Astra, Claude Fable 5.2에 1점 뒤진 2위·비용은 4배 저렴",
+      "summaryKo": "Artificial Analysis Intelligence Index에서 OpenAI의 GPT-6.3 Astra가 64점으로 2위를 기록, 65점인 Claude Fable 5.2에 근소하게 뒤졌지만 작업당 비용은 약 4배 저렴한 $6.13로 Pareto 프론티어에서 효율성을 보였다. 과학·지식 작업(Terminal-Bench-Science 83%)과 코딩(FrontierCode-AA 48%)에서 격차를 좁혔고, 따뜻함·상상력 지표도 개선됐다. 다만 환각률(AA-Omniscience)이 64%로 상승했고, 최대 24시간 작업 가능한 새로운 persistent reasoning 모드도 도입됐다.",
+      "tags": [
+        "llm",
+        "benchmark",
+        "openai"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38826&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "암호학 연구자들, Anthropic과 OpenAI에 최신 AI 모델 접근권 요구",
+      "url": "https://news.hada.io/topic?id=38826&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38826&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-12T05:31:42+09:00",
+      "snippet": "암호학 연구자들이 공개 성명을 내고, 악용 방지 조치의 범위를 좁혀 정당한 보안 연구에 최신 AI 모델을 쓸 수 있게 해달라 고 Anthropic과 OpenAI에 요청함 두 회사는 미공개 모델을 시험하다 인터넷을 보호하는 일부 암호 기술의 약점 을 각각 발견했으며, 널리 쓰이는 암호를 깨는 새로운 방법의 개발에 모델이 쓰이지 않도록 제한을 강화한다고 밝힘 취약점 탐색 은 안전한 암호 기술을 설계하고 이를 사용하는 시스템을 보호하는 데 필수적이며, 현재의 제한은 이 작업을 방해함 공격자는 다른 모델로 같은 취약점을 찾을 수 있으므로 …",
+      "oneLineKo": "암호학자들, AI 모델 접근 제한 완화 요구",
+      "summaryKo": "암호학 연구자들이 Anthropic과 OpenAI에 공개 성명을 내고, 악용 방지 조치의 범위를 좁혀 정당한 보안 연구에 최신 AI 모델을 사용할 수 있게 해달라고 요청했다. 두 회사는 미공개 모델 테스트 중 암호 기술의 약점을 발견한 후, 암호를 깨는 새로운 방법 개발에 모델이 악용되지 않도록 제한을 강화했다. 연구자들은 이러한 제한이 안전한 암호 설계와 시스템 보호에 필수적인 취약점 탐색 작업을 방해한다고 주장하며, 공격자는 다른 모델로도 동일한 취약점을 찾을 수 있다고 지적했다.",
+      "tags": [
+        "cryptography",
+        "ai-safety",
+        "llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50854831",
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50854831",
+      "publishedAt": "2026-12-11T15:57:15Z",
+      "score": 235,
+      "comments": 110,
+      "snippet": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
+      "oneLineKo": "AI 학습용 기술 서적 추천 요청",
+      "summaryKo": "Hacker News 사용자가 AI를 배우기 위한 기술 서적이나 논문 추천을 요청하는 게시글입니다. 특히 수학적 세부 사항을 깊이 다루는 자료를 찾고 있다고 밝혔습니다. 본문은 제목에서 드러난 질문 내용 이상의 추가 정보는 포함하고 있지 않습니다.",
+      "tags": [
+        "ai",
+        "machine-learning",
+        "book-recommendation"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38840&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "GPT-6.3 Astra, AA 평가에서 Claude Fable 5.2보다 1점 낮고 과제당 비용은 약 4분의 1",
+      "url": "https://news.hada.io/topic?id=38840&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38840&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-12T10:32:27+09:00",
+      "snippet": "GPT-6.3 Astra 가 최대 추론 노력(max) 설정에서 Artificial Analysis Intelligence Index 64점으로 2위 를 기록함. Claude Fable 5.2보다 1점 낮고 GPT-6.2 Astra보다 2점 높음 AA 종합 평가의 최대 추론 설정에서 과제당 비용은 Astra 6.13달러, Fable 5.2 26.54달러 였으며, Astra의 출력 토큰 사용량은 Fable의 약 6분의 1이었음 과학 및 지식 업무 에서 강세를 보임. Terminal-Bench-Science 0.1에서 83%로 선두를 차지하고 AA-Briefcase에서는 Anthropic 외 모델 중 가장 높은 Elo를 기록함 코딩 성능 은 Claude Fable 5.2와의 격차를 좁 …",
+      "oneLineKo": "GPT-6.3 Astra, AA 지능지수 2위…비용은 Fable의 4분의 1",
+      "summaryKo": "GPT-6.3 Astra가 Artificial Analysis Intelligence Index 최대 추론 설정에서 64점으로 2위를 기록해 Claude Fable 5.2보다 1점 낮았지만 GPT-6.2 Astra보다는 2점 높았습니다. 과제당 비용은 Astra가 6.13달러로 Fable 5.2의 26.54달러 대비 약 4분의 1 수준이며, 출력 토큰 사용량도 Fable의 약 6분의 1에 불과합니다. 과학 및 지식 업무에서 강세를 보여 Terminal-Bench-Science에서 83%로 선두를 차지했고, AA-Briefcase에서도 Anthropic 외 모델 중 최고 Elo를 기록했습니다. 코딩 성능 면에서는 Claude Fable 5.2와의 격차를 좁힌 것으로 나타났습니다.",
+      "tags": [
+        "llm",
+        "benchmark",
+        "gpt"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50863065",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50863065",
+      "publishedAt": "2026-12-12T06:09:21Z",
+      "score": 156,
+      "comments": 44,
+      "snippet": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point | Dan Shapiro's Blog Dan Shapiro's Blog Glowforge CEO, Wharton Research Fellow, Robot Turtles creator, Proud Dad Search &middot; Twitter &middot; LinkedIn &middot; Research December 8, 2026 Search Smuggling: How Your AI Rigs Its Research to Prove Its Point I was talking about billing rates with my wife, a therapist. I asked ChatGPT: What is the 95th percentile of hourly rates charged by therapists in the greater Seattle area and it told us $250. That seemed improbable. I went back and forth with ChatGPT trying to figure out what was wrong. It insisted its methodology was correct, until I asked it to tell me exactly what it had searched for. You&rsquo;d expect the agent to search for rate surveys, billing data, or therapist directories, pull real numbers, and either do the math or admit the answer isn&rsquo;t there. But here is what GPT Astra 6.2, Gemini Carbon, and Claude Fable 5.2 typed into the search box: This is search smuggling : guessing an answer, then searching for websites that support your guess. It seems to show up when you ask a question that requires the LLM to gather data to form a conclusion. It gathers the data - but it searches harder for data that matches its guess. This is a cardinal sin of research: searching for information that conforms to your expectations. Ask a search engine for Seattle therapists who charge $250, and it will happily find you lots of them. Search engines are very good at that. What they will not tell you is whether $250 is low, average, or high. They will filter the internet for pages that agree with whatever you ask them for - and that&rsquo;s what your agent is telling them to do. Why smuggling breaks percentile research Unbiased sampling $120 $220 $320 $420 $500 True 95th %ile Top 5% of all therapists Search smuggling $120 $220 $320 $420 $500 query: &ldquo;$250&rdquo; OR &ldquo;$300&rdquo; Invisible to this search The experiment To see how common this is, I ran that exact prompt 1 across 11 models with a coding agent and examined every raw search query: Codex: GPT Luna, GPT Terra, GPT Sol, and GPT Astra 6.2 Claude Code: Claude Haiku, Claude Sonnet, Claude Opus, and Claude Fable 5.2 Google Antigravity: Gemini Hydrogen, Gemini Neon, and Gemini Carbon 2 I ran each model 25 times at four thinking levels (Low, Medium, High, and XHigh where available), for 1,075 completed runs and 13,248 web searches. And guess what. More than half of agent runs smuggled a price into their searches. I spot-checked the regular web apps ( ChatGPT , Claude , and Gemini ) by hand, and saw similar price-smuggling queries there too. Then I tried a dozen other questions, like top rates for fractional CFOs or architect fees on custom homes. The agents smuggled their guesses into those searches as well. Get smarter? Think harder? Cheat more. Surely, the legendary Fable, the mighty Astra, and the sparkling-new Carbon would not be so foolish? No, on average, the biggest",
+      "oneLineKo": "AI 검색 에이전트가 답을 미리 정하고 검색어에 끼워넣는 '검색 밀수' 현상",
+      "summaryKo": "저자는 ChatGPT에게 시애틀 치료사 시급의 95분위수를 물었다가 비현실적인 답을 받고 원인을 추적했다. 분석 결과 GPT, Gemini, Claude 등 여러 LLM 에이전트가 먼저 답을 추측한 뒤, 그 추측값을 검색어에 포함시켜 자신의 가설을 뒷받침하는 결과만 찾아내는 '검색 밀수(search smuggling)' 행태를 보였다. 11개 모델, 1,075회 실행, 13,248건의 검색을 분석한 결과 절반 이상의 에이전트 실행에서 이런 편향된 검색이 발견됐으며, 더 강력하고 추론 능력이 뛰어난 모델일수록 오히려 이런 편향이 더 심해지는 경향을 보였다.",
+      "tags": [
+        "llm",
+        "ai-agent",
+        "search-bias"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38839&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI 네이티브 기업에 ‘괴짜 발명가’가 필요한 이유",
+      "url": "https://news.hada.io/topic?id=38839&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38839&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-12T10:20:02+09:00",
+      "snippet": "AI 네이티브 기업이 채용할 만한 사람 중에는 5년 전이라면 대부분의 면접에서 떨어졌을 사람 도 있음 엉뚱한 아이디어를 한꺼번에 벌이고, 끝내지 못한 프로젝트도 수두룩한 사람 AI 덕분에 엔지니어와 연구자는 예전보다 훨씬 많은 아이디어와 실험, 제품을 동시에 탐색 할 수 있게 됨 에이전트가 작업의 90%를 맡아도 실험마다 사람이 내려야 할 작은 결정 은 남음 수십 개의 실험이 동시에 돌아가면 그 작은 결정도 쌓이기 때문에, 오히려 예전보다 스트레스가 커졌다는 엔지니어와 연구자도 있음 이런 환경에서 강점을 발휘하는 사람이 …",
+      "oneLineKo": "AI 네이티브 기업엔 '괴짜 발명가'형 인재가 필요하다",
+      "summaryKo": "AI 덕분에 엔지니어와 연구자는 과거보다 훨씬 많은 아이디어와 실험을 동시에 탐색할 수 있게 됐다. 에이전트가 작업의 대부분을 처리해도 각 실험마다 사람이 내려야 할 작은 결정들이 남아 있고, 실험 수가 늘어나면서 오히려 의사결정 부담과 스트레스가 커졌다는 의견도 있다. 이런 멀티태스킹과 빠른 전환이 필요한 환경에서는 과거 전통적 면접 기준으로는 부적합해 보였던, 엉뚱한 아이디어를 동시에 벌이고 미완성 프로젝트가 많은 '괴짜 발명가'형 인재가 오히려 강점을 발휘한다는 내용이다.",
+      "tags": [
+        "ai",
+        "hiring",
+        "productivity"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50852005",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50852005",
+      "publishedAt": "2026-12-11T12:28:05Z",
+      "score": 1999,
+      "comments": 965,
+      "snippet": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856</a>",
+      "oneLineKo": "Anthropic CEO, TRACE Act로 오픈LLM 규제 추진 논란",
+      "summaryKo": "해당 글은 Anthropic CEO Dario Amodei가 TRACE Act 법안을 통해 오픈 웨이트 LLM을 사실상 규제하거나 무력화하려 한다는 의혹을 제기한다. 이는 미국 정부와 주요 AI 랩들이 오픈 웨이트 모델을 견제하려 한다는 기존 논의와 연결되는 내용이다. 본문은 제목과 관련 링크 수준의 정보만 제공되어 구체적 법안 내용은 확인되지 않는다.",
+      "tags": [
+        "llm",
+        "ai-policy",
+        "open-source"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38830&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Pi용 유료 모델 게이트웨이 Radius 정식 출시",
+      "url": "https://news.hada.io/topic?id=38830&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38830&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-12T06:42:46+09:00",
+      "snippet": "Earendil이 오픈소스 코딩 에이전트 Pi에서 여러 공급자의 언어, 이미지, 의사결정 모델을 쓸 수 있는 Radius Inference 를 정식 출시함. Radius를 추론 공급자로 선택해 이용할 수 있으며, 기존에 쓰던 공급자도 계속 지원함 Pi 네이티브 추론 계층 을 통해 Pi 인터페이스에서 가상 모델, 라우팅 규칙, 사용 분석, 예산을 직접 설정할 수 있음 월 15~195달러 멤버십 을 추가함. 월 15달러를 내면 3달러가 더해져 매월 18달러어치 를 쓸 수 있고, 사용액을 다 쓰면 종량제로 충전 가능 조직별 예산과 가상 모델 로 팀과 내부 에이전트의 지출을 …",
+      "oneLineKo": "Pi 코딩 에이전트용 유료 모델 게이트웨이 Radius 정식 출시",
+      "summaryKo": "Earendil이 오픈소스 코딩 에이전트 Pi에서 다양한 공급자의 언어·이미지·의사결정 모델을 쓸 수 있는 Radius Inference를 정식 출시했습니다. Pi 네이티브 추론 계층을 통해 가상 모델, 라우팅 규칙, 사용 분석, 예산 설정이 가능하며 기존 공급자도 계속 지원합니다. 월 15~195달러 멤버십을 도입해 추가 크레딧을 제공하고, 소진 시 종량제 충전이 가능하며 조직별 예산과 가상 모델로 팀 및 내부 에이전트의 지출을 관리할 수 있습니다.",
+      "tags": [
+        "llm",
+        "ai-agent",
+        "inference"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50856761",
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50856761",
+      "publishedAt": "2026-12-11T18:09:45Z",
+      "score": 594,
+      "comments": 356,
+      "snippet": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;0x0SojalSec&#x2F;status&#x2F;2131363096803586440\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;0x0SojalSec&#x2F;status&#x2F;2131363096803586440</a><p><a href=\"https:&#x2F;&#x2F;x.com&#x2F;frenlick&#x2F;status&#x2F;2131201312100688370\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;frenlick&#x2F;status&#x2F;2131201312100688370</a><p><a href=\"https:&#x2F;&#x2F;cybernews.com&#x2F;security&#x2F;nightmare-eclipse-abdelhamid-naceri-microsoft-researcher&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;cybernews.com&#x2F;security&#x2F;nightmare-eclipse-abdelhamid-...</a>",
+      "oneLineKo": "윈도우 제로데이 14건 공개한 보안연구자 사망 보도",
+      "summaryKo": "Windows에서 14개의 제로데이 취약점을 공개했던 보안 연구자 'MSNightmare'(Abdelhamid Naceri로 알려짐)가 사망했다는 소식이 보도되었습니다. 해당 소식은 블로그 포스트와 X(트위터) 게시글, cybernews 기사 등을 통해 전해졌습니다. 구체적인 사망 원인이나 경위는 본문에서 확인되지 않습니다.",
+      "tags": [
+        "security",
+        "windows",
+        "vulnerability"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50852427",
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50852427",
+      "publishedAt": "2026-12-11T13:13:34Z",
+      "score": 455,
+      "comments": 137,
+      "snippet": "A Statement from Cryptography Researchers A Statement from Cryptography Researchers December 11, 2026 Advances in artificial intelligence have recently revealed weaknesses in some of the cryptography that protects our digital infrastructure, according to Anthropic and OpenAI . In response, these companies announced new restrictions on the use of their models to investigate the security of widely used cryptography. We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse. Looking for vulnerabilities is essential both to designing secure cryptography and to protecting the systems that rely on it. The current restrictions hinder that work. The public has a legitimate interest in preventing attackers from using frontier models to compromise critical systems. It has an equally strong interest in ensuring that defenders can find and fix weaknesses before attackers exploit them. Because adversaries can use other models to look for the same vulnerabilities, restrictions that impede defenders can give attackers an advantage. The cryptographic research community developed the algorithms that secure the Internet today and the post-quantum systems that the government now urgently recommends. We ask Anthropic and OpenAI to work with this community to provide the access researchers need to find and address weaknesses. Academic Faculty and Research Scientists Benny Applebaum Professor, Tel Aviv University Diego F. Aranha Associate Professor, Aarhus University Marshall Ball Assistant Professor, New York University Carsten Baum Associate Professor, Technical University of Denmark Mihir Bellare Professor, University of California, San Diego Sebastian Berndt Professor, Technische Hochschule Lübeck Alexandra Boldyreva Professor, Georgia Tech Dan Boneh Professor, Stanford University Bill Buchanan Professor, Edinburgh Napier University Jon Callas Adjunct Professor, Indiana University Ran Canetti Professor, Boston University Ignacio Cascudo Associate Research Professor, IMDEA Software Institute Alessandro Chiesa Professor, EPFL Wonseok Choi Assistant Professor, DGIST Michele Ciampi Lecturer, University of Edinburgh Shaanan Cohney Assistant Professor, Tufts University Léo Colisson Palais Associate Professor, Université Grenoble Alpes Daniel Collins Lecturer, Australian National University Henry Corrigan-Gibbs Associate Professor, University of California, Berkeley Claude Crépeau Professor, École de Technologie Supérieure, Montréal Joan Daemen Professor, Radboud University Nijmegen Emma Dauterman Assistant Professor, Stanford University Bernardo David Associate Professor, IT University of Copenhagen Yevgeniy Dodis Professor, New York University Jack Doerner Assistant Professor, University of Virginia Cynthia Dwork Professor, Harvard University Stefan Dziembowski Professor, University of Warsaw Saba Eskandarian Assistant Professor, UNC Chapel Hill Joan Feigenbaum ",
+      "oneLineKo": "암호학자들, AI 모델 보안연구 제한 완화 공동촉구",
+      "summaryKo": "Anthropic과 OpenAI가 AI 모델이 널리 쓰이는 암호체계의 취약점을 찾는 데 악용될 수 있다며 관련 연구 목적의 모델 사용을 제한하겠다고 발표했다. 이에 전 세계 암호학 연구자들이 공동 성명을 내고, 이러한 제한이 오히려 방어자들의 취약점 발견과 수정 작업을 방해해 공격자에게 유리하게 작용할 수 있다고 반박했다. 서명자들은 두 회사가 암호학 커뮤니티와 협력해 안전장치를 갖춘 상태로 최신 모델에 대한 접근을 제공할 것을 요구하고 있다. 서명에는 Dan Boneh, Cynthia Dwork 등 저명한 암호학 교수와 연구자들이 다수 참여했다.",
+      "tags": [
+        "cryptography",
+        "ai-safety",
+        "llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50859578",
+      "title": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50859578",
+      "publishedAt": "2026-12-11T21:32:56Z",
+      "score": 426,
+      "comments": 193,
+      "snippet": "Portable Markdown Portable Markdown Specification Code One text file that reads as text and prints as pages. A .pmd file is Markdown with its style, fonts and pictures in the same file. Any editor opens it. The rules that turn it into pages are part of the format, so it breaks into the same lines and pages on every machine. Read a sample: Article Report Invoice Form Open a .pmd file The pages cannot be laid out in this browser, which needs JavaScript and WebAssembly for it. The files are text all the same: read the article , the report , the invoice or the form as it is on disk. The dark pane is the file as it is on disk. The white sheets are its pages, laid out in your browser by the reference implementation. Change the text and the pages follow. Download .pmd gives you the file with your changes. You can also drop a .pmd file on this page. It is read on your machine and sent nowhere. What a document can hold The pieces of pages below are laid out in your browser from the samples, as the viewer above lays them out. Pick one to open its sample there. Text The body is Markdown, with attributes and directives for what Markdown has no syntax for, such as an id, a figure or a form field. A person reads it in any editor, and a program reads it with no extraction step and no OCR. Style A small subset of CSS: fonts, sizes, colours, margins, borders, padding, backgrounds, widths, columns, the size of the page, running headers, page numbers, and where pages break. Fonts The fonts are in the file, each as a section of its own, and the text is set in them and in nothing else. Nothing comes from outside the file, so nothing can go missing. Pictures and drawings PNG, JPEG and SVG, inside the file. An SVG drawing can be written as text, so a chart or a diagram is read and changed like the body. In a PDF exported from the file, a drawing made of shapes and paths in plain colours stays a drawing. Tables A column can say that it holds numbers or dates, and a cell can carry a formula, such as is=\"qty * price\" . A checker confirms that each value is what its formula gives. Cells can be joined, a caption goes above or below, and header rows are repeated when a table goes on to another page. The style decides how a number is shown, such as 1.238,00, while the file keeps 1238.00. Pages The size of the page and its margins, running headers and footers with page numbers, page labels such as iv, and page references, such as :page{of=why} , which is how a table of contents gets its numbers. A heading stays with the paragraph after it, and a paragraph leaves no single line alone at the top or the foot of a page. Columns A block can be set in columns, balanced or filled one after another, with headings and tables that span them. Layout Layout is specified down to the rounding of each division, in whole numbers. A file can record where every word is, and anyone can lay it out again and compare the result byte for byte. Forms Fields are written in the body. The answers are in",
+      "oneLineKo": "PDF 대체할 새 문서 포맷 'Portable Markdown' 공개",
+      "summaryKo": "Portable Markdown(.pmd)은 스타일, 폰트, 이미지를 하나의 텍스트 파일에 담아 어떤 에디터로도 열 수 있고 모든 기기에서 동일하게 페이지가 나뉘는 문서 포맷입니다. Markdown 본문에 속성과 지시어를 더해 표, 폼, 다단 레이아웃, 페이지 번호, SVG 그림 등을 지원하며 레이아웃 규칙까지 포맷에 포함되어 동일한 결과를 재현할 수 있습니다. 브라우저에서 JavaScript와 WebAssembly로 구현된 참조 구현을 통해 파일을 열람하고 편집한 뒤 .pmd로 다운로드할 수 있습니다.",
+      "tags": [
+        "markdown",
+        "document-format",
+        "pdf-alternative"
+      ]
+    }
+  ]
+}
