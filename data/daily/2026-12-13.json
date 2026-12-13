@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T09:23:32.219Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38895&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬",
+      "url": "https://news.hada.io/topic?id=38895&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38895&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-13T15:32:29+09:00",
+      "snippet": "프로젝트나 에이전트를 바꿀 때마다 반복하던 UI 수정 요청 을 에이전트가 읽고 재사용할 수 있는 스킬 파일로 만듦 사용자가 화면에서 찾으려는 정보를 먼저 파악하고, 기존 기능을 유지하면서 최소한의 변경 으로 필요한 정보가 보이도록 UI를 개선함 릴리스 관리 화면에서는 카드 목록에서 찾기 어려웠던 진행이 막힌 릴리스와 담당자 를 한눈에 확인할 수 있도록 개선함 기존 화면 수정뿐 아니라 초대장을 보내기 전에 상대방의 편집 권한을 확인할 수 있도록 하는 등 UI 초안 설계 에도 활용함 별도 설치 없이 사용할 수 있는 화면 검토 …",
+      "oneLineKo": "Claude Code·Codex용 무료 UI 디자인 스킬 공개",
+      "summaryKo": "반복적으로 요청하던 UI 수정 작업을 에이전트가 재사용할 수 있는 스킬 파일로 만든 프로젝트입니다. 사용자가 화면에서 찾으려는 정보를 먼저 파악하고 기존 기능을 유지하면서 최소한의 변경으로 필요한 정보를 노출하도록 UI를 개선합니다. 릴리스 관리 화면 개선, 초대장 발송 전 권한 확인 UI 설계 등 기존 화면 수정과 신규 UI 초안 설계 모두에 활용할 수 있으며 별도 설치 없이 사용 가능합니다.",
+      "tags": [
+        "claude-code",
+        "ui-design",
+        "ai-agent"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50867211",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50867211",
+      "publishedAt": "2026-12-12T17:04:55Z",
+      "score": 229,
+      "comments": 156,
+      "snippet": "<a href=\"https:&#x2F;&#x2F;lwn.net&#x2F;Articles&#x2F;1113166&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;lwn.net&#x2F;Articles&#x2F;1113166&#x2F;</a><p><a href=\"https:&#x2F;&#x2F;blog.trailofbits.com&#x2F;2026&#x2F;12&#x2F;10&#x2F;unpatched-critical-vulnerabilities-in-orjson&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;blog.trailofbits.com&#x2F;2026&#x2F;12&#x2F;10&#x2F;unpatched-critical-v...</a>",
+      "oneLineKo": "Home Assistant 2026.12.2 긴급 보안 업데이트 배포",
+      "summaryKo": "Home Assistant 프로젝트가 2026.12.2 버전에서 긴급 보안 패치를 발표했습니다. 이번 업데이트는 Trail of Bits가 공개한 orjson 라이브러리의 미패치 심각한 취약점과 관련이 있는 것으로 보입니다. 사용자들은 해당 버전으로 즉시 업데이트할 것이 권장됩니다.",
+      "tags": [
+        "home-assistant",
+        "security",
+        "orjson"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38880&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "하드웨어 비용 급등이 2027년 이후 Wikimedia 커뮤니티에 미칠 영향",
+      "url": "https://news.hada.io/topic?id=38880&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38880&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-13T09:09:06+09:00",
+      "snippet": "AI 데이터센터 확산으로 주요 부품의 공급 부족이 이어지면서 Wikimedia 재단의 하드웨어 비용이 2025년 12월 이후 3배 로 늘었으며, 단기간에 완화될 조짐이 없음 자체 서버 약 2,500대를 운영하는 재단의 연간 하드웨어 구매 비용은 기존 400만~500만 달러에서 이번 회계연도 1,300만 달러 로 늘어남 AI 봇과 스크래퍼 트래픽 이 급증하면 직원이 직접 대응해야 하는 경우가 많고, 서비스 안정성을 유지하려면 여분의 서버 용량도 확보해야 함 자원봉사자와 신규 독자를 위한 기능을 개발하고 커뮤니티 개발자에게 자체 호스팅 LLM 을 제공 …",
+      "oneLineKo": "AI 수요發 하드웨어 가격 급등, 위키미디어 비용 3배 증가",
+      "summaryKo": "AI 데이터센터 확산으로 서버 부품 공급 부족이 이어지면서 위키미디어 재단의 하드웨어 구매 비용이 2025년 12월 이후 3배로 급증했다. 약 2,500대의 자체 서버를 운영하는 재단의 연간 하드웨어 비용은 기존 400만~500만 달러에서 이번 회계연도 1,300만 달러로 늘었다. AI 봇과 스크래퍼 트래픽 급증으로 서비스 안정성을 위한 여분의 서버 용량 확보가 필요해졌고, 이는 커뮤니티 개발 지원과 자체 호스팅 LLM 제공 등 다른 사업에도 영향을 줄 것으로 예상된다.",
+      "tags": [
+        "wikimedia",
+        "hardware",
+        "llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50861500",
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50861500",
+      "publishedAt": "2026-12-12T01:09:04Z",
+      "score": 742,
+      "comments": 183,
+      "snippet": "How Diplomats See the World—Asterisk All Issues Contributors About Dagger Shop Sign up for our newsletter to get Asterisk’s latest interviews, essays, and more. Sign up Subscribe Get it in print. Four issues per year delivered to your door. Sign in Privacy Policy © 2026 Asterisk Magazine How Diplomats See the World Abi Olvera Inside the boring-by-design U.S. fact-checking machine. A few years into my Foreign Service career, a colleague leaked a falsehood to the press. I couldn’t figure out why they’d done it. A more experienced colleague explained the situation to me: The leaker was trying to break into partisan Washington. Their false claim supported a narrative favored by certain political leaders — and saying what powerful people want to hear opens doors. That colleague was competing to enter offices on the Hill, a world with entirely different rules. I’d never operated in that world. I was deep inside what some call the “deep state,” the bureaucracy composed of long-tenured career civil servants who outlast individual administrations. Since leaving the government, I’ve tried to explain that culture. The clearest framing I’ve found is this: At its best, the national security apparatus is a distributed fact-checking machine. Like journalists and advocacy groups, diplomats deal in information. But each one has a different relationship to what that information needs to do. Journalism is often optimized for public interest. Selection pressure is toward the dramatic over the incremental, and the negative over the positive. Advocacy groups are optimized for creating change. The information advocates and journalists provide is often excellent. They often have ground-level detail that’s hard to get anywhere else. However, it’s rarely the full picture. Diplomats optimize for small, measured, and accurate updates. The diplomat’s goal is to build a correct, if boring, model of the world, continuously update it, and prepare decision-makers to hold to that model with the right level of confidence. Here’s how diplomats see the world. Most of the analysis is boring When I was posted to Egypt as an economic officer, I didn’t typically work on crises or breakthroughs. My goal was to build a granular, quarter-by-quarter picture of the Egyptian economy. One of my portfolio items was tracking poverty. Egypt is primarily a cash economy, which makes estimates difficult. Government poverty statistics are the best available data, but they’re released infrequently, sometimes only every two years. Governments, especially non-democracies, also have incentives to make conditions look better than they are. To get around this, I tried to find proxies, such as the sales of commodities like electric kettles or soccer balls. Most families only need one, and it’s something you buy when you have a little money above subsistence; therefore, if imports are up, conditions are probably improving. I spent much of my time finding small bits of useful data, sometimes tracking the econ",
+      "oneLineKo": "외교관의 세계 인식법, 지루한 사실 확인 기계",
+      "summaryKo": "전직 미국 외교관이 국무부 내부 문화를 '분산된 팩트체킹 기계'로 설명한다. 언론은 극적인 사건에, 옹호 단체는 변화 창출에 초점을 맞추는 반면, 외교관은 작고 측정 가능하며 정확한 업데이트를 추구한다. 저자는 이집트 경제담당관 시절 전기주전자나 축구공 판매량 같은 대리지표로 빈곤 상황을 추적했던 경험을 예로 들며, 외교관의 분석 작업이 대부분 화려하지 않고 지루하다는 점을 강조한다.",
+      "tags": [
+        "외교",
+        "정보분석",
+        "국제관계"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38893&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: a'log(에이로그) - 정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그 서비스",
+      "url": "https://news.hada.io/topic?id=38893&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38893&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-13T13:55:17+09:00",
+      "snippet": "정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그를 만들었습니다. 평소 내 생각을 글로 남기고 싶은 욕구는 있지만, 정제된 글로 정리하는 것에 피로를 느껴 글 쓰기를 미루게 되는 점, 사람들의 이야기를 보고 싶지만 인스타나 유튜브 같은 플랫폼에 피로를 느꼈던 점에서 이 서비스를 만들게 되었습니다. 사람들이 생각을 공유할 때 부가적으로 생기는 비효율적인 요소가 최소화되기를 바라며 만들었습니다.",
+      "oneLineKo": "AI가 글 다듬어주는 텍스트 기반 블로그 서비스 출시",
+      "summaryKo": "a'log(에이로그)는 정리되지 않은 글을 AI가 다듬어주는 텍스트 중심 블로그 서비스입니다. 생각을 글로 남기고 싶지만 정제하는 데 피로를 느끼는 사람들을 위해 만들어졌습니다. 인스타그램이나 유튜브 같은 플랫폼의 피로감을 줄이고, 생각 공유 과정의 비효율을 최소화하는 것을 목표로 합니다.",
+      "tags": [
+        "ai",
+        "blog",
+        "writing"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50867875",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50867875",
+      "publishedAt": "2026-12-12T18:11:14Z",
+      "score": 553,
+      "comments": 517,
+      "snippet": "math/preprints/The-abc-conjecture-December-11-2026/paper.pdf at main · openai/math · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} openai math Repository navigation Code Pull requests Only collaborators can create PRs Actions Security and quality Insights More items Files Expand file tree main Breadcrumbs math / preprints / The-abc-conjecture-December-11-2026 / paper.pdf Copy path More file actions More file actions Latest commit History History History 997 KB main Breadcrumbs math / preprints / The-abc-conjecture-December-11-2026 / paper.pdf Copy path Top File metadata and controls 997 KB Download raw file Edit and raw actions Loading Viewer requires iframe. Footer &copy; 2026 GitHub, Inc. Footer navigation Terms Privacy Security Status Community Docs Contact Manage cookies Do not share my personal information You can’t perform that action at this time.",
+      "oneLineKo": "OpenAI math 저장소에 abc 추측 증명 PDF 등록",
+      "summaryKo": "OpenAI의 GitHub 저장소 'math'에 abc 추측(abc conjecture)에 관한 preprint PDF 파일이 업로드되었습니다. 파일명에는 2026년 12월 11일 날짜가 포함되어 있으나, 본문 내용은 GitHub 페이지 UI 요소만 노출되어 논문의 구체적인 증명 내용이나 저자 정보는 확인할 수 없습니다. abc 추측은 정수론의 유명한 미해결 난제 중 하나입니다.",
+      "tags": [
+        "mathematics",
+        "openai",
+        "number-theory"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38882&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Home Assistant 2026.12.2 긴급 보안 업데이트",
+      "url": "https://news.hada.io/topic?id=38882&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38882&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-13T10:32:37+09:00",
+      "snippet": "Home Assistant는 JSON 처리에 사용하는 Python 라이브러리 orjson 에서 심각한 보안 취약점이 발견돼 2026.12.2 로 즉시 업데이트할 것을 권고함 신뢰할 수 없는 데이터를 직렬화할 때 임의 코드 실행 이 가능하며, 신뢰할 수 없는 JSON을 파싱할 때 공격자가 애플리케이션이 읽는 내용을 조작 할 수 있음 현재까지 Home Assistant 인스턴스에서 해당 취약점이 실제로 악용됐다는 증거는 없음 Nabu Casa는 예방 조치로 2026.12.1 이하 버전의 Home Assistant Link 원격 접속을 차단했으며, 업데이트하면 정상적으로 이용할 수 있음 Home Ass …",
+      "oneLineKo": "Home Assistant, orjson 취약점으로 긴급 보안 업데이트",
+      "summaryKo": "Home Assistant가 JSON 처리에 사용하는 Python 라이브러리 orjson에서 심각한 보안 취약점이 발견돼 2026.12.2 버전으로 즉시 업데이트할 것을 권고했다. 신뢰할 수 없는 데이터를 직렬화할 때 임의 코드 실행이 가능하고, 신뢰할 수 없는 JSON 파싱 시 애플리케이션이 읽는 내용이 조작될 수 있다. 아직 실제 악용 사례는 확인되지 않았으나, Nabu Casa는 예방 차원에서 2026.12.1 이하 버전의 Home Assistant Link 원격 접속을 차단했다.",
+      "tags": [
+        "home-assistant",
+        "security",
+        "orjson"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50870018",
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50870018",
+      "publishedAt": "2026-12-12T21:44:48Z",
+      "score": 508,
+      "comments": 232,
+      "snippet": "I found dozens of re-used images in Alzheimer's papers ← Science Who else finds errors Casey Handmer · Dec 10, 2026 I found dozens of re-used images in Alzheimer's papers While I'm working mostly on a thorough audit of the astrophysics literature , I decided to point my science error discovery engine at another field, and picked Alzheimer's research. Already wracked by scandal, I thought the odds of additional sloppiness and/or fraud would be quite high. After burning less than $100 of tokens, I found pretty obvious image recycling in 17 of the top 200 most-cited research groups. Comparing to existing rates of error discovery, corrections, and retractions, ~90% of research errors remain undiscovered. Why this matters The US is a rich country, and like all rich countries, most people survive into old age, at which point a large fraction develop dementia, a horrific debilitating disease. Alzheimer's is not a neglected disease - the policy and philanthropy set are dominated by older folks and staggering resources have been allocated for decades, with almost no progress in treatment or prevention. Care for people dying of Alzheimer's far outstrips the societal cost of their care as children, and public/private paid/unpaid care is already a measurable drag on economic growth. Care for the old is literally dimming the future of the young. Alzheimer's research also has a well-documented record of unreliable work. Over the last twenty years, a string of prominent researchers have had high-profile papers retracted or investigated, several of them over duplicated or manipulated images, including work that underpinned the field's leading theory and a drug that went to Phase 3. Years of follow-up work, grant money and patients' hopes were built on that record. If a field this important has this problem, the obvious question is how much more of it is sitting in plain sight, and whether a computer can find it. Millions of Americans and tens of millions worldwide suffer from this disease. We need progress urgently, and for 30 years, the entire field has focused effort on the amyloid plaque/tau tangle damages brain hypothesis, with almost no progress and plenty of evidence that plaque might be a result of underlying inflammation rather than the cause. Researchers that favored investigating different ideas almost never win grants or jobs and leave the field. A lack of progress in a scientific field is usually diagnostic of memetic capture, and for more than a century scientists have remarked that scientific ideas progress one death at a time. The US pours the resource equivalent of the entire Manhattan project into dementia research every year, for decades, and has so little to show for it. Frankly, I am suspicious. So I checked, and stumbled on rather obvious cases almost immediately. Finding them cost about $100 in tokens and a few days on one desktop GPU. NIH spends about $124 per second on Alzheimer's research. This audit cost less than one second of it. Stan",
+      "oneLineKo": "AI로 알츠하이머 논문 이미지 재사용 다수 적발",
+      "summaryKo": "저자는 과학 오류 탐지 엔진을 알츠하이머 연구 분야에 적용해, 피인용 상위 200개 연구그룹 중 17곳에서 이미지 재사용 의심 사례를 발견했다. 100달러 미만의 토큰 비용과 GPU 며칠 사용만으로 이뤄낸 결과로, 기존 오류 발견율을 고려하면 연구 오류의 약 90%가 아직 발견되지 않았을 것으로 추정된다. 알츠하이머 연구는 수십 년간 막대한 자금이 투입됐음에도 치료·예방에 진전이 없고, 과거에도 이미지 조작 관련 논문 철회 사례가 있었다. 저자는 NIH가 초당 124달러를 알츠하이머 연구에 쓰는 반면, 이번 감사는 1초치 비용도 안 들었다고 지적한다.",
+      "tags": [
+        "research-integrity",
+        "ai",
+        "alzheimers"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38874&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "TensorFlow 2.22 출시 - 향후 개발은 버그 수정과 의존성 업데이트에만 집중",
+      "url": "https://news.hada.io/topic?id=38874&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38874&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-13T06:50:11+09:00",
+      "snippet": "Google이 TensorFlow 2.22 를 출시하며, 향후 개발 자원을 치명적인 버그 수정과 의존성 업데이트에만 집중한다는 방침을 재확인 이번 버전에서는 Python 3.14를 공식 지원 하고, NVIDIA CUDA 13.0을 지원하는 별도 패키지 tensorflow-cuda13 을 추가 보안 취약점과 치명적인 버그에 신속히 대응하고, 새로운 Python 버전 지원 등을 위해 필요에 따라 마이너 및 패치 버전을 출시할 예정 기존 프로덕션 환경에는 안정적인 지원을 이어가되, 새로운 생성형 AI 프로젝트에는 Keras 3, JAX, TorchTPU 를 검토할 것을 권장 모든 TensorFlow Lite …",
+      "oneLineKo": "TensorFlow 2.22 출시, 유지보수 모드 전환 재확인",
+      "summaryKo": "Google이 TensorFlow 2.22를 출시하면서 향후 개발 자원을 치명적 버그 수정과 의존성 업데이트에만 집중하겠다는 방침을 재확인했습니다. 이번 버전은 Python 3.14를 공식 지원하며 NVIDIA CUDA 13.0용 별도 패키지 tensorflow-cuda13을 추가했습니다. 기존 프로덕션 환경은 안정적으로 지원하되, 새로운 생성형 AI 프로젝트에는 Keras 3, JAX, TorchTPU 등 대안 검토를 권장했습니다.",
+      "tags": [
+        "tensorflow",
+        "keras",
+        "jax"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50865757",
+      "title": "Ask HN: What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50865757",
+      "publishedAt": "2026-12-12T14:19:14Z",
+      "score": 387,
+      "comments": 440,
+      "snippet": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing)<p>A few that I like other than the ones above are<p>Pan by Knut Hamsun - fiction&#x2F;philosohy\nEmilia Galotti - Play&#x2F;fiction<p>Main criteria is overlooked and extremely interesting.",
+      "oneLineKo": "HN 사용자들이 추천하는 숨은 명작 도서 모음",
+      "summaryKo": "해커뉴스에서 '즐겨찾는 니치 도서'를 묻는 질문글입니다. 작성자는 아시모프의 화학사 책이나 레싱의 희곡 등 특정 분야 학습서부터 일반 소설까지 다양한 장르를 예시로 들었습니다. 함부순의 'Pan', 레싱의 희곡 'Emilia Galotti' 등을 추가로 언급하며, 선정 기준은 '덜 알려졌지만 매우 흥미로운 책'임을 밝히고 있습니다. 이는 기술과 무관한 커뮤니티 토론 스레드입니다.",
+      "tags": [
+        "hacker-news",
+        "books",
+        "discussion"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38878&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "알츠하이머병 논문에서 재사용된 이미지를 발견했다",
+      "url": "https://news.hada.io/topic?id=38878&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38878&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-13T08:44:12+09:00",
+      "snippet": "알츠하이머병 분야의 피인용 상위 200개 연구 그룹 중 17곳 에서 논문 간 이미지 재사용을 발견했으며, 이 중 9곳은 같은 이미지에 서로 다른 실험 조건을 표기함 공개 논문 약 14,700편의 그림 86,000개 를 데스크톱 한 대의 GPU로 며칠간 대조했으며, AI 토큰 비용은 100달러 미만이었음 환자의 뇌 조직을 배양 세포로, 무처리 대조군을 약물 처리군으로 표기하거나 서로 다른 약물 실험에 동일한 그래프 를 사용한 사례도 발견됨 이미지 중복만으로 고의적인 연구 부정이나 논문 결론의 오류를 단정할 수는 없으며 , 실제 원인을 밝히려면 …",
+      "oneLineKo": "알츠하이머 논문 86,000개 이미지서 재사용 사례 대량 발견",
+      "summaryKo": "알츠하이머병 분야 피인용 상위 200개 연구 그룹 중 17곳에서 논문 간 이미지 재사용 사례가 발견됐으며, 이 중 9곳은 동일 이미지에 서로 다른 실험 조건을 표기한 것으로 나타났다. 약 14,700편의 논문에 실린 86,000개 그림을 데스크톱 GPU 한 대로 며칠간 대조했고, AI 토큰 비용은 100달러 미만에 불과했다. 환자 뇌 조직을 배양 세포로, 무처리 대조군을 약물 처리군으로 표기하거나 서로 다른 실험에 동일 그래프를 사용한 사례도 확인됐다. 다만 이미지 중복만으로 고의적 연구 부정이나 논문 결론의 오류를 단정할 수는 없다고 밝혔다.",
+      "tags": [
+        "research-integrity",
+        "ai",
+        "alzheimer"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50870672",
+      "title": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50870672",
+      "publishedAt": "2026-12-12T22:48:46Z",
+      "score": 362,
+      "comments": 184,
+      "snippet": "The extended Riemann hypothesis: verification status The extended Riemann hypothesis openai/math family 384: ERH for Dedekind zeta functions, RH, GRH for primitive Dirichlet characters, Hecke and Artin L-functions Andrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-12 21:00 UTC. All checks have finished. Source: openai/math at commit 0a7d702ba75d , Lean v4.34.1, Mathlib d13f23b7 . The solution modules for these challenges and everything they import from the repository come to 1,081 modules and 199,784 lines of Lean , on top of Mathlib and nothing else. Scope document docs/384.md . The checks ran on a 192-core AWS machine (AMD EPYC 9R45). Every step that runs code from the proof runs in a sandbox without network access. The statements checked are those in OpenAI’s challenge files; whether they say what the papers claim is a separate question, not settled by these checks. Current state: all pass . Timeline of the run ; machine and versions ; hashes of our scripts and tools . Challenge Result Checks that fail ExtendedRiemannHypothesis every check passes HeckeArtin every check passes The per-module replays below cover 2,008 modules: the 1,081 modules of this proof and 927 further modules of the abc proof, which was built in the same directory on the same machine. The whole build Check Result Details Sandboxed build of the solution modules (no network; Lean v4.34.1) pass 210 s; 0 errors, 0 panics; source tree unchanged afterwards. build.log OpenAI’s challenge files compiled by us against a separate, pristine Mathlib pass 5 sorry warnings, 0 errors. challenge-files.sha256 The proof’s Mathlib and its dependencies are byte-identical to the pristine copy pass 8 SAME package directories. mathlib-identity.txt Source scan of the modules built information 2008 modules; counts of axiom , sorry , native_decide , run_cmd and the like in scan.txt ; modules.txt #print axioms for every theorem pass 5 of 5 theorems depend on exactly propext , Classical.choice , Quot.sound . axioms.log Lean kernel replay of every module ( leanchecker , Lean v4.34.1) pass 2008 of 2008 modules accepted, 0 failed; 192 s. replay-results.txt lean4lean replay of every module (built with Lean v4.34.1) pass 2008 of 2008 modules accepted, 0 failed; 410 s. l4l-results.txt ExtendedRiemannHypothesis Challenge file ComparatorChallenges/ExtendedRiemannHypothesis.lean (statements, by OpenAI); solution module OAI.NumberTheory.ExtendedRiemannHypothesis.FormalConjectures , which with its imports from the repository is 1,081 modules and 199,784 lines. The statements, as written in the challenge file (they use the definitions made earlier in that file; full file as checked ): OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis /-- The **Riemann Hypothesis**: all non-trivial zeros of the Riemann zeta function have real part $\\frac{1}{2}$. That is, if $\\zeta(s) = 0$, $s \\neq 1$, and $s$ is not a trivial zero $-2(n+1)$ for some $n \\in \\mathbb{N}$, then $\\operatorname{Re",
+      "oneLineKo": "Lean으로 작성된 확장 리만 가설 증명 검증 결과 공개",
+      "summaryKo": "MIT의 Andrew Sutherland가 OpenAI의 math 챌린지에 제출된 확장 리만 가설(ERH) 및 Hecke-Artin L-함수 관련 증명을 Lean 4와 Mathlib 기반으로 검증한 결과를 공개했다. 199,784줄, 1,081개 모듈로 구성된 증명 코드를 192코어 AWS 머신에서 샌드박스 빌드, 커널 리플레이(leanchecker), lean4lean 리플레이 등 여러 단계로 교차 검증했으며 모든 체크가 통과했다. 다만 이 검증은 챌린지 파일에 적힌 명제 자체가 실제 논문의 주장과 일치하는지는 별개의 문제라고 명시하고 있다. 증명에 사용된 정리들은 propext, Classical.choice, Quot.sound 등 표준 공리에만 의존함이 확인됐다.",
+      "tags": [
+        "lean",
+        "formal-verification",
+        "mathlib"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50867196",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50867196",
+      "publishedAt": "2026-12-12T17:02:50Z",
+      "score": 337,
+      "comments": 70,
+      "snippet": "GitHub - McFredward/TableTop-Beamer: Atmospheric projection mapping for tabletop board games. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} McFredward TableTop-Beamer Repository navigation Code Issues Pull requests 1 ( 1 ) Actions Projects Security and quality Insights More items TableTop-Beamer Public Notifications You must be signed in to change notification settings Fork 16 ( 16 ) Star 360 ( 360 ) You must be signed in to star a repository About Atmospheric projection mapping for tabletop board games. Resources Readme GPL-3.0 license Activity Stars 360 stars Watchers 1 watching Forks 16 forks Report repository master Branches Tags Go to file Code Open more actions menu Latest commit History 2,496 Commits 2,496 Commits Folders and files Name Name Last commit message Last commit date .planning .planning config config docs docs readme-assets readme-assets resources resources scripts scripts src src test test .gitattributes .gitattributes .gitignore .gitignore CHANGELOG.md CHANGELOG.md LICENCE LICENCE README.md README.md index.html index.html output.html output.html package-lock.json package-lock.json package.json package.json server.mjs server.mjs start.bat start.bat start.ps1 start.ps1 start.sh start.sh View all files Repository files navigation RE",
+      "oneLineKo": "보드게임용 분위기 연출 프로젝션 매핑 오픈소스",
+      "summaryKo": "TableTop-Beamer는 테이블탑 보드게임에 분위기 있는 조명 효과를 입히는 프로젝션 매핑 오픈소스 프로젝트입니다. GitHub에서 GPL-3.0 라이선스로 공개되어 있으며, Star 360개를 기록할 정도로 관심을 받고 있습니다. Node.js 기반 서버와 스크립트로 구성되어 있어 로컬에서 실행 가능한 구조로 보입니다.",
+      "tags": [
+        "projection-mapping",
+        "boardgame",
+        "opensource"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50867581",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50867581",
+      "publishedAt": "2026-12-12T17:42:47Z",
+      "score": 335,
+      "comments": 97,
+      "snippet": "oss-security - MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more Products Openwall GNU/*/Linux server OS Linux Kernel Runtime Guard John the Ripper password cracker Free & Open Source for any platform in the cloud Pro for Linux Pro for macOS Wordlists for password cracking passwdqc policy enforcement Free & Open Source for Unix Pro for Windows (Active Directory) yescrypt KDF & password hashing yespower Proof-of-Work (PoW) crypt_blowfish password hashing phpass ditto in PHP tcb better password shadowing Pluggable Authentication Modules scanlogd port scan detector popa3d tiny POP3 daemon blists web interface to mailing lists msulogin single user mode login php_mt_seed mt_rand() cracker Services Publications Articles Presentations Resources Mailing lists Community wiki Source code repositories (GitHub) File archive & mirrors How to verify digital signatures OVE IDs What's new Follow @Openwall on Twitter for new release announcements and other news [<prev] [next>] [day] [month] [year] [list] Message-ID: <CAHhJDrfNLGrP35vxUFWdsVeSR3xn6TG-978mtZq8y6nYMTzO-g@mail.gmail.com> Date: Sat, 12 Dec 2026 09:22:04 +0300 From: Mohammed al-Ramadany <me@...jective.work> To: oss-security@...ts.openwall.com Subject: MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more Hi, A note on topicality first: mt_wifi is MediaTek's proprietary Wi-Fi access point driver, not open source software. I'm posting here because it ships in the stock firmware of many routers that people on this list run or support (GL.iNet, ASUS, Xiaomi, TP-Link, Cudy and others), and because the practical fix for many of them is to move to OpenWrt and the open source mt76 driver. If that is off-topic, please drop this message. Unlike mt76, mt_wifi does not use hostapd: it runs authentication, the 4-way handshake, SAE and WPS inside the kernel. The issues below were run over the air against my own GL.iNet GL-MT6000 on firmware 4.11.4 (mt_wifi 7.6.7.1), from a device that does not know the Wi-Fi password. This is published without prior coordination. 1. Authentication bypass (WPA3 and WPA2), in two steps. a. An association request that carries a WPS vendor element (dd 04 00 50 f2 04) is accepted without validating its RSN element, on any network with a visible SSID that is not WEP/TKIP-only. WPS does not have to be enabled. b. A refused association leaves its AKM on the station entry. A second association through (a) then starts a 4-way handshake in which the PMK is 32 zero bytes and both addresses are 00:00:00:00:00:00. Message 1 is never sent, but the ANonce comes from GenRandom(), which is PRF-SHA1 keyed with 32 zero bytes over a MAC address and jiffies. The tick is recovered from any ordinary message 1. The handshake completed after 32 to 40 guesses, followed by a DHCP lease. Works on WPA3-only (PMF required) and on WPA2-PSK; on WPA2 no legitimate client is needed. 2. Authentication bypass by reusing ",
+      "oneLineKo": "MediaTek mt_wifi AP 드라이버, WPA2/WPA3 인증 우회 취약점 발견",
+      "summaryKo": "MediaTek의 독점 Wi-Fi AP 드라이버 mt_wifi에서 WPA2/WPA3 인증 우회, SAE 키 복구, 사전 인증 DoS 등 다수의 취약점이 공개됐다. mt_wifi는 오픈소스 mt76와 달리 인증, 4-way 핸드셰이크, SAE, WPS를 커널 내부에서 직접 처리하며, WPS 벤더 요소를 포함한 연결 요청이 RSN 검증 없이 수락되는 문제로 인해 32~40회 시도로 WPA3(PMF 필수) 및 WPA2-PSK 인증을 우회할 수 있음이 실제 라우터(GL.iNet GL-MT6000)에서 시연됐다. 이 취약점은 GL.iNet, ASUS, Xiaomi, TP-Link, Cudy 등 다양한 라우터 제조사의 펌웨어에 영향을 미치며, 사전 조율 없이 공개됐다.",
+      "tags": [
+        "wifi-security",
+        "mediatek",
+        "wpa2-wpa3"
+      ]
+    }
+  ]
+}
