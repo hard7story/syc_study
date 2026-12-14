@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T09:48:05.135Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38964&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: WithHuman - 코딩 에이전트의 Tool Call을 실행 전에 검증하는 오픈소스 보안 엔진",
+      "url": "https://news.hada.io/topic?id=38964&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38964&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-14T12:04:16+09:00",
+      "snippet": "WithHuman은 Claude Code, Codex, Cursor 같은 코딩 에이전트의 Tool Call이 사용자가 요청한 범위 안에 있는지 실행 전에 검증하고, 벗어나면 차단하는 오픈소스(MIT) 보안 엔진입니다. https://withhuman.org/try 에서 설치 없이 Claude Code 세션을 실행해 보고 어떤 호출이 왜 차단됐는지 확인할 수 있고, macOS에서는 brew로 바로 설치할 수 있습니다. WithHuman 팀에서 개발에 참여한 MLOps Engineer pxxguin 입니다. 데모: https://withhuman.org/try 공식 사이트: https://withhuman.org 문서: https://bobwithhuman.github.io/do …",
+      "oneLineKo": "코딩 에이전트 Tool Call 사전검증 오픈소스 보안엔진",
+      "summaryKo": "WithHuman은 Claude Code, Codex, Cursor 같은 코딩 에이전트가 실행하는 Tool Call이 사용자가 요청한 범위 내에 있는지 실행 전에 검증하는 오픈소스(MIT) 보안 엔진입니다. 범위를 벗어난 호출은 사전에 차단되며, 어떤 호출이 왜 차단됐는지 확인할 수 있습니다. 웹사이트에서 설치 없이 Claude Code 세션 데모를 바로 실행해볼 수 있고, macOS에서는 brew로 설치 가능합니다.",
+      "tags": [
+        "ai-agent",
+        "security",
+        "opensource"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50854572",
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "url": "https://lasergrid.app/?from=rd-hn2",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50854572",
+      "publishedAt": "2026-12-11T15:41:03Z",
+      "score": 81,
+      "comments": 43,
+      "snippet": "The concept of the game is figuring out how to guide lasers to their objectives using mirrors and later other mechanics like beam splitters, portals, linked grids and more.<p>The game has an added element of finding the solution that gets every star, which requires using all pieces on the board, and there’s only one such solution per level.<p>If the introduction levels are too slow for you, you can give the daily puzzles a try. The daily puzzles come with 3 modes:<p>- Standard: a puzzle like the chapter levels, but with all mechanics allowed (excluding linked grids)<p>- Speed: a challenge to see how fast you can solve the puzzle. Only a solution with every star stops the timer. See how you compare to other players that day<p>- Hardcore: the laser device starts out disabled, but other pieces can still be rotated. The positions of the lasers are known, but you don’t know which of the four possible directions they&#x27;re pointing. Only one direction is the correct one and will solve the puzzle with every star. Can you find it?<p>Each chapter takes place in a different world, with its own artwork and music. As you play, you collect runes that will open a portal to the next world, with the goal of returning to your home world.<p>Game development:\nThe levels are created procedurally with a generator and filtered by a set of rules and conditions, the levels are picked by an agent judge panel and then finally reviewed by me before being put into the game. This was honestly the most challenging part. AI doesn’t understand well what “fun” and “challenging” means to a human, and these concepts are also hard to put into concrete metrics that you can measure. It took a lot of playtesting and iterations to get right.<p>I’m still working on improving the game, so any feedback is appreciated!<p>AI disclosure: the code is written with Claude Code, and I’ve used ChatGPT’s image generator for artwork. The sounds are created on Elevenlabs and the music with Google Flow Music.",
+      "oneLineKo": "거울·포털로 레이저 유도하는 퍼즐 게임 출시",
+      "summaryKo": "거울, 빔 스플리터, 포털, 연결 그리드 등을 이용해 레이저를 목표 지점으로 유도하는 논리 퍼즐 게임이 공개되었다. 모든 조각을 사용해 별을 모두 획득하는 유일한 해법을 찾는 것이 핵심 과제이며, 표준·스피드·하드코어 모드의 데일리 퍼즐도 제공한다. 레벨은 절차적으로 생성된 후 AI 에이전트 패널의 필터링과 개발자의 검수를 거쳐 제작되었으며, 코드는 Claude Code로 작성하고 이미지는 ChatGPT, 사운드는 ElevenLabs, 음악은 Google Flow Music을 활용했다.",
+      "tags": [
+        "puzzle-game",
+        "ai-generated-content",
+        "indie-game"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38974&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: 에이전트 26개로 1인 회사를 굴리며 쓴 Claude Code 한국어 가이드 7편 (설치·권한 모드·hooks·서브에이...",
+      "url": "https://news.hada.io/topic?id=38974&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38974&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-14T16:02:44+09:00",
+      "snippet": "12월 4일 아침, 블로그 글 배포를 맡긴 Claude Code 에이전트가 글을 다 써 놓고 빌드 직전에 멈춰 있었습니다. 빌드 스크립트 안에 사이트 문의용 개인 메일 주소가 있었고, 저희가 깔아 둔 개인정보 지킴이 플러그인이 그 파일을 실행하는 명령을 막은 것이었습니다. 실패를 알리는 메일 스크립트에도 같은 주소가 있어서 실패 메일도 못 보냈습니다. 주소를 공용 주소로 바꿔 10곳을 고친 뒤에야 배포가 다시 돌았습니다. 저희는 사람 한 명이 결재만 하고, 기획·코드·배포·스토어 제출은 Claude Code 서브에이전트 26개가 나눠 맡는 1인 앱 스튜디오입니다. 그렇게 굴리면서 실제로 쓴 설정을 한국어 가이드 7편으로 정리했습니다. 각 글은 공식 문서(code.claude.com/docs)와 한 줄씩 대조했고, 대조한 날짜를 글에 적었습니다. 7편 목록 …",
+      "oneLineKo": "Claude Code로 1인 앱 스튜디오 운영한 한국어 가이드 7편 공개",
+      "summaryKo": "저자는 사람 한 명이 결재만 하고 기획·코드·배포·스토어 제출을 Claude Code 서브에이전트 26개가 나눠 맡는 1인 앱 스튜디오를 운영 중입니다. 개인정보 보호 플러그인이 빌드 스크립트 내 개인 메일 주소를 막아 배포가 멈췄던 실제 사례를 공유하며, 설치·권한 모드·hooks·서브에이전트 등 실무에서 사용한 설정을 7편의 한국어 가이드로 정리했습니다. 각 글은 공식 문서와 대조하여 작성 날짜를 명시했습니다.",
+      "tags": [
+        "claude-code",
+        "ai-agent",
+        "automation"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50869724",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50869724",
+      "publishedAt": "2026-12-12T21:18:38Z",
+      "score": 595,
+      "comments": 189,
+      "oneLineKo": "AI 에이전트, 303대 모니터 키로 HDCP 2.x 암호화 해독",
+      "summaryKo": "한 AI 에이전트가 303개 모니터 모델에서 추출한 프라이빗 키를 이용해 HDMI의 HDCP 2.x 암호화를 크랙했다는 소식이다. HDCP는 디지털 콘텐츠 보호를 위한 복사 방지 기술로, 이번 사례는 AI를 활용한 보안 취약점 분석 능력을 보여준다. 본문 세부 내용은 제공되지 않아 구체적인 공격 방식이나 영향 범위는 확인되지 않았다.",
+      "tags": [
+        "security",
+        "hdcp",
+        "ai-agent"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38972&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: personal-harness-kit - AI 코딩 에이전트가 내 규칙을 제때 기억하게 하는 개인 하네스 공개합니다.",
+      "url": "https://news.hada.io/topic?id=38972&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38972&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-14T15:21:06+09:00",
+      "snippet": "본문: 24년 차 게임 기획자가 실제로 쓰는 하네스에서 개인정보와 회사 자료만 걷어 낸 공개판을 만들어 보았습니다. 만든 계기: 게임 기획은 규칙이 전부라, 규칙 파일이 5만 자를 넘자 주입 상한(6천 자)에 잘려서, 뒤쪽 89%가 한 번도 AI에게 전달되지 않는 경우가 많았습니다. 그래서 규칙을 더 쓰는 대신 필요한 규칙만 필요한 순간에 넣는 쪽으로 바꿨습니다. 필요한 기억만 그때 넣기: 규칙 하나를 파일 하나(atom)에 둡니다. 말을 걸 때마다 프롬프트에 정규식이 맞는 atom을 점수 순으로 최대 3개 골라 먼저 건넵니다. atom 에는 …",
+      "oneLineKo": "AI 코딩 에이전트용 개인 규칙 하네스 공개",
+      "summaryKo": "24년 차 게임 기획자가 AI 코딩 에이전트에게 규칙을 효과적으로 전달하기 위해 만든 개인 하네스를 공개했습니다. 규칙 파일이 길어지면 주입 상한(6천 자)에 잘려 뒷부분이 전달되지 않는 문제를 해결하기 위해, 규칙을 atom이라는 개별 파일 단위로 쪼개고 대화마다 관련성 높은 atom 최대 3개만 골라 프롬프트에 먼저 전달하는 방식을 사용합니다. 개인정보와 회사 자료는 제거한 공개판 형태로 배포되었습니다.",
+      "tags": [
+        "ai-agent",
+        "prompt-engineering",
+        "llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50880229",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50880229",
+      "publishedAt": "2026-12-13T19:39:58Z",
+      "score": 539,
+      "comments": 237,
+      "snippet": "Support for M4 Class Macs with Vulkan 1.4; Significant M5 Progress; Release/Progress Update — Gravity Linux gravity Install Gravity About Blog Contributors Documentation GitHub (opens in a new tab) &larr; All posts Support for M4 Class Macs with Vulkan 1.4; Significant M5 Progress; Release/Progress Update December 13, 2026 Since the last Gravity Linux progress update, we have made a comical amount of progress: Support for all M4 class devices and MacBook Neo with multiple desktop environments Vulkan 1.4 with AAA gaming support Support for external monitors over USB-C Completely overhauled audio stack New GUI installer M5 RE is complete with imminent Alpha support for M5 Macbook Air M4 Release We are proud to announce the Alpha release of Gravity Linux for all M4 Class Macs and the MacBook Neo. There are some limitations (listed below). Notably, all devices not tested by a member of our core team are temporarily gated behind a togglable Developer Mode flag in our installer. That said, on the devices we do own, all major features, including display out and Thunderbolt, work and have been tested. Additionally, we now ship with the option to choose between KDE (our most well tested DE), GNOME, and Sway. You can install this release by running the following command from macOS: curl -fsSL https://install.gravitylinux.org | sh Known Limitations The fingerprint reader does not work (WIP, making good progress here, it already works on M5 Air). On the MacBook Neo, the 6GHz wifi band can be flaky. Also, the webcam has more noise than usual (we know the solution but implementing it is hard). Some Thunderbolt 4 features like USB and PCIe tunneling only work on base M4 (Display out works on all devices). HDR can be unreliable. We are working on a refactor of the DCP driver that should allieviate this problem. Power consumption is slightly higher than macOS currently. Additionally, due to lack of hardware, many devices have not been tested and the support we provide is based on extrapolating what should exist based off what we can tell from data alone. The devices tested by a member of the core team are: 16in M4 Max MacBook Pro 13in M4 MacBook Air M4 Mac Mini MacBook Neo The devices tested by the community (but not the core team) are: 15in M4 MacBook Air M4 Pro Mac Mini Every other device is untested, including any iMac and any 14in MacBook Pro. These devices may have bugs that are not present in devices we have tested. Accordingly, they are gated behind a developer mode flag in our installer; once they have undergone sufficient community testing, this flag will be removed. AAA Gaming on Gravity Linux This is the result of extensive work, notably, adding support for Vulkan 1.4 and D3D12 to our GPU driver. In our testing, we found that most modern AAA games run with more than acceptable speeds. For example, Elden Ring consistently runs around 40-45fps at 1080p on the M4 Mac mini. Additionally, while we expect that more bugs will be found by various games we have",
+      "oneLineKo": "M4 맥 지원 리눅스 'Gravity Linux' 알파 공개, M5 대응 진행중",
+      "summaryKo": "Gravity Linux가 모든 M4 클래스 맥과 MacBook Neo를 지원하는 알파 릴리스를 발표했다. Vulkan 1.4와 D3D12 지원을 추가해 Elden Ring 같은 AAA 게임이 M4 Mac mini에서 1080p 40-45fps로 구동되며, USB-C 외부 모니터 출력과 오디오 스택 개편, 새 GUI 설치 프로그램도 포함됐다. KDE, GNOME, Sway 데스크톱 환경을 선택할 수 있으며, 핵심 팀이 테스트하지 않은 기기는 개발자 모드 뒤에 숨겨져 있다. M5 리버스엔지니어링도 완료되어 M5 MacBook Air용 알파 지원이 임박했다.",
+      "tags": [
+        "linux",
+        "vulkan",
+        "apple-silicon"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38955&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "데이터로 작성하는 테스트 - AI가 생성한 코드가 의도대로 동작하는지 검증하는 방법",
+      "url": "https://news.hada.io/topic?id=38955&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38955&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-14T10:30:02+09:00",
+      "snippet": "AI 코딩 에이전트를 적극 활용하는 Thoughtworks 개발자 26명을 인터뷰한 결과, 전원이 기존 테스트를 그다지 신뢰하지 않는다 고 답함 AI가 새 기능을 추가하면서 기존 코드와 테스트를 함께 수정하면, 처음에 사람이 검토한 테스트가 여전히 올바른 동작을 검증하는지 확신하기 어려워짐 AI가 구현을 맡을수록 개발자는 원하는 동작을 정의하는 고객에 가까워지므로, 인수 테스트를 사람과 AI 사이의 핵심 계약 으로 삼아야 함 초기 상태, 입력, 기대 결과를 표나 도메인 특화 언어(DSL)로 작성해 실행 코드와 분리 하면 사람이 검토하기 …",
+      "oneLineKo": "AI 생성 코드 검증, 데이터 기반 인수 테스트로 신뢰성 확보",
+      "summaryKo": "Thoughtworks의 AI 코딩 에이전트 활용 개발자 26명 인터뷰 결과, 전원이 AI가 수정한 기존 테스트를 신뢰하지 못한다고 답했다. AI가 구현을 맡을수록 개발자는 동작을 정의하는 고객에 가까워지므로, 인수 테스트를 사람과 AI 사이의 핵심 계약으로 삼아야 한다는 제안이다. 초기 상태, 입력, 기대 결과를 표나 DSL로 작성해 실행 코드와 분리하면 사람이 검토하기 쉬워지고 AI가 구현을 바꿔도 검증 기준이 유지된다.",
+      "tags": [
+        "ai-coding",
+        "testing",
+        "dsl"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50876802",
+      "title": "First steps on a new server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50876802",
+      "publishedAt": "2026-12-13T14:28:14Z",
+      "score": 528,
+      "comments": 243,
+      "snippet": "First Steps on a New Server | David Álvarez Rosa May 17, 2026 by David Álvarez Rosa self-hosting First Steps on a New Server A personal checklist for settling into a fresh machine. Over the last decade I&rsquo;ve been playing with dozens of servers from multiple providers. These are the steps I&rsquo;ve been perfecting to get up to speed fast and feel right at home on a new machine. Wrote it down here mostly as a personal reference, but hopefully useful to someone else too. Hardware, distro, and DNS &sect; Clean Linux install with one large root partition plus big swap. 1 1 Predicting future partitioning needs is easy for a desktop, but can be difficult for a server. One large root filesystem is easier to manage. While I run Arch on my laptop, Debian tends to be a better fit for servers because of its stability and long support window. Point your domain 2 2 This post uses my domain alvarezrosa.com as an example. to your server&rsquo;s IP at your DNS provider: an A record for IP v4 and an AAAA record for IP v6. Wait a few minutes, then verify both. $ dig alvarezrosa.com A +short 213.32.19.229 $ dig alvarezrosa.com AAAA +short 2001:41d0:305:2100::febc Hardware doesn&rsquo;t matter: a VPS , a Raspberry Pi, or a dedicated box will do. First login &sect; Log in as root, change the password, and update. $ ssh root@alvarezrosa.com $ passwd $ apt update && apt full-upgrade Create a non-root user with sudo privileges. $ useradd --create-home --groups sudo david $ passwd david Log out, then reconnect as the new user. $ ssh david@alvarezrosa.com From here on, stay on this account and use sudo when you need it. Dotfiles &sect; I like to set up dotfiles early. Debugging on an unfamiliar shell is its own kind of miserable. 3 3 These commands treat the home directory as a Git repository, which lets you track dotfiles without symlink gymnastics. GitHub access can be configured shortly after this. $ git init $ git remote add origin https://github.com/david-alvarez-rosa/dotfiles.git $ git fetch origin $ git checkout -t origin/main $ git submodule update --init --recursive $ git config status.showUntrackedFiles no Switch to zsh and install starship. 4 4 Oh My Zsh is a common shell add-on, but it isn&rsquo;t required for the server itself. starship is a fast cross-shell prompt. $ sudo apt install zsh starship $ chsh --shell $( which zsh ) Log out and back in to confirm the shell loads correctly. SSH keys &sect; Copy your public key to the server from your local machine. 5 5 If you don&rsquo;t have a key on your local machine yet, generate one first with ssh-keygen . $ ssh-copy-id david@alvarezrosa.com Confirm you can get in without a password. $ ssh david@alvarezrosa.com If you need root access over SSH , install the key there too. $ sudo install -d -m 700 /root/.ssh $ sudo install -m 600 ~/.ssh/authorized_keys /root/.ssh/authorized_keys Once that&rsquo;s working, disable password auth at least for root. 6 6 Debian&rsquo;s default is already PermitRootLogin prohibit",
+      "oneLineKo": "새 서버 초기 설정을 위한 개인 체크리스트",
+      "summaryKo": "저자가 수년간 여러 서버를 다루며 정리한 새 서버 초기 설정 가이드다. Debian 설치, DNS 레코드 설정, root 계정 변경 및 sudo 유저 생성, dotfiles와 zsh/starship 설정, SSH 키 등록 및 비밀번호 인증 비활성화까지 단계별로 설명한다. 개인 참고용으로 작성했지만 다른 사람에게도 유용할 수 있다고 언급한다.",
+      "tags": [
+        "self-hosting",
+        "linux",
+        "ssh"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38952&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "모든 에이전트 하네스에 빠져 있는 것 - 모든 것을 플러그인으로",
+      "url": "https://news.hada.io/topic?id=38952&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38952&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-14T10:10:02+09:00",
+      "snippet": "에이전트 하네스의 모든 구성 요소를 플러그인 으로 만들면 기존 플러그인과 독립적으로 새 기능을 추가하거나 교체할 수 있음 하네스는 Codex나 Claude Code 같은 제품과 구분되는 헤드리스 런타임 으로, 실행 상태 유지, 도구 실행, 컨텍스트 관리 등을 담당함 지금 만드는 하네스 기능의 절반은 모델 발전으로 쓸모없어질 수 있음. 몇 주간 개발한 컨텍스트 압축 로직 도 1,000만 토큰 컨텍스트 창이 등장하면 불필요해질 수 있음 설계 결정을 바꾸는 비용이 낮아야 모델이 발전할 때마다 아키텍처를 재구축하지 않고 플러그인을 교체하고 …",
+      "oneLineKo": "에이전트 하네스, 모든 구성요소를 플러그인화해야",
+      "summaryKo": "에이전트 하네스는 Codex나 Claude Code와 구분되는 헤드리스 런타임으로 실행 상태 유지, 도구 실행, 컨텍스트 관리를 담당한다. 저자는 모델이 빠르게 발전하면서 지금 만든 하네스 기능의 상당수가 쓸모없어질 수 있다고 지적한다. 예를 들어 컨텍스트 압축 로직도 향후 초대형 컨텍스트 창이 등장하면 불필요해질 수 있다. 따라서 모든 구성 요소를 플러그인으로 설계해 설계 결정을 바꾸는 비용을 낮추고, 모델 발전에 따라 아키텍처 전체를 재구축하지 않고 플러그인만 교체할 수 있도록 해야 한다고 제안한다.",
+      "tags": [
+        "agent",
+        "llm",
+        "plugin-architecture"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50882876",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50882876",
+      "publishedAt": "2026-12-13T23:31:19Z",
+      "score": 400,
+      "comments": 94,
+      "snippet": "Why I am leaving Canonical - Daniele Procida Contents Menu Expand Light mode Dark mode Auto light/dark, in light mode Auto light/dark, in dark mode Hide navigation sidebar Hide table of contents sidebar Skip to content Toggle site navigation sidebar Daniele Procida Toggle Light / Dark / Auto color theme Toggle table of contents sidebar Home Work in documentation My projects Python in Africa Articles Toggle navigation of Articles Twelve rules for job applicants Three truths about applying for jobs How to use stories in interviews Why I am leaving Canonical My favourite German word On teaching Find your way into open-source software Attendee safety at African Python community events Twelve principles of documentation Events Colophon Back to top Toggle Light / Dark / Auto color theme Toggle table of contents sidebar Why I am leaving Canonical ¶ 13th December 2026 My last day at Canonical will be 31st December 2026. 2021 ¶ I joined Canonical five-and-a-half years ago, to become a director of engineering and the company’s head of documentation. I didn’t know what to expect when I applied. Maybe if I had been a bit more aware and had spent more time doing research (i.e. reading software industry hiring scuttlebutt), I would have known to expect an interminable series of pointless interviews topped off by summary rejection in a call with the unreasonable and autocratic CEO Mark Shuttleworth himself. In the event all the interviews were illuminating and enjoyable. I did have an interview with the CEO; in fact I had to have two, because we spent nearly the full hour of the first one disagreeing about what would be the best way to transform the company’s documentation practices. By the second interview I had decided it was the job I really wanted, so I resolved to keep my differing opinions to myself and make sure that I looked exactly like the person that Canonical wanted. Unfortunately I couldn’t help myself so we spent most of the next interview also disagreeing, and then a few days later I was a bit surprised to be offered the job. In one of the conversations he said to me: “If you take this role, your mission will be to set a standard of excellence in documentation for the entire industry.” I’d had several interviews with multiple other companies and no-one had said anything like that, or shown any sign that they held such ambitions. 2021—2026 ¶ I have had the time of my life working at Canonical. People ¶ When I joined, there were four people in documentation in a company of 650. Now, there are 40, out of 1650 - the team grew several times faster than the company as a whole, and that growth has continued (even while other organisations around the world have shed many thousands of documentation professionals). There are many open technical author roles at Canonical , and the documentation team will continue to grow. People are required at all levels of experience, in time zones across the world. Future documentation headcount and the number of open te",
+      "oneLineKo": "Canonical 이직 발표, 나미비아서 오픈소스 지원 계획",
+      "summaryKo": "Canonical의 엔지니어링 이사 겸 문서화 총괄이었던 저자가 5년 반의 재직을 마치고 2026년 12월 31일자로 퇴사한다고 발표했다. 재직 기간 동안 문서화팀이 4명에서 40명으로 크게 성장했으며, Canonical은 현재도 다수의 기술 저술가 채용을 진행 중이라고 밝혔다. 저자는 퇴사 후 나미비아에서 오픈소스 소프트웨어를 지원하는 활동을 계획하고 있다.",
+      "tags": [
+        "open-source",
+        "canonical",
+        "documentation"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=38970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Opus와 Sonnet, 스킬에 명시된 규칙을 반복해서 위반",
+      "url": "https://news.hada.io/topic?id=38970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=38970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-14T13:37:44+09:00",
+      "snippet": "최상위 모델을 쓰는 코딩 에이전트라면 Superpowers 같은 스킬을 제거 하고 결과를 검증하는 스크립트만 남길 것을 권장함 실제 이슈 42건을 대상으로 한 Codex 벤치마크에서 Superpowers를 적용하자 Sol과 Terra의 해결률이 하락 했고, 세 모델 모두 실행 시간과 비용이 늘어남 세 모델 중 성능이 가장 낮은 Luna 만 이슈 해결률이 27.4%에서 34.5%로 높아짐 Hatamoto 개발 과정에서 Opus와 Sonnet이 스킬에 명시된 절차를 어겨 도구 호출이 차단된 사례가 7주간 3,787건 에 달함 반면 테스트와 리뷰 결과 등을 스크립트로 검사하는 배포 게 …",
+      "oneLineKo": "Opus·Sonnet, 코딩 스킬 규칙 위반으로 성능 저하",
+      "summaryKo": "Superpowers 같은 코딩 스킬을 적용했을 때 Opus와 Sonnet이 명시된 절차를 반복적으로 위반해 도구 호출이 차단되는 사례가 7주간 3,787건 발생했다. 42건의 실제 이슈를 대상으로 한 Codex 벤치마크에서 Sol과 Terra의 해결률은 오히려 하락했고 세 모델 모두 실행 시간과 비용이 증가했다. 성능이 가장 낮은 Luna만 해결률이 27.4%에서 34.5%로 개선됐다. 이에 따라 최상위 모델을 쓰는 코딩 에이전트에는 스킬을 제거하고 결과를 검증하는 스크립트만 남길 것을 권장한다.",
+      "tags": [
+        "llm",
+        "coding-agent",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50876644",
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50876644",
+      "publishedAt": "2026-12-13T14:14:38Z",
+      "score": 362,
+      "comments": 150,
+      "snippet": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot - Quesma Blog Skip to main content Advent of AI Slop Behind every door there is something you didn’t know you wanted to build. Open the calendar Product Blog Benchmarks About us Token economics Demo with founder Product Blog Benchmarks About us Token economics Demo with founder I turned my hometown into a 144 km² open world by talking to an old Echo Dot Bartosz Kotrys · 10 December 2026 Open on another device Download PNG Hacker News front page Meta spent $80 billion on the metaverse and people hate it. I spent $100 on Codex making one for my hometown from my couch. By the end of the first week, it felt like half the town had played it. I come from Kudowa-Zdrój, a small spa town in Poland, right on the Czech border. It deserves more attention than it gets. So my idea was to make a virtual map to show people how beautiful the town centre is and point out some of the main attractions. But my plans changed when my daughters asked if they could walk to their grandparents’ house. Other early testers asked if they could ride a bike or change the radio station in the car like in GTA. That was when I decided to go much further and test the limits of AI. Three weeks later, the game covered 144 km². The map went from the spa park, where you could go paragliding, all the way to an airfield in a Czech village where you could fly a sailplane. And yes, my daughters made it to their grandparents’ house. Play the game “Alexa, open Jarvis” I have wanted my own Jarvis ever since I saw Iron Man . I finally built mine, and this game was its first real test. I built almost the whole game by voice. My goal was to have an intelligent assistant with two-way communication, one that would interact with me, ask me questions, and let me know when the job was finished. My first plan was to spend about $400 on Hugging Face’s Reachy Mini and build Jarvis into a little robot. Three-month wait discouraged me. Instead, I refurbished my 10-year-old Echo Dot. When I say “Alexa, open Jarvis,” a custom Alexa skill reaches my Mac Studio through Cloudflare Tunnel . Jarvis relies on Amazon’s signature with my user ID . The main conversation loop uses the OpenClaw harness in Fast mode with a Codex subscription. The conversation loop maintain project state and decisions in Markdown files, but delegates implementation to Codex. Alexa sends a signed request through Cloudflare Tunnel to the Mac Studio. OpenClaw runs on the Mac and connects to Codex and Jarvis’s browser. VoxCPM2 generates the spoken reply locally for the Echo. Echo Dot “Alexa, open Jarvis” Signed request Cloudflare Tunnel VoxCPM2 reply Mac Studio OpenClaw OpenClaw Codex orchestrator GPT-6.2 Sol in Fast mode Codex Codex sessions Steer a session or start a Standard worker Jarvis’s Chrome Playwright MCP, separate login I also use the Echo light ring to monitor Jarvis status. I can see if it is busy or taking my input. For the first time, I felt like I h",
+      "oneLineKo": "음성 AI로 144㎢ 고향 오픈월드 게임 제작",
+      "summaryKo": "개발자가 폴란드 고향 마을을 배경으로 한 144㎢ 규모의 오픈월드 게임을 Echo Dot 음성 비서와 대화하며 만들었다. 커스텀 Alexa 스킬과 Cloudflare Tunnel을 통해 Mac Studio의 OpenClaw/Codex 오케스트레이터와 연결, 음성 명령으로 게임 개발을 진행했다. VoxCPM2로 음성 응답을 생성하고 Echo 조명으로 작업 상태를 모니터링하는 등 Jarvis 같은 AI 비서 시스템을 구축한 사례다.",
+      "tags": [
+        "ai-agent",
+        "voice-assistant",
+        "game-development"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50839932",
+      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50839932",
+      "publishedAt": "2026-12-10T15:54:36Z",
+      "score": 357,
+      "comments": 151,
+      "snippet": "Your Phone Can Spot Undercover Cop Cars for You Using WiFi and Bluetooth svg]:fill-accent-900 [&>svg]:stroke-accent-900\"> svg]:fill-accent-900 [&>svg]:stroke-accent-900\"> svg]:fill-accent-900 [&>svg]:stroke-accent-900\"> svg]:fill-accent-900 [&>svg]:stroke-accent-900\"> Latest News Car Reviews Merch Newsletters Video Podcast Search for: Latest News News by Brand The Downshift Spy Photos Car Tech Culture Regulations Deals Car Buying Racing Trucks Watch This Car Reviews The Drive Awards Merch Video Podcast Newsletters News Culture Builds Your Phone Can Spot Undercover Cop Cars for You Using WiFi and Bluetooth Radar detectors only hear the radar gun. SØPHIA listens for everything else a modern cop car is broadcasting. By Andrew P. Collins Published Nov 20, 2026 3:36 PM EST 0 Add The Drive (opens Google in a new window or tab) More information Adding us as a Preferred Source in Google by using this link indicates that you would like to see more of our articles in Google results Sophia_Ops /YouTube The Drive 🤝 your inbox. Every weekday Our newsletters take you inside the business and culture of cars with breaking industry news, spy photos, and exclusive reporting. Email address Sign Up Thank you! Terms of Service & Privacy Policy. Seems like we’re all under surveillance in 2026, which makes me all the more eager to boost my own situational awareness wherever I can. Radar detectors help, but they only work when you’re in the sights of specific tracking tools. This new Android app, called SØPHIA, looks like it could be a great supplement, using the Wi-Fi and Bluetooth radios your phone already has to watch the watchers. SØPHIA caught our attention as it’s been making the rounds on Instagram . The developer pitches it as a “wireless awareness tool,” and lists its main features thusly: See what’s nearby: Observe Wi-Fi networks and Bluetooth devices in real time. Spot interesting signals: Built-in classifications highlight supported equipment and infrastructure. Watch what matters: Save identifiers, network names, or keywords to your Watchlist and receive visual and optional audio alerts when they appear again. Filter the noise: Mute signals you don’t want generating alerts. Review your findings: Export observations as CSV or JSON, or prepare an AI Debrief for further analysis. There are a few demos of different use cases on the Sophia_Ops YouTube channel . Basically, the program works like a radar for anything that emits a signal. Because it matches those signals to known identifiers, it can give you a live feed of the connected devices nearby. How Fleet Vehicles Appear in the RF Environment #wardriving #privacy #wifi #androidtech More details from the dev: “SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable signal.” “A signal or manufacturer match is context, not proof of who owns a device",
+      "oneLineKo": "SØPHIA 앱, 와이파이·블루투스로 잠복 경찰차 탐지",
+      "summaryKo": "SØPHIA는 안드로이드용 '무선 인식 도구'로, 스마트폰의 Wi-Fi와 블루투스 무선을 이용해 주변 네트워크와 기기 신호를 실시간으로 관찰한다. 알려진 식별자와 신호를 매칭해 경찰 장비 등 특정 기기를 분류하고, 워치리스트에 등록된 식별자가 다시 나타나면 알림을 준다. 일반 레이더 탐지기가 레이더건 신호만 감지하는 것과 달리, 이 앱은 차량이 방출하는 다양한 무선 신호를 포착해 주변 상황 인식을 보완하는 용도로 소개된다. 수집된 데이터는 CSV나 JSON으로 내보내거나 AI 분석용 리포트로 준비할 수 있다.",
+      "tags": [
+        "android",
+        "wifi",
+        "bluetooth"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50876124",
+      "title": "Ask HN: Best podcasts of 2026?",
+      "url": "https://news.ycombinator.com/item?id=50876124",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50876124",
+      "publishedAt": "2026-12-13T13:22:22Z",
+      "score": 339,
+      "comments": 389,
+      "snippet": "Ask HN: Best podcasts of 2026? | Hacker News Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: Best podcasts of 2026? 339 points by adriancooney 20 hours ago | past | favorite | 392 comments For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint help DamnInteresting 10 hours ago | next [–] Speaking as a long-time podcaster myself (est. 2012): Consider going to Apple Podcasts and&#x2F;or wherever you subscribe to podcasts, and leave positive reviews for the shows you really like, especially if they are niche. Positive reviews help a show to gain traction, and it helps prevent burnout on the part of the creators. Pretty much every show asks for reviews these days, so much so that it's easy to ignore, but it really is important if you want a show to thrive. reply DanOpcode 6 hours ago | parent | next [–] Where in addition to Apple Podcasts would you go to leave a review? I'm using an open source player (AntennaPod) and there's no ability to leave any review in it as far as I know. I have heard podcasts ask for reviews. (I think it was a long time ago I last heard it though.) But I don't use Apple products so that hasn't been an option for me. reply SyneRyder 4 hours ago | root | parent | next [–] +1 for this. I also use AntennaPod for some things because it allows you to subscribe to a feed directly by RSS. It looks like AntennaPod uses the search from Apple Podcasts primarily, FYYD (?) and also Podcast Index for discovery, so I suppose those are all places worth leaving reviews. Pocket Casts has its own review system, I think, and it prevents you from leaving a review until you've listened to a few episodes, which seems like a good idea. reply nagonago 4 hours ago | root | parent | prev | next [–] I think even better than writing a review somewhere is to tell friends and family about the podcast. People are much more likely to listen to a recommendation from a friend than a random internet review. reply muddi900 4 hours ago | root | parent | prev | next [–] Pocket Casts also has a start rating option. reply mcbishop 5 hours ago | root | parent | prev | next [–] Not a review, but you could subscribe to their YouTube channel. reply pingou 59 minutes ago | parent | prev | next [–] But gaining traction is a zero sum game, if more people leave a review to all podcasts it doesn't help anyone (although it does motivate creators), and it costs some effort for the consumer. reply anjel 4 hours ago | parent | prev | next [–] I use an android client and just presumed I was getting mined and that translated somewhere up the line as micro-win for the podcaster. reply justAnotherHero 14 hours ago | prev | next [–] Signals and Threads from Jane Street. I listened to the episode they did with Will Wilson from Antithesis and this resulted in me doing a deep dive on FoundationDB, what antithesis is doing today property testing, deterministic simul",
+      "oneLineKo": "Hacker News 이용자들의 2026년 추천 팟캐스트 모음",
+      "summaryKo": "Hacker News의 Ask HN 스레드로, 2026년 기준 좋아하는 팟캐스트를 공유하는 토론입니다. 글쓴이는 TBPN, Stratechery, Prof G Markets 등을 추천 목록으로 제시했습니다. 댓글에서는 Apple Podcasts 리뷰 작성, AntennaPod 같은 오픈소스 플레이어, Pocket Casts 평점 기능 등 팟캐스트 생태계와 지원 방법에 대한 논의가 이어졌습니다. 일부 사용자는 Jane Street의 Signals and Threads 같은 기술 팟캐스트를 추천하기도 했습니다.",
+      "tags": [
+        "podcast",
+        "hacker-news",
+        "recommendation"
+      ]
+    }
+  ]
+}
