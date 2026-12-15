@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T15:52:00.331Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39051&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "LLM 메모리 계산기",
+      "url": "https://news.hada.io/topic?id=39051&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39051&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-15T21:32:24+09:00",
+      "snippet": "모델의 가중치와 KV 캐시 가 차지하는 메모리를 합산해 LLM 추론에 필요한 GPU 메모리를 추정함 GPU 메모리 용량과 예비 공간을 지정하면, 해당 조건에 맞는 모델 중 선택한 평가 지표에서 점수가 높은 모델을 최대 5개 까지 찾을 수 있음 가중치는 한 번만 불러오지만 KV 캐시 는 컨텍스트 길이와 배치 크기에 따라 커져, Qwen3 8B에서는 4K 토큰 시퀀스 8개와 32K 토큰 시퀀스 1개의 메모리 추정치가 같음 Qwen3 8B로 32K 토큰을 처리할 때 가중치만 4비트로 줄이면 BF16 KV 캐시가 4.5GiB 로 모델 가중치 3.73GiB보다 커짐 추정치에는 활성 …",
+      "oneLineKo": "LLM 추론용 GPU 메모리 추정 계산기 소개",
+      "summaryKo": "모델 가중치와 KV 캐시 메모리를 합산해 LLM 추론에 필요한 GPU 메모리를 추정하는 도구가 소개되었다. GPU 메모리 용량과 예비 공간을 지정하면 조건에 맞는 모델 중 평가 지표 상위 5개를 찾아준다. KV 캐시는 컨텍스트 길이와 배치 크기에 따라 커지며, Qwen3 8B 예시에서는 가중치를 4비트로 줄여도 32K 토큰 처리 시 BF16 KV 캐시가 모델 가중치보다 커질 수 있음을 보여준다.",
+      "tags": [
+        "llm",
+        "gpu",
+        "inference"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50895210",
+      "title": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50895210",
+      "publishedAt": "2026-12-14T19:14:50Z",
+      "score": 384,
+      "comments": 169,
+      "snippet": "How I got hacked and now treat local security with more care | Tech blog about the boring stuff. Skip to content mrlokans Menu About Archive Series Tags Projects CV How I got hacked and now treat local security with more care My OpenAI key was stolen from the local machine and I had to harden my local environment. 18 Nov 2026 8 min read security , vibe-development , hardening , local , claude-code , pi , ruthlessness 0x35CCAFCF CH/39 On this page The email What happened Where I was wrong The redemption arc Damage control No secrets on disk Agents are on a leash Supply chain Guard rails for future me Is it enough? The email # I was hacked recently. One day I woke up to an OpenAI email notification, telling me that there was suspicious activity in my account. It&rsquo;s the kind of notification where you go, oh, crap, it&rsquo;s me who&rsquo;s the fool now, I got hacked. I quickly logged in to my account, went to the project overview and got hit with the lovely fella of &ldquo;Hey, you&rsquo;ve gone beyond your limit, didn&rsquo;t you know that hard limits are not a default option, moron? Anyway, you owe us 40 bucks now&rdquo;. Luckily, I use OpenAI only for a handful of custom projects, no real scale, so I was only in a $100 spending tier, thank god. It&rsquo;s not the largest chunk of money, but enough to quickly understand that the way I used to manage security on my local computer, especially with all the agentic stuff, was not appropriate and ridiculously naive. After digging around the shell history and clauding my way through all things that could happen I was able to pinpoint the likely cause of the API key exposure. What happened # See, beyond Claude Code I also use pi to access OpenAI models and DeepSeek (to play around and get some idea about the state of different models and their capabilities). To access DeepSeek I use an LLM router that handles a myriad of different models and allows you to use a single API key to access all of them in one go. Convenient, fairly priced, a dream. A dangerous dream, if you think about it. Basically it&rsquo;s the gateway to get all of the data your agent was able to read to any kind of a provider, and Zero Data Retention may be a difficult thing to tackle and check, what&rsquo;s more important. I don&rsquo;t usually run this set-up for anything important, but I was careless and stupid, and did not have any protection for my lovely Pi terminal, so one day, a month before the hacking incident, during one of the Pi sessions a DeepSeek model reached for one of my .env files, that contained an OpenAI key I was using for running some local evals (that, of course, did not have a hard limit, had a pretty long expiration time and was lying in plaintext because comfort). My best guess: the agent read it, it went through the router infrastructure, reached one of the providers for DeepSeek and somewhere along this way was exposed. Disclaimer: I can&rsquo;t prove this was the real path; the agent session reading the",
+      "oneLineKo": "로컬 환경서 OpenAI 키 유출, 보안 강화 경험담",
+      "summaryKo": "저자는 OpenAI 계정에서 비정상 사용 알림을 받고 자신의 API 키가 도용되었음을 알게 되었다. 원인은 Pi 터미널에서 DeepSeek 모델을 LLM 라우터를 통해 사용하던 중, 평문으로 저장된 .env 파일의 OpenAI 키를 에이전트가 읽어 외부로 노출시킨 것으로 추정된다. 이를 계기로 디스크에 비밀정보를 남기지 않고, 에이전트 권한을 제한하며, 공급망 보안을 강화하는 등 로컬 보안 체계를 전면 재정비했다.",
+      "tags": [
+        "security",
+        "llm",
+        "agentic-ai"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39046&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI 에이전트에게 '망상적(Delusional)' 프롬프트를 던져야 하는 이유 (feat. 코드 26만 줄 삭제, 속도 8...",
+      "url": "https://news.hada.io/topic?id=39046&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39046&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-15T18:16:14+09:00",
+      "snippet": "핵심 배경: 왜 '망상적' 프롬프트가 필요한가 기존 LLM은 '사람이 직접 코드를 유지보수하던 시대'의 데이터로 학습되어, 리스크가 큰 대규모 재작성이나 극단적인 최적화를 본능적으로 피하려는 성향이 있음 에이전트가 수 시간씩 자율적으로 코딩하고 검증할 수 있는 현재는 \"코드를 절반 삭제해\" , *\"속도를 100배 높여\"*처럼 무모해 보이는 목표를 주어야 모델이 보수적 한계를 넘어섬 프롬프트에 \"대담하게(bold)\" , \"바다를 끓이는 것을 두려워하지 마(not be scared of boiling the ocean)\" 같은 표현을 넣어 탐색적 시도를 허용한다는 신호를 주는 것이 효과적임 …",
+      "oneLineKo": "AI 코딩 에이전트엔 과감한 '망상적' 프롬프트가 효과적",
+      "summaryKo": "기존 LLM은 사람이 직접 코드를 유지보수하던 시대의 데이터로 학습되어 대규모 재작성이나 극단적 최적화를 본능적으로 피하는 보수적 성향을 가진다. 하지만 에이전트가 자율적으로 장시간 코딩하고 검증 가능한 현재는 '코드를 절반 삭제해', '속도를 100배 높여'처럼 과감한 목표를 제시해야 모델이 보수적 한계를 넘어선다. 실제로 26만 줄 코드 삭제, 속도 8배 향상 등의 사례가 소개되며, 프롬프트에 '대담하게', '바다를 끓이는 것을 두려워하지 마' 같은 표현을 넣어 탐색적 시도를 유도하는 것이 효과적이라는 내용이다.",
+      "tags": [
+        "llm",
+        "ai-agent",
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50894420",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50894420",
+      "publishedAt": "2026-12-14T18:25:33Z",
+      "score": 271,
+      "comments": 421,
+      "snippet": "Paul Graham on X: \"Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.\" / X Post Log in Sign up Post Log in Sign up Paul Graham on X: \"Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.\" Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people Paul Graham @ paulg Follow What’s happening Show more Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp. Paul Graham @paulg Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change. 4:39 PM · Dec 14, 2026 · 986.3K Views 828 3.3K 28K 2.1K Ryan X. Charles @ryancharles 22h super intelligent ai: \"i've read the paper 250 times and i still can't make heads or tails of what the hell this is all about\" 13 12 1K 47K David Galbraith @daveg 22h Ironically it might be harder to check them as there is nothing to check. In which case the humanities and social sciences will remain a circle jerk of quasi religious opinion and the hard sciences will pull ahead through a validation flywheel. But the social scientists will Show more 19 23 544 48K Ivan Kirigin @ikirigin 22h You’re presuming shame and rigor. I expect nothing to change. 2 2 336 26K",
+      "oneLineKo": "AI가 과학 논문 넘어 인문·사회과학 논문도 검증 예고",
+      "summaryKo": "Paul Graham이 트위터에서 AI가 가짜 과학 논문을 적발하는 것은 시작에 불과하며, 곧 인문학과 사회과학 논문으로도 검증 대상이 확대될 것이라고 주장했다. 그는 이 분야 논문들이 지금까지 보호받았던 이유는 '아무도 읽지 않았기 때문'이라며, 이제 그 상황이 바뀔 것이라고 전망했다. 이에 대해 일부 반응은 검증할 명확한 기준이 없어 오히려 검증이 더 어려울 수 있다는 회의적 시각도 제시했다.",
+      "tags": [
+        "ai",
+        "academia",
+        "peer-review"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39038&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "기술 업계가 50년간 쌓아 온 소프트웨어 공학의 지혜를 버리고 있다",
+      "url": "https://news.hada.io/topic?id=39038&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39038&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-15T15:38:54+09:00",
+      "snippet": "LLM 덕분에 코드 작성 비용이 크게 낮아져 기술 부채를 대규모로 해소할 수 있는 시대 가 됐지만, 많은 기업이 오히려 이미 엉킨 코드에 저품질 코드를 더하고 있음 기술 부채 관리, 개발팀의 역량과 의욕 유지, 양보다 질을 중시하는 등 50년 넘게 축적한 소프트웨어 공학의 원칙 이 흔들리고 있음 에이전트 군단과 자동 코드 리뷰는 흥미로운 접근법이지만, 깊이 있는 판단과 지속 가능한 개발 속도보다 무조건적인 속도와 보여주기식 생산성 을 앞세우는 것이 문제 현재 수준의 AI는 사람이 책임지고 방향을 잡아주지 않으면 시스템의 복 …",
+      "oneLineKo": "LLM 시대, 소프트웨어 공학 원칙이 무너지고 있다는 경고",
+      "summaryKo": "LLM으로 코드 작성 비용이 크게 낮아지면서 기술 부채를 해소할 좋은 기회가 생겼지만, 많은 기업들이 오히려 저품질 코드를 추가해 상황을 악화시키고 있다. 기술 부채 관리, 개발자 역량 유지, 양보다 질을 중시하는 등 50년간 쌓인 소프트웨어 공학 원칙이 흔들리고 있다는 지적이다. AI 에이전트와 자동 코드 리뷰는 흥미롭지만, 깊이 있는 판단 없이 속도와 보여주기식 생산성만 앞세우는 것이 문제로 지적된다. 현재 AI 수준에서는 사람이 책임지고 방향을 설정해야 시스템 복잡도를 관리할 수 있다고 강조한다.",
+      "tags": [
+        "llm",
+        "software-engineering",
+        "tech-debt"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50899093",
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50899093",
+      "publishedAt": "2026-12-15T00:05:28Z",
+      "score": 137,
+      "comments": 123,
+      "snippet": "Verification of the Alpöge–Anonymous–Claude Lean proofs Verification of the Alpöge–Anonymous–Claude Lean proofs Independent checks of the 15 Lean projects received on 12 December 2026, against the 41 statements published on 7 December ( statements_only.tar.gz ) Andrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-14 16:28 UTC. All checks have finished. Each project is built in a sandbox and its theorems are compared with the published statements and rechecked by several independent proof checkers. Results, logs and exports are posted here as they become available. Together the 15 projects come to 100,327 modules and 14,577,554 lines of Lean , on top of Mathlib. Related: bridges from the published abc and ERH statements to the corresponding statements of Formal Conjectures; RFC 3161 timestamps of the logs, the inputs and the export hashes, taken on 13 December 2026. The Lean source, exactly as we received and checked it: 14 tarballs (225 MB), with their hashes. Summary The statements are the 41 Lean files Alpöge published on 7 December 2026: statements_only.tar.gz (sha256 8320c39d8c43ba74… ). Each project page shows the statements it proves and links our copy of each file. All 41 published statements are proved in these projects : each has one or more theorems in the proofs whose statement is the published statement or, for 15 of them, its named parts. 41 of 41 statements pass every check that has finished , none fails a check. For every target the comparison with the published statement passes, the proof depends only on Lean’s three standard axioms, and Lean’s kernel accepts it. Some checkers reached limits of their own on some targets (step budgets, recursion or stack depth), without rejecting anything; each project page says which and what gets past them. These checks show that Lean accepts proofs of the published statements. Whether those statements say what is intended is a separate question, not settled here. The 41 statements Published statement Proved as (project) Result 1 AbcInequalityFields AbcInequalityFields.Statement (project-13) pass 2 AbcInequalityRationals AbcInequalityRationals.Statement (project-11) pass 3 AbcInequalityRelative AbcInequalityRelative.RelativeForm (project-13) AbcInequalityRelative.AllDegrees (project-02) pass 4 ArtinHolomorphy ArtinHolomorphy.Statement (project-zeros) pass 5 BogomolovMiyaokaYau BogomolovMiyaokaYau.Statement (project-02) pass (a checker reached a limit) 6 BombieriLangConjecture BombieriLangConjecture.BombieriLangBound (project-05) BombieriLangConjecture.LangVojtaFiniteness (project-01) pass (a checker reached a limit) 7 BombieriLangHeights BombieriLangHeights.FromEquations (project-04) BombieriLangHeights.WithForms (project-05) BombieriLangHeights.ExplicitlyComputed (project-09) pass (a checker reached a limit) 8 BombieriLangHypersurface BombieriLangHypersurface.Statement (project-04) pass (a checker reached a limit) 9 ClassGroupsAndFields ClassGroupsAndFields.Statement (",
+      "oneLineKo": "Lean으로 작성된 41개 수학 명제, 독립 검증서 전부 통과",
+      "summaryKo": "MIT의 Andrew Sutherland가 Claude Code를 활용해 Alpöge-Anonymous-Claude 그룹이 제출한 15개 Lean 프로젝트를 독립적으로 검증했다. 2026년 12월 7일 공개된 41개 명제(abc 부등식, ERH 관련 명제 등)를 대상으로 각 프로젝트를 샌드박스에서 빌드하고 여러 독립 증명 검사기로 재확인했다. 15개 프로젝트는 총 100,327개 모듈, 1,457만여 줄의 Lean 코드로 구성되며, 41개 명제 모두 공개된 진술과 일치하고 Lean의 표준 공리만 사용해 커널의 승인을 받아 통과했다. 일부 검사기가 자체 한계(단계 예산, 재귀 깊이 등)에 도달한 경우는 있었으나 거부된 사례는 없었다.",
+      "tags": [
+        "lean",
+        "formal-verification",
+        "mathlib"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39054&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Alpöge–Anonymous–Claude의 Lean 증명 검증",
+      "url": "https://news.hada.io/topic?id=39054&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39054&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-15T23:47:13+09:00",
+      "snippet": "15개 Lean 프로젝트를 독립적으로 검증한 결과, Lean 커널이 abc 부등식과 확장 리만 가설 등을 포함해 사전에 공개한 41개 명제 모두 의 증명을 승인함 검증 대상은 Mathlib을 제외하고 100,327개 모듈, 14,577,554줄 의 Lean 코드로 구성됨 각 프로젝트를 샌드박스에서 빌드해 정리를 공개 명제와 대조했으며, 모든 증명이 Lean의 표준 공리 3개 에만 의존함을 확인함 여러 독립 증명 검사기로 재검증한 결과, 일부 검사기가 연산 횟수나 재귀 깊이 등의 한도에 도달했지만 증명을 거부한 사례는 없음 이번 검증으로 Lean이 공개된 명제의 …",
+      "oneLineKo": "Lean으로 작성된 41개 수학 명제 증명 독립 검증 성공",
+      "summaryKo": "Alpöge, Anonymous, Claude가 작성한 15개 Lean 프로젝트를 독립적으로 검증한 결과, abc 부등식과 확장 리만 가설을 포함한 41개 명제 모두의 증명이 Lean 커널에서 승인되었다. 검증 대상은 Mathlib을 제외하고 약 1,450만 줄의 Lean 코드로 구성되었으며, 모든 증명이 Lean의 표준 공리 3개에만 의존함이 확인되었다. 여러 독립 증명 검사기로 재검증했을 때 일부가 연산 횟수나 재귀 깊이 한도에 도달했지만 증명을 거부한 사례는 없었다. 이는 Lean이 공개된 수학 명제들에 대해 신뢰할 수 있는 검증 도구임을 보여준다.",
+      "tags": [
+        "lean",
+        "theorem-proving",
+        "formal-verification"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50895017",
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50895017",
+      "publishedAt": "2026-12-14T19:02:44Z",
+      "score": 1568,
+      "comments": 1346,
+      "snippet": "Meet Skydive | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 14, 2026 Meet Skydive Use your computer at the speed of thought. Control computer Share How Skydive works How Skydive works A new era of computing How we built this A faster safety stack, built for Skydive Limitations Availability Looking ahead Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster ⁠ than ChatGPT’s existing computer use capabilities . You can access Skydive through the ChatGPT desktop app for macOS. With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it. Skydive’s speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution. As you watch your idea take shape, you can jump in at any moment to guide, refine, or take it in an entirely new direction. Skydive can also overlay graphics on top of your screen to tell you what it’s doing, draw simple visuals, or annotate apps while you work together. This is made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT‑6 model family . These breakthroughs allow Skydive to complete complex tasks in a fraction of the time it would take a human. We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally. We’re working to bring it to Pro users in these areas, and to Windows, soon. Learn more about Skydive in our livestream How Skydive works To use Skydive for the first time, click on the new icon in the bottom-left corner of the ChatGPT desktop app, to the right of your profile. After that, you can start a session any time by clicking the Skydive icon in ChatGPT, the same icon in your dock, or by using a keyboard shortcut. To start working with Skydive, just tell it what to do. You can type or use your voice for quick, natural collaboration. Skydive can keep up with your pace, and will often start working on the first step of a task while you’re still describing the full request. You can also switch between text and voice during the same session, so you never have to commit to one way of working. Skydive can also communicate with you using text, drawings, and annotations that show on an overlay on top of your screen. This enables brand new ways of working with software—for example, you could ask Skydive to te",
+      "oneLineKo": "OpenAI, 음성·텍스트로 컴퓨터 제어하는 Skydive 공개",
+      "summaryKo": "OpenAI가 GPT-6 모델 패밀리 기반의 새로운 컴퓨터 제어 인터페이스 Skydive를 공개했다. 음성이나 텍스트로 지시하면 기존 ChatGPT 컴퓨터 사용 기능보다 10배 이상 빠른 속도로 화면을 보고 클릭, 입력, 앱 탐색 등을 실시간 수행한다. 작업 중 화면에 그래픽을 오버레이해 진행 상황을 보여주거나 간단한 시각 자료로 안내할 수 있으며, 사용자는 언제든 개입해 방향을 바꿀 수 있다. macOS용 ChatGPT 데스크톱 앱에서 Pro 및 Business Premium 사용자를 대상으로 순차 출시되며, Windows 지원은 추후 예정이다.",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "ai-agent"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39052&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: QALT – 24GB 노트북 GPU 한 대로 223GB DeepSeek-V4.1-Flash-1214를 돌리는 로컬 CUDA/Rust 추론 엔진",
+      "url": "https://news.hada.io/topic?id=39052&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39052&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-15T22:30:34+09:00",
+      "snippet": "안녕하세요. 개인 노트북 한 대로 200GB가 넘는 초대형 MoE 모델을 로컬 코딩 에이전트로 실사용하려고 직접 만든 독립 추론 엔진 QALT (MIT)를 공개합니다. GitHub: https://github.com/kea9997/QALT (영문 메인 / 한글 README_KO.md 제공) 테스트 환경 (단일 노트북) ROG Zephyrus G16 (Windows x64) RTX 5090 Laptop 24 GB VRAM ( sm_120 ) · 64 GB DDR5 · Core Ultra 9 285H · Dual NVMe SSD DeepSeek-V4.1-Flash-1214 실측 ( IQ2_XXS-Engram-Q3_K , 222.88 GB · 64K 컨텍스트) 직접 학습한 전용 3-tap MTP 드래프트 헤드( eagle_1214.bin , …",
+      "oneLineKo": "24GB 노트북 GPU로 223GB 초대형 MoE 모델 로컬 추론",
+      "summaryKo": "개인 개발자가 24GB VRAM 노트북 한 대로 223GB 규모의 DeepSeek-V4.1-Flash-1214 모델을 실사용 가능한 수준으로 구동하는 로컬 추론 엔진 QALT를 MIT 라이선스로 공개했다. RTX 5090 Laptop GPU, 64GB DDR5, Core Ultra 9 285H 환경에서 IQ2_XXS 양자화와 전용 3-tap MTP 드래프트 헤드를 활용해 64K 컨텍스트로 테스트했다. CUDA와 Rust로 구현된 독립 추론 엔진으로, 코딩 에이전트 용도로 직접 개발됐다.",
+      "tags": [
+        "llm",
+        "cuda",
+        "rust"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50894458",
+      "title": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50894458",
+      "publishedAt": "2026-12-14T18:28:49Z",
+      "score": 903,
+      "comments": 104,
+      "snippet": "Jon's Arm&reg; Instruction Set Architecture Reference Update: This site is here to stay! :) Thanks to the massive community response to the takedown notice, I was able to get in touch with the right people at Arm and get permission to keep running this site. Thank you all for your support! Happy holidays! &mdash; Jon Jon's Arm&reg; Instruction Set Architecture Reference This site is a community resource providing documentation for the the Armv8-A and Armv9-A architectures; the original documentation from Arm can be found here . The search field below (and at the top of every page) lets you quickly jump to any instruction or system register. Alternatively, you can browse the full listings manually: All Instructions: Base | SIMD | SVE | SME All Registers: AArch64 | AArch32 If you see this note instead of a search field, your browser either does not support WebAssembly or it has been disabled, e.g. in Apple's Lockdown Mode . Copyright (c) 1995-2026 Arm Limited (or its subsidiaries or affiliates). Arm&reg;, AMBA&reg;, and CoreSight&reg; are registered trademarks of Arm Limited (or its subsidiaries or affiliates) in the US and/or elsewhere. This site is a community resource and is not affiliated with nor endorsed by Arm Limited. Version 2026.09",
+      "oneLineKo": "Arm, 커뮤니티 ISA 레퍼런스 사이트 운영 허가",
+      "summaryKo": "Arm 아키텍처 명령어 및 레지스터 문서를 제공하는 커뮤니티 사이트가 저작권 테이크다운 통지를 받았으나, 커뮤니티의 대규모 지지 덕분에 운영자가 Arm 관계자와 접촉해 사이트 운영 허가를 받았다. 이 사이트는 Armv8-A 및 Armv9-A 아키텍처의 명령어와 시스템 레지스터를 검색할 수 있는 비공식 커뮤니티 리소스이다. Arm과 공식적으로 제휴하거나 승인받은 사이트는 아니지만 계속 운영될 예정이다.",
+      "tags": [
+        "arm",
+        "isa",
+        "documentation"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39050&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "아끼는 것부터 버려라: 기존 네트워크 경계는 없애야 한다",
+      "url": "https://news.hada.io/topic?id=39050&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39050&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-15T20:33:17+09:00",
+      "snippet": "취약점 발견과 공격이 자동화되면서 기업은 기존 네트워크 경계에 의존하는 대신 외부에 노출된 서비스와 VPN 포털 을 최소화해야 함 고객용 공개 서비스는 사내망과 완전히 분리된 인프라 에 구축해 네트워크 프로토콜만으로는 내부 핵심 자산에 도달할 수 없도록 해야 함 VPN이 필요하다면 복잡한 접속 포털 대신 WireGuard 기반 VPN 을 사용해 대부분의 연결을 피어 간에 직접 맺을 수 있음 VLAN이나 서브넷을 보안 경계로 삼지 않고, 검증된 사용자 신원 에 따라 각 자산과 서비스의 네트워크 접근 권한을 결정하는 방식이 더 관리하기 쉬 …",
+      "oneLineKo": "전통적 네트워크 경계 대신 제로트러스트 보안 전환 권고",
+      "summaryKo": "취약점 발견과 공격이 자동화됨에 따라 기존 네트워크 경계에 의존하는 보안 방식은 한계가 있다고 지적한다. 고객용 공개 서비스는 사내망과 완전히 분리된 인프라에 구축하고, VPN이 필요하면 복잡한 포털 대신 WireGuard 기반의 피어 간 직접 연결을 사용할 것을 제안한다. VLAN이나 서브넷 같은 네트워크 단위가 아니라 검증된 사용자 신원을 기준으로 자산별 접근 권한을 결정하는 방식이 더 안전하고 관리하기 쉽다고 강조한다.",
+      "tags": [
+        "zero-trust",
+        "network-security",
+        "vpn"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50899404",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50899404",
+      "publishedAt": "2026-12-15T00:41:50Z",
+      "score": 783,
+      "comments": 367,
+      "snippet": "GPT-6.3 Astra is a beast at video creation and 3D modeling Simon Willison’s Weblog Newsletter Sponsored by: Fireworks &mdash; Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast Buildathon GPT-6.3 Astra is a beast at video creation and 3D modeling 13th December 2026 It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I’ll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt “Make the most AI-slop video you possibly can”. I couldn’t resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh “Work” session using GPT-6.3 Astra Ultra. Here’s the resulting abomination: Astra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace: The kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue. OpenAI retired their video generation model, Sora, earlier this year . So how did Astra create this animated video? Unsurprisingly, the answer is code, combined with their static image generation model. Astra started out by using the image_gen tool to create several reference images. Annoyingly, that tool doesn’t expose the exact version of the underlying image model, but I expect it’s ChatGPT Images 2.6 , which was released on November 4th. Here’s one of those reference images: I extracted the prompts it sent to the image generator into this markdown file . Some highlights: Almost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal, blown-out golden rim lights, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, unreal engine maximalism, award winning viral social media slop. [...] Rescuer is an anthropomorphic white pelican with a long orange gular pouch and beak on a professional bodybuilder’s spectacularly jacked physique with white feathers, wearing a bright red tank top and gold chain. Comically muscular, extremely heroic. Why a pelican on a bicycle? For a moment I thought it might have learned about my benchmark from the model weights, but it turned out the ChatGPT memory feature had injected notes about pelicans on bicycles (and an alarmingly long list of other pieces of personal context) invisibly into the conversation without me asking it to. I continue to dislike this feature . When I asked why it had picked a pelican, it said: It was a deliberate Easter egg for you. I know from previous conversations that a pelican riding a bicycle is your signature AI image-generation benchmark. Making him a ridiculously muscular single father of 47 who cycles across a flooded Dubai seemed like the natural evolution of that benchmark. Astra has a dry sense of hum",
+      "oneLineKo": "GPT-6.3 Astra, 코드와 이미지 생성 결합해 영상·3D 제작 강점",
+      "summaryKo": "Simon Willison이 OpenAI의 신규 모델 GPT-6.3 Astra Ultra를 테스트하며 2D/3D 애니메이션 및 비디오 생성 능력을 소개했다. Astra는 별도 비디오 생성 모델 없이 정적 이미지 생성 도구(ChatGPT Images 2.6 추정)와 코드를 결합해 애니메이션 영상을 만들어낸다. 테스트 과정에서 ChatGPT의 메모리 기능이 과거 대화 맥락(예: '자전거 타는 펠리컨' 벤치마크)을 프롬프트에 은밀히 주입한 사실도 드러났다. 저자는 이 메모리 기능에 대한 불편함을 표하면서도 모델의 유머 감각에 주목했다.",
+      "tags": [
+        "gpt",
+        "image-generation",
+        "llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50889233",
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50889233",
+      "publishedAt": "2026-12-14T12:58:59Z",
+      "score": 687,
+      "comments": 425,
+      "snippet": "HashiCorp Services Status Report a problem Subscribe to updates Report a problem Subscribe to updates We’re currently experiencing issues We are providing an update on the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS). We have fully restored service of HCP Terraform and customers can resume operations. Required Customer Actions: To support a controlled resumption of operations following the service suspension, we have turned off auto-apply on all runs and workspaces. This will allow customers to resume operations at their discretion. Upon restoration customers will need to log into HCP Terraform and re-enable auto approve at their discretion. For your investigation purposes, we extended audit logging retention for Standard or Premium Tier customers to include logging data dating back to, and including, November 26th, 2026. Extended retention will expire on December 28th, 2026 and we will resume the normal 14 day retention period at that time. Standard or Premium Tier customers can access their audit trails via the Audit trails API. If you need assistance, please contact customer support at https://www.ibm.com/mysupport/s/?language=en_US . What Have We Done We initiated an investigation under our established incident response process and subsequently validated certain security hardening actions and system integrity. We conducted security hardening and resilience improvements based on investigation findings to date. We have taken a number of proactive security hardening measures within the HCP Terraform environment. Rotation within the HCP Terraform environment of all cloud access credentials; internal service-to-service credentials; source control related credentials; and internal cryptography keys. Updates to network segmentation between HCP Terraform services; service access policies; and service trust policies. Rebuilt the hosting infrastructure and deployment infrastructure for HCP Terraform. We have removed all bots from the HashiCorp GitHub organization. What Have We Verified Our investigation and validation activities have produced the following findings: Signing Keys : Our investigation into the exposure of the signing keys is complete and did not identify evidence that the keys were compromised or exfiltrated. Release-signing activity: Our review of recorded release-signing activity from December 4, 2026, through December 12, 2026, identified no unauthorized successful release-signing activity. Repository integrity: We completed our review of identified public and private repository commits and merges affecting main and release branches, together with associated GitHub Actions and workflow logs. Based on this review, there was no evidence that any published release was compromised. Software releases: We completed integrity verification of the HashiCorp published Vault, Terraform, Packer, Boundary, Consul, Nomad, Vagrant, Terraform Providers, Vault Credential Engines/Plugins, Container images, and distribu",
+      "oneLineKo": "HCP Terraform 장애 복구, 보안 강화 조치 완료",
+      "summaryKo": "HashiCorp는 주말 동안 중단되었던 HCP Terraform(구 Terraform Cloud) 서비스를 완전히 복구했다고 발표했다. 복구 과정에서 모든 워크스페이스의 auto-apply 기능을 비활성화했으며, 고객은 로그인 후 필요 시 이를 다시 활성화해야 한다. 조사 결과 서명 키 유출이나 무단 릴리스 서명 활동, 저장소 무결성 훼손의 증거는 발견되지 않았으며, 클라우드 및 서비스 자격 증명 교체, 네트워크 분리 강화, 호스팅 인프라 재구축 등 보안 강화 조치를 시행했다고 밝혔다.",
+      "tags": [
+        "terraform",
+        "hashicorp",
+        "incident-response"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50893169",
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50893169",
+      "publishedAt": "2026-12-14T17:12:31Z",
+      "score": 595,
+      "comments": 294,
+      "snippet": "New Gemini agent — Proactive AI chat assistant Skip to main content For Students For Business Features Gemini agent Gemini Live Image Generation Video Generation Music Generation Deep Research Personal Intelligence Daily Brief Canvas Gemini in Chrome Productivity Subscriptions What's New Gemini for desktop Latest News Try Gemini Coming soon Meet the new Gemini agent Personal, proactive, and powerful. Now in one continuous conversation. Talk it out, and watch Gemini get to work Talk things through, show what you see with your camera or screen, and hand off tasks in the background—then hang up while Gemini finishes the job. Free on mobile in 70+ languages and dialects. One conversation. Built around your day. You decide the what while Gemini takes care of the how. Go off on a tangent or two and get more than a few things going, all in one conversation. Keep the conversation going. Quick questions, ongoing plans, and background tasks now live together in one continuous chat. Ask what you need while Gemini keeps working behind the scenes. Proactive help. Start your day with a tailored morning brief pulling together your schedule and key updates from Gmail and Calendar. Throughout the day, Gemini stays quiet unless something matters—flagging a schedule conflict, an unpaid bill, or an urgent email to help keep important things from slipping through the cracks. Let’s make that happen Hand off several tasks at once and let Gemini handle the legwork across your apps and the web. Pull details from emails onto your calendar, draft replies in Gmail, compare prices, and track down savings—without juggling a dozen tabs. All the magic without the mystery. Follow tasks as they unfold, step in whenever you'd like, and have the final say on what gets sent, booked, or purchased. Keep the conversation going. Quick questions, ongoing plans, and background tasks now live together in one continuous chat. Ask what you need while Gemini keeps working behind the scenes. Proactive help. Start your day with a tailored morning brief pulling together your schedule and key updates from Gmail and Calendar. Throughout the day, Gemini stays quiet unless something matters—flagging a schedule conflict, an unpaid bill, or an urgent email to help keep important things from slipping through the cracks. Let’s make that happen Hand off several tasks at once and let Gemini handle the legwork across your apps and the web. Pull details from emails onto your calendar, draft replies in Gmail, compare prices, and track down savings—without juggling a dozen tabs. All the magic without the mystery. Follow tasks as they unfold, step in whenever you'd like, and have the final say on what gets sent, booked, or purchased. Let Gemini take it from here. Try the new Gemini agent free of charge across Android, iOS, web, macOS, and Windows. Frequently asked questions Where is the Gemini agent available? The new Gemini agent is rolling out free of charge for users 18 and older with personal Google accoun",
+      "oneLineKo": "구글, 백그라운드 작업 처리하는 새 Gemini 에이전트 공개",
+      "summaryKo": "구글이 대화와 백그라운드 작업 처리를 하나의 연속된 대화로 통합한 새로운 Gemini 에이전트를 공개했다. Gmail과 캘린더 정보를 바탕으로 아침 브리핑을 제공하고, 일정 충돌이나 미납 청구서 등 중요한 사항이 있을 때만 능동적으로 알려준다. 여러 작업을 한 번에 맡기면 이메일 정리, 답장 초안 작성, 가격 비교 등을 앱과 웹을 넘나들며 처리하며, 최종 전송·예약·구매 결정은 사용자가 내린다. Android, iOS, 웹, macOS, Windows에서 70개 이상 언어로 무료 제공된다.",
+      "tags": [
+        "gemini",
+        "ai-agent",
+        "google"
+      ]
+    }
+  ]
+}
