@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T15:52:00.331Z",
+  "generatedAt": "2026-12-16T09:41:40.931Z",
   "model": "anthropic/claude-sonnet-5",
   "articles": [
     {
@@ -241,6 +241,245 @@
         "gemini",
         "ai-agent",
         "google"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39079&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Clipy - 버그를 화면 녹화로 보여주면 AI 코딩 에이전트가 이해하는 도구",
+      "url": "https://news.hada.io/topic?id=39079&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39079&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-16T09:30:02+09:00",
+      "snippet": "화면을 녹화하면서 문제를 말로 설명하면 AI 에이전트가 분석할 수 있는 형태로 자동 변환 하는 오픈소스 화면 녹화 도구 음성을 텍스트로 변환하고 마우스 클릭, 화면 강조, 그림 등을 바탕으로 주요 장면과 스크린샷 추출 녹화 링크나 파일을 Claude Code, Codex, Cursor 등에 전달해 버그 분석이나 UI 수정 요청 가능 음성 전사와 주요 장면 추출을 로컬에서 처리하며 Apple 음성 인식, Parakeet, Whisper 활용 회원가입 없이 시청할 수 있는 공유 링크와 대화 내용, 요약, 주요 장면 제공 MCP 서버 를 통해 다양한 AI 클라이언트와 연동 …",
+      "oneLineKo": "화면 녹화로 버그를 AI 코딩 에이전트에 전달하는 오픈소스 도구",
+      "summaryKo": "Clipy는 사용자가 화면을 녹화하며 음성으로 문제를 설명하면 이를 AI 에이전트가 이해할 수 있는 형태로 변환해주는 오픈소스 도구이다. 음성을 텍스트로 변환하고 마우스 클릭, 강조, 그림 등을 분석해 주요 장면과 스크린샷을 자동 추출한다. 생성된 녹화 링크나 파일은 Claude Code, Codex, Cursor 등 AI 코딩 에이전트에 전달되어 버그 분석이나 UI 수정 요청에 활용할 수 있다. 음성 전사와 장면 추출은 Apple 음성 인식, Parakeet, Whisper 등을 이용해 로컬에서 처리되며, MCP 서버를 통해 다양한 AI 클라이언트와 연동된다.",
+      "tags": [
+        "ai-agent",
+        "developer-tools",
+        "mcp"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50905666",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50905666",
+      "publishedAt": "2026-12-15T14:53:47Z",
+      "score": 431,
+      "comments": 152,
+      "snippet": "Go Contributions in the LLM Era - The Go Programming Language Skip to Main Content Why Go arrow_drop_down Press Enter to activate/deactivate dropdown Case Studies Common problems companies solve with Go Use Cases Stories about how and why companies use Go Security How Go can help keep you secure by default Learn Press Enter to activate/deactivate dropdown Docs arrow_drop_down Press Enter to activate/deactivate dropdown Go Spec The official Go language specification Go User Manual A complete introduction to building software with Go Standard library Reference documentation for Go's standard library Release Notes Learn what's new in each Go release Effective Go Tips for writing clear, performant, and idiomatic Go code Packages Press Enter to activate/deactivate dropdown Community arrow_drop_down Press Enter to activate/deactivate dropdown Recorded Talks Videos from prior events Meetups open_in_new Meet other local Go developers Conferences open_in_new Learn and network with Go developers from around the world Go blog The Go project's official blog. Go project Get help and stay informed from Go Get connected Why Go navigate_next navigate_before Why Go Case Studies Use Cases Security Learn Docs navigate_next navigate_before Docs Go Spec Go User Manual Standard library Release Notes Effective Go Packages Community navigate_next navigate_before Community Recorded Talks Meetups open_in_new Conferences open_in_new Go blog Go project Get connected The Go Blog Go Contributions in the LLM Era The Go team 14 December 2026 Sometime in early 2026, publicly available generative AI systems became much more capable of producing working code. Over the course of this year, these systems have continued to improve significantly. Today, large language models (LLMs) with reasoning capabilities and sophisticated agentic harnesses analyze, debug, and generate code at the level of experts in the field. LLMs have become a powerful tool in the hands of responsible and experienced developers. (In the following we&rsquo;ll keep using the acronym LLM liberally to mean LLM-based generative AI systems and agents.) But LLMs can also be a source of tremendous toil. An LLM&rsquo;s output is limited only by the imagination of its users and the cost of tokens. Open source projects everywhere are facing a growing imbalance between contributors and maintainers, with vast amounts of LLM-generated contributions significantly increasing the workload for maintainers who are tasked with ensuring consistency of architecture and vision, and who are responsible for maintaining the code into the future. The Go project is no exception. Total CLs (Change Lists, Go&rsquo;s equivalent of pull requests) to the project have more than doubled over the past three months relative to the same time last year, and the rate is accelerating. “Casual” contributions 1 have tripled, while their rate of successfully landing has halved to only 30%. LLMs have removed the barrier to entry: now anybody with an inter",
+      "oneLineKo": "Go 프로젝트, LLM발 기여 급증에 메인테이너 부담 가중",
+      "summaryKo": "Go 블로그는 LLM 기반 코드 생성이 보편화되며 지난 1년간 프로젝트에 대한 CL(변경 제안) 수가 2배 이상 증가했다고 밝혔다. 특히 가벼운 '캐주얼' 기여가 3배로 늘었지만, 머지 성공률은 오히려 30%로 절반 수준으로 떨어졌다. 이는 LLM이 코드 작성 진입장벽을 낮추면서 오픈소스 메인테이너들의 검토 및 품질 관리 부담이 커지고 있음을 보여준다.",
+      "tags": [
+        "golang",
+        "llm",
+        "open-source"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39083&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI 시대의 보안 전략 - 취약점을 하나씩 고치는 것보다 유형 자체를 없애는 게 더 쉬워졌다",
+      "url": "https://news.hada.io/topic?id=39083&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39083&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-16T09:50:02+09:00",
+      "snippet": "《Staff Engineer》의 저자이자 Imprint CTO인 Will Larson은 AI의 발전으로 개별 취약점을 모두 수정하는 것보다 특정 유형의 취약점 자체를 설계로 없애는 게 더 쉬워졌다 고 봄 AI로 공격 비용이 낮아지고 공격 대상도 확대되고 있지만, 방어자 역시 같은 기술을 활용할 수 있고 자사 시스템 전반의 코드와 인프라 구성에 접근할 수 있다는 이점이 있음 Imprint는 취약점 탐지부터 분류, 티켓 생성, 초기 수정안 작성까지 자동화하고, 매주 관련 문제들을 유형별로 묶어 숙련된 엔지니어가 근본적인 해결책을 설계 하도록 함 AI 코드 리 …",
+      "oneLineKo": "AI 시대 보안, 취약점 유형 자체를 설계로 제거",
+      "summaryKo": "Imprint CTO Will Larson은 AI 발전으로 개별 취약점을 일일이 수정하기보다 특정 취약점 유형 자체를 설계 차원에서 없애는 것이 더 효율적이라고 주장한다. AI는 공격 비용을 낮추지만 동시에 방어자도 동일 기술과 전체 코드·인프라 접근권을 활용해 대응할 수 있다는 이점이 있다. Imprint는 취약점 탐지, 분류, 티켓 생성, 초기 수정안 작성을 자동화하고, 매주 유사 문제를 묶어 숙련 엔지니어가 근본적인 해결책을 설계하도록 운영한다.",
+      "tags": [
+        "security",
+        "ai",
+        "devsecops"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50905886",
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "url": "https://news.ycombinator.com/item?id=50905886",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50905886",
+      "publishedAt": "2026-12-15T15:10:39Z",
+      "score": 122,
+      "comments": 54,
+      "snippet": "When I was young and naïve, I was in love with AWS Lambda. Only billed when it&#x27;s used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things.<p>No root access? Fine, I&#x27;ll live. No Docker? Really?? Nothing can run longer than 15 minutes? Seriously!? I can&#x27;t even write a file outside &#x2F;tmp? Come on! And keeping that file around until tomorrow takes a VPC, a security group and a mount target? There&#x27;s gotta be an easier way...<p>So I went back to EC2. A real computer, finally. But it&#x27;s a fixed size, and scaling up requires a PhD in distributed systems. I was told to use an Auto Scaling Group (which, it turns out, scales by adding more machines, not by growing the one I have). So I learned ECS, where I got less control for more money. Boooo... Then Fargate. WTF is a Fargate?? Then EKS. Do I really need fucking Kubernetes for a weekend project?? Then Elastic Beanstalk. Am I in Jack and the Beanstalk now? Fee-fi-fo-fum.<p>Scaling down is a research project. The disk is either instance storage, which is fixed and dies with the box, or an EBS volume, which comes with ALLLL the pain of yet another AWS service and its weird rules. It grows, but only once every six hours, and then I still have to resize the filesystem by hand. I learned that one the hard way when my production database needed to auto-resize twice in under six hours and couldn&#x27;t. The managing team told me to kick rocks, and production was bricked for hours over something that should have been a cloud primitive from the get-go.<p>And the disk never shrinks. To shrink your disk, you have to make a NEW smaller volume, copy every byte over and swap the disks. I pay for every GB I provisioned, not every GB I use. Well, until two weeks ago, when AWS launched Adaptive Volumes that bill for what&#x27;s actually stored. But only if my OS sends TRIM. And only on big volumes, because under 250 GB they cost more. And the free baseline IOPS are gone, so now I pay for those separately. And the full savings need a detach and reattach, which for a boot disk means stopping the instance. And they can&#x27;t be Multi-AZ, which launched the same day. WTF!?<p>So I gave up and kept my one little EC2 box. I could turn it off at night, but now I need to wait for it to boot every morning. I just checked before writing this to remind myself: it&#x27;s not usable until TWO FUCKING MINUTES after I make the API call.<p>Dozens of seconds for each new box is not gonna cut it for my quadrillion agents. So I left my EC2 box on, but every month that dastardly AWS bill makes me wanna cry.<p>What I actually wanted was a computer that acts like Lambda when nothing is running on it and like EC2 when something is.<p>When I&#x27;m not using it, it should cost nothing. When I&#x27;m using it, especially for serious workloads, it should be a real Linux box with root access. And properly virtualized, with its own kernel. And a disk that&#x27;s still there tomorrow. Or in ten years. And a disk that automatically grows when it fills up, without me having to babysit it. And if the disk can resize, might as well resize the CPU and RAM too! This should all happen live, and ideally instantly, without needing to reboot, and without me incidentally getting an AWS certification.<p>We&#x27;re in the cloud for cryin&#x27; out loud. Whatever happened to the virtualization I used to know and love!? The E in EC2 literally stands for Elastic.<p>Surprisingly, this primitive I wanted didn&#x27;t exist. So I built it.<p>I&#x27;m calling it a Dedalus Machine, or a DM for short. It sleeps when idle and wakes in milliseconds with all of your files still there. CPU, RAM and storage resize live, no reboot. And it&#x27;s a real VM with its own kernel, root, Docker and &#x2F;dev&#x2F;kvm, so yes, DMs inside your DM.<p>Here&#x27;s how it works...<p>I took inspiration from the database folks and disaggregated the compute layer from the storage layer. This was actually non-trivial to realize, so I will save you the months of deep thinking.\nSun Micro used to say &quot;The network is the computer&quot; (Cloudflare owns that trademark now, lol). Actually, it turns out that the disk is the computer. Writes land in a local journal at local-disk speed before they get checkpointed off the host (WAL blocks over S3 pattern).<p>To make this all work, my team and I (invented and) use dedalusfs, a 100% POSIX-compliant filesystem backed by object storage with no disk underneath it at all. DMs run either dedalusfs or a plain block device (ext4, xfs, btrfs, APFS, your pick). The compute can come and go while your files stay put, safe and sound in S3’s 11 nines of durability. Btw, we learned the hard way not to use FUSE (if you use FUSE, I pray for you). Engineering all of this is a story for another day and deserves a separate post in its own right.<p>When a DM is idle, it goes to sleep and stops using CPU and RAM. When something pokes it, the DM will wake up in milliseconds with all of your files still there. Independent of disk size! This is because the disk isn&#x27;t welded to the box. In fact, this box can live in a different AZ, region, or even cloud, and can migrate to and from each. But that&#x27;s yet again another story for another day.<p>Because everything is separated, CPU, RAM and storage can all resize while the DM is running, without a reboot, with storage holding up to however much S3 will let me put in it (read: infinite). And if the host dies, the DM automatically comes back on a new host at its last committed filesystem state, which was safely stored in object storage.<p>Under the hood, the compute engine is powered by a real VM with its own kernel, root, Docker, Docker-in-Docker and &#x2F;dev&#x2F;kvm, so yes, you can run VMs inside your VM. Or, might I say, DMs inside your DM.<p>I got 99 problems, but the E ain&#x27;t one. Now my only problem is agents sliding into my DMs.<p>Take one for a spin at <a href=\"https:&#x2F;&#x2F;dedaluslabs.ai\">https:&#x2F;&#x2F;dedaluslabs.ai</a>. Docs at <a href=\"https:&#x2F;&#x2F;docs.dedaluslabs.ai\">https:&#x2F;&#x2F;docs.dedaluslabs.ai</a>.<p>Let me know what you think!",
+      "oneLineKo": "EC2처럼 쓰고 Lambda처럼 과금되는 컴퓨트 'Dedalus Machines' 공개",
+      "summaryKo": "작성자는 AWS Lambda의 종량제 과금과 EC2의 완전한 루트 권한 사이에서 겪은 불편함을 설명하며, ECS·Fargate·EKS·Elastic Beanstalk 등 기존 AWS 서비스들의 복잡성과 디스크 확장/축소의 번거로움을 비판한다. 이에 대한 대안으로 사용하지 않을 때는 과금되지 않고 사용 시에는 루트 권한을 가진 실제 Linux 가상 머신처럼 동작하는 'Dedalus Machines'를 Show HN으로 공개했다. 이는 Lambda의 사용량 기반 과금과 EC2의 완전한 제어권을 결합하려는 시도이다.",
+      "tags": [
+        "aws",
+        "ec2",
+        "serverless"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39078&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "MNT Research의 AI 정책",
+      "url": "https://news.hada.io/topic?id=39078&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39078&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-16T09:08:23+09:00",
+      "snippet": "MNT Research는 오픈소스 소프트웨어와 하드웨어 기여물에 생성형 AI나 대규모 언어 모델 (LLM)이 만든 내용을 일부라도 넣지 말 것을 요청함 무리하게 생산성을 높이기보다 커뮤니티와 함께 기술의 작동 원리를 이해하는 일 과 사람 간의 신뢰 를 더 중요하게 여김 배포하는 소프트웨어에는 이미 LLM이 생성한 코드와 주석이 들어 있지만, MNT 저장소 에서는 LLM으로 생성한 것으로 의심되는 코드를 거부함 MNT 웹사이트와 MNT Community에서는 글이나 이미지로 소통할 때 생성형 AI 사용을 금지 하며, 위반 게시물은 삭제하고 반복 위반자는 …",
+      "oneLineKo": "MNT Research, 오픈소스 기여에 생성형 AI 사용 금지 정책 발표",
+      "summaryKo": "MNT Research는 오픈소스 소프트웨어와 하드웨어 기여물에 생성형 AI나 LLM이 만든 콘텐츠를 포함하지 말 것을 요청했다. 생산성 향상보다 커뮤니티와 함께 기술 원리를 이해하고 사람 간 신뢰를 쌓는 것을 더 중요하게 여기기 때문이다. 배포 소프트웨어 자체에는 이미 LLM 생성 코드가 일부 포함되어 있지만, MNT 저장소에서는 LLM으로 의심되는 코드 기여를 거부한다. 또한 MNT 웹사이트와 커뮤니티에서는 글이나 이미지 소통 시 생성형 AI 사용을 금지하며 위반 시 게시물을 삭제하고 반복 위반자를 제재한다.",
+      "tags": [
+        "open-source",
+        "llm",
+        "generative-ai"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50910525",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50910525",
+      "publishedAt": "2026-12-15T20:48:44Z",
+      "score": 371,
+      "comments": 105,
+      "oneLineKo": "Health100 개인건강기록 개인정보 보호정책 공지",
+      "summaryKo": "Health100 서비스의 개인 건강 기록(Personal Health Records) 관리와 관련된 개인정보 보호정책 페이지입니다. 제목 외 본문 내용이 제공되지 않아 구체적인 정책 세부사항은 확인할 수 없습니다. 해당 링크는 개인정보 및 보안 고지 문서로 추정됩니다.",
+      "tags": [
+        "privacy",
+        "healthcare",
+        "security"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39096&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI 없이는 일할 수 없게 되기 전까지 AI는 저렴했다",
+      "url": "https://news.hada.io/topic?id=39096&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39096&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-16T13:36:16+09:00",
+      "snippet": "AI 서비스가 여러 기능의 사용 한도를 통합하고 연산량에 따라 사용량을 차감 하면서, 월 구독료가 그대로여도 같은 업무를 처리하는 비용은 달라질 수 있음 OpenAI의 컴퓨터 조작 에이전트 Skydive 는 기본 제공량을 소진한 뒤 최고 속도로 사용하면 미국 App Store 크레딧 가격 기준 분당 18~20달러 가 들 수 있음 Anthropic의 무작위 대조 실험에서 Claude Max를 두 달간 무료로 이용한 연구자의 31%가 이후 유료 구독 했으며, 대조군의 구독률은 14%였음 ChatGPT, Claude, Gemini, Grok 모두 고급 기능에 쓸 수 있는 주간 토큰 총량을 고 …",
+      "oneLineKo": "AI 서비스, 익숙해질수록 비용 부담 커지는 구조",
+      "summaryKo": "AI 서비스들이 여러 기능의 사용 한도를 통합하고 연산량에 따라 사용량을 차감하면서, 월 구독료는 동일해도 실제 업무 처리 비용은 달라질 수 있다. OpenAI의 Skydive는 기본 제공량 소진 후 최고 속도 사용 시 분당 18~20달러에 달할 수 있다. Anthropic 실험에서는 Claude Max를 두 달간 무료 체험한 사용자의 31%가 이후 유료 구독으로 전환했으며, 대조군은 14%에 그쳤다. ChatGPT, Claude, Gemini, Grok 모두 고급 기능에 주간 토큰 총량 제한을 두는 방식으로 운영되고 있다.",
+      "tags": [
+        "ai",
+        "subscription",
+        "llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50911359",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50911359",
+      "publishedAt": "2026-12-15T21:57:34Z",
+      "score": 233,
+      "comments": 276,
+      "snippet": "AI Was Cheap Until We Couldn't Work Without It Search Search 2027 Price Increase Research Cost Guides News & Investigations Games & Tools Hours Around the World Price in Hours The Lottery Winner Test Higher or Lower Guess the Year Prices When You Were Born Ebook Methodology Press & Mentions Contact Click to open the search input field Click to open the search input field Search Menu Menu Late Stage Capitalism , AI and Robots , Tech AI Was Cheap Until We Couldn’t Work Without It Updated on December 16, 2026 | Researched and reviewed by Alec Pow , Founder & Pricing Investigator Prices, claims, and calculations checked against 28 cited sources . See our research methodology and corrections policy . Four years ago, ChatGPT launched for free. In December 2026, OpenAI introduced an AI assistant that can cost up to $20 a minute to run at its fastest setting once the customer’s included usage runs out. Even someone paying $500 a month for ChatGPT gets an estimated 2.7 hours of weekly use at that speed, assuming they dedicate their entire usage allowance to the assistant. That is the extreme case. The bigger change is quieter. A $20 subscription can still cost exactly what it did last month, yet allow you to get less work done. On December 15, one ChatGPT customer reported cancelling their subscription after reaching a five-hour usage limit. They had been using ChatGPT for school and Work for other tasks. Previously, running out of usage in one did not prevent them from using the other in the same way. Now it can. Across four major AI services examined by ThePricer, none of the published consumer policies specifies exactly how many tokens customers receive each week for advanced AI use. We know exactly what we pay. We don’t know exactly how much we’re getting. When AI Was Cheap Jump to sections Work Changed With AI Then the Rules Changed Twenty Dollars a Minute We Buying? Why Companies Do This What Customers Deserve ★ Prefer ThePricer on Google On November 30, 2022, OpenAI released ChatGPT as a free preview . People could experiment with writing, programming and research without spending anything. OpenAI wanted to understand what its technology could do and where it failed. In February 2023, ChatGPT Plus arrived at $20 a month . Subscribers received faster responses, priority access during busy periods and early access to new features. When GPT-4 followed in March, OpenAI’s launch announcement included usage caps . Competition followed. Claude Pro launched in September 2023 at $20 a month , offering five times the usage of its free version. Google’s Gemini Advanced arrived in February 2024 at $19.99 a month , following a two-month free trial. For a relatively small monthly payment, individuals and businesses could experiment with technology that would previously have been beyond their reach. Restrictions existed from the start. What changed was how much professional activity began to sit behind them. Next question other readers have: Samsung Put Ads on a ",
+      "oneLineKo": "AI 구독료 그대로, 사용량 제한은 더 엄격해져 업무 차질",
+      "summaryKo": "ChatGPT, Claude, Gemini 등 주요 AI 서비스는 월 20달러 안팎의 저렴한 구독료로 시작했지만, 시간이 지나며 사용량 제한(토큰 한도)이 점점 엄격해지고 있다. 일부 고급 설정에서는 분당 최대 20달러에 달하는 비용이 발생할 수 있으며, 월 500달러를 내도 주당 약 2.7시간만 고속 사용이 가능한 수준이다. 업체들은 정확한 토큰 제공량을 공개하지 않아 소비자는 지불 금액은 알지만 실제 받는 사용량은 알 수 없는 상황이며, 이는 업무 전반에서 AI 의존도가 높아진 이용자들에게 실질적인 생산성 제약으로 이어지고 있다.",
+      "tags": [
+        "chatgpt",
+        "ai-pricing",
+        "llm"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39095&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "브라질 Nubank, AI 에이전트용 MCP 서버 제공 예정",
+      "url": "https://news.hada.io/topic?id=39095&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39095&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-16T12:32:52+09:00",
+      "snippet": "Nubank 계좌를 AI에 연결하면 대화로 계좌와 카드 정보를 조회 하고 온라인 쇼핑몰에서 Pix 결제를 요청 할 수 있게 됨 개방형 표준 MCP 를 지원하는 ChatGPT, Claude, Grok Bot 등과 연결할 수 있으며, 요금제와 플랫폼 등에 따라 이용 가능 여부가 달라짐 AI는 결제 요청만 준비하며, 사용자가 설정한 건별/일일 한도 이내라도 모든 결제를 Nubank 앱에서 직접 승인 해야 함 초기에는 온라인 쇼핑몰의 Pix 결제 만 지원하며, 개인 간 송금, 카드 결제, 대출 신청은 불가능함 브라질 내 Nubank 개인 고객 을 대상으로 출시 예정이며, AI 연결은 …",
+      "oneLineKo": "Nubank, AI 에이전트 연동 MCP 서버로 Pix 결제 지원 예정",
+      "summaryKo": "브라질 핀테크 Nubank가 개방형 표준 MCP를 지원하는 ChatGPT, Claude, Grok Bot 등과 계좌를 연결할 수 있는 서비스를 출시할 예정이다. 사용자는 AI와 대화로 계좌·카드 정보를 조회하고 온라인 쇼핑몰에서 Pix 결제를 요청할 수 있지만, AI는 결제 요청만 준비하고 실제 승인은 반드시 Nubank 앱에서 사용자가 직접 해야 한다. 초기 버전은 온라인 쇼핑몰의 Pix 결제만 지원하며 개인 간 송금, 카드 결제, 대출 신청 기능은 제공되지 않고, 브라질 내 개인 고객을 대상으로 출시될 예정이다.",
+      "tags": [
+        "mcp",
+        "fintech",
+        "ai-agent"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50914441",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50914441",
+      "publishedAt": "2026-12-16T03:26:39Z",
+      "score": 207,
+      "comments": 133,
+      "snippet": "AI Attack Tools are Making Margin Calls on Tech Debt – Krebs on Security --> Advertisement Advertisement --> Skip to content Home About the Author Advertising/Speaking AI Attack Tools are Making Margin Calls on Tech Debt December 15, 2026 4 Comments The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons. The FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX , an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusions, but by that time the code had already been incorporated or “forked” into several dozen open-source copycat variants, with names like CyberStrikeAI and Cairn . Experts say ARTEX and its ilk work by rapidly finding and chaining together multiple low-level misconfigurations, vulnerabilities, and exposed credentials to gain administrative control over a target. Using these platforms requires little to no technical sophistication, apart from connecting them to accounts at large language model (LLM) providers — particularly China-based LLMs that have fewer (or at least more pliable) guardrails restricting what users can do on their platforms. Using natural language instructions, attackers can simply tell ARTEX what to attack or what they’re after, and the platform will spin up multiple AI “agents” that try to achieve that goal by aggressively probing the target and any of its suppliers and partners for known security weaknesses and exposed secrets. This rather “noisy” activity can include exploiting unpatched systems, brute-force “password spraying” attacks to break into online accounts, and poring over all public code commits made by employees at the targeted app, website or network in the hunt for leaked API keys. According to the FBI, ARTEX excels at “identifying and exploiting peripheral systems receiving less security attention than flagship applications, including partner and supplier portals, mobile backends, employee applications, sales-support systems, legacy services, third party integrations, and applications created across different business units.” There is a phrase in the lexicon of information security called “tech debt” that aptly describes why these autonomous attack platforms are having so much success right now. Put simply, tech debt is the accumulation and continued use of outdated IT infrastructure that is unpalatably expensive and/or inconvenient to replace. It describes a pattern of “security by ",
+      "oneLineKo": "AI 자동 공격도구, 기술부채 노린 침해 급증",
+      "summaryKo": "ARTEX 등 AI 기반 자율 침투테스트 도구가 제로데이가 아닌 조직의 방치된 보안 취약점과 노출된 자격증명을 빠르게 찾아내 연쇄 공격하면서 미국 기업과 정부에 데이터 유출과 장애가 급증하고 있다. ARTEX는 2026년 7월 GitHub에 공개된 뒤 언론 보도로 10월에 내려졌지만 이미 CyberStrikeAI, Cairn 등 수십 개 오픈소스 변종으로 포크되어 퍼졌다. FBI는 이러한 도구들이 자연어 명령만으로 LLM(특히 제약이 느슨한 중국계 LLM)과 연동해 패치되지 않은 시스템, 비밀번호 스프레이 공격, 공개 코드 커밋 속 API 키 유출 등을 자동으로 탐색·악용한다고 경고했다. 전문가들은 이러한 공격 성공의 핵심 원인으로 기업들이 오랫동안 방치해온 '기술 부채(tech debt)'를 지목한다.",
+      "tags": [
+        "ai-security",
+        "penetration-testing",
+        "tech-debt"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "미국 의회에 보내는 공개서한과 공개 청원: 오픈소스와 오픈웨이트 AI 보호 촉구",
+      "url": "https://news.hada.io/topic?id=39092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-16T10:41:18+09:00",
+      "snippet": "연구자, 엔지니어, 기업가, 교육자 등이 미국 의회에 오픈소스와 오픈웨이트 AI 보호 를 촉구하고 현재 발의된 TRACE Act에 반대함 초당적으로 발의된 TRACE Act (H.R. 11301)는 온라인 플랫폼이 지정된 외국산 AI 모델과 그 파생 모델의 업로드 및 다운로드 기록에 이용자 신원을 연결해 보관하도록 요구함 소스 코드와 익명 표현을 보호한 판례에 비춰 신원 등록 의무가 미국 수정헌법 제1조 에 위배될 소지가 있으나, AI 모델 가중치의 헌법적 지위는 아직 확정되지 않음 개방형 AI는 독립적인 연구, 저렴한 비용으로 첨단 기술 이용, 개 …",
+      "oneLineKo": "오픈소스·오픈웨이트 AI 보호 위해 TRACE Act 반대 청원",
+      "summaryKo": "연구자, 엔지니어, 기업가, 교육자 등이 미국 의회에 오픈소스와 오픈웨이트 AI 보호를 촉구하는 공개서한을 보냈다. 이들은 외국산 AI 모델의 업로드·다운로드 기록에 이용자 신원을 연결해 보관하도록 요구하는 TRACE Act(H.R. 11301)에 반대한다. 소스 코드와 익명 표현을 보호한 기존 판례에 비추어 신원 등록 의무가 수정헌법 제1조에 위배될 소지가 있다고 주장하며, 다만 AI 모델 가중치의 헌법적 지위는 아직 명확히 정립되지 않았다고 설명한다.",
+      "tags": [
+        "open-source",
+        "ai-policy",
+        "open-weight"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50906571",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50906571",
+      "publishedAt": "2026-12-15T16:03:32Z",
+      "score": 2165,
+      "comments": 1078,
+      "snippet": "GitHub - lostfnm/hotd0g · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} lostfnm hotd0g Repository navigation Code Actions Projects Security and quality Insights More items hotd0g Public Notifications You must be signed in to change notification settings Fork 315 ( 315 ) Star 1.5k ( 1.5k ) You must be signed in to star a repository About No description, website, or topics provided. Resources Readme GPL-3.0 license Activity Stars 1.5k stars Watchers 27 watching Forks 315 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 1 Commit 1 Commit Folders and files Name Name Last commit message Last commit date poc poc .gitignore .gitignore LICENSE LICENSE README.md README.md View all files Repository files navigation README GPL-3.0 license More items hotd0g TLDR Hotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC). (Note: as of writing, Hotd0g is a 0 day. This section will be updated once it is finally fixed.) Hotd0g can read and write the following roots and anything mobile owned under them (excluding Keychain, TCC and live Health): /private/var/mobile/Containers /private/var/mobile/Media /private/var/mobile/Library siriactionsd coordinates running and syncing of shortcuts created in the Shortcuts applicatio",
+      "oneLineKo": "iOS 샌드박스 탈출 제로데이 취약점 공개, 애플 무응답",
+      "summaryKo": "보안 연구자가 Apple의 대응이 없자 iOS 15.0부터 최신 버전까지 영향을 미치는 샌드박스 탈출 제로데이 취약점 'hotd0g'를 GitHub에 공개했다. 이 취약점은 Keychain, TCC, Health 데이터를 제외한 /private/var/mobile 하위의 Containers, Media, Library 등 mobile 소유 파일에 대한 읽기/쓰기 권한을 획득할 수 있게 한다. 취약점은 Shortcuts 앱의 자동화를 관리하는 siriactionsd 데몬과 관련이 있다. 현재 패치되지 않은 상태로 PoC 코드가 공개되어 있다.",
+      "tags": [
+        "ios",
+        "zero-day",
+        "security"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50909348",
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50909348",
+      "publishedAt": "2026-12-15T19:14:36Z",
+      "score": 855,
+      "comments": 308,
+      "snippet": "Introducing openpilot 1.0 - comma.ai blog scroll to discover 1.0 Ten years after the launch of openpilot 0.1 alpha, openpilot is ready for 1.0. It upgrades the driver assistance on the car already in your driveway. For the first time, steering, gas, and brakes all come from one driving model, learned end-to-end from 10 million minutes of human driving. read the full release notes try it on comma four 102 releases 335 supported cars 64k GitHub stars 420M+ miles driven Drives like you do. Permalink openpilot 1.0 learned to drive by watching people drive. In training, we ask one question: &ldquo;Given this video, how would a human steer and accelerate?&rdquo; Nobody wrote a rule for stopping at a red light, staying between lane lines, or slowing for a curve. openpilot picked those up on its own from 10 million minutes of human driving. Hands off. Eyes on. Permalink With an attentive driver, openpilot can drive for hours without a disengagement. Its vision-based driver monitoring system helps the driver stay attentive, and new in openpilot 1.0, sleep detection is always on, even when openpilot isn&rsquo;t engaged. Think forward collision warning, but for falling asleep. Plugs into the car you already own. Permalink The &ldquo;car&rdquo; half of self-driving cars was never the problem. That&rsquo;s why openpilot supports 335 cars from 26 brands, including Toyota, Hyundai, Ford, and Rivian. Just as CarPlay upgrades your maps and music, openpilot upgrades your car&rsquo;s cruise control. And with comma four, it plugs into your car in 5 minutes. See if your car is supported. Advancing the open frontier of autonomy. Permalink We&rsquo;ve been building in the open since day one. Our research, datasets, and code are all public, and openpilot is free for anyone to use, fork, and ship. It was the first end-to-end driving policy shipped to users in the real world: steering in 2021, acceleration in beta in 2022, and now both in 1.0. On NVIDIA&rsquo;s own driving benchmark, openpilot achieves state-of-the-art performance compared to leading open-source driving models like NVIDIA Alpamayo and Qwen-Drive. Watch it drive. A Comma: openpilot 1.0 Review | Hands-Free Driving Democratized Auto Buyers Guide Watch on T openpilot 1.0 First Drive: comma's AI Now Controls Steering AND Speed The Electric Valentines Watch on T openpilot 1.0 Is Here: First Drive & Inside comma HQ! The Electric Duo Watch on Fork us? Fork you. 972 contributors and counting If you've contributed to one of comma's repos, we've got a fork with your name on it! (Yes, it's a real fork.) claim your fork Get the limited edition merch. shop merch Next stop. 2027 media@comma.ai | comma.ai | blog | make driving chill YouTube",
+      "oneLineKo": "comma.ai, 엔드투엔드 학습 자율주행 오픈파일럿 1.0 출시",
+      "summaryKo": "comma.ai가 10년 만에 openpilot 1.0을 출시했다. 조향, 가속, 제동을 모두 하나의 모델이 담당하며, 1000만 분 분량의 인간 운전 데이터로 엔드투엔드 학습했다. 335개 차종, 26개 브랜드를 지원하며 항상 작동하는 졸음 감지 등 운전자 모니터링 기능도 추가됐다. 연구와 코드는 모두 공개되어 있으며 NVIDIA 벤치마크에서 최고 성능을 기록했다.",
+      "tags": [
+        "autonomous-driving",
+        "openpilot",
+        "end-to-end-learning"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50913048",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50913048",
+      "publishedAt": "2026-12-16T00:36:57Z",
+      "score": 783,
+      "comments": 269,
+      "snippet": "<a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintelligence.foundation&#x2F;protect-open-models&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintel...</a>",
+      "oneLineKo": "오픈소스·오픈웨이트 AI 보호를 미 의회에 촉구",
+      "summaryKo": "openintelligence.foundation은 오픈소스 및 오픈웨이트 AI 모델을 보호해 달라는 성명을 통해 미국 의회에 호소하고 있다. 해당 페이지는 규제 움직임으로부터 개방형 AI 생태계를 지키자는 취지의 캠페인 성격을 띤다. 제공된 본문은 아카이브 링크 위주라 구체적인 법안 내용이나 서명 단체 등 세부 정보는 확인되지 않는다.",
+      "tags": [
+        "open-source",
+        "ai-policy",
+        "open-weight"
       ]
     }
   ]
