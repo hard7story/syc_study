@@ -1,133 +1,5 @@
 [
   {
-    "id": "https://news.hada.io/topic?id=37218&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "news.hada.io/topic?id=37218",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50463399",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "youtube.com/watch?v=WPj3aQ-xxpI",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "t3_1xwsbxo",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "reddit.com/r/programming/comments/1xwsbxo/slacks_migration_to_a_cellular_architecture",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37216&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "news.hada.io/topic?id=37216",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50507303",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "jakub.jankiewicz.org/blog/ai-code-open-source",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "t3_1xwyhpm",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "reddit.com/r/programming/comments/1xwyhpm/544_unmaintained_pypi_packages_with_imports_that",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37212&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "news.hada.io/topic?id=37212",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50506719",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "macanorak.com/the-macbook-pros-oled-pwm-problem-when-a-better-display-becomes-worse-to-use",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37225&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "news.hada.io/topic?id=37225",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50509411",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "www1.wdr.de/nrw/rheinland/rhein-erft-kreis/technischer-defekt-chlor-phantasialand-100.html",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37217&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "news.hada.io/topic?id=37217",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50505271",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "space.stackexchange.com/questions/37775",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37234&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "news.hada.io/topic?id=37234",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50506376",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50506894",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "prog21.dadgum.com/116.html",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50507553",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "joshblais.com/blog/emacs-as-my-browser",
-    "date": "2026-11-16"
-  },
-  {
     "id": "https://news.hada.io/topic?id=37324&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-11-17"
   },
@@ -3534,5 +3406,117 @@
   {
     "id": "openintelligence.foundation/protect-open-models",
     "date": "2026-12-16"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39146&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "news.hada.io/topic?id=39146",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50927814",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "news.ycombinator.com/item?id=50927814",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39137&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "news.hada.io/topic?id=39137",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50921788",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "allstate.com/serviceupdate",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39150&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "news.hada.io/topic?id=39150",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50921804",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "fast.ai/posts/2026-12-09-problem-finding",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39145&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "news.hada.io/topic?id=39145",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50927980",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "news.ycombinator.com/item?id=50927980",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39132&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "news.hada.io/topic?id=39132",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50924467",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39149&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "news.hada.io/topic?id=39149",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50925121",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "php.net/archive/2026.php",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50927560",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "wisdomtable.ai",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50924202",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "annas-archive.gl",
+    "date": "2026-12-17"
   }
 ]
