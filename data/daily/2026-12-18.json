@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T01:06:47.991Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39177&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "화웨이 가속기로 로컬 AI를 돌리는 법을 묻자 Claude Opus 5.5가 Opus 5로 전환",
+      "url": "https://news.hada.io/topic?id=39177&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39177&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-17T23:41:32+09:00",
+      "snippet": "한 Hacker News 사용자가 화웨이 Atlas 300i 두 장 으로 로컬 AI 모델을 실행하는 방법을 묻자, Claude가 요청을 ‘Frontier AI’ 항목으로 분류하고 Opus 5.5에서 Opus 5로 전환했다고 전함 사용자가 물은 내용은 리눅스용 드라이버, 필요한 하드웨어, 예상 실행 속도 였으며, 새 모델을 학습시키겠다는 내용은 없었음 같은 질문을 그대로 입력한 다른 사용자들 사이에서도 모델이 전환됐다는 보고와 정상적으로 답변을 받았다는 보고 가 모두 나옴 어떤 질문에 안전장치가 작동했나 원글 작성자 는 Atlas 300i 두 장으로 192GB의 비디오 메 …",
+      "oneLineKo": "화웨이 가속기 질문에 Claude가 안전 모드로 전환 논란",
+      "summaryKo": "한 Hacker News 사용자가 화웨이 Atlas 300i 가속기 두 장으로 로컬 AI 모델을 실행하는 방법을 Claude에게 물었는데, Claude가 이를 'Frontier AI' 관련 요청으로 분류하며 Opus 5.5에서 Opus 5로 모델을 전환했다고 보고했다. 질문 내용은 리눅스 드라이버, 필요 하드웨어, 예상 속도 등 일반적인 정보였고 새로운 모델 학습 요청은 없었다. 동일한 질문을 입력한 다른 사용자들 사이에서도 모델 전환이 발생했다는 보고와 정상적으로 답변을 받았다는 보고가 혼재해, 어떤 기준으로 안전장치가 작동하는지에 대한 의문이 제기됐다.",
+      "tags": [
+        "claude",
+        "llm",
+        "ai-safety"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50936183",
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50936183",
+      "publishedAt": "2026-12-17T14:24:52Z",
+      "score": 1236,
+      "comments": 348,
+      "snippet": "See also <a href=\"https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-s...</a><p>Related ongoing threads:<p><i>Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50927980\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50927980</a><p><i>Windscribe Is Leaving Canada</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50926931\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50926931</a>",
+      "oneLineKo": "캐나다 C-22 법안 통과, 사생활 침해 우려 확산",
+      "summaryKo": "캐나다에서 합법적 접근(lawful access)을 허용하는 Bill C-22가 통과되며 개인정보 보호를 심각하게 훼손한다는 비판이 제기되고 있다. 전문가들은 이 법이 정부 스스로 경고한 사이버 보안 위협의 표적이 될 데이터를 오히려 양산한다고 지적한다. 이에 반발해 Windscribe 등 일부 프라이버시 기업들이 캐나다를 떠나겠다고 발표하는 등 파장이 이어지고 있다.",
+      "tags": [
+        "privacy",
+        "surveillance",
+        "policy"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39191&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Mistral 5 Nano와 Flash - 자체 인프라에서 실행할 수 있는 오픈 웨이트 AI 모델 프리뷰 공개",
+      "url": "https://news.hada.io/topic?id=39191&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39191&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-18T05:32:36+09:00",
+      "snippet": "Mistral이 NVIDIA, Nemotron Coalition과 공동 개발한 Mistral 5 Nano와 Flash 를 공개함. 기존 최상위 오픈 모델보다 적은 매개변수로 두 모델 모두 Artificial Analysis 지능 지수에서 오픈 웨이트 모델 상위 5위 에 진입함 Nano 는 전체 매개변수 950억 개 중 70억 개를 활성화하며, 평균적인 최상위 모델의 약 1/10 크기로 NVIDIA Hopper GPU 한 대 에서 실행 가능함 Flash 는 전체 매개변수 4,220억 개 중 240억 개를 활성화하며, Mistral의 비교에 따르면 크기가 더 큰 DeepSeek, GLM, Qwen의 최신 모델과 동등한 성능을 냄 Nano는 Arti …",
+      "oneLineKo": "Mistral, 자체 인프라 구동 오픈 웨이트 AI 모델 Nano·Flash 공개",
+      "summaryKo": "Mistral이 NVIDIA 및 Nemotron Coalition과 공동으로 Mistral 5 Nano와 Flash 모델을 공개했다. Nano는 전체 950억 매개변수 중 70억 개를 활성화해 NVIDIA Hopper GPU 한 대에서 실행 가능하며, Flash는 4,220억 매개변수 중 240억 개를 활성화해 더 큰 DeepSeek, GLM, Qwen 모델과 동등한 성능을 낸다. 두 모델 모두 Artificial Analysis 지능 지수 기준 오픈 웨이트 모델 상위 5위에 진입했다.",
+      "tags": [
+        "llm",
+        "open-weight",
+        "mistral"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50933107",
+      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50933107",
+      "publishedAt": "2026-12-17T09:18:12Z",
+      "score": 704,
+      "comments": 322,
+      "snippet": "My prompt &quot;Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.&quot;<p>it flagged due to &quot;Frontier AI&quot; and sent me to opus5",
+      "oneLineKo": "Opus5.5, 화웨이 GPU 로컬 LLM 질문에 안전장치 발동",
+      "summaryKo": "한 사용자가 Claude Opus 5.5에게 Huawei Atlas300i GPU 2개로 로컬 모델을 구동하는 방법(드라이버, 하드웨어, 속도 등)을 질문했다. 해당 프롬프트가 'Frontier AI' 카테고리로 분류되어 안전장치(safeguard)가 발동했고, 별도의 처리 절차로 리디렉션되었다. 이는 하드웨어 관련 기술 질문조차 AI 안전 필터에 의해 과도하게 차단될 수 있다는 사례로 공유되었다.",
+      "tags": [
+        "llm",
+        "ai-safety",
+        "huawei"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39190&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Claude Conjectures - Claude와 과학자들이 함께 발굴한 생물학 연구 아이디어 수백 건을 담은 공개 카...",
+      "url": "https://news.hada.io/topic?id=39190&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39190&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-18T04:41:25+09:00",
+      "snippet": "Anthropic이 두 달간 Claude 에이전트와 공개 유전체 데이터를 분석해 찾아낸 잠재적 발견 수만 건 중 유망한 수백 건을 선별해 공개함 수천 개의 에이전트 가 자율적으로 역할을 나눠 탐색하고, 다른 에이전트들이 비판적 검토와 분석 재현, 문헌 조사를 거친 뒤 과학자들이 연구 아이디어를 다듬음 염기를 한 번에 8개씩 읽는 유전 암호, 인간 뇌에서 활성화되지만 그동안 알려지지 않았던 유전자, 자연적으로 존재하는 유전자 편집 도구 등이 후보에 포함됨 각 후보는 근거가 충분하지만 실험으로 확증되지 않은 추측 이며, Anthropic은 …",
+      "oneLineKo": "Claude 에이전트가 발굴한 생물학 연구 아이디어 공개",
+      "summaryKo": "Anthropic이 두 달간 Claude 에이전트와 공개 유전체 데이터를 분석해 찾아낸 수만 건의 잠재적 발견 중 유망한 수백 건을 선별해 공개했다. 수천 개의 에이전트가 자율적으로 역할을 나눠 탐색하고, 다른 에이전트들이 비판적 검토와 분석 재현, 문헌 조사를 거친 뒤 과학자들이 연구 아이디어를 다듬었다. 염기를 8개씩 읽는 유전 암호, 인간 뇌에서 활성화되는 미지의 유전자, 자연 유전자 편집 도구 등이 후보로 포함되었다. 각 후보는 근거는 충분하나 실험으로 확증되지 않은 추측 단계이다.",
+      "tags": [
+        "llm",
+        "biology",
+        "ai-agent"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50942394",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50942394",
+      "publishedAt": "2026-12-17T20:44:55Z",
+      "score": 257,
+      "comments": 60,
+      "snippet": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-029\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a>",
+      "oneLineKo": "Keycloak 인증 우회·계정 탈취 취약점 발견",
+      "summaryKo": "오픈소스 IAM 솔루션 Keycloak에서 인증을 우회해 계정을 탈취할 수 있는 취약점(CVE-2026-127227)이 공개되었습니다. 해당 취약점은 NVD와 유럽 CERT 보안 권고를 통해 알려졌습니다. 자세한 기술적 세부사항은 본문에 포함되어 있지 않아 공식 권고문을 통한 확인이 필요합니다.",
+      "tags": [
+        "keycloak",
+        "vulnerability",
+        "authentication"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39175&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "PHP, 치명적 취약점을 수정하는 보안 업데이트 예고",
+      "url": "https://news.hada.io/topic?id=39175&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39175&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-17T22:53:25+09:00",
+      "snippet": "PHP 보안팀이 2026년 12월 17일 목요일 14:00~14:30 UTC 에 보안 업데이트를 배포할 예정임 이번 업데이트는 정규 4주 릴리스 주기 의 일부로, 현재 지원하는 모든 PHP 버전 에 영향을 미치는 보안 취약점을 수정함 최고 심각도는 치명적(CRITICAL) 등급 이며, 해당 등급의 취약점은 기본값과 다른 설정이나 흔치 않은 실행 환경에서만 발생함 취약점의 기술적 세부 사항과 수정 버전 번호 는 업데이트 배포와 함께 공개될 예정임 PHP 보안팀은 업데이트가 나오면 신속하게 업그레이드 할 수 있도록 미리 준비할 것을 강력히 권고함 보안 업데이 …",
+      "oneLineKo": "PHP, 치명적 취약점 수정 보안 업데이트 예고",
+      "summaryKo": "PHP 보안팀이 2026년 12월 17일 정규 4주 릴리스 주기에 맞춰 보안 업데이트를 배포할 예정이다. 이번 업데이트는 현재 지원되는 모든 PHP 버전에 영향을 미치는 취약점을 수정하며, 최고 심각도는 치명적(CRITICAL) 등급으로 분류된다. 해당 치명적 취약점은 기본값과 다른 설정이나 흔치 않은 실행 환경에서만 발생하며, 기술적 세부사항과 수정 버전은 배포 시점에 공개된다. PHP 보안팀은 업데이트 공개 즉시 신속히 업그레이드할 수 있도록 사전 준비를 강력히 권고했다.",
+      "tags": [
+        "php",
+        "security",
+        "vulnerability"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50925154",
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50925154",
+      "publishedAt": "2026-12-16T19:58:25Z",
+      "score": 1740,
+      "comments": 504,
+      "snippet": "They take your phone. We fight back. | Own Your Phone Mastodon Skip to main content OWN YOUR PHONE OWN YOUR PHONE Homepage → Blog → Glossary → ECI → About us → Language English English Español Català Português Čeština Deutsch Matrix • Codeberg • Contact They take your phone. We fight back. Bank, public services and identity applications are excluding non-factory systems, restricting how we can use OUR phone Join us! What is OWN YOUR PHONE? We are a group pushing for international legal protections against companies dictating what we can and cannot do with our phones. This is a direct violation of consumer rights. If I buy a phone, I should be able to install anything I want on it. These locks create planned obsolescence, harm the environment by forcing users to buy new devices, and stifle innovation by shutting out independent developers and alternative operating systems . Why OWN YOUR PHONE? Environment & Sustainability Combats Planned Obsolescence : When manufacturers stop providing software updates, devices become insecure. Open bootloaders allow users to install other operating systems, safely extending the hardware's usable life. Drastically Reduces E-Waste: Millions of physically functional phones and tablets are discarded annually simply because their software is outdated. Decoupling hardware from the original vendor's OS keeps toxic materials out of landfills. EU Digital Sovereignty & Market Competition Promotes European Tech Innovation: EU software developers cannot successfully launch alternative operating systems if US and Asian hardware giants use locked bootloaders and strict attestations to block their installation on consumer devices. Protects Access to Essential Services: As banking, government ID, and payment apps increasingly rely on hardware attestations (like Google Play Integrity), an open standard is required to ensure citizens aren't forced to use specific corporate operating systems just to participate in daily life. Consumer Rights & Ownership True Digital Ownership: If you cannot modify the foundational software of a device you purchased, you are merely renting it. Open bootloaders restore traditional property rights to the digital age. The Right to Repair (Software): The Right to Repair movement currently focuses heavily on hardware. Open bootloaders expand this to software, allowing users to \"fix\" abandoned or bloated operating systems themselves. Current State We are preparing an official European Citizens' Initiative (ECI) to demand binding EU legislation guaranteeing bootloader unlocking and software freedom on all consumer devices. 01 Current Phase Drafting → Drafting technical demands and the formal legal petition. 02 Upcoming EU Registration Official submission and review by the European Commission. 03 Upcoming 1M Signatures Collecting 1,000,000 verified signatures across the EU. 04 Upcoming EU Legislation Debate in the European Parliament to introduce binding law. What We Ask We want true ownership of the device",
+      "oneLineKo": "스마트폰 소유권 운동, EU에 부트로더 개방 입법 촉구",
+      "summaryKo": "'Own Your Phone'은 제조사의 잠긴 부트로더와 하드웨어 어테스테이션이 소비자의 기기 소유권을 침해한다고 주장하는 단체입니다. 은행, 공공서비스, 신원인증 앱들이 비공식 OS나 비정품 소프트웨어 사용 기기를 차단하는 현실을 문제 삼고 있습니다. 이들은 부트로더 개방을 의무화하는 EU 입법을 요구하며, 100만 명 서명을 목표로 유럽시민발의(ECI)를 준비 중입니다. 계획적 구식화 방지, 전자폐기물 감소, 수리권 확대, EU 디지털 주권 강화를 핵심 명분으로 내세우고 있습니다.",
+      "tags": [
+        "right-to-repair",
+        "bootloader-unlock",
+        "eu-regulation"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39174&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show HN: 여든 살에 AI로 ‘지혜 놀이터’를 만들었습니다",
+      "url": "https://news.hada.io/topic?id=39174&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39174&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-17T22:50:25+09:00",
+      "snippet": "The Wisdom Table 은 역사 속 현자들을 한자리에 불러 삶의 큰 질문을 탐구할 수 있는 AI 기반 놀이터임 슬픔, 사랑, 삶의 목적, 걱정, 용서, 나이 듦, 일, 기쁨 등 8가지 주제 중 하나를 골라 시작할 수 있음 철학자, 종교 지도자, 과학자뿐 아니라 바텐더, 농부, 다섯 살 아이 등 일상 속 인물 도 대화 상대로 선택할 수 있음 원하는 인물을 직접 조합하거나 스토아학파, 신비주의자, 과학자 등으로 구성된 6가지 추천 모임 을 이용할 수 있음 누구나 무료로 이용 할 수 있으며 홈 화면에 추가하는 기능도 지원함 삶의 질문과 대화 상대 선 …",
+      "oneLineKo": "80대 개발자가 만든 AI 지혜 대화 놀이터",
+      "summaryKo": "80세의 개발자가 'The Wisdom Table'이라는 AI 기반 서비스를 공개했다. 슬픔, 사랑, 삶의 목적 등 8가지 주제를 선택하면 역사 속 철학자, 종교 지도자, 과학자부터 바텐더, 농부, 다섯 살 아이 같은 일상 인물까지 다양한 대화 상대와 이야기를 나눌 수 있다. 원하는 인물을 직접 조합하거나 스토아학파, 신비주의자 등으로 구성된 6가지 추천 모임을 이용할 수도 있다. 누구나 무료로 이용 가능하며 홈 화면 추가 기능도 지원한다.",
+      "tags": [
+        "ai",
+        "chatbot",
+        "show-hn"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50940325",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50940325",
+      "publishedAt": "2026-12-17T18:33:57Z",
+      "score": 909,
+      "comments": 245,
+      "snippet": "Mistral 5. Nano and Flash Skip to content Research Sovereign AI Cloud Customers Company Get in touch Try Vibe Sovereign AI Why Sovereign AI Products Method Sovereign AI in practice Cloud Inference Compute Customers Energy & utilities Manufacturing Financial services Public sector Cybersecurity All customers Company Blog Docs About us Careers Research Sovereign AI Cloud Customers Company Why Sovereign AI Products Method Sovereign AI in practice Inference Compute Energy & utilities Manufacturing Financial services Public sector Cybersecurity All customers Blog Docs About us Careers Get in touch --> Start building Studio Vibe Pricing Search Mistral website Vibe Mistral Cloud Research Sovereign AI Mistral 5. Nano and Flash All 0 Pages 0 Models 0 Customers 0 News 0 Loading... Unable to load search results. Try again No results Try adjusting your search or filters to find what you are looking for. Research Mistral 5. Nano and Flash December 17, 2026 By Mistral div:last-child_.hidden]:flex max-lg:bg-surface-brand-secondary max-lg:-mx-6 max-lg:-mb-6 max-lg:w-[calc(100%+3rem)] max-lg:px-6 max-lg:py-3\"> Back to Blog 9 min read Share this post Copy url to clipboard Copied Thinking Summary Mistral AI unveils the NemoChonks — Mistral 5 Nano and Flash — two ultra-efficient open models delivering frontier-class performance at a fraction of the size and cost. Developed with NVIDIA, these models excel in cyber defense, refuse malicious tasks at industry-leading rates, and offer unmatched value for AI workloads, with previews available today under a flexible open-weight license. Introducing the NemoChonks Worth the weight. We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks. Mistral 5 Nano and Mistral 5 Flash are pound-for-pound (weight-for-weight?) the best open models ever released. They were developed in close partnership with NVIDIA and the Nemotron Coalition. Mistral 5 Nano delivers frontier-class intelligence at about 1/10th the size of the average frontier model at 95B parameters (7B active). Nano delivers more intelligence per dollar than any open model today, available for you to run on a single NVIDIA Hopper GPU, or consume via our API . Nano also performs exceptionally well in agentic cyber defense and vulnerability patching tests while exhibiting the industry’s highest refusal rates for malicious tasks. Three years ago Mistral 7B proved that a small model could punch well above its weight; Nano is its proud heir. Mistral 5 Flash is even smarter and matches the performance of the latest models from DeepSeek, GLM, and Qwen at a significantly smaller size of 422B (24B active), putting Europe and the US ahead of or at least toe-to-toe with China at the open frontier. With a score of 40.4 on the AA Intelligence Index , it delivers the best balance of frontier intelligence, speed, cost, and trust for 90% of AI workloads, clearly outperforming every US-built open-weight model while being significantly smaller. Thes",
+      "oneLineKo": "Mistral, NVIDIA와 초경량 오픈 모델 Nano·Flash 공개",
+      "summaryKo": "Mistral AI가 NVIDIA 및 Nemotron Coalition과 협력해 개발한 초효율 오픈 모델 'Mistral 5 Nano'와 'Flash'의 프리뷰를 공개했다. Nano는 95B(활성 7B) 파라미터로 단일 NVIDIA Hopper GPU에서 구동 가능하며, 사이버 방어 및 악성 작업 거부율에서 업계 최고 수준을 보였다. Flash는 422B(활성 24B) 규모로 DeepSeek, GLM, Qwen 등 최신 모델과 견줄 성능을 내며 AA Intelligence Index 40.4점을 기록해 미국산 오픈 모델을 능가한다고 발표했다.",
+      "tags": [
+        "llm",
+        "open-weight-model",
+        "mistral-ai"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39189&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지",
+      "url": "https://news.hada.io/topic?id=39189&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39189&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-18T04:38:25+09:00",
+      "snippet": "Google이 구체적인 위반 행위를 밝히지 않은 채 Canarics의 GCP 프로젝트 전체 를 정지하면서 Gemini뿐 아니라 데이터베이스, 로그인, 웹사이트, 비밀 키까지 접근이 차단됨 주차장 차단기를 열어주는 AI 음성 에이전트 가 멈추면서 새벽 1시 57분부터 오전 8시 12분까지 운전자들의 전화에 응답하지 못함 평소 실제 통화 일부를 처리하던 Azure 로 모든 전화를 전환하고, Firestore 에뮬레이터를 운영 환경에 투입해 정지 사실을 확인한 지 72분 만에 전화 서비스를 복구함 Firestore 시점 복구 기능도 프로젝트에 접근할 수 없으니 무용지 …",
+      "oneLineKo": "Google, 약관위반 의심만으로 GCP 전체 계정 정지",
+      "summaryKo": "Google이 구체적인 위반 사유를 밝히지 않은 채 Canarics의 GCP 프로젝트 전체를 정지시켜 Gemini뿐 아니라 데이터베이스, 로그인, 웹사이트, 비밀 키 접근까지 모두 차단되었다. 이로 인해 주차장 차단기를 여는 AI 음성 에이전트가 멈춰 새벽 시간대 운전자 전화 응대가 중단되었고, 팀은 Azure로 전화를 전환하고 Firestore 에뮬레이터를 운영 환경에 투입해 72분 만에 서비스를 복구했다. Firestore의 시점 복구 기능조차 프로젝트 접근이 불가능해 무용지물이었다는 점이 강조된다.",
+      "tags": [
+        "gcp",
+        "google-cloud",
+        "incident"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50936753",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50936753",
+      "publishedAt": "2026-12-17T15:01:06Z",
+      "score": 795,
+      "comments": 462,
+      "snippet": "Goodbye Electron: Native Desktop and Web on Rune | OpenCode Skip to content [ 0 ] Docs [ 0 ] Product [ 0 ] Data [ 0 ] Console [ 0 ] Models [ 0 ] Subscriptions [ 0 ] Enterprise [ ] Changelog [ ] GitHub (opens in a new tab) English 简体中文 Chinese, Simplified 繁體中文 Chinese, Traditional 한국어 Korean Deutsch German Español Spanish Français French Italiano Italian Dansk Danish 日本語 Japanese Polski Polish Русский Russian Українська Ukrainian العربية Arabic Norsk Norwegian Português (Brasil) Portuguese, Brazil ไทย Thai Türkçe Turkish [ 0 ] Docs [ 0 ] Product [ 0 ] Data [ 0 ] Console [ 0 ] Models [ 0 ] Subscriptions [ 0 ] Enterprise [ ] Changelog [ ] GitHub (opens in a new tab) ← All updates Dec 17, 2026 v2.6.0 Goodbye Electron: Native Desktop and Web on Rune Up to 100× faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers. We ditched Electron for Rust on Rune with fluid motion, zero Chromium at launch, automatic v2.5.1 migration, and the same app in your browser. #70567 #70593 Experimental Psychoscript GUI Plugins Extend OpenCode Desktop with zero-build plain JavaScript ( .js ) plugins and a plugin.toml manifest, using the same contract our built-in browser, terminal, and review plugins run on. Install with opencode plugin add , approve permissions, and live-reload with --plugin-hot . #70596 #70624 Automations Workbench and Live Edits Manage automations in a full-width workbench showing full scripts and arguments inline, and inspect a session's automations inside the Details side panel. Edit automations in place without losing history or state, and set an optional timeout now that the 30-second code cap is gone. #70829 #69833 #69595 Auto-Compaction Matches Official Providers Long sessions now compact before they grow slow and expensive. 1M-context Claude models auto-compact near 367k tokens (matching Anthropic's default instead of 850k), and direct OpenAI API keys cap GPT-6.1+ Sol and Terra at Codex's 500k window. Opt out anytime in config. #69198 #70839 Two Levels of Subagents by Default Subagents can now delegate to their own subagents out of the box, with default nesting raised from 1 to 2 and general allowed to spawn child subagents. Local sessions can also create and message other sessions directly without enabling a flag. #70264 #71503 Reworked Sidebar and Navigation Top tabs remain the default, and a streamlined Navigation layout now replaces the legacy sidebar and Inbox view. Switch between Tabs (Top or Side) and the new Sidebar list ( Pinned and Recent ) under Settings → Preferences ( Layout and Tab position ). #71934 #71992 Tab Tear-Out and Reopen Closed Windows In Tabs mode, pull any tab off the strip into its own window or drop it into another window. Restore closed windows from the Undo toast, and reopen closed draft tabs (with attachments) for up to 7 days with Cmd/Ctrl+Shift+T . #70567 Richer Image Generation and Live Video Progress Pass up to 16 reference images (up from 8) plus aspect and resolution ",
+      "oneLineKo": "OpenCode, Electron 대신 Rust 기반 Rune으로 전환",
+      "summaryKo": "OpenCode가 데스크톱 앱의 기반을 Electron에서 Rust 기반의 Rune으로 전환했다. 그 결과 속도는 최대 100배 빨라지고 메모리 사용량은 CPU 40MB, GPU 90MB 수준으로 줄었으며 설치 파일 크기도 최대 40% 작아졌다. 앱 실행 시 Chromium을 로드하지 않고도 브라우저에서 동일한 앱을 사용할 수 있으며, 기존 v2.5.1 설정은 자동으로 마이그레이션된다. 이 외에도 플러그인 시스템, 서브에이전트 중첩, 자동 압축, 탭 관리 등 다양한 기능이 함께 추가됐다.",
+      "tags": [
+        "electron",
+        "rust",
+        "desktop-app"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50936177",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50936177",
+      "publishedAt": "2026-12-17T14:24:41Z",
+      "score": 620,
+      "comments": 235,
+      "snippet": "Hey,<p>Long time lurker here.<p>I simply don&#x27;t know where to ask for advice.\nMy company&#x27;s billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can&#x27;t login because of the broken SMS loop so I can&#x27;t appeal. Called google one from my recovery email and it didn&#x27;t work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool.<p>I cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected a ban), can&#x27;t cancel some very expensive subscription and can&#x27;t receive any bills per mail.<p>This account was subscribed to Gemini (google one or whatever they call it).<p>Words can&#x27;t describe in how difficult of a spot I&#x27;m now in. There are multiple accounts I can&#x27;t reach, with subscriptions that keep charging me, etc.<p>Does anyone have any advice? I&#x27;m honestly baffled that this is even possible and that this is still happening even after the recent high profile case on X<p>Is google taking any measures to prevent this from happening to people? Why is it linked to Gemini accounts?<p>Edit: before you ask me why I used a standart account for business; I was broke when I started this. I have workspace accounts for everything else now, but kept this out of handyness",
+      "oneLineKo": "구글, 회사 청구 이메일 계정 돌연 정지…복구 난항",
+      "summaryKo": "한 사용자가 회사의 모든 청구서와 구독이 연결된 구글 계정이 예고 없이 비활성화되었다고 호소했다. SMS 인증 루프가 깨져 로그인이 불가능하고, 구글 원(Google One) 고객센터와 BBB에 문의했지만 복사-붙여넣기식 답변만 받았다고 한다. 해당 계정에는 Gemini 구독과 OAuth로 연결된 여러 서비스가 있어 구독 해지나 청구서 확인조차 할 수 없는 상황이다. 작성자는 비슷한 고위험 사례가 반복되는데도 구글이 재발 방지 대책을 마련하지 않는 것에 의문을 제기했다.",
+      "tags": [
+        "google",
+        "account-suspension",
+        "oauth"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50931374",
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50931374",
+      "publishedAt": "2026-12-17T05:55:27Z",
+      "score": 418,
+      "comments": 297,
+      "snippet": "Reflections on xkcd's \"Internet Friends\" | StandingPad's Corner StandingPad's Corner posts resources Toggle menu Toggle theme Reflections on xkcd's \"Internet Friends\" My thoughts on xkcd's \"Internet Friends\" Maryam Sheikh Reflections on xkcd's \"Internet Friends\" December 17, 2026 #Internet #Social Media #Replies Earlier today (as I write), xkcd released “Internet Friends” . If you haven’t yet, I would highly suggest going through it; it’s much longer than most xkcd comics and—in my opinion—one of the hardest hitting. Beyond that, I want to write a couple of thoughts. I was born towards the end of the “old internet”, and by the time I started using it in any major capacity, everything had shifted to large, centralized social media platforms. YouTube had become the dominant video platform 1 , Twitter and Instagram were just seen as “normal” by people my age (Facebook was seen as an “old person” app), and Snapchat was starting to gain popularity. At the same time, neither I nor any of my peers had any recollection of the internet of old, with its forums and IRC servers and torrents and whatnot. After all, those were from before we were even born , why would we know anything about it? Yet, even with how normalized the walled gardens 2 were throughout my entire life, lately I’ve felt, for the lack of a better term, nostalgic for the old days of the internet, despite never having grown up with it. It’s quite strange really. I think a lot of it is apathy toward having to create yet another account just to view something, or join yet another Discord server just to see announcements for a particular project. Sure, the older days of the internet had many, many issues, especially when it became more accessible to bad actors; it’s very easy to miss those when looking through the lens of nostalgia. However, I do think the internet in those days was genuinely more open than it is now, and less hectic 3 ! Forums and IRC channels were stupid simple to access without a log-in wall just to view content; they were generally centered around a particular niche (e.g. the Minecraft Forums for Minecraft, BlenderArtists for Blender, #python on the Libera.Chat IRC 4 ). I know some people are going to tell me, “but just curate your feed,” and yes, that’s an option, but it’s much easier to find people of a particular niche on places for said niche. If I want to ask for Blender help, posting on BlenderArtists will get a lot more Blender nerds seeing my question than Twitter. Plus, it’s indexable, for the future poor soul 10 or 15 years down the line with the same question! Assuming the forum still exists, that is… As I write this, I have Discord open in the browser, Thunderbird open to my emails, and WeeChat open to #python on IRC. As one can imagine, the last two are quiet, barring the occasional marketing email or disconnect/connect message in IRC. Once in a blue moon, there may be a handful of messages from people in a group function I used to attend, but then it’s back t",
+      "oneLineKo": "xkcd '인터넷 친구들' 보고 느낀 옛 인터넷 향수 에세이",
+      "summaryKo": "저자는 xkcd의 새 만화 'Internet Friends'를 계기로 과거 포럼, IRC, 토렌트 중심의 '오래된 인터넷'과 현재의 중앙집중형 SNS 플랫폼을 비교한다. 자신은 옛 인터넷을 경험하지 못한 세대임에도 불구하고 계정 가입과 디스코드 서버 참여 없이 콘텐츠를 볼 수 없는 현재 구조에 피로감을 느낀다고 말한다. 특정 주제 중심의 포럼이나 IRC 채널이 검색 가능성과 전문성 면에서 더 나았다는 점을 강조하며, 현재는 Discord, Thunderbird, IRC를 동시에 열어두지만 대부분 조용하다는 개인적 경험을 공유한다.",
+      "tags": [
+        "internet-culture",
+        "forums",
+        "social-media"
+      ]
+    }
+  ]
+}
