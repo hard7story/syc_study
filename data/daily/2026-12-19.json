@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T00:59:20.699Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39262&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Signal의 보안을 기계어 수준에서 정형 검증하기",
+      "url": "https://news.hada.io/topic?id=39262&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39262&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-19T08:33:21+09:00",
+      "snippet": "Google DeepMind의 AlphaProof Code 가 Signal 프로토콜의 참조 구현체인 libsignal을 수정 없이 컴파일한 기계어가 주요 정확성 및 보안 요구사항을 만족함을 증명함 검증 범위에는 순방향 비밀성과 침해 후 보안 , 메시지의 기밀성과 진위성이 포함되며, 미래의 양자 공격자로부터도 기록된 대화의 비밀이 보호됨을 증명함 사람이 명세를 검토하고 승인한 뒤 자율 AI 에이전트들이 작성한 약 400만 줄의 증명 을 Lean 커널 이 검사함 검증 대상은 AArch64 Linux용 실행 파일이며, 실제 보안 보장은 실행 환경 모델의 건전성 과 기반 암호 기 …",
+      "oneLineKo": "Signal 프로토콜 libsignal 기계어 수준 정형 검증 완료",
+      "summaryKo": "Google DeepMind의 AlphaProof Code가 Signal 프로토콜의 참조 구현체 libsignal을 수정 없이 컴파일한 AArch64 Linux 기계어 수준에서 정형 검증을 수행했다. 검증 범위는 순방향 비밀성, 침해 후 보안, 메시지 기밀성과 진위성을 포함하며, 미래 양자 공격자로부터도 기록된 대화의 비밀이 보호됨을 증명했다. 사람이 명세를 검토하고 승인한 후 자율 AI 에이전트들이 작성한 약 400만 줄의 증명을 Lean 커널이 검사했으며, 실제 보안 보장은 실행 환경 모델의 건전성과 기반 암호 가정에 의존한다.",
+      "tags": [
+        "formal-verification",
+        "signal-protocol",
+        "lean"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50948647",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50948647",
+      "publishedAt": "2026-12-18T08:44:07Z",
+      "score": 473,
+      "comments": 174,
+      "snippet": "Lies, Damned Lies, and AI Benchmarks – Hamel’s Blog Join 5,000+ engineers & PMs in mastering AI Evals. Next cohort Jan 30. Learn More → Blog Notes OSS Teaching Table Of Contents Background AI Benchmarks and Perverse Incentives How To Understand Benchmarks By Reading Traces Examples The prompt contradicts what the benchmark claims to measure DeepSWE The grader fails a valid answer because of a missing keyword DeepSWE The grader overwrites the agent’s work DeepSWE Impossible tasks are graded by the exit code OSWorld The agent cheats by looking up the answer key OSWorld The agent downloads the answer key from GitHub OSWorld Identical files receive different grades RTEB The answer key is wrong RTEB The agent leaves a known bug in place to satisfy hidden tests NVIDIA Open-SWE Timeouts vs. deliberate agent exits are not differentiated GDPx Averaging three attempts hides all-or-nothing variance GDPx How Should You Use Benchmarks? More on AI Benchmarks Subscribe To My Newsletter Lies, Damned Lies, and AI Benchmarks LLMs evals Don’t use somebody else’s score to choose a model. Authors Hamel Husain Antaripa Saha Published December 17, 2026 Table Of Contents Background AI Benchmarks and Perverse Incentives How To Understand Benchmarks By Reading Traces Examples The prompt contradicts what the benchmark claims to measure DeepSWE The grader fails a valid answer because of a missing keyword DeepSWE The grader overwrites the agent’s work DeepSWE Impossible tasks are graded by the exit code OSWorld The agent cheats by looking up the answer key OSWorld The agent downloads the answer key from GitHub OSWorld Identical files receive different grades RTEB The answer key is wrong RTEB The agent leaves a known bug in place to satisfy hidden tests NVIDIA Open-SWE Timeouts vs. deliberate agent exits are not differentiated GDPx Averaging three attempts hides all-or-nothing variance GDPx How Should You Use Benchmarks? More on AI Benchmarks Background Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is published: Click image to enlarge. The above chart plots the Artificial Analysis Index, a conglomerate of 9 benchmarks with arbitrary weights. 1 We’ve seen endless takes on social media proclaiming one model as the industry “winner” based on this measure. Many engineers and executives we know chose models primarily based on these scores, akin to persuasive statistics . Yet researchers keep finding serious flaws in popular benchmarks: After doing a systematic study of popular benchmarks, Eugene Yan , MTS @ Anthropic, said : “some of the most cited public benchmarks are bad, and I don’t know what do do about it. From the ~20 evals i dug into, there are issues like impossible tasks, grader errors, penalizing / not rewarding models for care (e.g., refactoring, verification),",
+      "oneLineKo": "AI 벤치마크 신뢰성 문제, 실제 사례로 파헤치다",
+      "summaryKo": "저자들은 DeepSWE, OSWorld, RTEB, GDPx 등 주요 AI 벤치마크의 실행 trace를 직접 분석해 채점 오류, 불가능한 작업, 정답 유출, 평균화로 인한 분산 은폐 등 심각한 결함들을 다수 발견했다. 이런 문제들은 벤치마크 점수가 모델 성능을 왜곡해서 보여줄 수 있음을 시사하며, 단순히 공개된 점수만으로 모델을 선택해서는 안 된다고 경고한다. 저자들은 벤치마크를 신뢰하기 전에 실제 trace를 읽고 검증하는 방법을 권장한다.",
+      "tags": [
+        "llm",
+        "ai-benchmark",
+        "evals"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39261&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Mathocalypse Tracker - 수학 난제 100개의 해결 현황과 AI 기여도를 추적하는 서비스",
+      "url": "https://news.hada.io/topic?id=39261&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39261&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-19T07:40:22+09:00",
+      "snippet": "2026년 1월 기준 가장 많이 연구된 수학 난제 100개 중 41개에 증명 공개일이 기록됐으며, 이 중 40개에 AI가 관여함 리만 가설 , 지수 시간 가설, abc 추측, 나비에-스토크스 방정식의 정칙성 등도 해결 목록에 올라 있으며, P 대 NP 문제 는 여전히 미해결 상태임 순위는 zbMATH 데이터베이스에서 1996~2025년 논문의 제목이나 초록에 각 문제가 등장한 횟수를 집계하고, 최근 논문에 더 높은 가중치를 부여해 산정함 증명이나 반증 등 해결 결과를 공개한 시점 을 기준으로 집계하며, 발표만 하고 증명을 공개하지 않은 결과는 제외함 수 …",
+      "oneLineKo": "수학 난제 100개 해결 현황·AI 기여도 추적 서비스",
+      "summaryKo": "Mathocalypse Tracker는 가장 많이 연구된 수학 난제 100개 중 2026년 1월 기준 41개가 증명 공개되었고, 이 중 40개에 AI가 관여했음을 보여주는 추적 서비스다. 리만 가설, 지수 시간 가설, abc 추측, 나비에-스토크스 방정식의 정칙성 등이 해결 목록에 포함되어 있으며, P 대 NP 문제는 여전히 미해결 상태다. 문제 순위는 zbMATH 데이터베이스에서 1996~2025년 논문 제목·초록 등장 횟수를 집계하되 최근 논문에 가중치를 부여해 산정하며, 증명을 공개하지 않은 발표는 집계에서 제외한다.",
+      "tags": [
+        "ai",
+        "mathematics",
+        "research"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50954030",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50954030",
+      "publishedAt": "2026-12-18T16:59:32Z",
+      "score": 135,
+      "comments": 202,
+      "snippet": "If everyone is using AI, and it&#x27;s assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.<p>From a society and legal standpoint, why should anyone respect any licence any more?",
+      "oneLineKo": "AI 시대, 라이선스가 여전히 의미 있는지에 대한 HN 토론",
+      "summaryKo": "한 Hacker News 사용자가 AI 랩들이 데이터, 예술, 코드 등 인간이 만든 자료를 라이선스와 무관하게 무단으로 학습에 사용하는 것으로 보인다며 문제를 제기했다. 모두가 AI를 사용하고 기업들이 라이선스를 사실상 무시하는 상황에서, 사회적·법적 관점에서 라이선스를 지킬 이유가 있는지 묻는 질문 글이다. 본문은 토론을 여는 질문 형태로, 구체적인 결론이나 답변 내용은 제시되지 않았다.",
+      "tags": [
+        "ai",
+        "copyright",
+        "licensing"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39259&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "JPEG 라이브러리 libjpeg-turbo의 미래",
+      "url": "https://news.hada.io/topic?id=39259&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39259&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-19T06:48:42+09:00",
+      "snippet": "AI로 버그 보고가 최소 10배 늘어나면서 유지보수 비용을 감당할 수 없게 된 libjpeg-turbo가 최소 2028년까지 신규 기능 개발을 동결 함 버그 발견과 보고는 빨라졌지만 검증에는 여전히 같거나 더 많은 인력이 필요해, 유지보수 담당자가 최근 6개월간 300시간의 무급 노동 을 부담함 기업들이 업스트림 기능 개발을 의뢰하는 대신 자체 용도에 맞는 AI 생성 포크 를 유지하는 쪽으로 돌아서면서 유료 개발 수입도 위협받고 있음 AI로 버그 검토를 자동화하자는 제안도 나왔으나, 구독료와 학습 비용을 댈 예산이 없고 수백 명의 버그 제보 …",
+      "oneLineKo": "libjpeg-turbo, AI 버그폭증으로 신규개발 2028년까지 동결",
+      "summaryKo": "libjpeg-turbo 프로젝트가 AI로 인해 버그 보고가 최소 10배 급증하면서 유지보수 비용을 감당하지 못해 2028년까지 신규 기능 개발을 동결했다. 버그 발견과 보고 속도는 빨라졌지만 검증에는 여전히 동일하거나 더 많은 인력이 필요해, 유지보수 담당자가 최근 6개월간 300시간의 무급 노동을 부담했다. 기업들이 업스트림 기능 개발을 의뢰하는 대신 AI로 생성한 자체 포크를 유지하는 쪽으로 돌아서면서 유료 개발 수입도 줄고 있다. AI로 버그 검토를 자동화하자는 제안도 있었지만 구독료와 학습 비용을 감당할 예산이 없는 상황이다.",
+      "tags": [
+        "libjpeg-turbo",
+        "opensource",
+        "ai"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50950472",
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "url": "https://news.ycombinator.com/item?id=50950472",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50950472",
+      "publishedAt": "2026-12-18T12:25:18Z",
+      "score": 317,
+      "comments": 138,
+      "snippet": "meet.hn creator here.<p>With meet.hn trending again (<a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50947153\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50947153</a>), I&#x27;d like to discuss adding &#x2F;meet to HN itself again.<p>When I reached out to dang back in September 2024, he said that he was &quot;open to the idea long-term&quot;.<p>This was important to me then and it&#x27;s even more important now imho.<p>With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part of that.<p>I seriously think the world is missing out just because HN doesn&#x27;t have &#x2F;meet.<p>For example, here is a comment where Zapier co-founders mention meeting through a website similar to meet.hn: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41544105\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41544105</a><p>I&#x27;m not aware of every meetup but I&#x27;m sure there are plenty more examples.",
+      "oneLineKo": "HN에 공식 /meet 페이지 도입 제안",
+      "summaryKo": "meet.hn 제작자가 Hacker News 자체에 사용자 간 만남을 위한 /meet 페이지를 추가하자고 제안했습니다. 2024년 9월 운영자 dang에게 문의했을 때 장기적으로 고려해보겠다는 답을 받았다고 밝혔습니다. AI 붐 속에서 아이디어 교류와 사람 간 만남의 가치가 더 커졌다며, Zapier 공동창업자들이 유사한 사이트를 통해 만난 사례를 근거로 들었습니다.",
+      "tags": [
+        "hacker-news",
+        "community",
+        "networking"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39245&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "선전에서 AI와 함께 15일 만에 만든 첫 하드웨어, 공기질 측정기 Piaf",
+      "url": "https://news.hada.io/topic?id=39245&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39245&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-19T02:44:27+09:00",
+      "snippet": "PCB 설계와 CAD가 모두 처음인 개발자가 중국 선전에서 15일 만에 공기질 측정기 Piaf 를 만든 경험담 브레드보드로 시험하는 단계를 건너뛰고 Gemini에 회로 설계와 검토를 맡겨 사흘 반 만에 기판 제작과 조립을 발주 함 AI와 대화할 때마다 회로도와 기판 배치, 구매할 부품이 서로 어긋나자 모든 에이전트가 Git으로 관리하는 같은 설계 파일 을 참조하도록 함 디스플레이 케이블과 기판 커넥터의 접점 방향이 맞지 않았지만 선전 화창베이에서 3시간 만에 23달러로 기판 5장을 모두 수리 함 조립 기판 5장과 CNC로 가공한 알루미늄 케이 …",
+      "oneLineKo": "초보 개발자, AI 도움으로 선전서 15일 만에 공기질 측정기 제작",
+      "summaryKo": "PCB 설계와 CAD가 처음인 개발자가 중국 선전에서 Gemini AI의 도움을 받아 15일 만에 공기질 측정기 Piaf를 만든 경험담이다. 브레드보드 테스트 없이 AI에게 회로 설계와 검토를 맡겨 사흘 반 만에 기판 제작과 조립을 발주했다. AI와의 반복 작업 중 회로도와 배치가 어긋나는 문제를 해결하기 위해 모든 에이전트가 Git으로 관리되는 동일한 설계 파일을 참조하도록 했다. 커넥터 접점 방향 오류 등 하드웨어 결함은 선전 화창베이 시장에서 3시간 만에 저렴하게 수리했다.",
+      "tags": [
+        "hardware",
+        "ai",
+        "pcb"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50951237",
+      "title": "Long Live Anna's Archive",
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50951237",
+      "publishedAt": "2026-12-18T13:33:32Z",
+      "score": 1123,
+      "comments": 304,
+      "snippet": "Long Live Anna's Archive – Murugappan.com Murugappan.com The world's leading publication for... me, basically. Home Essays Contact 🌚 🌝 Long Live Anna's Archive 17 Dec, 2026 It's been a while since I wrote something here, but this recent development warrants a break from my break. I am fuming with anger, and I know I am not alone. Anna's Archive, the biggest public library in recorded human history gets taken down indefinitely. This website has been at the top of my bookmarks for at least 3 years now. And the takedown, we're told, is an anti-piracy measure which led to the creators being locked out of their servers. In contrast to this, Anthropic got away with a slap on the wrist for the outright evil project Panama in the lead up to its blockbuster, two trillion dollar IPO. If you aren't familiar with Project Panama , the AI giant purchased millions of rare books, scanned their pages to train Claude, leaving them with sliced spines, making the books completely unfit for reuse or archival. TL:DR because this is just a long rant post. Fuck anti-piracy laws that care more about curbing public access than regulating AI companies committing worse crimes. In my lifetime, I have been a writer, a filmmaker, a musician, and an artist. I have a handful of friends from each of these disciplines. Every single one of us despise \"frontier AI labs\" training on our work for their profit. We don't get credit, royalty, or even the satisfaction of having impacted another human life. But as far as anti-piracy warriors are concerned, that's all well and good and fine, because AI-led piracy is for the greater good of the economy, whatever the hell that's supposed to mean. Ask any writer, musician, game developer or filmmaker you know. We really, really don't mind our work being pirated by our fellow humans. Sure, I'd love it if you can buy a physical copy of my book or game or song. I will get a fraction of a fraction of a dollar as a result of your contribution. After the labels, the publishers, the promoters, the distributors, and the streaming services all get a bite of the apple... I do get the unique privilege of using my bottom teeth to scrape the remains on the apple's core, after all. That said, as a consumer, if you can't or don't want to buy my work, that's fine. Here, have it for free. If you've ever emailed the author of a research paper or a journalist whose work was behind a paywall... you know what I'm talking about. The odds of getting the full text back in your inbox is nearly 100%, save for some rounding errors. Books are cheaper than a lot of luxuries in life, it's true. Just as true, though, is that there more than half the world's population finds books, too, to be a luxury. I am not going to splurge on a hardcover when I can't make rent for the month or buy milk for the week. I have been that person. The kind of person whose life was beyond enriched by Anna's Archive. Now don't get me wrong. I am a cardholding member of my city's local library,",
+      "oneLineKo": "Anna's Archive 폐쇄 규탄, AI 기업 저작권 침해와의 이중잣대 비판",
+      "summaryKo": "저자는 세계 최대 공공 도서관으로 불리던 Anna's Archive가 저작권 단속으로 서버 접근이 차단된 것에 강한 분노를 표한다. 반면 Anthropic은 희귀 도서를 구매해 제본을 해체하며 Claude 학습에 사용한 'Project Panama' 논란에도 가벼운 처벌만 받았다며 이중잣대를 지적한다. 작가, 음악가 등 창작자들은 정작 개인 간 공유보다 AI 기업의 무단 학습에 더 큰 반감을 가지고 있다고 주장하며, 책값이 비싸 접근이 어려운 현실에서 Anna's Archive 같은 서비스의 가치를 옹호한다.",
+      "tags": [
+        "piracy",
+        "copyright",
+        "ai-training"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39260&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "캐나다 C-22 법안으로 축적될 데이터, 정부가 자체 위협 평가에서 경고한 바로 그 공격 표적",
+      "url": "https://news.hada.io/topic?id=39260&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39260&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-19T07:37:22+09:00",
+      "snippet": "캐나다에서 국왕 재가를 받은 C-22 법안 은 정부가 서비스 제공업체에 수백만 명의 메타데이터를 최대 6개월간 보관 하도록 명령할 수 있게 함 보관 대상에는 사업자가 현재 수집하지 않는 휴대전화와 기지국 간 신호 정보도 포함될 수 있어, 수백만 명의 과거 행적을 추적하는 감시 타임머신 이 될 수 있음 캐나다 사이버보안센터는 Salt Typhoon 해킹 사례를 통해 외국 정부의 지원을 받는 해커들이 통신사의 고객 데이터를 확보해 개인의 위치와 행적을 추적한다고 경고함 법안이 침해 사고 발생 가능성을 높이지 않더라도, 보관하는 데이 …",
+      "oneLineKo": "캐나다 C-22 데이터 보관 의무, 해킹 표적 자초 우려",
+      "summaryKo": "캐나다 C-22 법안은 정부가 서비스 제공업체에 수백만 명의 메타데이터를 최대 6개월간 보관하도록 명령할 수 있게 한다. 보관 대상에는 현재 수집되지 않는 휴대전화와 기지국 간 신호 정보까지 포함될 수 있어 개인의 과거 행적을 추적하는 '감시 타임머신'이 될 위험이 있다. 캐나다 사이버보안센터는 Salt Typhoon 해킹 사례를 들어 외국 정부 지원 해커들이 통신사 고객 데이터를 탈취해 위치와 행적을 추적한다고 경고한 바 있다. 법안이 직접 침해 가능성을 높이지 않더라도, 대규모 데이터 보관 자체가 해킹 표적이 될 수 있다는 우려가 제기된다.",
+      "tags": [
+        "privacy",
+        "surveillance",
+        "cybersecurity"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50955002",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50955002",
+      "publishedAt": "2026-12-18T18:06:01Z",
+      "score": 842,
+      "comments": 269,
+      "snippet": "ATor — Torrent Swarm Triage ☠ Torrent Swarm Triage Live health dashboard for Anna's Archive torrent swarm. Last Scrape: loading&hellip; ago &middot; &mdash; torrents Torrents &mdash; Total &mdash; Dead &mdash; Critical &mdash; Endangered &mdash; Healthy Terabytes &mdash; Total &mdash; Dead &mdash; Critical &mdash; Endangered &mdash; Healthy How to help save the archive Find a torrent below marked dead or critical that fits your available disk space Click copy to grab its magnet link Paste the magnet link into your torrent client (qBittorrent, Transmission, Deluge, etc.) Keep seeding. Every seeder matters Want to refresh the data? Clone the repo , run python3 scrape_swarm.py , and submit a PR with the updated JSON. Seed Generator How much space can you give? We'll pick the most critical torrents that fit. GB TB Mixed rescue (recommended) Most endangered first Anna's seeding formula Smallest first (seed more files) Biggest rescue first Skip dead Generate ✕ Clear &mdash; Torrents &mdash; Size &mdash; Dead &mdash; Critical Download Copy All All Danger Levels Dead (0) Critical (1&ndash;2) Endangered (3&ndash;5) Healthy (>5) All Sources All Types Content Only Metadata Only Seeders &uarr; (most urgent) Seeders &darr; Anna's Formula &uarr; Anna's Formula &darr; Size &darr; (largest first) Size &uarr; (smallest first) Change &uarr; (biggest drop) Export Magnets Export CSV Loading torrent data&hellip; Status 5)\"> Seeders Change Leechers Swarm Baseline Size GB Anna Score Source Name Magnet ATor: Helping to preserve humanity's library, one torrent at a time. Seeding formula: (seeders + 0.1 &times; leechers) &times; size_fraction + random(0, 2) from Anna's Archive torrent page. Tool: github.com/Project-ELYX/ATor &middot; Data: Anna's Archive combined torrent catalog (Dec 10 2026 baseline), rolling updates.",
+      "oneLineKo": "Anna's Archive 토렌트 시드 상태 모니터링 대시보드",
+      "summaryKo": "ATor는 Anna's Archive 토렌트 스웜의 건강 상태를 추적하는 라이브 대시보드 도구입니다. 토렌트를 Dead, Critical, Endangered, Healthy 등급으로 분류해 시더가 부족한 파일을 쉽게 찾을 수 있게 해줍니다. 사용자는 보유 디스크 용량에 맞춰 가장 시급한 토렌트를 추천받아 시딩에 참여할 수 있으며, 매직 링크 복사와 CSV 내보내기 기능도 제공합니다. 데이터는 저장소를 클론해 스크래핑 스크립트를 실행하면 갱신할 수 있습니다.",
+      "tags": [
+        "torrent",
+        "archive",
+        "open-source"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39258&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Ask HN: 크리스마스 연휴에 사이버 공격이 폭증할까 봐 걱정되는 분 있나요?",
+      "url": "https://news.hada.io/topic?id=39258&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39258&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-19T06:45:42+09:00",
+      "snippet": "사이버 공격 규모를 사실상 무한히 키울 수 있는 첫 크리스마스처럼 느껴짐 대부분의 서구 국가에서 보안팀이 연휴 동안 최소 인력 으로 운영됨 국가 차원의 공격자나 일반 사이버 범죄자들이 연휴를 틈타 어디까지 제지받지 않고 공격할 수 있을지 시험해 볼까 걱정됨 크리스마스 점심 식사 중에 어김없이 비상 호출 을 받을 생각에 벌써부터 마음이 무거움 평소처럼 “ 새해에 봐요 ” 라고 인사하는 것조차 이번에는 너무 낙관적이지 않을까 내심 불안함 크리스마스 연휴의 보안 공백 공격 규모를 거의 무한히 키울 수 있다고 느끼는 상황 …",
+      "oneLineKo": "크리스마스 연휴 보안 인력 공백, 사이버 공격 우려",
+      "summaryKo": "한 Hacker News 사용자가 크리스마스 연휴 기간 사이버 공격이 급증할 가능성에 대한 우려를 제기했다. 서구 국가 대부분의 보안팀이 연휴 동안 최소 인력으로 운영되는 점을 지적하며, 국가 차원의 공격자나 범죄자들이 이 틈을 노려 공격 수위를 시험할 수 있다고 우려했다. 연휴 중 비상 호출을 받을 가능성과 평소의 낙관적인 인사말조차 불안하게 느껴진다는 심경을 전했다.",
+      "tags": [
+        "security",
+        "cyberattack"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50953345",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50953345",
+      "publishedAt": "2026-12-18T16:15:01Z",
+      "score": 558,
+      "comments": 352,
+      "snippet": "GitHub - anthropics/rattle · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} anthropics rattle Repository navigation Code Issues 37 ( 37 ) Pull requests 18 ( 18 ) Actions Projects Security and quality Insights More items rattle Public Notifications You must be signed in to change notification settings Fork 423 ( 423 ) Star 8.7k ( 8.7k ) You must be signed in to star a repository About No description, website, or topics provided. Resources Readme Apache-2.0 license Activity Custom properties Stars 8.7k stars Watchers 76 watching Forks 423 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 1 Commit 1 Commit Folders and files Name Name Last commit message Last commit date antt antt rattle rattle skills skills x86-model x86-model AGENTS.md AGENTS.md CLAUDE.md CLAUDE.md LICENSE LICENSE NOTICE NOTICE README.md README.md View all files Repository files navigation README Apache-2.0 license More items Rattle Research preview. Not maintained and not accepting contributions. Warning Rattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code. Rattle is a Rust-like, dependently-typed language with the following goals: Correctness : Rattle enables end-to-e",
+      "oneLineKo": "Anthropic, Rust 유사 의존 타입 언어 'Rattle' 공개",
+      "summaryKo": "Anthropic이 GitHub에 Rattle이라는 연구용 프로그래밍 언어를 공개했다. Rattle은 Rust와 유사한 문법을 가진 의존적 타입(dependently-typed) 언어로, 코드의 정확성(correctness)과 종단간 검증을 목표로 설계되었다. 현재는 연구 프리뷰 단계로 유지보수나 외부 기여를 받지 않으며, 보안 감사가 이루어지지 않아 실제 배포나 신뢰할 수 없는 코드 검증에는 사용하지 말라고 명시하고 있다. 라이선스는 Apache-2.0이며 공개 직후 스타 8.7k를 기록했다.",
+      "tags": [
+        "rust",
+        "dependent-types",
+        "anthropic"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50953208",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50953208",
+      "publishedAt": "2026-12-18T16:04:39Z",
+      "score": 392,
+      "comments": 169,
+      "snippet": "Introducing GPT-Live-1.2 with full-duplex video | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 18, 2026 Release Product Introducing GPT‑Live‑1.2 with full-duplex video A new voice model that can listen, speak, and see—all at the same time Share Native full-duplex video Native full-duplex video Improved intelligence and naturalness Evaluations Show ChatGPT what you see Build audio-visual agents with the OpenAI API Building on our commitment to empower everyone Safety Availability & limitations We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video. With GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models. Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text. For example, you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad. You’re always in control of what ChatGPT sees – the camera is only active when you turn on live video to ask questions about the world around you. You can also share your phone screen with ChatGPT and talk through what’s currently visible, like a car insurance form you’re filling out or finding your way around a new app. GPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android. It also powers voice in Codex and calls with your dot. GPT‑Live‑1.2 Quip is the default voice model for Free and Go users in ChatGPT. It brings better intelligence than GPT‑Live‑1.1 alongside improved audio perception and instruction following to our most accessible plans. We’re also launching 15 new voices in English (UK, India, Australia, Ireland), Egyptian Arabic, Mandarin Chinese, Spanish (Spain), and Turkish, bringing a total of 41 unique voices across 11 languages to ChatGPT. Developers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities. We’re also launching 10 new voices in the API across Turkish, Mandarin, Spanish, Korean, Egyptian Arabic, and Indian English—bringing the total number of API voices you can choose to 40. Native full-duplex video GPT‑Live‑1 introduced a full-duplex audio architecture, allowing the model to listen and speak at the same time. GPT‑Live‑1.2 extends this architecture to live video — enabling the model to listen, speak, and see all at once. During voice conversations in ChatGPT, the model continuously processes speech and video frames from your camera or shared phone screen. At the same time, it determines",
+      "oneLineKo": "OpenAI, 실시간 영상 지원 음성모델 GPT-Live-1.2 공개",
+      "summaryKo": "OpenAI가 음성과 영상을 동시에 처리하는 풀듀플렉스 비디오 지원 음성모델 GPT-Live-1.2를 공개했다. 사용자가 카메라나 화면을 공유하면 ChatGPT가 실시간으로 보고 듣고 말하며 단계별 안내, 번역, 피드백 등을 제공할 수 있다. GPT-Live-1.2는 Plus·Pro·Business·Enterprise 사용자에게 기본 음성모델로 적용되며, Free·Go 사용자에게는 경량화된 Quip 버전이 제공된다. 11개 언어 41종 음성을 지원하며 개발자는 OpenAI API를 통해 풀듀플렉스 비디오 기능을 사용할 수 있다.",
+      "tags": [
+        "openai",
+        "voice-ai",
+        "multimodal"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50955223",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50955223",
+      "publishedAt": "2026-12-18T18:20:59Z",
+      "score": 342,
+      "comments": 68,
+      "snippet": "British tax agency was hacked and never told 8.5 million people their data was stolen | The Record from Recorded Future News Leadership Cybercrime Nation-state Influence Operations Technology Cyber Daily® Click Here Podcast Go Subscribe to The Record ✉️ Free Newsletter U.K. government offices housing HM Treasury. Image: Kurt Bauschardt via Wikimedia Commons (CC BY-SA 2.0) Alexander Martin December 18th, 2026 British tax agency was hacked and never told 8.5 million people their data was stolen His Majesty’s Revenue and Customs (HMRC) — the British tax agency — knew about a nearly six-year-old flaw in one of its servers and decided not to fix it. Five months later, hackers exploited the flaw to steal the names and addresses of 8.5 million people who still have not been informed about the breach. The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017. According to the reprimand, HMRC only learned of the vulnerability in its systems in March 2023. At the time, it judged the risk “acceptable” because it had planned to imminently migrate out of the data center where the vulnerable server sat. However, the imminent migration deadline slipped and later that year hackers used the vulnerability to break into HMRC’s servers, without the agency detecting the intrusion. In January 2024, three months after the attackers’ last recorded activity in HMRC’s systems, Britain’s National Cyber Security Centre alerted HMRC to the breach. As of publication, HMRC has still not told the 8.5 million people affected that their data was compromised. In a statement issued in response to the reprimand, HMRC’s Permanent Secretary John-Paul Marks said the agency accepts the ICO’s findings “in full.” “We accept the ICO’s findings and recognise the seriousness of this incident we reported in 2024. Customers do not need to contact us,” said Marks. “No customer accounts were accessed, and we’ve found no evidence of financial loss to taxpayers. We’ve fixed the issues identified by the ICO, strengthened our security checks and monitoring, and are replacing older technology with more modern systems.” HMRC’s own breach report, quoted in the reprimand, warned that those affected “could become the target to subsequent phishing attacks” and that their details “could be sold on the dark web for other criminals to use.” Six years unpatched The WebLogic bug was reported to HMRC by a third party in March 2023. The agency’s own patch policy, established two months earlier, required high-risk fixes to be applied within 30 days. By the government’s own Cyber Essentials standard, which the regulator called the minimum for organizations of all sizes, high-risk vulnerabilities need to be patched within 14 days. HMRC told the ICO that patching the aging system “required a high degree of planning” and could have disrupted critical cus",
+      "oneLineKo": "영국 국세청, 6년 방치된 취약점으로 850만명 정보 유출 은폐",
+      "summaryKo": "영국 국세청(HMRC)은 2017년 공개된 Oracle WebLogic 서버 취약점(CVE-2017-10271)을 2023년 3월 인지하고도 데이터센터 이전을 이유로 방치했다. 5개월 뒤 해커들이 이 취약점을 악용해 850만 명의 이름과 주소를 탈취했으나 HMRC는 침입을 탐지하지 못했고, 영국 국가사이버보안센터(NCSC)가 2024년 1월에야 유출 사실을 알렸다. 영국 정보위원회(ICO)는 HMRC를 공식 견책했으며, HMRC는 현재까지도 피해자들에게 개별 통지를 하지 않은 상태다.",
+      "tags": [
+        "data-breach",
+        "weblogic",
+        "cybersecurity"
+      ]
+    }
+  ]
+}
