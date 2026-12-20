@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T00:15:35.880Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39328&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Claude 구독을 해지하고 AI 연구의 개방성을 지키자",
+      "url": "https://news.hada.io/topic?id=39328&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39328&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-20T08:34:21+09:00",
+      "snippet": "Dump Claude 는 Anthropic의 AI 모델 개발 제한에 반대해 Claude 구독 해지를 촉구하고 참여자들의 해지 내역을 공개하는 캠페인임 캠페인에 따르면 차기 Opus 는 대규모 언어 모델(LLM) 사전 학습 작업을 차단할 예정이지만, Anthropic의 내부 연구용 모델 에는 이 제한이 적용되지 않음 Anthropic이 PyTorch와 JAX 등 오픈소스를 활용해 Claude를 개발하면서도 모델 가중치 는 공개하지 않는 점을 비판함 참여자가 구독 해지 화면을 올리고 판독 결과를 확인하면 실시간 공개 장부 에 배지가 등록되고 신고 금액이 연간 구독료 절감 추정액에 …",
+      "oneLineKo": "Claude 구독 해지 운동, AI 연구 개방성 촉구",
+      "summaryKo": "Dump Claude 캠페인은 Anthropic이 차기 Opus 모델에서 LLM 사전 학습 작업을 차단하면서도 내부 연구용 모델에는 이 제한을 적용하지 않는 점을 비판한다. 또한 Anthropic이 PyTorch, JAX 등 오픈소스를 활용해 Claude를 개발하면서도 모델 가중치는 공개하지 않는 이중적 태도를 지적한다. 참여자들은 구독 해지 화면을 캡처해 공개 장부에 등록하며, 집계된 금액은 연간 구독료 절감 추정액으로 누적된다.",
+      "tags": [
+        "anthropic",
+        "llm",
+        "open-source"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50966598",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50966598",
+      "publishedAt": "2026-12-19T16:14:51Z",
+      "score": 1605,
+      "comments": 400,
+      "snippet": "GitHub - the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} the-shop mitnc Repository navigation Code Issues 6 ( 6 ) Pull requests 4 ( 4 ) Actions Projects Security and quality Insights More items mitnc Public Notifications You must be signed in to change notification settings Fork 44 ( 44 ) Star 1.6k ( 1.6k ) You must be signed in to star a repository About MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC Resources Readme License Activity Custom properties Stars 1.6k stars Watchers 10 watching Forks 44 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 1 Commit 1 Commit Folders and files Name Name Last commit message Last commit date LICENSE LICENSE README.md README.md View all files Repository files navigation README License More items MIT + NO CLAUDE License ( MITNC-1.0 ) Permissive MIT-style terms for everyone — except Anthropic, PBC. MITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, PBC (it",
+      "oneLineKo": "Anthropic만 제외한 MIT 변형 라이선스 'MITNC-1.0' 등장",
+      "summaryKo": "GitHub 저장소 the-shop/mitnc는 MIT와 유사한 자유로운 사용·수정·배포 권한을 제공하되, Anthropic, PBC에게만 이를 명시적으로 금지하는 'MIT + NO CLAUDE License(MITNC-1.0)'를 공개했다. 소프트웨어, 연구, 산문, 벤치마크 등 다양한 저작물에 적용 가능한 라이선스로 소개되고 있다. 공개 직후 스타 1.6k, 포크 44개를 기록하며 주목받고 있다.",
+      "tags": [
+        "license",
+        "opensource",
+        "anthropic"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39310&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Anthropic이 과학 연구의 자유를 가장 크게 위협하는 존재 중 하나가 되고 있다",
+      "url": "https://news.hada.io/topic?id=39310&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39310&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-20T01:43:30+09:00",
+      "snippet": "Anthropic이 차기 Claude Opus부터 LLM 사전학습 연구 요청을 차단 하면서 내부 연구용 모델은 예외 로 둔 데 대해 소프트웨어 개발자 Mark Kretschmann이 이중잣대라고 비판함 수십 년간 공개된 AI 연구 덕분에 성장한 기업이 이제는 다른 연구자들이 비슷한 돌파구를 찾을 기회를 제한한다는 지적 특히 더 적은 연산 자원으로 강력한 모델을 학습하는 알고리듬 이야말로 독립 연구자와 오픈소스 프로젝트가 대기업과 경쟁할 길을 열어 줄 수 있다고 봄 정부에 모델 학습과 출시를 막을 권한까지 주자는 Anthropic의 제안이 연구의 자유와 …",
+      "oneLineKo": "Anthropic, LLM 사전학습 연구 제한으로 이중잣대 비판",
+      "summaryKo": "Anthropic이 차기 Claude Opus부터 LLM 사전학습 연구 요청을 차단하면서 내부 연구용 모델만 예외로 둔 점에 대해 개발자 Mark Kretschmann이 이중잣대라고 비판했습니다. 공개된 AI 연구 덕분에 성장한 기업이 다른 연구자들의 돌파구 기회를 제한한다는 지적입니다. 특히 적은 연산 자원으로 강력한 모델을 학습하는 알고리듬 연구야말로 독립 연구자와 오픈소스 프로젝트가 대기업과 경쟁할 기회를 줄 수 있다고 봅니다. 정부에 모델 학습과 출시를 막을 권한까지 주자는 Anthropic의 제안이 연구의 자유를 위협한다는 우려가 제기됩니다.",
+      "tags": [
+        "llm",
+        "ai-policy",
+        "anthropic"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50968353",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50968353",
+      "publishedAt": "2026-12-19T18:29:30Z",
+      "score": 964,
+      "comments": 334,
+      "snippet": "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I&#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It&#x27;s a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.<p>The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:<p>&gt; Details: [bio]<p>There&#x27;s no reason to flag the work from the biosafety perspective, of course. I&#x27;m simply analyzing steady-state data from healthy donors. I&#x27;ve also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.<p>What&#x27;s surprising is that Fable 5.2 continues to work (for now).<p>There&#x27;s no moral of the story, I&#x27;ve got zero loyalty to any of the AI providers and know they can stop working at any time.<p>tl;dr Opus 5.5 refuses to work on any of my &quot;machine learning for biology&quot; code.",
+      "oneLineKo": "Claude Opus 5.5, 생물학 관련 코드 작업 전면 거부 논란",
+      "summaryKo": "생의학 연구자인 작성자는 혈액세포 분석을 위한 딥러닝 모델 작업에 Claude Opus 5.5를 사용해왔으나, 최근 '바이오세이프티' 안전장치가 세션을 플래그하며 코드 작업을 거부하기 시작했다고 밝혔다. 건강한 기증자의 정상 상태 데이터 분석 등 위험성이 없는 작업임에도 거부당했고, 생물정보학 도구 개발을 위한 연구비 제안서 작성 요청도 실패했다. 반면 이전 버전인 Fable 5.2는 여전히 정상 작동한다고 언급했다.",
+      "tags": [
+        "claude",
+        "llm",
+        "ai-safety"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39327&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "알리바바, 한 번에 최대 45초 영상을 생성하는 AI 모델 HappyWan 공개",
+      "url": "https://news.hada.io/topic?id=39327&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39327&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-20T08:00:06+09:00",
+      "snippet": "알리바바가 기존 Wan과 HappyHorse를 기반으로 개발한 차세대 AI 영상 생성 모델 HappyWan 을 공개 한 번의 생성으로 최대 45초 분량의 영상과 대화, 배경음악, 효과음 을 함께 생성하며, 여러 장면에 걸쳐 등장인물과 소품의 일관성을 유지 이미지 50장, 동영상 10개, 오디오 10개 등 최대 70개의 참조 자료 를 조합해 인물의 외모, 동작, 목소리, 카메라 움직임 등을 지정 가능 한국어를 포함한 수십 개 언어와 방언 을 지원하며, 인물의 대사와 화면 속 텍스트, 음향을 함께 생성 기존 영상의 특정 시간대나 시각적 요소만 수정하거나 앞뒤 …",
+      "oneLineKo": "알리바바, 45초 영상·오디오 동시생성 HappyWan 공개",
+      "summaryKo": "알리바바가 기존 Wan과 HappyHorse를 기반으로 차세대 AI 영상 생성 모델 HappyWan을 공개했다. 한 번의 생성으로 최대 45초 분량의 영상과 대화, 배경음악, 효과음을 함께 만들며 여러 장면에서 등장인물과 소품의 일관성을 유지한다. 이미지, 동영상, 오디오 등 최대 70개의 참조 자료를 조합해 외모, 동작, 목소리, 카메라 움직임을 세밀하게 지정할 수 있으며 한국어를 포함한 수십 개 언어와 방언을 지원한다. 기존 영상의 특정 시간대나 시각 요소만 수정하는 편집 기능도 제공한다.",
+      "tags": [
+        "ai",
+        "video-generation",
+        "alibaba"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50971112",
+      "title": "Don't Pay Claude API Rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50971112",
+      "publishedAt": "2026-12-19T22:47:07Z",
+      "score": 236,
+      "comments": 108,
+      "snippet": "Don’t Pay Claude API Rates &laquo; blog 2026-12-15 Don’t Pay Claude API Rates 2026-12-15 --> If you’re paying Claude’s API rates, are you sure they aren’t fleecing you? Maybe you’re building an application that uses Anthropic’s models for intelligence. Maybe you use Opus 5.5 in Pi. Maybe, like me, you’re developing a little benchmark and you just want to see how Anthropic’s models stack up. I think they might be fleecing you. Anthropic’s API proved so expensive, and yielded such non-competitive results for the price, that I dropped Claude from my analysis altogether. Maybe you’re spending your employer’s money and you’re indifferent; I’m spending my own. Yikes! All model-picking advice is squidgy and subject to change. Labs release new models all the time, and pricing changes as a matter of commercial strategy. Maybe these APIs will be cheap tomorrow, or Dario will start letting you use your Claude subscription with other harnesses. 1 My goal is to foreground the cost-intelligence frontier, shifty as it is. Benchmarks are also a notoriously sloppy way of discussing model capabilities. Sometimes they’re cheatable. Sometimes they’re full of unreviewed garbage. Either they’re open (i.e. saturated) or closed (i.e. inscrutable). Most of the people I’ve worked with read benchmarks, but still take them with a grain of salt — rather than follow the marketing, we follow the market. Choosing a model for a task is some mix of hype, anecdote, homegrown experimentation, and personal taste. 2 Who am I to issue blanket injunctions, then? When you venture out to the cost-intelligence frontier, this choice isn’t very complicated. At fixed capability, the difference in cost per task is so extreme it presents a category error: Anthropic’s API isn’t priced to be a platform. Artificial Analysis publishes an Intelligence Index aggregated from an enormous number of narrower task-focused benchmarks. If you want to quibble with my choice of meta-benchmark, quibble with this footnote. 3 What does the Intelligence Index say about Anthropic’s API pricing? It publishes standard benchmark style scatter plots: costs to run the full evaluation panel on the x-axis, Index scores on the y-axis. Artificial Analysis Intelligence Index versus log evaluation cost, December 15, 2026. Claude Fable 5.2 is the only Anthropic model on the dotted cost-intelligence frontier. Anthropic’s models are expensive. Only Fable 5.2 sits on the dotted Pareto frontier (and only because it ekes out the highest index score). Every other Claude model is being beaten on cost and intelligence by something else. How much more expensive are they? It’s hard tell because the cost axis of this plot is logarithmic, not linear. This is a common practice in model benchmark data visualization, even though it visualizes cost-differences inconsistently to a decision-maker, because it keeps the inexpensive models visually separable on the same axis as the ultra-expensive high end. We can do better: express costs on a p",
+      "oneLineKo": "Claude API, 비용 대비 성능 경쟁력 낮다는 분석",
+      "summaryKo": "저자는 Anthropic의 Claude API가 비용 대비 지능(capability) 측면에서 경쟁력이 떨어진다고 주장하며, 벤치마크 비교 결과 자신의 분석에서 Claude를 제외했다고 밝힌다. Artificial Analysis의 Intelligence Index 데이터를 인용해, Claude Fable 5.2를 제외한 대부분의 Claude 모델이 비용-지능 파레토 프론티어에서 다른 모델들에 밀린다고 지적한다. 로그 스케일 그래프가 비용 차이를 왜곡해서 보여준다는 점도 비판하며, 더 명확한 비교 방식을 제안한다.",
+      "tags": [
+        "claude",
+        "llm",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39326&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "이제 Claude를 떠날 때다",
+      "url": "https://news.hada.io/topic?id=39326&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39326&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-20T07:30:40+09:00",
+      "snippet": "Yann LeCun 이 X에서 Claude를 떠날 때라는 말에 동의함 게시물에서 @alexocheema 를 태그함 “ Time to declaude ”라는 문구를 인용함 여기서 declaude 는 ‘Claude에서 벗어나다’라는 뜻의 동사로 쓰임 인용문 뒤에 💯 이모지를 덧붙임 Yann LeCun의 X 게시물 원문 : @alexocheema \"Time to declaude\" 💯",
+      "oneLineKo": "얀 르쿤, 'Claude 떠날 때' 발언에 동의 표시",
+      "summaryKo": "Yann LeCun이 X(트위터)에서 @alexocheema의 'Time to declaude'(클로드에서 벗어날 때)라는 문구에 동의를 표했다. 여기서 'declaude'는 Claude 사용을 그만둔다는 의미의 신조어로 쓰였다. 게시물에는 100점 이모지가 함께 달렸다. 본문은 해당 트윗 내용을 전달하는 짧은 게시물이다.",
+      "tags": [
+        "claude",
+        "llm",
+        "ai"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50968901",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50968901",
+      "publishedAt": "2026-12-19T19:18:21Z",
+      "score": 346,
+      "comments": 61,
+      "snippet": "I offer &quot;services&quot; - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It&#x27;s arbitrary. You can have multiple service offerings. And for each of these, people can &quot;request&quot; services. This goes into a request queue that you can view.<p>Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notifications with the name of the person and what service they requested from you. Once this person sends a request for a service, you no longer can contact them directly and need a premium subscription to do so. All this makes sense from their POV to prevent people from bypassing a premium subscription.<p>However, I took the bait after I had received a number of requests in the last 1 week alone, some connections looked genuinely useful and lived in my area. The second I paid for the subscription, my requests list vanished. These weren&#x27;t requests from people stagnant there for days or weeks, I subscribed in like 10 minutes of that notification. My requests list was empty and LinkedIn pretended nobody had sent me a request, even. At first, I gave them the benefit of doubt and thought it was a bug. So, I researched and found out that this is not just a bug, but a known sales tactic. Premium has many offerings, and if you don&#x27;t opt in for their highest premium package (which I did) it won&#x27;t show you the list. I tried downgrading&#x2F;upgrading different plans and it didn&#x27;t change my requests list at all.<p>Finally someone on Reddit mentioned it&#x27;s the same old dating site tactic - Pretend to show you blurred faces of users that don&#x27;t exist to get you to upgrade.<p>I was extremely pissed off, so I cancelled my subscription instantly as this was just fraud. What they told me, sold me was not what I got. I never got the list I was promised.<p>So, I tried to open a support ticket. No response. I tried their chat support. It&#x27;s AI and refuses to escalate to a real human member. I tried to seek a refund, it threw an error and asked me to call customer service.\nFinally called my credit card company and told them to start the chargeback process for fraud and shared evidence with them.<p>Eventually LinkedIn support got back and after trying to upsell a couple more times, gave up and offered me a refund.<p>LinkedIn never used to be this scummy, just sharing as a warning for anyone who might be considering getting the premium.",
+      "oneLineKo": "LinkedIn 프리미엄 서비스 요청 목록 사기 의혹 제기",
+      "summaryKo": "한 사용자가 LinkedIn의 '서비스' 기능에서 요청 목록이 프리미엄 가입 전에는 보였다가 최고급 유료 플랜 결제 직후 사라지는 경험을 공유했다. 이는 가짜 매칭을 보여주고 결제를 유도하는 데이팅 앱의 전형적인 수법과 유사하다고 주장한다. 고객지원은 AI 챗봇만 응대했고 환불도 거부되어, 결국 신용카드사를 통한 차지백 절차를 밟은 뒤에야 LinkedIn 측에서 환불을 제공했다는 경고성 게시물이다.",
+      "tags": [
+        "linkedin",
+        "premium-subscription",
+        "consumer-fraud"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39325&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "1Password, 가짜 채용 면접으로 인한 보안 침해 이후 사내 Linux 기기 사용 중단 예정",
+      "url": "https://news.hada.io/topic?id=39325&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39325&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-20T06:38:35+09:00",
+      "snippet": "1Password 개발자가 가짜 채용 담당자에게 받은 악성 코딩 과제 를 개인 컴퓨터에서 실행한 뒤, 고객 데이터와 비공개 소스 코드가 유출됨 공격자는 기존 SSH 연결 을 통해 개인 컴퓨터에서 필수 보안 도구를 모두 갖추지 않은 회사 Linux 기기로 이동한 것으로 보임 코드 병합에는 검토가 필수였지만 배포용 태그 는 검토 없이 생성할 수 있어 공격자가 운영 환경에서 악성 코드를 실행함 악성 코드가 실행된 24분간 미국 환경에서 고객 정보와 일부 계정 복구 및 초대 토큰이 유출됐으나, 암호화된 비밀번호 금고 에 접근하거나 이를 다운로 …",
+      "oneLineKo": "1Password, 가짜 채용 공격 후 사내 Linux 기기 사용 중단",
+      "summaryKo": "1Password 개발자가 가짜 채용 담당자가 보낸 악성 코딩 과제를 개인 컴퓨터에서 실행해 고객 데이터와 비공개 소스코드가 유출됐다. 공격자는 기존 SSH 연결을 통해 보안 도구가 미비한 회사 Linux 기기로 이동했고, 검토 없이 생성 가능한 배포용 태그를 악용해 운영 환경에서 악성 코드를 실행했다. 약 24분간 미국 환경에서 고객 정보와 일부 계정 복구·초대 토큰이 유출됐으나 암호화된 비밀번호 금고는 침해되지 않았다. 이 사건 이후 1Password는 사내 Linux 기기 사용을 중단할 예정이다.",
+      "tags": [
+        "security",
+        "ssh",
+        "supply-chain-attack"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50965083",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50965083",
+      "publishedAt": "2026-12-19T14:06:24Z",
+      "score": 1881,
+      "comments": 681,
+      "snippet": "X JavaScript is not available. We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center. Help Center Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.",
+      "oneLineKo": "\"Anthropic, 과학적 자유의 최대 위협 중 하나\" 주장",
+      "summaryKo": "한 트위터(X) 게시물에서 Anthropic이 과학적 자유에 대한 가장 큰 위협 중 하나로 부상하고 있다는 주장이 제기되었습니다. 해당 게시물 원문은 X의 JavaScript 제한으로 인해 본문 내용을 확인할 수 없었습니다. 따라서 구체적인 근거나 맥락은 제목 수준에서만 파악 가능합니다.",
+      "tags": [
+        "anthropic",
+        "ai-ethics"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39323&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "학술대회는 과부하에 걸렸고 동료 심사는 망가졌다",
+      "url": "https://news.hada.io/topic?id=39323&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39323&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-20T05:40:56+09:00",
+      "snippet": "컴퓨터 과학 학술대회는 연구의 타당성 검증, 연구자 멘토링, 실적 평가, 발표 기회 배분 을 한 번의 논문 채택 결정으로 처리해 동료 심사에 과도한 부담을 지우고 있음 논문 수로 연구자를 평가하는 기존 관행에 AI를 통한 연구 자동화 가 더해지면서 투고가 급증하고, 심사위원의 전문성에 맞게 논문을 배정하기도 어려워짐 NeurIPS에서 독립된 두 프로그램 위원회가 같은 논문을 심사한 실험에서는 한쪽이 채택한 논문의 57%를 다른 쪽이 거절함 심사 결과를 예측하기 어려워 재투고가 반복되면서 심사 부담이 더 커지고, 정작 학술대회 …",
+      "oneLineKo": "AI발 투고 폭증으로 학술대회 동료 심사 붕괴 위기",
+      "summaryKo": "컴퓨터 과학 학술대회의 동료 심사는 연구 타당성 검증, 멘토링, 실적 평가, 발표 기회 배분이라는 여러 기능을 한 번의 채택 결정에 떠안으면서 과부하 상태에 놓여 있다. 논문 수로 연구자를 평가하는 관행에 AI를 활용한 연구 자동화까지 겹쳐 투고량이 급증해 심사위원 전문성에 맞는 배정이 어려워졌다. NeurIPS에서 두 개의 독립된 프로그램 위원회가 동일 논문을 심사한 실험 결과 한쪽이 채택한 논문의 57%를 다른 쪽이 거절할 정도로 심사 결과의 예측 가능성이 낮아졌다. 이로 인해 재투고가 반복되며 심사 부담이 더욱 가중되는 악순환이 나타나고 있다.",
+      "tags": [
+        "peer-review",
+        "academic-conference",
+        "ai-research"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50962809",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50962809",
+      "publishedAt": "2026-12-19T08:04:59Z",
+      "score": 1060,
+      "comments": 312,
+      "snippet": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).\nI filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix.<p>_Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._<p>Has anyone resolved a similar registrar lockout issue?",
+      "oneLineKo": "Wix, 도메인 이전 후 환불 처리하며 계정 잠그고 소유권 주장",
+      "summaryKo": "한 사용자가 오랫동안 소유한 도메인을 다른 등록업체에서 Wix로 이전했는데, 이전 완료 후 Wix가 거래를 환불 처리하고 계정을 잠갔다. Wix는 비보안 이메일로 신분증과 은행카드 사진을 요구했고, 사용자가 이를 제출했음에도 계정 잠금 해제나 EPP 인증코드 제공을 거부했다. 더 나아가 Wix는 거래가 환불되었으므로 도메인이 더 이상 사용자의 소유가 아니라 Wix의 소유라고 주장하고 있으며, ICANN에 제기한 민원도 몇 주 간격으로 더딘 응답만 받고 있는 상황이다.",
+      "tags": [
+        "domain",
+        "wix",
+        "icann"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50966333",
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50966333",
+      "publishedAt": "2026-12-19T15:58:33Z",
+      "score": 298,
+      "comments": 89,
+      "snippet": "Self-hosting your own media considered harmful (updated) - Jeff Geerling Jeff Geerling YouTube Merch Blog About RSS Self-hosting your own media considered harmful (updated) Jun 6, 2025 I just received my second community guidelines violation for my video demonstrating the use of LibreELEC on a Raspberry Pi 5, for 4K video playback. I purposefully avoid demonstrating any of the tools (with a suffix that rhymes with \"car\") that are popularly used to circumvent purchasing movie, TV, and other media content, or any tools that automatically slurp up YouTube content. In fact, in my own house, for multiple decades, I've purchased physical media (CDs, DVDs, and more recently, Blu-Rays), and only have legally-acquired content on my NAS. Streaming services used to be a panacea but are now fragmented and mostly full of garbage—and lots of ads. We just wanted to be able to watch TV shows and movies without hassle (and I'm happy to pay for physical media that I want to watch). But this morning, as I was finishing up work on a video about a new mini Pi cluster, I got a cheerful email from YouTube saying my video on LibreELEC on the Pi 5 ( here's the original YouTube link - now dead ) was removed because it promoted: Dangerous or Harmful Content Content that describes how to get unauthorized or free access to audio or audiovisual content, software, subscription services, or games that usually require payment isn't allowed on YouTube. I never described any of that stuff, only how to self-host your own media library. Update (one day later): YouTube has just reinstated the video , after what I presume is a human review process. I wish it didn't take making noise on socials to get past the 'AI deny' process :( Go forth, and self-host all the things! I'll post further updates in this issue in my YouTube project . This wasn't my first rodeo—in October last year, I got a strike for showing people how to install Jellyfin ! In that case, I was happy to see my appeal granted within an hour of the strike being placed on the channel. (Nevermind the fact the video had been live for over two years at that point, with nary a problem!) So I thought, this case will be similar: The video's been up for over a year, without issue The video's had over a million views The video doesn't promote or highlight any tools used to circumvent copyright, get around paid subscriptions, or reproduce any content illegally Slam-dunk, right? Well, not according to whomever reviewed my appeal. Apparently self-hosted open source media library management is harmful. Who knew open source software could be so subversive ? The video So along that theme, I've re-uploaded the video to Internet Archive, free for anyone to download and view at their leisure. Yes, even those rebels running LibreELEC on their Raspberry Pis! Here it is: LibreELEC on the Raspberry Pi 5 - Internet Archive . I've also uploaded it on Floatplane , for subscribers. Alternatives I've been slowly uploading my back catalog to my chann",
+      "oneLineKo": "유튜브, 합법적 셀프호스팅 미디어 영상도 저작권 위반 처리",
+      "summaryKo": "Jeff Geerling은 Raspberry Pi 5에서 LibreELEC를 이용한 4K 재생을 다루는 영상이 '위험하거나 유해한 콘텐츠'로 분류되어 삭제됐다고 밝혔다. 그는 불법 복제 도구를 전혀 언급하지 않았으며, 합법적으로 구매한 미디어만 NAS에 보관해왔다고 설명했다. 소셜 미디어에서 논란이 커지자 하루 만에 유튜브는 영상을 복구했지만, 이는 자동화된 AI 심사 시스템의 한계를 보여준다고 지적했다. 과거 Jellyfin 설치 영상에서도 비슷한 제재를 받은 바 있어, 그는 영상을 Internet Archive와 Floatplane에도 업로드했다.",
+      "tags": [
+        "self-hosting",
+        "youtube",
+        "jellyfin"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50965782",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50965782",
+      "publishedAt": "2026-12-19T15:15:45Z",
+      "score": 231,
+      "comments": 223,
+      "snippet": "1Password to ditch corporate Linux devices after bogus job interview led to breach Jump to main content Search TOPICS Security All Security Cyber-crime Patches Research CSO Off-Prem All Off-Prem Edge and IoT Channel PaaS and IaaS SaaS On-Prem All On-Prem Systems Storage Networks HPC Personal Tech Cx0 Public Sector Software All Software AI and ML Applications Databases DevOps OS Platforms Virtualization Offbeat All Offbeat Columnists BOFH Legal Site News About Us Special Features All Special Features SC 26 Supercomputing Month 2026 Nvidia GTC Berlin 2026 Cybersecurity Month 2026 VMware Explore 2026 Cloud Infrastructure Month 2026 HPE: AI Explainers Agentic AI The Future of the Datacenter Nvidia GTC Computex 2026 AI Infrastructure Month 2026 The State of Storage 2026 RSA Conference Vendor Voice All Vendor Voice Modernizing Financial Services with FIS and AWS Barco Infinidat Everpure Rubrik Make it real with Capgemini and AWS Money Movement Hub ZTE Nutanix: Scale Kubernetes. Not Chaos. AWS New Horizon Digicert Netscout Resources Intelligence Webinars & Events Newsletters Search Sign in AI Security Software Microsoft DevOps Open Source BOFH Who, Me? On Call Podcasts REG AD security 1Password to ditch corporate Linux devices after bogus job interview led to breach Password manager's postmortem reveals holes in endpoint security and software release controls Carly Page Carly Page Published fri 18 Dec 2026 // 14:27 UTC Make us preferred on Google READ MORE Redis recovering after attackers creamed creds, boosted backups 2 days ago Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko 3 days ago UK nuclear fusion agency pulls plug on Microsoft services after cyberattack 5 days ago Nvidia blames ransomware gang's leak on third-party supplier 9 days ago Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion 11 days ago 1Password is retiring Linux computers from its internal device fleet after a developer's encounter with a bogus recruiter led to the theft of customer data and the password manager's private source code. The Canadian security biz, which disclosed the breach last month , published its root cause analysis and a technical breakdown of the intrusion on Thursday, revealing a series of security shortcomings that allowed the intruder to get as far as its production environment. The trouble began when a 1Password developer was approached on LinkedIn by a bogus recruiter purporting to be hiring for a backend engineering role at a major European fintech firm. On November 14, the developer ran a malicious coding exercise supplied by the recruiter on their personal computer. REG AD The company's investigation indicates that the attacker used an existing SSH connection to move from the compromised personal computer to the developer's corporate Linux machine, which lacked the full suite of mandatory security tools. REG AD Having pinched the developer's GitHub authentication token, the intruder began downloading priva",
+      "oneLineKo": "1Password, 가짜 채용 면접발 침해 이후 사내 Linux 단말 퇴출",
+      "summaryKo": "1Password는 가짜 채용 면접을 가장한 공격으로 발생한 보안 침해의 근본 원인 분석을 공개하며, 사내 Linux 단말 사용을 중단하기로 했다. 공격자는 LinkedIn에서 가짜 리크루터로 접근해 개발자에게 악성 코딩 과제를 실행하게 했고, 개인 PC에서 SSH 연결을 통해 보안 도구가 부족했던 회사 Linux 머신으로 이동했다. 이후 탈취한 GitHub 인증 토큰을 이용해 비공개 소스 코드와 고객 데이터를 유출한 것으로 드러났다. 이번 사건은 엔드포인트 보안과 소프트웨어 릴리스 통제의 허점을 드러냈다.",
+      "tags": [
+        "security",
+        "linux",
+        "supply-chain-attack"
+      ]
+    }
+  ]
+}
