@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T00:52:12.120Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39385&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Google, 코딩 에이전트의 토큰 사용량을 줄이는 오픈소스 도구 공개",
+      "url": "https://news.hada.io/topic?id=39385&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39385&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-21T09:37:03+09:00",
+      "snippet": "Google이 저장소의 코드 구조와 의존성을 Spanner에 그래프로 저장해 AI 코딩 에이전트의 반복적인 파일 탐색을 줄이는 SpannerCG 를 공개함 대규모 오픈소스 저장소를 대상으로 한 Google 내부 A/B 테스트에서 기존 파일 검색 방식보다 토큰 사용량은 최대 50%, 도구 호출 횟수는 최대 65% 줄어듦 에이전트가 그래프 쿼리 로 필요한 코드 조각과 호출 경로를 조회하고, 여러 저장소에 걸쳐 코드 변경의 영향을 받는 참조와 테스트를 추적할 수 있음 MCP 를 통해 Claude Code, Google Antigravity, OpenAI Codex와 연동되며, 고객이 관리하는 …",
+      "oneLineKo": "Google, 코드 그래프로 AI 코딩 에이전트 토큰 절감 도구 공개",
+      "summaryKo": "Google이 저장소의 코드 구조와 의존성을 Spanner에 그래프 형태로 저장하는 SpannerCG를 오픈소스로 공개했습니다. 내부 A/B 테스트 결과 기존 파일 탐색 방식 대비 토큰 사용량은 최대 50%, 도구 호출 횟수는 최대 65% 감소했습니다. 에이전트는 그래프 쿼리로 필요한 코드 조각과 호출 경로를 조회하고, 여러 저장소에 걸친 코드 변경의 영향을 추적할 수 있습니다. MCP를 통해 Claude Code, Google Antigravity, OpenAI Codex 등과 연동됩니다.",
+      "tags": [
+        "ai-agent",
+        "mcp",
+        "code-graph"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50974454",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50974454",
+      "publishedAt": "2026-12-20T07:48:49Z",
+      "score": 540,
+      "comments": 139,
+      "snippet": "TypeScript's new Content Mapper API is a big deal Colin McDonnell Writing Projects About TypeScript's new Content Mapper API is a big deal Colin McDonnell @colinhacks published December 20th, 2026 TypeScript 7.1 is quietly including a feature nobody really saw coming: Content Mappers . It's a true, first-party plugin system built directly into the TypeScript compiler. If you build dev tools of any kind, this is a whole new way to integrate external tools straight into TypeScript projects without LSP hacks or magic. The code below type-checks using vanilla TypeScript. Yes, you really can import .sql , .toml , and more directly from a .ts . Hover any variable to see its type signature. main.ts get_author.sql config.toml Counter.vue import { function createApp &#x3C; Props >( rootComponent : DefineComponent &#x3C; Props >, rootProps ?: Props ) : { mount ( selector : string ) : void ; } createApp } from \"vue\" ; import const getAuthor : Query &#x3C;{ id : number ; }, { id : number ; name : string ; post_count : number ; }, \"maybeOne\" , \"postgres\" > getAuthor from \"./get_author.sql\" ; import const config : { readonly counter : { readonly label : \"Posts\" ; readonly initial : 0 ; }; } config from \"./config.toml\" ; import const Counter : DefineComponent &#x3C;{ label : string ; initial : number ; }> Counter from \"./Counter.vue\" ; const author = await const getAuthor : Query &#x3C;{ id : number ; }, { id : number ; name : string ; post_count : number ; }, \"maybeOne\" , \"postgres\" > getAuthor . Query &#x3C; { id : number; }, { id: number; name: string; post_count: number; }, \"maybeOne\" , \"postgres\" > . run (client: unknown, params: { id: number; }): Promise &#x3C;{ id : number ; name : string ; post_count : number ; } | null > run ( const db : unknown db , { id : number id : 1 }); const author : { id : number ; name : string ; post_count : number ; } | null createApp &#x3C;{ label : string ; initial : number ; }>( rootComponent : DefineComponent &#x3C;{ label : string ; initial : number ; }>, rootProps ?: { label : string ; initial : number ; } | undefined ) : { ... ; } createApp ( const Counter : DefineComponent &#x3C;{ label : string ; initial : number ; }> Counter , { label : string label : const config : { readonly counter : { readonly label : \"Posts\" ; readonly initial : 0 ; }; } config . counter : { readonly label : \"Posts\" ; readonly initial : 0 ; } counter . label : \"Posts\" label , initial : number initial : const author : { id : number ; name : string ; post_count : number ; } | null author ?. post_count : number | undefined post_count ?? const config : { readonly counter : { readonly label : \"Posts\" ; readonly initial : 0 ; }; } config . counter : { readonly label : \"Posts\" ; readonly initial : 0 ; } counter . initial : 0 initial , }); When you edit get_author.sql , config.toml , or Counter.vue and save, any .ts file importing it picks up the new types right away without generating .d.ts files on disk or running a background watcher. Ten years of w",
+      "oneLineKo": "TypeScript 7.1, 비-TS 파일 임포트 지원하는 Content Mapper API 공개",
+      "summaryKo": "TypeScript 7.1에 컴파일러 내장 플러그인 시스템인 Content Mapper API가 추가되었다. 이를 통해 LSP 해킹이나 별도 설정 없이 .sql, .toml, .vue 같은 비-TS 파일을 .ts에서 직접 임포트하고 타입 추론을 받을 수 있다. 파일을 수정하면 .d.ts 생성이나 백그라운드 워처 없이도 관련 타입이 즉시 갱신된다. 저자는 이를 개발 도구 생태계에 큰 영향을 줄 기능으로 평가한다.",
+      "tags": [
+        "typescript",
+        "compiler",
+        "devtools"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39384&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "코딩 에이전트에 어디까지 맡길 수 있는지는 테스트가 결정한다",
+      "url": "https://news.hada.io/topic?id=39384&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39384&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-21T09:31:02+09:00",
+      "snippet": "코딩 에이전트가 명령 한 줄로 자기 작업을 검증 할 수 있으면, 사람이 버그를 찾아 설명하기 전에 오류 메시지를 읽고 스스로 코드를 고칠 수 있음 핵심 기능이 그대로 작동하는지 테스트로 확인할 수 있다면 큰 변경도 한 번에 맡길 수 있음 . 검증이 어렵다면 작업을 작게 나눠 변경 내역을 검토하거나 테스트부터 작성하게 하는 편이 좋음 ‘100달러 초과’를 ‘100달러 이상’으로 오해한 에이전트는 구현과 단위 테스트를 똑같이 잘못 작성하고도 테스트를 통과할 수 있음 상품 검색부터 결제까지 사용자가 할 수 있어야 하는 일 을 엔 …",
+      "oneLineKo": "코딩 에이전트 신뢰도는 테스트 검증 가능성이 결정",
+      "summaryKo": "코딩 에이전트가 명령 한 줄로 자신의 작업을 검증할 수 있다면 사람 개입 없이 오류를 읽고 스스로 코드를 수정할 수 있다. 핵심 기능이 테스트로 확인 가능하면 큰 변경도 한 번에 맡길 수 있지만, 검증이 어려운 경우에는 작업을 작게 나눠 변경 내역을 검토하거나 테스트부터 작성하게 하는 편이 안전하다. 예를 들어 '100달러 초과'를 '100달러 이상'으로 잘못 이해한 에이전트는 구현과 단위 테스트를 똑같이 틀리게 작성해도 테스트를 통과할 수 있어, End-to-End 수준의 테스트가 중요하다.",
+      "tags": [
+        "coding-agent",
+        "testing",
+        "llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50976255",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50976255",
+      "publishedAt": "2026-12-20T12:37:23Z",
+      "score": 1379,
+      "comments": 595,
+      "snippet": "GitHub - LEXUGE/robotic: Block known Anthropic source networks · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} LEXUGE robotic Repository navigation Code Issues 3 ( 3 ) Pull requests Actions Projects Security and quality Insights More items robotic Public Notifications You must be signed in to change notification settings Fork 54 ( 54 ) Star 615 ( 615 ) You must be signed in to star a repository About Block known Anthropic source networks Resources Readme Activity Stars 615 stars Watchers 2 watching Forks 54 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 1 Commit 1 Commit Folders and files Name Name Last commit message Last commit date README.md README.md View all files Repository files navigation README More items Removed About Block known Anthropic source networks Resources Readme Activity Stars 615 stars Watchers 2 watching Forks 54 forks Report repository Releases Packages Contributors Languages Footer &copy; 2026 GitHub, Inc. Footer navigation Terms Privacy Security Status Community Docs Contact Manage cookies Do not share my personal information You can’t perform that action at this time.",
+      "oneLineKo": "Anthropic 크롤러 네트워크 차단 오픈소스 프로젝트",
+      "summaryKo": "GitHub에 공개된 'robotic' 프로젝트는 Anthropic의 알려진 소스 네트워크 대역을 웹사이트에서 차단할 수 있도록 돕는 도구입니다. 이를 통해 AI 크롤러나 봇의 트래픽 접근을 제한할 수 있습니다. 현재 커뮤니티에서 상당한 관심(600+ 스타, 50+ 포크)을 받고 있습니다.",
+      "tags": [
+        "anthropic",
+        "web-security",
+        "bot-blocking"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39365&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "40C3 행사 일정표",
+      "url": "https://news.hada.io/topic?id=39365&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39365&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-21T04:03:12+09:00",
+      "snippet": "40C3 가 2026년 12월 27일부터 30일까지 나흘간 열리며, 5개 발표장에서 총 204개 프로그램 이 진행됨 보안과 해킹 분야에서는 Signal과 WhatsApp의 보안 및 개인정보 보호 문제, iOS 커널, Starlink 단말기, AMD Zen 5 마이크로코드 등을 다룸 AI와 소프트웨어 개발 분야에는 LLM을 활용한 Firefox 보안 개선, AI 에이전트 보안, 언어 모델 직접 구축, Fil-C의 C 메모리 안전성에 관한 발표가 예정돼 있음 오픈소스와 하드웨어 분야에서는 오픈 칩 제조, FPGA 기반 GPS 신호 처리, 모바일 Linux, Apple 하드웨어의 Asahi Linux 지원 등을 …",
+      "oneLineKo": "40C3 행사, 2026년 12월 보안·AI·오픈소스 204개 프로그램 공개",
+      "summaryKo": "40C3가 2026년 12월 27일부터 30일까지 나흘간 5개 발표장에서 총 204개 프로그램으로 진행된다. 보안 분야는 Signal·WhatsApp 보안, iOS 커널, Starlink 단말기, AMD Zen 5 마이크로코드 등을 다룬다. AI·소프트웨어 분야에서는 LLM 기반 Firefox 보안 개선, AI 에이전트 보안, 언어 모델 직접 구축, Fil-C의 C 메모리 안전성 발표가 예정돼 있다. 오픈소스·하드웨어 분야에서는 오픈 칩 제조, FPGA 기반 GPS 신호 처리, 모바일 Linux, Asahi Linux의 Apple 하드웨어 지원 등이 소개된다.",
+      "tags": [
+        "security",
+        "llm",
+        "open-source"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50975635",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50975635",
+      "publishedAt": "2026-12-20T11:13:15Z",
+      "score": 668,
+      "comments": 332,
+      "snippet": "����\u0000C\u0000\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0002\u0002\u0001\u0001\u0002\u0001\u0001\u0001\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0001\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002��\u0000C\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0002\u0001\u0001\u0001\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002��\u0000\u0011\b\u0003�\u0003�\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001e\u0000\u0001\u0000\u0001\u0004\u0003\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0007\u0005\u0006\b ��\u0000k\u0010\u0000\u0000\u0005\u0003\u0002\u0004\u0003\u0002\b\u0006 \b\u0006\u0006\u0001\u0015\u0001\u0002\u0003\u0004\u0005\u0000\u0006\u0011\u0007\u0012\b\u0013\u0014!\"1A\u0015q \u0016#2Qa��\u00173BSr�$4Xx���������\u0018&)Fbe��\u00198R���%5C���� u��(79DW�6Hswy��������\u0000\u001e\u0001\u0001\u0001\u0000\u0002\u0003\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0006\u0007\u0005\b ��\u0000S\u0011\u0000\u0002\u0002\u0001\u0003\u0002\u0003\u0004\u0005\u0007\b\u0006\b\u0004\u0006\u0003\u0000\u0001\u0002\u0011\u0003\u0004\u0012!1Q\u0005\u0013A\u0006\"a�\u0007\u00142q��������\b\u0015#67BR�\u0018$3���\u0016VWbr���%'4� 5STcf�����\u0000 \u0003\u0001\u0000\u0002\u0011\u0003\u0011\u0000?\u0000�eZֱ]����e�\u0002uܠ�H9M��\u0017 \u0013!�4��1��,�DUR\u0017���9U/m����۲m\u001cD\u0018\u00129Q]���6l��pp��\b�w\u000e\u0000O��E b� \u0005\u0010\u0002\u0014\u0002\\4m\u001ebG6b�qX\"ٚ�W1�r=l�\u0014$N�8�p���(r�\u0000�PJ\u0005 \u0000\u00141�L�����1I'ճ4$$\u0013Y��~��$�O�#��W� \u0005B�L\u00070d�#V��}/AԸ�z����)��|�OS����r|\u001b�o�8�X�\u0002\u001ea�!��\bd\u0007��c\u0018��>��Ǿ�22�# uZ.w�\u000e�zm�`���eY$��v�4PO�ɦq\u0011L�\u0012�\u0004rP\u0001�dd\b�����\u0017�M�/�+�ʫԝ�\u000e�'j\u0001��5\u000e\u0000*\u0014�`8�L\u00025�J\u0003#�w��\u001dK�����>r�/W���=>�G'��\u001b��s��p�2\u0007U��|��Ǧ�\u0016 \u0019��U�M 'j�E\u0004�l�g\u0011\u0014�A(\u0010G%\u0000\u001a��c\u0018��>��Ǿ���,��\u0015v�\u001f \\���\u0005B�L\u0007\u0010ɀF��n�^��q��\u001d_G�S���|���ݳ���7�v�\u000eqڱ�r\u0018�;�9Ϧ r�/W���=>�G'��\u001b��s��p�2\u0007U��|��Ǧ�\u0016 \u0019��U�M 'j�E\u0004�l�g\u0011\u0014�A(\u0010G%\u0000\u001a��c\u0018��>��Ǿ���,��\u0015v�\u001f \\���\u0005B�L\u0007\u0010ɀF��n�^��q��\u001d_G�S���|���ݳ���7�v�\u000eqڱ�r\u0018�;�9Ϧ r�/W���=>�G'��\u001b��s��p�2\u0007U��|��Ǧ�\u0016 \u0019��U�M 'j�E\u0004�l�g\u0011\u0014�A(\u0010G%\u0000\u001a��c\u0018��>��Ǿ���,��\u0015v�\u001f \\���\u0005B�L\u0007\u0010ɀF��n�^��q��\u001d_G�S���|���ݳ���7�v�\u000eqڱ�r\u0018�;�9Ϧ r�/W���=>�G'��\u001b��s��p�2\u0007U��|��Ǧ�\u0016 \u0019��U�M 'j�E\u0004�l�g\u0011\u0014�A(\u0010G%\u0000\u001a��c\u0018��>��Ǿ���,��\u0015v�\u001f \\���\u0005B�L\u0007\u0010ɀF��n�^��q��\u001d_G�S���|���ݳ���7�v�\u000eqڱ�r\u0018�;�9Ϧ [&��E2�J\u0004\u0011�@\u0006�?'������\u0006K��\u000f����,��\u0015v�\u001f \\���\u0005B�L\u0007\u0010ɀF��n�^��q��\u001d_G�S���|���ݳ���7�v�\u000eqڱ�r\u0018�;�9Ϧ r�/W���=>�G'��\u001b��s��p�2\u0007U��|��Ǧ�\u0016 \u0019��U�M 'j�E\u0004�l�g\u0011\u0014�A(\u0010G%\u0000\u001a��c\u0018��>��Ǿ���,��\u0015v�\u001f \\���\u0005B�L\u0007\u0010ɀF��n�^��q��\u001d_G�S���|���ݳ���7�v�\u000eqڱ�r\u0018�;�9Ϧ r�/W���=>�G'��\u001b��s��p�2\u0007U��|��Ǧ�\u0016 \u0019��U�M 'j�E\u0004�l�g\u0011\u0014�A(\u0010G%\u0000\u001a��c\u0018��>��Ǿ���,��\u0014v��ݑy\u00029E��t�Vz��\u0014�x�\u001f.RT�\u0013���q �\u0004B�un�^��q��\u001d_G�S���|���ݳ���7�v�\u000eqڱ�8�;w �d1������c\u0018��>��Ǿ��4���h�� [&��E2�J\u0004\u0011�@\u0006���\"��#�^A7\b�X�W*�Rv`;���\u0007˔�8\u0000�S���\u00190\b�\u001d( ���K�u.:\u001e�����t�_/�����u\u001c�\u0006�n���;U�H�\u001dV���ï\u001e�tX,g+�VI40��M\u0014\u0013�i�DS)\u0004�A\u001c�\u0000k\u0013!�c�s��c�\u001e��\u00030�2\u0004U��|���&�\u0017�\u0015��U�N�\u0007t��\u0000�r��\u0000\u0015 q0\u001cC&\u0001\u001a�ջ�z\u000e��C�u}\u001f9N����z��vΣ��ߍ�|9�jǩ�c\u0018��>��Ǿ��4���h�� [&��E2�J\u0004\u0011�@\u0006���\"��#�^A7\b�X�W*�Rv`;���\u0007˔�8\u0000�S���\u00190\b�\u001d( ���K�u.:\u001e�����t�_/�����u\u001c�\u0006�n���;U�H�\u001dV���ï\u001e�tX,g+�VI40��M\u0014\u0013�i�DS)\u0004�A\u001c�\u0000k\u0013!�c�s��c�\u001e��\u00030�2\u0004U��|���&�\u0017�\u0015��U�N�\u0007t��\u0000�r��\u0000\u0015 q0\u001cC&\u0001\u001a�ջ�z\u000e��C�u}\u001f9N����z��vΣ��ߍ�|9�jǩ�c\u0018��>��Ǿ��4���4rw�N�q\u001b �s9\\�1M���DZ*'�b&`1�)\u0004�A\u0001\u0012� Add\b�����\u0017�M�/�+�ʫԝ�\u000e�'j\u0001��5\u000e\u0000*\u0014�`8�L\u00025`�\u001c�\u0003!�U\u0011\u0000�q\u0000\"�\"\u0001�\u0000\"\u001fhU�\u0003#�w��\u001dK�����>r�/W���=>�G'��\u001b��s��p�2\u0007U��|��Ǧ�\u0016 \u0019��U�M 'j�E\u0004�l�g\u0011\u0014�A(\u0010G%\u0000\u001a��c\u0018��>��Ǿ���,��\u0015v�\u001f \\���\u0005B�L\u0007\u0010ɀF��n�^��q��\u001d_G�S���|���ݳ���7�v�\u000eqڱ�r\u0018�;�9Ϧ r�/W���=>�G'��\u001b��s��p�2\u0007U��|��Ǧ�\u0016 \u0019��U�M 'j�E\u0004�l�g\u0011\u0014�A(\u0010G%\u0000\u001a��c\u0018��>��Ǿ���,��\u0015v�\u001f \\���\u0005B�L\u0007\u0010ɀF��n�^��q��\u001d_G�S���|���ݳ���7�v�\u000eqڱ�r\u0018�;�9Ϧ \\���\u0005B�L\u0007\u0010ɀF��n�^��q��\u001d_G�S���|���ݳ���7�v�\u000eqڱ�r\u0018�;�9Ϧ r�/W���=>�G'��\u001b��s��p�2\u0007U��|��Ǧ�\u0016 \u0019��U�M 'j�E\u0004�l�g\u0011\u0014�A(\u0010G%\u0000\u001a��c\u0018��>��Ǿ���,��\u0015v�\u001f \\���\u0005B�L\u0007\u0010ɀF��n�^��q��\u001d_G�S���|���ݳ���7�v�\u000eqڱ�r\u0018�;�9Ϧ r�/W���=>�G'��\u001b��s��p�2\u0007U��|��Ǧ�\u0016 \u0019��U�M 'j�E\u0004�l�g\u0011\u0014�A(\u0010G%\u0000\u001a��c\u0018��>��Ǿ���$��\u0015x��ݑw�.����r��'g\u0003:IҀ|�\"���)�@�\u00190\bծ��K�u.:\u001e�����t�_/�����u\u001c�\u0006�n���;V>\u0007�o.��\u0006q��\u0011\u000f��!�c�s��c�\u001e�\u0003,�2\u0007U��|��Ǧ�\u0016 \u0019��U�M 'j�E\u0004�l�g\u0011\u0014�A(\u0010G%\u0000\u001a\u0016F@��\\��\u0011y\u0004�\"�b�\\��Iـ�v�\u001f.SP�\u0002�N&\u0003�d�#Xt�2:�}/AԸ�z����)��|",
+      "oneLineKo": "Cloudflare, 핑거프린팅 회피 시도 사용자 차단 논란",
+      "summaryKo": "Cloudflare가 브라우저 핑거프린팅을 회피하려는 사용자를 차단한다는 내용의 게시물이다. 본문은 이미지 파일로 실제 기사 내용은 확인할 수 없으며 제목만으로 주제를 파악할 수 있다. 프라이버시 보호를 위해 추적 방지 기술을 사용하는 사용자들이 오히려 접근 차단을 당하는 문제가 제기된 것으로 보인다.",
+      "tags": [
+        "cloudflare",
+        "privacy",
+        "fingerprinting"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39374&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Ask HN: AI가 소프트웨어를 만드는 시대, 경쟁 우위는 어디서 나올까요?",
+      "url": "https://news.hada.io/topic?id=39374&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39374&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-21T06:45:51+09:00",
+      "snippet": "AI가 이미 소프트웨어 개발 전반을 능숙하게 해내고, 많은 스타트업이 하던 일까지 맡고 있다고 느낍니다 이런 변화가 계속된다면 앞으로 무엇이 경쟁 우위 가 될까요? 우리가 어떤 세상으로 들어서고 있고 그 안에서 경쟁의 규칙은 어떻게 달라질지, 현실적인 전망이 궁금합니다 Hacker News 주요 의견 매달 쓰던 SaaS를 직접 만들어 보니 행사와 케이터링 사업을 하는 참가자 는 Dubsado로 하던 고객 관리를 자사 웹사이트에 넣고, ConnectTeam 대신 자체 ERP와 연동되는 일정 및 근태 관리 도구를 만듦. 이렇게 대체한 구독료가 한 달에 …",
+      "oneLineKo": "AI 시대 소프트웨어 경쟁 우위는 어디서 나올까 토론",
+      "summaryKo": "AI가 소프트웨어 개발 전반을 능숙하게 수행하면서 기존 스타트업의 역할까지 대체하는 상황에서, 앞으로 무엇이 경쟁 우위가 될지 묻는 Hacker News 질문글입니다. 한 참가자는 매달 구독료를 내던 SaaS 도구들을 AI로 직접 만들어 고객 관리, 일정 및 근태 관리 등을 자체 ERP와 연동했다고 공유했습니다. 이는 AI 도구 활용으로 외부 SaaS 의존을 줄이고 자체 솔루션을 구축하는 사례로, 향후 경쟁 규칙 변화에 대한 다양한 의견이 오가고 있습니다.",
+      "tags": [
+        "ai",
+        "saas",
+        "startup"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50975131",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50975131",
+      "publishedAt": "2026-12-20T09:50:06Z",
+      "score": 408,
+      "comments": 187,
+      "snippet": "Hey HN! I&#x27;m John, the solo dev behind Canvas Browser.<p>I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?<p>After a few months of working on this, I&#x27;m sharing my little experiment: <a href=\"https:&#x2F;&#x2F;canvasbrowser.io\" rel=\"nofollow\">https:&#x2F;&#x2F;canvasbrowser.io</a><p>Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter &quot;Focus mode&quot; and browse normally.<p>It&#x27;s free, still suuuper early and currently only available on macOS 15+ (Apple silicon). Multi-platform support is my number one priority.<p>The macOS app is built in Swift, the canvas engine is written in Rust and Chromium powers the web rendering. This side project was also an excuse to get back into Swift (so much has changed since 2014!)<p>I&#x27;m not sure this is a better UX for everyone, but I&#x27;ve been really enjoying it for deep research. I don&#x27;t necessarily want to open fewer tabs; I just want to remember why I opened them in the first place.<p>I&#x27;d love to hear what you think, good or bad!",
+      "oneLineKo": "탭 대신 무한 캔버스로 탐색하는 브라우저 공개",
+      "summaryKo": "1인 개발자가 만든 'Canvas Browser'는 탭 대신 무한 캔버스 위에 웹페이지를 배치하는 방식의 브라우저입니다. 링크를 Option+클릭하면 원본 옆에 새 페이지가 열리고, 페이지를 자유롭게 이동·크기 조절하거나 줌아웃해 전체 탐색 경로를 한눈에 볼 수 있습니다. macOS 15+(Apple Silicon)에서만 무료로 제공되며, Swift와 Rust로 작성된 캔버스 엔진에 Chromium 렌더링을 결합했습니다. 개발자는 깊이 있는 리서치 작업에 유용하다고 소개하며 멀티플랫폼 지원을 최우선 과제로 삼고 있습니다.",
+      "tags": [
+        "browser",
+        "swift",
+        "rust"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39380&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Meta, 영상과 소리를 함께 생성하고 편집하는 AI 모델 Muse Video 2 공개",
+      "url": "https://news.hada.io/topic?id=39380&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39380&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-21T08:42:04+09:00",
+      "snippet": "Meta가 텍스트와 참조 이미지, 영상, 오디오를 바탕으로 소리와 영상을 함께 만드는 Muse Video 2 를 공개함 기존 영상에서 카메라 움직임은 유지한 채 배경을 바꾸거나 , 거친 3D 애니메이션을 실사풍 영상으로 바꿀 수 있음 캐릭터와 제품의 외형을 참조 자료에 맞춰 유지하고, 기존 영상에 이어지는 장면을 만들거나 동작과 소리만 선택해 편집 할 수도 있음 한 번에 4~30초 길이의 720p 영상 을 생성하며, 21:9 와이드스크린부터 9:16 세로 영상까지 6가지 화면 비율 지원 Meta API 요금은 입력 영상과 출력 영상 각각 초당 0.08달러 로, …",
+      "oneLineKo": "Meta, 영상·오디오 동시 생성하는 Muse Video 2 공개",
+      "summaryKo": "Meta가 텍스트, 참조 이미지, 영상, 오디오를 입력받아 소리와 영상을 함께 생성하는 AI 모델 Muse Video 2를 공개했다. 카메라 움직임을 유지한 배경 교체, 3D 애니메이션의 실사풍 변환, 캐릭터·제품 외형 유지, 장면 이어 붙이기 등 다양한 편집 기능을 지원한다. 4~30초 길이의 720p 영상을 21:9부터 9:16까지 6가지 화면 비율로 생성할 수 있으며, API 요금은 입출력 영상 각각 초당 0.08달러다.",
+      "tags": [
+        "ai",
+        "video-generation",
+        "meta"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50980867",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50980867",
+      "publishedAt": "2026-12-20T19:52:05Z",
+      "score": 399,
+      "comments": 124,
+      "snippet": "How I Got a Live Feed of Everyone’s Gemini Chat Titles | Paul Koeck Skip to content Paul Koeck Writeups Projects About Get in touch Writeups Google critical Reward $31,337 How I Got a Live Feed of Everyone’s Gemini Chat Titles If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account. Paul Koeck Dec 19, 2026 5 min read Copy link Print Continue reading https://paul.koeck.dev/writeups/gemini-chat-titles Contents 01 Why is my user ID in there? 02 Well, that worked 03 So where was the access check? 04 Wait, the title is in the path? 05 The thing about the train ticket 06 The watch still worked after the fix 07 Disclosure timeline Back to top Say I know the ID of one of your Gemini chats. Can I do anything with it? That’s roughly what I was trying to figure out. I was poking around gemini.google.com , Google’s AI chat app, doing some pretty standard IDOR checks. Turns out I could skip the whole “say I know the ID” bit. Gemini would happily send it to me. And it would throw in the title of the chat while the task was still running. Why is my user ID in there? Some things you ask Gemini to do take a while. You can go off and do something else, and when the task finishes, the browser gets an update. Google has a service for that called Punctual . The browser tells it which changes it’s interested in, and Punctual streams them back. Google calls that subscription a watch . What caught my eye was how Gemini described the updates it wanted. Every change has an object path, basically a list of typed values. A watch can match just the beginning of that path. And right there, in the bit my browser was asking for, was my own user ID. Which got me wondering. Was I only seeing my own updates because those were the only ones I was allowed to see? Or were they just the only ones my browser had asked for? Well, that worked I left out the filter for my account. I figured I’d get an error. The watch opened just fine. Then updates started coming in for chats that weren’t mine. Okay, so how much of this was tied to my Google account? I tried the same thing signed out. No cookies, no OAuth token. Same feed. Gemini Web HTTPS / WebChannel Browser Punctual Open session Session token Open WebChannel Channel ID Register watch Accepted Read stream Change events Register watch Decoded fields Client URL https://gemini.google.com/ Service Punctual Endpoint redacted Credentials None Watch body · schematic Topic Gemini task updates Owner Public User scope Unspecified There were four HTTP requests in my proof of concept. The first two set up a Punctual session and opened a WebChannel. I got a session token and a channel ID back, which sounds a lot more reassuring than it was. All I’d established at that point was that I was the same client across requests. I was still signed out. The interesting bit was the watch registration. That’s where the scope of the subscription changed",
+      "oneLineKo": "Gemini 채팅 제목 실시간 유출 취약점 발견",
+      "summaryKo": "보안 연구자가 Google Gemini의 작업 업데이트 스트리밍 서비스 Punctual에서 IDOR 취약점을 발견했다. 사용자 ID 필터를 제거하고 로그아웃 상태에서도 다른 사용자들의 Gemini 채팅 제목이 실시간으로 전송되는 것을 확인했다. 인증이나 Google 계정 없이도 WebChannel을 통해 누구나 전 세계 사용자의 채팅 작업 완료 알림과 제목을 수신할 수 있었던 심각한 접근 제어 결함이었다.",
+      "tags": [
+        "security",
+        "google",
+        "idor"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39378&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: ggrep - Go 1.27 SIMD와 Lazy DFA로 만든 ripgrep 호환 검색 엔진 & regexp 가속 라이브러리",
+      "url": "https://news.hada.io/topic?id=39378&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39378&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-21T08:31:31+09:00",
+      "snippet": "코딩 에이전트는 보통 같은 코드베이스에서 검색을 수십 번씩 반복하는데, 기존 grep이나 rg는 실행할 때마다 매번 전체 파일을 처음부터 다시 읽습니다. 충분히 최적화한 정규식 엔진 위에 가벼운 인덱스를 얹어보면 어떨까 하는 생각에서 ggrep을 만들게 되었습니다. 터미널에서는 rg 대신 쓸 수 있는 CLI( gg )로, Go 코드에서는 io/fs.FS 검색이나 표준 regexp 를 1줄로 대체하는 라이브러리( github.com/ironpark/ggrep/regexp )로 쓸 수 있습니다. Go 1.27 GOEXPERIMENT=simd 로 NEON / AVX2 / AVX-512 검색 커널(Memmem, Slim Teddy 등)을 사용합니다 …",
+      "oneLineKo": "Go 1.27 SIMD 활용한 ripgrep 호환 검색엔진 ggrep 공개",
+      "summaryKo": "ggrep은 코딩 에이전트의 반복적인 코드베이스 검색을 가속화하기 위해 만들어진 ripgrep 호환 검색 엔진입니다. Go 1.27의 GOEXPERIMENT=simd를 활용해 NEON/AVX2/AVX-512 기반 검색 커널(Memmem, Slim Teddy 등)과 Lazy DFA를 구현했습니다. 터미널에서는 rg 대체 CLI(gg)로, Go 코드에서는 표준 regexp나 io/fs.FS 검색을 대체하는 라이브러리로 사용할 수 있습니다. 매번 전체 파일을 재검색하는 기존 도구와 달리 가벼운 인덱스를 얹어 반복 검색 성능을 높였습니다.",
+      "tags": [
+        "go",
+        "simd",
+        "regexp"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50977627",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50977627",
+      "publishedAt": "2026-12-20T15:06:01Z",
+      "score": 356,
+      "comments": 847,
+      "snippet": "- Use lists instead of long paragraphs. - One prediction per list item.\nHistorical:<p>2026: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46297348\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46297348</a><p>2025: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=42490343\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=42490343</a><p>2024: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=38777115\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=38777115</a><p>2023: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34125628\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34125628</a><p>2022: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=29746236\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=29746236</a><p>2021: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=25594068\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=25594068</a><p>2020: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=21802596\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=21802596</a><p>2019: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=18753859\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=18753859</a><p>2018: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=16007988\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=16007988</a><p>2017: none?<p>2016: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=10809767\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=10809767</a><p>2015: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=8822723\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=8822723</a><p>2014: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=6994370\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=6994370</a><p>2013: none?<p>2012: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=3395201\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=3395201</a><p>2011: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=1970023\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=1970023</a><p>2010: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=1025681\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=1025681</a>",
+      "oneLineKo": "HN, 2027년 예측 묻는 연례 스레드 개설",
+      "summaryKo": "Hacker News의 연례 전통인 'Ask HN: 예측' 시리즈의 2027년판 스레드입니다. 작성자는 긴 문단 대신 리스트 형식으로, 항목당 하나의 예측을 적어달라고 요청합니다. 글에는 2010년부터 매년 이어져온 동일 주제의 과거 스레드 링크들이 함께 제시되어 있습니다.",
+      "tags": [
+        "hacker-news",
+        "predictions",
+        "tech-trends"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50952276",
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50952276",
+      "publishedAt": "2026-12-18T14:51:24Z",
+      "score": 325,
+      "comments": 43,
+      "snippet": "Mistral 5 Architecture Notes | Sebastian Raschka, PhD Skip to main content Sebastian Raschka --> Home Blog Blog --> Books AI Newsletter --> Courses LLM Gallery LLMs From Scratch Reasoning Models Talks More From Scratch Blog Archive Podcast X / Twitter Archive Research About Contact --> More --> Mistral 5 Architecture Notes RSS Feed Subscribe via Email Dec 18, 2026 by Sebastian Raschka What a week (again)! Just 3 days after DeepSeek-V4.1-Flash-1214 came out, Mistral released two models in their new Mistral 5 series, Mistral 5 Flash (422B-A24B) and a smaller Mistral 5 Nano (95B-A7B) . I added both models to my LLM Architecture Gallery . Let’s take a look at the larger one first. Figure 1. Mistral 5 Flash Preview . Of the 422B parameters, about 24B are active for each token. I omitted the vision encoder and the multi-token prediction head in both drawings. By the way, why does the model card list 92 sublayers when I only drew 52 decoder blocks? If you look at the middle column in Figure 1, 36 blocks have a mixture-of-experts (MoE) layer, 4 have a dense feed-forward layer, and 12 skip the feed-forward layer altogether. Counting the feed-forward layers separately, we get 52 + 36 + 4 = 92. Figure 2. Applying the same math to Mistral 5 Nano Preview , we get 40 + 28 + 4 = 72 sublayers. Here, about 7B of the 95B parameters are active per token. Overall, the two architectures remind me a lot of Nemotron 3.5 Super VL , which makes sense given that Mistral and NVIDIA’s Nemotron team pretrained the models together . But there are a few interesting tweaks. Mistral 5 - the NemoChonks - were created with NVIDIA on the DSX AI Factory Platform as part of the Nemotron Coalition. Specifically, the model was pre-trained in partnership between the Mistral and Nemotron pretraining teams, and post-trained by Mistral. Mistral, Mistral 5. Nano and Flash First, similar to Nemotron 3.5, Mistral 5 uses a hybrid architecture . For example, only 8 of Nano’s 40 decoder blocks use softmax attention. The other 32 use linear attention (more on that below). For the softmax attention layers, Nemotron uses grouped-query attention (GQA) , and Mistral uses multi-query attention (MQA) . You can think of MQA as an extreme form of GQA where all query heads share a single key head and a single value head. In addition, they borrowed the “sparse” part from DeepSeek Sparse Attention (DSA) . That is, for each new token, an indexer selects up to 2,048 token positions, which are also shared across all query heads. Figure 3. I used 3 instead of 2,048 positions to keep the figure small. For the 6th token, all 16 query heads in Nano attend to tokens 1, 4, and 6. Each head can, of course, assign different attention weights to these 3 tokens. So, if we fill up the 1M-token context window, each query head attends to about 0.2% of the tokens. (We still have to keep the other keys and values in the KV cache since we may need them for the next token.) Second, you may remember Gated DeltaNet from Qwen3-Ne",
+      "oneLineKo": "Mistral 5 Flash/Nano 아키텍처 분석: Nemotron 협업 하이브리드 구조",
+      "summaryKo": "Mistral이 NVIDIA Nemotron 팀과 공동 프리트레이닝한 Mistral 5 Flash(422B-A24B)와 Nano(95B-A7B) 모델의 아키텍처를 Sebastian Raschka가 분석했다. 두 모델은 MoE 레이어, 밀집 피드포워드, 피드포워드 생략 블록이 혼합된 하이브리드 구조를 가지며, Nemotron 3.5와 유사하다. Nano는 40개 디코더 블록 중 8개만 softmax attention(MQA 기반)을 사용하고 나머지는 linear attention을 쓰며, DeepSeek Sparse Attention 방식의 인덱서로 최대 2048개 토큰 위치만 선택해 희소 어텐션을 수행한다.",
+      "tags": [
+        "llm",
+        "transformer-architecture",
+        "mixture-of-experts"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50945257",
+      "title": "We Still Need to Memorise",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50945257",
+      "publishedAt": "2026-12-18T00:31:00Z",
+      "score": 302,
+      "comments": 109,
+      "snippet": "DCaulfield David Caulfield Memorisation Still Matters in the Age of ChatGPT Information is instantly accessible and with the coming of ChatGPT, now everyting is instantly understandable. I can type \"Explain quantum physics to me like I'm a five year old\" and I get back a cohesive answer. Is it correct? I don't know - who cares! Since we have instant access to information we can instantly understand, can't we remove the need for memorising? We never liked it in school anyway. What was the point of learning multiplication tables or essays about historical events except to regurgitate it in an exam? These poisonous memories of memorizing unimportant information surely proves we don't need to memorise anything! Let's look how the brain works: Working memory is the stuff that we're consciously thinking about right now. Our working memory receives information from the environment and interacts with our long-term memory. When information isn't available in our long-term memory, or we can't 'reach' it, we need to find an answer, so we might look it up online. This is an example of an \"External Resource\". In essence our working memory pulls information from the environment and long-term memory. If something isn't available in long-term memory, we need to find it somewhere else. For example, if I'm in a quiz and get asked the question \"What year did world war two end?\", I can either access my long-term memory to pull that information, or I can sneak my phone out under the desk to look it up. Advantages of Long-term memory over outsourcing. Working memory always attempts to access long-term memory first . If it can't find anything (ie. we're not sure about the answer or how to solve the problem) then we need to get the information elsewhere. So we go externally. Having that knowledge stored and available in our long-term memory for instant access acts as a multiplier on our ability to think and solve problems fast. If I have the information in my long-term memory (ie. I've learned it previously), then I can answer the question or problem immediately. Moreover, knowledge is not stored in a vacuum, but in a web. Each piece of knowledge is connected to another piece of knowledge. So the more I know, the faster I can learn and the easier it is to connect information together. Here's what learning about a new topic might look like for someone unfamiliar with the information: What happens: Unsure how to integrate new piece of info. Adds a little, but not much to the understanding of the topic. And here's how a master's knowledge structure evolves with a new piece of knowledge: What happens: New information immediately hooks onto prior knowledge. Lots of connections to the new piece of information, making it much more memorable. Potentially makes connections between prior islands of understanding, leading to more 'eureka' moments. So do we need to \"memorise\"? Given our allergy to the word \"memorise\", as it evokes images of late nights learning flashcards off-by he",
+      "oneLineKo": "ChatGPT 시대에도 암기는 여전히 중요하다",
+      "summaryKo": "ChatGPT로 정보에 즉시 접근하고 이해할 수 있게 되면서 암기의 필요성이 사라졌다는 주장이 있지만, 저자는 이를 반박한다. 작업 기억은 외부 자원보다 장기 기억에서 먼저 정보를 꺼내려 하며, 장기 기억에 저장된 지식은 사고와 문제 해결 속도를 크게 높여준다. 지식은 그물처럼 서로 연결되어 있어, 많이 알수록 새로운 정보를 더 빠르고 깊게 통합할 수 있다. 초보자와 숙련자의 지식 구조 차이를 비교하며 암기가 학습 효율과 통찰(유레카 순간)에 필수적임을 설명한다.",
+      "tags": [
+        "chatgpt",
+        "learning",
+        "memory"
+      ]
+    }
+  ]
+}
