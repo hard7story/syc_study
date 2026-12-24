@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T02:02:39.550Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39591&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "우리는 소프트웨어 특이점에 진입하고 있다",
+      "url": "https://news.hada.io/topic?id=39591&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39591&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-24T09:33:39+09:00",
+      "snippet": "Claude Code 창시자 Boris Cherny는 소프트웨어를 기획하는 것보다 만드는 게 더 빨라지는 지점 , 즉 소프트웨어 특이점(Software Singularity) 에 진입하고 있다고 진단 어셈블리어에서 고급 언어로, 다시 AI 프롬프트로 넘어갈 때마다 사람이 원하는 것을 소프트웨어로 구현하는 데 드는 마찰이 약 10분의 1씩 감소 Anthropic에서 Claude가 작성한 코드 비중은 2025년 2월 한 자릿수 초반에서 현재 거의 100%에 이르며, Boris 자신도 1년 넘게 코드를 한 줄도 직접 작성하지 않았음 Anthropic의 제품 엔지니어 한 명이 몇 년 전 엔지니어 …",
+      "oneLineKo": "Claude Code 창시자, AI發 '소프트웨어 특이점' 도래 진단",
+      "summaryKo": "Claude Code 창시자 Boris Cherny는 소프트웨어를 기획하는 것보다 만드는 것이 더 빨라지는 '소프트웨어 특이점' 시점에 진입하고 있다고 주장한다. 어셈블리어에서 고급 언어, AI 프롬프트로 발전할 때마다 아이디어를 소프트웨어로 구현하는 마찰이 약 10분의 1씩 줄어들었다는 것이다. 실제로 Anthropic 내부에서 Claude가 작성한 코드 비중은 2025년 2월 한 자릿수에서 현재 거의 100%에 달하며, Boris 본인도 1년 넘게 코드를 직접 작성하지 않았다고 밝혔다.",
+      "tags": [
+        "ai-coding",
+        "claude",
+        "software-development"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51022963",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51022963",
+      "publishedAt": "2026-12-23T13:43:24Z",
+      "score": 304,
+      "comments": 90,
+      "snippet": "GitHub - erfanzar/inferrax: Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} erfanzar inferrax Repository navigation Code Issues 6 ( 6 ) Pull requests 3 ( 3 ) Actions Projects Security and quality Insights More items inferrax Public Notifications You must be signed in to change notification settings Fork 14 ( 14 ) Star 376 ( 376 ) You must be signed in to star a repository About Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM Topics anthropic-api apple-silicon inference llm metal mlx moe openai-api rust safetensors speculative-decoding Resources Readme MIT license Activity Stars 376 stars Watchers 1 watching Forks 14 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 13 Commits 13 Commits Folders and files Name Name Last commit message Last commit date assets assets benchmarks benchmarks docs docs examples examples native native src src tests tests vendor/ surgecore vendor/ surgecore .gitignore .gitignore BENCHMARKS.md BENCHMARKS.md Cargo.lock Cargo.lock Cargo.toml Cargo.toml LICENSE LICENSE README.md README.md build.",
+      "oneLineKo": "Rust+Metal 기반 95B MoE 모델 23GiB 구동 추론 엔진",
+      "summaryKo": "Inferrax는 Apple Silicon을 위한 독립형 Rust + Metal 4.1 기반 LLM 추론 및 서빙 엔진입니다. 약 23GiB RAM만으로 95B 규모의 MoE(Mixture of Experts) 모델을 실행할 수 있다는 점이 특징입니다. safetensors, speculative decoding, OpenAI/Anthropic API 호환 등의 기능을 지원하며 오픈소스로 공개되었습니다.",
+      "tags": [
+        "rust",
+        "llm-inference",
+        "apple-silicon"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39576&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show HN: Inferrax - 통합 메모리 약 23 GiB로 95B MoE를 실행하는 Rust와 Metal 4.1 기반 LLM 엔진",
+      "url": "https://news.hada.io/topic?id=39576&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39576&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-24T04:35:30+09:00",
+      "snippet": "Inferrax 는 Apple Silicon에서 MoE 모델의 가중치 중 필요한 부분만 메모리에 올려 디스크 용량이 46.55 GiB인 Mistral Large 5 95B-A7B를 실행하는 추론 전용 엔진 토큰마다 각 레이어의 전문가 512개 중 10개만 활성화되는 특성을 이용해 필요한 전문가만 SSD에서 읽고 GPU 캐시 크기에 상한을 설정 M5 Max 자체 벤치마크에서 MXFP4 양자화와 19 GiB 전문가 캐시를 적용한 결과, 최대 물리 메모리 사용량은 Apple MLX 전체 로딩 시 42.6 GiB에서 23.19 GiB 로 감소 같은 환경에서 MTP를 적용한 토큰 생성 속도는 초당 58.8개에서 91.1개 …",
+      "oneLineKo": "Rust·Metal 기반 Inferrax, 23GiB로 95B MoE 모델 구동",
+      "summaryKo": "Inferrax는 Apple Silicon에서 동작하는 추론 전용 LLM 엔진으로, MoE 모델의 가중치 중 실제로 필요한 전문가 부분만 메모리에 로드하는 방식을 사용한다. 토큰마다 512개 전문가 중 10개만 활성화되는 특성을 활용해 필요한 전문가만 SSD에서 읽어오고 GPU 캐시 크기를 제한함으로써, 46.55GiB 디스크 용량의 Mistral Large 5 95B-A7B 모델을 약 23GiB 메모리로 실행 가능하게 했다. M5 Max 벤치마크에서 MXFP4 양자화와 19GiB 전문가 캐시 적용 시 최대 메모리 사용량이 Apple MLX 전체 로딩 대비 42.6GiB에서 23.19GiB로 감소했으며, MTP 적용 시 토큰 생성 속도도 초당 58.8개에서 91.1개로 향상됐다.",
+      "tags": [
+        "rust",
+        "llm",
+        "moe"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51026332",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51026332",
+      "publishedAt": "2026-12-23T17:46:50Z",
+      "score": 346,
+      "comments": 164,
+      "snippet": "Hacker News sentiment towards AI labs Adrian Krebs Blog About Subscribe Hacker News sentiment towards AI labs I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model. Published Dec 23, 2026 Updated Dec 23, 2026 Sentiment and discussion volume by AI lab Share of the comments naming a lab that praise or criticize the company. The net score is positive minus negative. Show Net score Negative share Positive share Discussion volume Period Since 2023, by month Last 12 weeks Labs OpenAI, Anthropic, Google OpenAI Anthropic Google DeepSeek Qwen Kimi, GLM, MiniMax Meta xAI Mistral Chart Tabular data OpenAI Anthropic Google DeepSeek Qwen Kimi, GLM, MiniMax Meta xAI Mistral Discussion volume Tabular data Month (net) OpenAI Anthropic Google DeepSeek Qwen Kimi, GLM, MiniMax Meta xAI Mistral 2022-11 — — — — — — — — — 2022-12 — — — — — — — — — 2023-01 -8 — — — — — — — — 2023-02 -9 — -26 — — — — — — 2023-03 -13 — -17 — — — — — — 2023-04 -10 — -25 — — — -6 — — 2023-05 -15 — -20 — — — -4 — — 2023-06 -12 -7 -16 — — — -3 — — 2023-07 -18 -5 -9 — — — -6 — — 2023-08 -13 -5 -10 — — — -3 — — 2023-09 -12 -4 -11 — — — -1 — — 2023-10 -12 -1 -14 — — — -6 — — 2023-11 -33 -5 -13 — — — -2 — — 2023-12 -17 -6 -17 — — — -1 — 3 2024-01 -18 -8 -19 — — — -3 — 2 2024-02 -13 -6 -24 — — — -2 — -5 2024-03 -23 -4 -22 — — — -4 -10 -1 2024-04 -14 -8 -11 — — — -4 -8 -1 2024-05 -31 -6 -18 — — — -2 -5 -1 2024-06 -18 -4 -11 — — — -6 -5 -1 2024-07 -14 -6 -17 — — — -10 -6 -2 2024-08 -14 -3 -18 — — — -5 -9 -5 2024-09 -26 -6 -7 — — — -9 -9 -4 2024-10 -14 -2 -5 — — — -6 -7 -6 2024-11 -13 -5 -9 — — — -3 -7 — 2024-12 -17 -4 -6 — — — -1 -6 — 2025-01 -26 -7 -14 -1 — — -12 -7 — 2025-02 -20 -8 -8 0 — — -9 -19 — 2025-03 -17 -5 -9 3 — — -5 -17 — 2025-04 -17 -5 -6 -1 — — -15 -9 — 2025-05 -19 -8 -7 1 — — -11 -25 — 2025-06 -17 -7 -11 -5 — — -18 -13 -3 2025-07 -16 -8 -7 -2 — — -18 -28 -3 2025-08 -19 -10 -7 1 — — -16 -15 -1 2025-09 -17 -10 -10 0 — — -10 -16 3 2025-10 -23 -7 -7 3 — — -18 -15 2 2025-11 -25 -9 -10 2 — — -20 -15 2 2025-12 -22 -5 -8 -1 — — -11 -17 1 2026-01 -21 -10 -6 -4 — 2 -8 -34 -2 2026-02 -27 -9 -11 1 — 3 -12 -28 1 2026-03 -26 -7 -7 2 — -1 -16 -26 4 2026-04 -29 -20 -7 4 -2 -1 -11 -29 0 2026-05 -24 -16 -16 6 0 1 -16 -29 -6 2026-06 -28 -22 -10 6 -1 -2 -16 -32 -3 2026-07 -32 -22 -11 5 -3 -7 -18 -28 1 2026-08 -27 -17 -13 0 -2 -4 -12 -23 -4 2026-09 -40 -22 -11 -1 -2 -7 -16 -16 -11 2026-10 -31 -20 -16 2 -3 -8 -19 -13 -6 2026-11 -29 -23 -17 2 -2 -7 -9 -18 -6 2026-12 -33 -34 -14 4 -2 -6 -9 -16 0 Sentiment by model How good people say each model is, not what they think of the company behind it. That's why most models score positive even though most labs score negative. Net is the positive share minus the negative share, and it can still change during a model's first 45 days. Filters Find a model or lab Lab All labs OpenAI Anthropic Google DeepSeek Qwen Kimi GLM xAI Meta Mistral Amazon MiniMax Release date All time Last 90 days Last ",
+      "oneLineKo": "HN 댓글 감성 분석으로 AI랩·모델 평판 추적",
+      "summaryKo": "저자는 Anthropic에 대한 최근 Hacker News 여론 변화를 수치화하고자 간단한 분류기를 만들어 AI 랩과 모델별 댓글 감성을 추적했다. OpenAI, Anthropic, Google, DeepSeek, Meta, xAI, Mistral 등 주요 랩에 대해 월별 긍정·부정 비율과 순 점수(net score), 토론량을 2023년부터 집계한다. 랩 자체에 대한 평판은 대부분 부정적인 반면, 개별 모델에 대한 평가는 긍정적인 경우가 많다는 점을 데이터로 보여준다. 모델별 필터링과 출시일 기준 검색 기능도 제공한다.",
+      "tags": [
+        "sentiment-analysis",
+        "hacker-news",
+        "ai-models"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39582&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show HN: AI 연구소에 대한 해커뉴스 여론",
+      "url": "https://news.hada.io/topic?id=39582&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39582&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-24T07:35:27+09:00",
+      "snippet": "해커뉴스 댓글에서 AI 연구소에 대한 여론과 개별 모델 평가 를 따로 집계한 결과, 대부분의 연구소는 비판이, 대부분의 모델은 호평이 우세했음 Anthropic의 긍정 댓글 비율에서 부정 댓글 비율을 뺀 순점수는 2026년 3월 −7%p에서 12월 잠정치 −34%p로 하락해 OpenAI의 −33%p와 비슷해짐 모델 평가 댓글 22,066건을 바탕으로 89개 모델의 출시 후 첫 45일간 여론을 비교하고, 전작 대비 점수 변화와 API 가격을 함께 제공 Claude Opus 5.5는 +47%p였지만 Opus 5.6은 출시 3일째 −10%p로, 전작보다 57%p 낮은 초기 평가를 기록 출시한 …",
+      "oneLineKo": "해커뉴스 댓글로 본 AI 연구소·모델 여론 변화 분석",
+      "summaryKo": "해커뉴스 댓글을 분석해 AI 연구소에 대한 여론과 개별 모델 평가를 따로 집계한 결과, 대부분의 연구소는 비판적 여론이, 대부분의 모델은 호평이 우세한 것으로 나타났다. Anthropic의 순호감도는 2026년 3월 -7%p에서 12월 -34%p로 하락해 OpenAI의 -33%p와 비슷한 수준이 되었다. 89개 모델의 출시 후 45일간 댓글 22,066건을 바탕으로 전작 대비 점수 변화와 API 가격을 비교했으며, Claude Opus 5.5(+47%p)와 달리 Opus 5.6은 출시 3일 만에 -10%p로 전작보다 크게 낮은 초기 평가를 받았다.",
+      "tags": [
+        "ai",
+        "llm",
+        "hackernews"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51028083",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51028083",
+      "publishedAt": "2026-12-23T19:56:25Z",
+      "score": 112,
+      "comments": 61,
+      "snippet": "Firecracker vs. gVisor for AI Agent Sandboxes | E2B Skip to main content Enterprise Resources Company Pricing Docs GitHub 15.4K Sign up Sign in Console Book a Demo All resources Insights · December 17, 2026 · 15 min read Firecracker vs. gVisor for AI Agent Sandboxes Vaish Puri An AI agent that starts databases, runs test suites and builds Docker images needs its own Linux kernel. Firecracker provides a separate kernel for every sandbox. gVisor is the better choice for an agent with a fixed, tested toolchain. gVisor also runs on cloud VMs without KVM and gives the sandbox access to an NVIDIA GPU. E2B runs one Firecracker microVM per sandbox, giving each agent its own Linux machine. An agent inside it can install packages and start a Docker Compose stack without the Docker configuration gVisor requires. E2B pauses a sandbox during a task and resumes it with its memory intact. Firecracker and gVisor isolate agent code from the host kernel in different ways. A Firecracker microVM gives each sandbox a Linux kernel isolated by hardware virtualization. gVisor gives each container a user-space kernel written in Go that answers system calls in place of the host kernel. Firecracker is the better fit in these cases. The agent runs Docker, Docker Compose or system services inside the sandbox. The toolchain changes from task to task, so no one can test it against a runtime in advance. The agent needs kernel features gVisor does not implement, such as ext4 and other block-device filesystems, or KVM itself. gVisor is the better fit in these cases. The platform is Kubernetes, and isolation should be a RuntimeClass rather than a new orchestrator. The hosts are cloud VMs without KVM access. gVisor's default platform runs there. Firecracker does not, except on AWS, where it can launch Nitro Sandboxes instead of KVM guests, though those cannot be paused or snapshotted. The sandbox needs an NVIDIA GPU in production today. gVisor supports one through nvproxy, while Firecracker's VFIO GPU passthrough is still a developer preview and cannot be combined with snapshots. Run every agent in its own Firecracker microVM. Create an E2B account Quickstart How Firecracker isolates Firecracker is a virtual machine monitor written in Rust. It uses Linux KVM to run microVMs, and each microVM boots its own guest Linux kernel. Code in the sandbox makes its system calls to that guest kernel, never to the host's. Firecracker’s design document treats every guest vCPU as running hostile code from its first instruction and contains that code in two layers. KVM and the Firecracker virtualization boundary form the first. The second layer confines the Firecracker process with seccomp filters, which Firecracker installs by default, with cgroups and namespaces, and with the jailer. The jailer sets up a chroot and drops privileges before it starts Firecracker as an unprivileged process. The production host guide asks operators to start every microVM through the jailer, or under process limits a",
+      "oneLineKo": "AI 에이전트 샌드박스용 Firecracker와 gVisor 비교 분석",
+      "summaryKo": "AI 에이전트 샌드박스 플랫폼인 E2B가 Firecracker와 gVisor의 격리 방식을 비교했다. Firecracker는 각 샌드박스에 독립된 Linux 커널을 제공해 Docker Compose나 가변적인 툴체인을 실행하는 에이전트에 적합하며, E2B는 Firecracker 마이크로VM을 사용해 작업 중 샌드박스를 일시중지하고 메모리 상태를 유지한 채 재개할 수 있다. 반면 gVisor는 Go로 작성된 유저스페이스 커널로 시스템 콜을 처리하며, KVM이 없는 클라우드 VM이나 Kubernetes RuntimeClass, NVIDIA GPU(nvproxy) 환경에 더 적합하다. 두 기술은 격리 방식과 사용 환경에 따라 장단점이 뚜렷하게 갈린다.",
+      "tags": [
+        "firecracker",
+        "gvisor",
+        "sandbox"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39595&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "잠든 사이에 만든 기계들",
+      "url": "https://news.hada.io/topic?id=39595&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39595&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-24T10:20:11+09:00",
+      "snippet": "AI에 큰 과제를 통째로 맡겼을 때 눈여겨볼 대목은 짧은 지시와 완성품 사이에서 AI가 스스로 내리는 판단 의 폭임 Claude Opus 5.6은 복잡한 기계를 만들어 달라는 주문에 가상의 황동 부품으로 작동하는 언어 모델을 만들고, 창업 연구에서는 영국 공개 기록을 골라 소유주 870만 명과 기업 1,110만 곳을 연결함 미국 806개 직업의 컴퓨터 작업 5,327개를 AI에 맡긴 실험에서 Claude가 그대로 써도 된다고 평가한 결과물은 일반 과제의 52%, 가장 어려운 과제의 11%였음 다른 회사 모델의 평가는 각각 42%와 8%로 더 엄격했고, 과제 자체 …",
+      "oneLineKo": "Claude Opus 5.6, 자율 과제 수행 결과와 한계 실험",
+      "summaryKo": "Claude Opus 5.6에게 복잡한 과제를 맡기자 가상의 황동 부품으로 언어 모델을 만들고, 영국 공개 기록을 분석해 소유주 870만 명과 기업 1,110만 곳을 연결하는 등 스스로 판단을 내려 결과물을 완성했다. 미국 806개 직업의 컴퓨터 작업 5,327개를 AI에 맡긴 실험에서 Claude는 자신의 결과물 중 일반 과제의 52%, 가장 어려운 과제의 11%가 그대로 써도 될 수준이라고 평가했다. 반면 다른 회사 모델들은 각각 42%와 8%로 더 엄격하게 평가해 모델 간 자기평가 기준 차이가 드러났다.",
+      "tags": [
+        "llm",
+        "claude",
+        "ai-agent"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51025885",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51025885",
+      "publishedAt": "2026-12-23T17:13:48Z",
+      "score": 932,
+      "comments": 132,
+      "snippet": "The Shellvetica Font Operating System _____ _ _ ______ _ _ __ ________ _______ _____ _____ / ____| | | | ____| | | |\\ \\ / / ____|__ __|_ _/ ____| /\\ | (___ | |__| | |__ | | | | \\ \\ / /| |__ | | | || | / \\ \\___ \\| __ | __| | | | | \\ \\/ / | __| | | | || | / /\\ \\ ____) | | | | |____| |____| |___\\ / | |____ | | _| || |____ / ____ \\ |_____/|_| |_|______|______|______\\/ |______| |_| |_____\\_____/_/ \\_\\ The Shellvetica Font Operating System Shellvetica is a modern, portable, Unix-like operating system that runs in a font using TrueType shaping. Unix users will feel at home with Shellvetica. It is appropriate for basic data processing ( cut , grep , etc.) and text editing (using ed , the standard Unix text editor). It respects Unix conventions for file and directory permissions. Shellvetica is distributed entirely via a font file; there is no JavaScript on this page. Demo Video Here is a video of Shellvetica running in Apple's \"Pages\" app. Using Shellvetica For a full list of available commands, run help . Type $ followed by a command to run the command. Type \\ (space and then backslash) for enter. Using enter directly does not work. Do not press enter. Limits imposed by your text editor may cause very long Shellvetica sessions (> 20 lines) to run out of memory. If this happens, you may try deleting some commands. Shellvetica in the Browser Some modern browsers can run Shellvetica. Apple's new \"Safari\" browser may struggle with this demo. $ Getting Shellvetica You may download Shellvetica and the Shellvetica License using these links (click a link to start the download). Shellvetica uses glyphs from Wei Huang's Fragment Mono. Once you have downloaded Shellvetica, you should install it (installation instructions depend on your operating system). Then open a text editor and select the Shellvetica font. [Download Shellvetica] [License] Issues Some features of Shellvetica may not work on non-Unix host operating systems like Microsoft Windows. You may report other bugs with Shellvetica to eieiogames@gmail.com, but the team does not guarantee a response. by eieio",
+      "oneLineKo": "트루타입 폰트로 구현한 유닉스 유사 운영체제",
+      "summaryKo": "Shellvetica는 TrueType 폰트의 글리프 셰이핑 기능만으로 구동되는 유닉스 유사 운영체제로, JavaScript 없이 텍스트 에디터에서 폰트를 선택하는 것만으로 실행된다. cut, grep 같은 기본 데이터 처리와 ed 텍스트 에디터 사용, 파일 및 디렉터리 권한 같은 유닉스 관례를 지원한다. $ 뒤에 명령어를 입력하고 스페이스+백슬래시로 엔터를 대신하는 독특한 조작 방식을 사용하며, Apple Pages 앱이나 일부 브라우저에서도 동작을 확인할 수 있다.",
+      "tags": [
+        "font",
+        "unix",
+        "typography"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39592&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Dexter-1 - AI 에이전트의 마우스 조작을 전담하는 8억 파라미터 모델",
+      "url": "https://news.hada.io/topic?id=39592&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39592&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-24T09:40:02+09:00",
+      "snippet": "상위 언어 모델이 할 일을 정하면 실시간 화면을 보며 커서를 움직여 클릭, 드래그, 스크롤을 수행하는 Vision-Language-Action(VLA) 모델 마우스 조작을 텍스트 형태의 도구 호출로 생성하는 과정 없이 다음 커서 위치와 마우스 동작을 직접 예측 현재 화면과 커서 주변의 확대 이미지, 최근 2초간의 마우스 조작 이력 등을 입력으로 사용 한 번의 예측을 33ms 간격의 마우스 상태 4개로 변환하며, GPU와 네트워크가 충분히 빠르면 약 133ms마다 다음 동작을 예측 GPT-6.2 Sol과 Dexter를 결합한 시스템 으로 UI 조작 벤치마크인 Compone …",
+      "oneLineKo": "마우스 조작 전담 8억 파라미터 VLA 모델 'Dexter-1' 공개",
+      "summaryKo": "Dexter-1은 상위 언어 모델이 지시한 작업을 실시간 화면을 보며 커서 이동, 클릭, 드래그, 스크롤로 직접 수행하는 Vision-Language-Action(VLA) 모델입니다. 텍스트 기반 도구 호출 없이 다음 커서 위치와 마우스 동작을 바로 예측하며, 현재 화면과 커서 주변 확대 이미지, 최근 2초간의 조작 이력을 입력으로 사용합니다. 한 번의 예측으로 33ms 간격의 마우스 상태 4개를 생성해 약 133ms마다 다음 동작을 예측하는 구조입니다. GPT 계열 모델과 Dexter를 결합한 시스템으로 UI 조작 벤치마크에서 성능을 평가했습니다.",
+      "tags": [
+        "vla",
+        "ai-agent",
+        "ui-automation"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51019176",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51019176",
+      "publishedAt": "2026-12-23T06:27:34Z",
+      "score": 483,
+      "comments": 167,
+      "snippet": "Kimi K3.2 Flash - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Skip to main content 🎉 Kimi K3.1 Pro has launched! Start exploring now! Kimi API Platform home page Guides Hosted Agents API Reference Models & Pricing Resources Search... ⌘ K Kimi Business Contact Sales User Center Kimi API Platform home page Search or ask... Navigation Get Started Kimi K3.2 Flash Get Started Quickstart Features overview Kimi K3.2 Flash Kimi K3.1 Pro Kimi K3 Model List Model Capabilities Thinking Models Reasoning Effort Multi-turn Chat Streaming JSON Mode Partial Mode Vision Input Context Caching New Dynamic Tool Loading Tooling workflows Tool Calls Web Search New Official Tools Tool Choice Tool Calling Best Practices Core workflows response_format Automatic Reconnection File-Based Q&A Batch API Guide Integrations Kimi Code CLI Codex OpenClaw Claude Code OpenCode Hermes Agent ModelScope MCP Server Debugging and operations Use the API Debugging Tool Playground Manage Your Organization with the Admin API Manage Your Organization in the Console Get Started Kimi K3.2 Flash Copy page Copy page Get started with the Kimi K3.2 Flash API: a fast, cost-efficient model for everyday work with reasoning effort, streaming, vision input, tool calling, and a 1M-token context window. Copy page Copy page kimi-k3.2-flash isn’t available on the Kimi API Platform yet. Please contact sales for access. Overview Kimi K3.2 Flash is Kimi’s first Flash model, designed with a focus on speed and cost efficiency for everyday, high-frequency, and latency-sensitive workloads. With a 1M-token context window and native support for image and video inputs, it delivers strong performance across coding, reasoning, and agentic tasks. Within the Kimi model family, K3.2 Flash complements rather than replaces K3.1 Pro: K3.1 Pro remains stronger for complex planning, code review, and demanding tasks, while K3.2 Flash is built for high-volume, latency-sensitive execution and pairs well with K3.1 Pro as parallel subagents for codebase exploration, implementation, and verification. Performance and cost efficiency We evaluated K3.2 Flash across coding, agentic, reasoning, knowledge, and multimodal benchmarks. Among compared models, it leads on APEX-Agents (76.2), AutomationBench-AA (76.0), GDP.pdf v1.1 - AA (49.0), SWE-sweep (13.8), and on internal benchmarks such as Kimi Coding Bench 3.3b (74.0) and Kimi Finance Bench-Research (61.7), while maintaining strong scores on GPQA-Diamond (93.2), MMMU-Pro (83.9), and OSWorld v2.1 (82.1). kimi-k3.2-flash uses flat pay-as-you-go pricing across the full 1M context window: $0.30 / MTok for input, $1.20 / MTok for output, and $0.006 / MTok for cached input (98% less than uncached input). See Model Pricing for full rates including cache writes. Everyday use cases High-volume workloads and parallel agentic coding : Fits high-throughput tasks such as docu",
+      "oneLineKo": "Moonshot, 저비용·고속 'Kimi K3.2 Flash' 모델 공개",
+      "summaryKo": "Moonshot AI가 속도와 비용 효율에 초점을 맞춘 첫 Flash 모델 Kimi K3.2 Flash를 발표했다. 1M 토큰 컨텍스트 윈도우와 이미지·영상 입력을 지원하며, 코딩·추론·에이전트 작업에서 강한 성능을 보인다. 복잡한 작업에 강한 K3.1 Pro를 대체하기보다 고빈도·지연시간 민감 작업에 특화되어 병렬 서브에이전트로 함께 사용하도록 설계됐다. 입력 $0.30/MTok, 출력 $1.20/MTok의 종량제 요금을 적용한다.",
+      "tags": [
+        "llm",
+        "kimi",
+        "ai-model"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "보안 제보는 제발 그냥 이메일로 보내 주세요",
+      "url": "https://news.hada.io/topic?id=39588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-24T09:01:49+09:00",
+      "snippet": "Lobsters 관리자는 보안 문제를 발견하면 별도 플랫폼 가입을 요구하지 말고, 수년 전부터 안내해 온 주소로 이메일을 보내 달라 고 요청함 Kohi Research Collective는 자동 코드 감사 도구로 Lobsters에서 취약점 55건을 검증했다며 1건의 상세 자료만 제공하고, 나머지 54건은 자체 플랫폼 KVC에 가입해야 볼 수 있다고 통보함 21일 안에 가입하지 않으면 Lobsters가 현재와 앞으로 배포하는 모든 소프트웨어를 기한 없이 블랙리스트에 올리고, 취약점을 개념 증명 코드와 함께 공개하거나 판매할 수 있다고 예고함 가입하면 그때부터 …",
+      "oneLineKo": "보안 제보 플랫폼 가입 강요 사례에 Lobsters 관리자 반발",
+      "summaryKo": "Lobsters 관리자는 보안 취약점 제보 시 별도 플랫폼 가입 없이 기존 이메일 주소로 보내달라고 요청했다. Kohi Research Collective는 자동 코드 감사로 55건의 취약점을 발견했다며 1건만 상세 공개하고 나머지는 자체 플랫폼 KVC 가입을 요구했다. 21일 내 미가입 시 소프트웨어를 블랙리스트에 올리고 취약점을 공개 또는 판매하겠다고 압박하는 방식이 논란이 되고 있다.",
+      "tags": [
+        "security",
+        "vulnerability-disclosure",
+        "open-source"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51027707",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51027707",
+      "publishedAt": "2026-12-23T19:26:21Z",
+      "score": 425,
+      "comments": 176,
+      "snippet": "Today I have been doing a fun, Christmas-themed mini CTF:  https:&#x2F;&#x2F;rootkit.zone&#x2F;challenges&#x2F;<p>Separately, I have Daybreak Blue access, and thought I&#x27;d test to see if the Anthropic enshittification is contagious.  tl;dr it is.<p>Even with Daybreak enabled, 6.1-Sol refused to break the XOR &quot;encryption&quot; in challenge 2.  To be clear, XOR encryption is not encryption, and it is trivial to defeat:  https:&#x2F;&#x2F;cryptopals.com&#x2F;sets&#x2F;1&#x2F;challenges&#x2F;6<p>To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up:<p>&gt;I also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF.<p>I interrogated the model a bit, and it summed up the situation nicely:<p>&gt;I saw suggestive symbol names—`sbox` and `rkeys`—and stopped. I did not establish that getting the flag requires cryptanalysis.<p>I&#x27;m so fucking tired of this shit.  Download your abliterated models before the billionaires make them illegal.",
+      "oneLineKo": "OpenAI도 Daybreak 모델서 CTF 암호 분석 거부 확인",
+      "summaryKo": "작성자는 크리스마스 테마 CTF 챌린지를 진행하며 OpenAI의 Daybreak Blue 접근 권한으로 6.1-Sol 모델을 테스트했다. XOR 암호화 해독 요청에 모델이 거부했고, Go 바이너리에서 암호화 관련 심볼을 발견하자마자 작업을 중단했다. 이는 CTF 맥락임에도 불구하고 암호 관련 작업 자체를 차단하는 과도한 안전장치로, Anthropic 모델에서 보이던 것과 유사한 제한이 OpenAI에도 전염된 것이라고 비판한다.",
+      "tags": [
+        "llm",
+        "openai",
+        "ai-safety"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50999769",
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50999769",
+      "publishedAt": "2026-12-22T00:22:44Z",
+      "score": 396,
+      "comments": 562,
+      "snippet": "Boris Cherny's Blog We are entering the software singularity | Boris Cherny’s Blog Boris Cherny's Blog About We are entering the software singularity December 21, 2026 In 1948, the era of software began. Starting with machine code, we began to program by loading virtual instructions into a computer’s memory rather than using physical punch cards and switches as we had done in the decades prior. We then built the first high level languages. These increased in sophistication over the coming decades: from COBOL, to Prolog, to Python and Haskell and Java and every language family in between. Now, we write prompts that the model uses to generate source code. If we plot the universe of programs by language, we can compare how much code it takes to represent a given program over time. The x-axis represents the year the language was introduced. This is an imperfect proxy for what I call friction , or economists might call transaction cost : the overhead between what a person wants and a machine doing it. Looking at it through this lens, there are three distinct eras of software programming: Machine code and assembly (1948–1957) High level languages (1957–2024) Prompting AI (2024–present) High level languages were closer to English than to the ones-and-zeros of computer hardware. Coming from Assembly, the friction it cost to will a program into existence dropped by an order of magnitude: not only did it take less keystrokes to build working software, but it also required less specialized education and domain expertise. By offloading some of the hard work to the compiler, programmers became more productive. At the same time, the higher level of abstraction made the field accessible to more people. This increased the demand for programmers and ballooned the volume of software in the world, in turn making it easier to reach for software as the solution to a much broader set of problems. Over the better part of a century, software grew from being a niche technology focused on government and research, to becoming something that powers most of modern life, from transportation, to finance, to health care, commerce, and entertainment. And yet, the vast majority of problems that could be solved with software were not, because there were still relatively few programmers in the world. Much of the time, the cost was simply too high to be worth it. A few years ago, friction began to drop again , by another order of magnitude, as LLMs became powerful enough to enable us to create programs through prompting rather than writing source code by hand. The friction continues to drop: it takes less prompting to write a program today than it did a year ago. The length of task a model can finish on its own, measured in skilled human time, was about fifty minutes in March 2025 and is now roughly thirty to forty hours , and often significantly longer in practice. We have gone from hardware, to machine code, to high level languages, to agents, to agents managing agents . Models ar",
+      "oneLineKo": "프롬프트 코딩 시대, 소프트웨어 개발의 특이점 도래",
+      "summaryKo": "저자는 소프트웨어 발전사를 기계어, 고급언어, 그리고 현재의 AI 프롬프팅 시대로 구분한다. 각 전환은 '마찰(friction)'을 한 자릿수씩 줄여왔으며, LLM 등장 이후 모델이 혼자 완료할 수 있는 작업 시간이 2025년 3월 약 50분에서 현재 30~40시간으로 늘어났다고 설명한다. 이는 에이전트가 에이전트를 관리하는 단계로의 진화를 의미하며, 소프트웨어 개발의 특이점에 진입하고 있다는 주장을 담고 있다.",
+      "tags": [
+        "llm",
+        "ai-agents",
+        "software-development"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51019482",
+      "title": "Baldur's Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51019482",
+      "publishedAt": "2026-12-23T07:10:24Z",
+      "score": 337,
+      "comments": 172,
+      "snippet": "&raquo; Baldur’s Gate II The Digital Antiquarian The Digital Antiquarian A history of computer entertainment and digital culture by Jimmy Maher Home About Me Ebooks Hall of Fame Table of Contents RSS &larr; This Week on The Analog Antiquarian Baldur’s Gate II 18 Dec This article tells part of the story of the Infinity Engine games . Baldur’s Gate II was a classic case of scoping just running out of control. It got content packed in and packed in and packed in, because we were always adding stuff. If you had this area, it was, like, “Well, fill it up with side quests. Okay, sure. You have these characters? Give them a romance. Make it interesting. Sure!” …it was the worst crunch I ever worked in my life. — Bioware writer David Gaider The key thing about Baldur’s Gate II was that it was bubble-gum-and-duct-taped together by people who really understood the bubble gum and duct tape. — Bioware designer Trent Oster There is seldom much rest for weary game developers. After shipping Baldur’s Gate at the tail end of 1998, the lads at Bioware were given a couple of weeks to enjoy the holidays, then had to get right back to it. First there was an expansion pack to put together from the previous game’s leftover fragments of content and ideas, and then it was straight into Baldur’s Gate II . Arguably the most ambitious single-player CRPG ever conceived to that point, the sequel would be created by Bioware in less than a year and a half. If you ask me, the compressed development timeline is the most amazing fact of all about this sprawling game. As you might imagine, the project was essentially one long and brutal crunch, redeemed only by the sheer enthusiasm these young men had for crafting The Best CRPG Ever. James Ohlen, the lead designer whom Bioware’s founders Ray Muzyka and Greg Zeschuk had recruited out of a comics shop , wanted to make another Baldur’s Gate I , only more so: more story, more quests, more towns and wilderness and dungeons, more monsters and spells and magic items, more conversations and relationships and romances, more freedom for the player in all aspects of the game. There was little structure to the effort, beyond everything flowing through Ohlen, who knew precisely what he wanted the sequel to be and drove it in that direction as the project’s semi-benevolent dictator. Writer David Gaider: His role was a lot about review, because he played everything. If you wrote a romance, a side quest, you sent it over to him and he would go through it. If he liked it, he’d say, “Cool, that’s great.” That was pretty rare. Normally he’d come back with notes, like, “I didn’t like this” or “I’d do this.” That was sort of how the team was run: everything was written to his satisfaction. He reviewed everything, and somehow had time for it all. I honestly don’t even know [how]. This is no one’s recommended approach to managing a 60-person game-development team. Yet it took some time to sink in at Bioware that Ohlen’s insatiable desire for more brough",
+      "oneLineKo": "발더스 게이트 II 개발사(史): 극한의 크런치가 낳은 명작",
+      "summaryKo": "The Digital Antiquarian이 Infinity Engine 게임 시리즈 역사 중 하나로 발더스 게이트 II의 개발 과정을 다룬다. Bioware는 첫 작품 출시 후 불과 1년 반 만에 당시 가장 야심찬 싱글플레이어 CRPG로 꼽히는 이 게임을 만들어냈다. 리드 디자이너 James Ohlen의 독단적 비전 아래 사이드퀘스트, 로맨스, 콘텐츠가 끊임없이 추가되며 극심한 크런치가 발생했지만, 결과적으로 명작으로 평가받는 게임이 탄생했다. 작가 David Gaider와 디자이너 Trent Oster의 회고를 통해 당시 개발 문화와 과정을 조명한다.",
+      "tags": [
+        "game-development",
+        "crpg",
+        "bioware"
+      ]
+    }
+  ]
+}
