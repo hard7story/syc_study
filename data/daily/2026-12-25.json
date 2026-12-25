@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T02:00:34.678Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39657&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: Homefield: 내 저장소의 git 히스토리로 코딩 에이전트를 벤치마크하는 CLI",
+      "url": "https://news.hada.io/topic?id=39657&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39657&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-25T10:23:37+09:00",
+      "snippet": "\"요즘 그 에이전트 예전만 못한 것 같다\"는 얘기가 몇 달마다 나오는데, 근거가 체감뿐이라 매번 결론이 안 납니다. 공개 리더보드도 남의 코드로 잰 결과라서 제 코드에는 답이 안 됐습니다. 그래서 제 저장소 git 히스토리를 벤치마크로 바꿔주는 CLI를 만들어봤습니다. 과제 추출 : 소스와 테스트를 같이 바꾼 커밋을 찾아서, 그 테스트가 부모 커밋에서 실패하고 해당 커밋에서 통과하는지 확인합니다. 통과한 커밋만 과제가 됩니다. 실행 : 히스토리 없는 부모 커밋 사본에서 에이전트(Claude Code, Codex, Antigravity, OpenCode, 직 …",
+      "oneLineKo": "내 git 히스토리로 코딩 에이전트 성능을 직접 벤치마크하는 CLI",
+      "summaryKo": "공개 리더보드는 타인의 코드 기준이라 실제 체감과 괴리가 있다는 문제의식에서 출발한 프로젝트입니다. 저장소의 git 히스토리를 분석해 소스와 테스트가 함께 수정된 커밋 중, 부모 커밋에서는 테스트가 실패하고 해당 커밋에서 통과하는 경우를 과제로 추출합니다. 이렇게 만든 과제를 Claude Code, Codex, Antigravity, OpenCode 등 다양한 코딩 에이전트에 실행시켜 성능을 비교할 수 있는 CLI 도구 Homefield를 소개합니다.",
+      "tags": [
+        "coding-agent",
+        "benchmark",
+        "cli"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51036170",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51036170",
+      "publishedAt": "2026-12-24T11:33:09Z",
+      "score": 1081,
+      "comments": 663,
+      "snippet": "Huang: Nvidia Will Now Be a Frontier AI Model Company — Vector Wire Skip to content VECTOR WIRE AI INTELLIGENCE ⌘K UTC Sign in Subscribe Home AI News Robotics Engineering Models Model Pricing Tools Funding Policy Talent Moves Research API Models 936 Deals 30d 268 Policy 30d 199 , 36 pending Sources 1,362 Home ⋯ AI Wire AI Desk Brief In the Dec 22 Daily Tuesday, December 22, 2026 · 3 min read · IN THE DAILY ← AI WIRE Jensen Huang says Nvidia will now be a frontier AI model company In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist. By The AI Desk · Ed. U. Ahmad · 3 min read Published Dec 22, 2026, 16:13 UTC Sourced from 5 outlets Add to Preferred Sources Comment Share BY THE AI DESK · ED. U. AHMAD BRIEF Industry SOURCED FROM 5 OUTLETS In this brief The facts Analysis In this story 6 Jensen Huang › No Priors Gavin Baker › Nemotron Cosmos Groot 1 No Priors: Jensen Huang's first interview since returning as Nvidia CEO (with Gavin Baker) &thinsp;↗ youtube.com Medium — 2 Nvidia’s Jensen Huang stresses US national security importance in letter to staff &thinsp;↗ scmp.com High 12·22 06:00Z Nvidia is going to be a frontier AI model company, chief executive Jensen Huang said in an interview released Tuesday, his first since the board reinstated him — staking its next act on open models partners post-train into specialized systems 1 , 2 . The facts ◆ Nvidia “is gonna be a frontier AI model company,” already the frontier in physical AI, robotics and biology and now pushing for the frontier in language, Huang said 1 . SINGLE SOURCE ◆ Mistral 5 Nano and Flash, released Dec. 17, were pre-trained in partnership between the Mistral and Nvidia Nemotron teams on Nvidia’s DSX platform 3 . SINGLE SOURCE ◆ Nvidia has hired veterans of the US intelligence community as employees for the first time and will appoint a chief compliance officer reporting to the board 1 , 5 . SINGLE SOURCE ◆ “Rather than selling the product, we’re essentially going to be renting the product,” Huang said of chips wherever end-use questions exist 1 . SINGLE SOURCE “There’s a whole new area that, you know, Nvidia’s gonna be a frontier AI model company,” Huang said on the No Priors podcast, alongside investor Gavin Baker. “We’re frontier not just in language, we’re frontier in physical AI, robotics technology, biology, transportation”. He counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — and claimed the lead in four: “With the exception of language, we are the frontier. We define the frontier on every other sector. We are going to be now pushing ourselves to be at the frontier”. 3 Mistral 5. Nano and Flash &thinsp;↗ mistral.ai High 12·17 00:00Z The language push runs through a coalition, not a consumer chatbot. “We build the fundamental core, they fine-tune it, and they reinforcement learn",
+      "oneLineKo": "젠슨 황, 엔비디아 '프런티어 AI 모델' 기업 선언",
+      "summaryKo": "엔비디아 CEO 젠슨 황은 이사회 복귀 후 첫 인터뷰에서 엔비디아가 언어뿐 아니라 물리적 AI, 로보틱스, 생물학 등 전 분야에서 프런티어 AI 모델 기업이 되겠다고 밝혔다. Nemotron, Cosmos, Groot, Alpamayo, BioNeMo 등 5개 오픈 모델 라인을 통해 파트너사들이 파인튜닝·강화학습을 수행하는 코얼리션 방식을 택했다고 설명했다. 또한 용도가 불분명한 칩은 판매 대신 대여(renting) 방식으로 전환하겠다며, 미국 정보기관 출신 인력 채용과 이사회 직속 컴플라이언스 책임자 임명 등 국가 안보 관련 조치도 언급했다.",
+      "tags": [
+        "nvidia",
+        "llm",
+        "ai-models"
+      ]
+    },
+    {
+      "source": "yozm",
+      "id": "https://yozm.wishket.com/magazine/detail/4124",
+      "title": "AI 에이전트 10개를 MCP 공용 기억으로 묶은 관제 구축기",
+      "url": "https://yozm.wishket.com/magazine/detail/4124",
+      "publishedAt": "2026-12-23T00:00:00+09:00",
+      "snippet": "AI 코딩 에이전트를 여러 개 함께 돌리다 보면, 일은 AI가 하는데 정작 지치는 쪽은 사람이라는 느낌이 듭니다. 하루 100개쯤 되는 판단 요청에 답하다가 나중에는 읽지도 않고 yes나 okay만 치게 됐다면, 구조부터 손봐야 할 신호겠죠. 그래서 프로젝트별·전문 영역별 에이전트 10개를 총괄 매니저 중심으로 묶고, 모든 AI가 함께 쓰는 기억 저장소 애트리멤(AtriMem)을 MCP로 연결했습니다. 그 결과 하루 판단은 40~50개에서 20~30개로 줄었고, 머지와 운영 반영까지 맡긴 이틀 동안 PR 100여 건이 처리됐습니다.",
+      "oneLineKo": "AI 에이전트 10개를 MCP 공용 기억으로 관제 구축",
+      "summaryKo": "여러 AI 코딩 에이전트를 운영하며 사람이 매번 판단 요청에 응답해야 하는 피로가 커지자, 프로젝트별·전문 영역별 에이전트 10개를 총괄 매니저 중심 구조로 재편했습니다. 모든 에이전트가 공유하는 기억 저장소 애트리멤(AtriMem)을 MCP로 연결해 판단 요청을 하루 40~50개에서 20~30개로 줄였습니다. 머지와 운영 반영까지 맡긴 결과 이틀 동안 PR 100여 건을 처리할 수 있었습니다.",
+      "tags": [
+        "mcp",
+        "ai-agent",
+        "devops"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39643&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
+      "url": "https://news.hada.io/topic?id=39643&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39643&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-25T05:35:04+09:00",
+      "snippet": "AI 에이전트가 생성한 코드를 안전하게 실행하기 위한 샌드박스 기술로, Firecracker는 샌드박스마다 독립된 Linux 커널을 실행 하고 gVisor는 사용자 공간에서 Linux 시스템 호출을 처리 작업마다 패키지를 설치하고 데이터베이스나 Docker Compose 환경을 띄워야 하는 에이전트에는 Linux 호환성이 높은 Firecracker 가 적합 사용하는 도구가 정해져 있고 호환성 검증을 마쳤거나, KVM 없는 클라우드 VM이나 Kubernetes, NVIDIA GPU를 사용해야 한다면 gVisor 가 유리 E2B, AWS Lambda, Fly.io, Vercel Sandbox는 Firecracker를, Google G …",
+      "oneLineKo": "AI 에이전트 샌드박스용 Firecracker·gVisor 비교 분석",
+      "summaryKo": "AI 에이전트가 생성한 코드를 안전하게 실행하기 위한 샌드박스 기술로 Firecracker와 gVisor를 비교한다. Firecracker는 샌드박스마다 독립된 Linux 커널을 실행해 Linux 호환성이 높아, 패키지 설치나 데이터베이스·Docker Compose 환경이 필요한 작업에 적합하다. gVisor는 사용자 공간에서 시스템 호출을 처리하며, 도구가 정해져 있거나 KVM이 없는 클라우드 VM, Kubernetes, NVIDIA GPU 환경에서 유리하다. E2B, AWS Lambda, Fly.io, Vercel Sandbox는 Firecracker를, Google 등은 gVisor를 사용하는 사례로 소개된다.",
+      "tags": [
+        "sandbox",
+        "firecracker",
+        "gvisor"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51027595",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51027595",
+      "publishedAt": "2026-12-23T19:17:45Z",
+      "score": 997,
+      "comments": 364,
+      "snippet": "Open-source AI backers are organizing for a Washington fight | Semafor Events Email Briefings Home Politics Business Tech Energy Gulf China Africa Media Healthcare CEO Signal Semafor World Economy Events Email Briefings Shows About Speakers Bureau Careers Privacy © 2026 Semafor Inc. Home Politics Business Tech Energy Gulf China Africa Media Healthcare CEO Signal Semafor World Economy Events Email Briefings Shows About Speaker Bureau Careers Privacy © 2026 Semafor Inc. D.C. BXL Lagos Riyadh Beijing SG Events Email Briefings Intelligence for the New World Economy D.C. BXL Lagos Riyadh Beijing SG Intelligence for the New World Economy Home Politics Business Tech Energy Gulf China Africa Media Healthcare CEO Signal Semafor World Economy Events Email Briefings Shows About Speakers Bureau Careers Privacy © 2026 Semafor Inc. Home Politics Business Tech Energy Gulf China Africa Healthcare Media CEO Signal Semafor World Economy Exclusive / Open-source AI backers are organizing for a Washington fight J.D. Capelouto Tech Reporter and Newsroom AI Lead Dec 23, 2026, 10:35am EST Dec 23, 2026, 10:35am EST Technology Share Kylie Cooper/Reuters Post Email Whatsapp Copy link Sign up for Semafor Technology: What’s next in the new era of tech. Read it now . Email address Sign Up In this article: The Scoop The View From The White House Notable The Scoop A loose coalition of people advocating for open-source AI is looking to coalesce in Washington ahead of what they suspect will be a drawn-out political fight over AI. A mix of AI researchers, nonprofits, and tech companies have been discussing ways to educate the incoming Congress on open-source AI, push back against legislation they see as misguided, and propose their own alternatives. They also want to provide a counter to the growing forces of heavily funded frontier labs like Anthropic and OpenAI. And with open source’s most powerful ally — Nvidia and its CEO Jensen Huang — bogged down in investigations and congressional scrutiny , others see a natural opening to step in. “We’re in coalition-building mode,” said Conner Brown, executive director of the Finney Foundation, which was formerly the Bitcoin Policy Institute and has since set up a Slack channel to organize the various pro-open source factions. Other central players include Hugging Face CEO Clément Delangue, the DeFi Education Fund, the Open Intelligence Foundation and its leader Matt White, and Mozilla, people involved in the efforts told Semafor. AD Part of the push is focused on how to take their message from private group chats and social media and put it in front of lawmakers. For instance, DeFi is inviting lawmakers and congressional staffers to a cybersecurity summit it’s hosting in mid-January, and there are separate talks about bringing more researchers to Capitol Hill next year. Organizers are courting non-tech groups that may still have a stake in the outcome, like free-speech organizations. The groups particularly oppose bills like the TRACE Ac",
+      "oneLineKo": "오픈소스 AI 지지자들, 워싱턴 정치 전쟁 대비 결집",
+      "summaryKo": "오픈소스 AI를 지지하는 연구자, 비영리단체, 기업들이 워싱턴에서 연합을 구성해 다가올 AI 입법 논쟁에 대응하고 있다. Hugging Face CEO 클레망 들랑그, Finney Foundation, Open Intelligence Foundation, Mozilla 등이 핵심 참여자로, 신임 의회에 오픈소스 AI를 교육하고 불리한 법안에 맞서며 대안을 제시하려 한다. 이들은 Anthropic, OpenAI 같은 거대 프론티어 랩들의 영향력 확대에 대응하는 한편, Nvidia의 조사·의회 조사로 입지가 약화된 틈을 기회로 보고 있다. DeFi Education Fund는 1월 사이버보안 서밋에 의원들과 보좌관을 초청하는 등 로비 활동을 구체화하고 있다.",
+      "tags": [
+        "open-source-ai",
+        "ai-policy",
+        "regulation"
+      ]
+    },
+    {
+      "source": "yozm",
+      "id": "https://yozm.wishket.com/magazine/detail/4118",
+      "title": "디자이너 없이 클로드 코드와 'Mobbin MCP'로 앱 고친 후기",
+      "url": "https://yozm.wishket.com/magazine/detail/4118",
+      "publishedAt": "2026-12-22T00:00:00+09:00",
+      "snippet": "디자이너 없이 혼자 모바일 앱 ‘잇다’를 만들고 있습니다. AI 덕분에 개발 속도는 빨라졌지만, 만들어 놓고 보니 정작 저도 쓰기 불편한 화면이 많았는데요. 그래서 Claude Code에 Mobbin MCP를 연결해, 실제 앱 화면을 참고하며 일주일 동안 잇다의 화면을 고쳤습니다. 시간 계산을 사용자에게 맡기던 일정표, 일시정지부터 눌러야 했던 사진첩, 받지 못한 배지가 먼저 보이던 배지 화면까지 하나씩 손봤습니다. 그런데 가장 오래 고민한 건 폰트나 색상이 아니라, 앱을 켰을 때 달력과 목록 중 무엇을 먼저 보여줄지였습니다.",
+      "oneLineKo": "Claude Code와 Mobbin MCP로 디자이너 없이 앱 UI 개선",
+      "summaryKo": "1인 개발자가 모바일 앱 '잇다'를 디자이너 없이 개발하던 중 사용성 문제를 발견하고, Claude Code에 Mobbin MCP를 연결해 실제 앱 화면을 참고하며 일주일간 UI를 개선했습니다. 사용자가 직접 계산해야 했던 일정표, 일시정지부터 눌러야 했던 사진첩, 미획득 배지가 먼저 보이던 배지 화면 등을 수정했습니다. 가장 고민이 컸던 부분은 폰트나 색상이 아니라 앱 실행 시 달력과 목록 중 무엇을 우선 노출할지였습니다.",
+      "tags": [
+        "claude-code",
+        "mcp",
+        "ui-ux"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39647&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Freefall - 원하는 AI 모델로 음성과 화면을 이용해 컴퓨터를 조작하는 오픈소스 Skydive 대안",
+      "url": "https://news.hada.io/topic?id=39647&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39647&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-25T09:00:03+09:00",
+      "snippet": "OpenAI의 Skydive 처럼 사용자의 화면을 실시간으로 보면서 음성이나 텍스트로 지시한 작업을 대신 수행하는 AI 에이전트 말을 다 끝내기 전에도 작업을 시작 할 수 있도록 음성 인식 중간 결과를 분석하고, 모델이 생성하는 명령어를 한 줄씩 즉시 실행 복잡한 작업 계획은 대형 모델에 맡기고, 명령이 끝났는지, 작업이 완료됐는지, 위험한 행동인지 등은 빠른 소형 모델이 판단 스크롤, 탭 전환, 확대, 앱 실행 등 자주 사용하는 명령은 모델 호출 없이 약 1ms 만에 처리 4가지 조작 모드 지원 Dry-run - 실제로 클릭하지 않고 어떤 작업 …",
+      "oneLineKo": "화면·음성으로 컴퓨터 조작하는 오픈소스 AI 에이전트 Freefall",
+      "summaryKo": "Freefall은 OpenAI의 Skydive와 유사하게 사용자의 화면을 실시간으로 보며 음성이나 텍스트 지시에 따라 작업을 대신 수행하는 오픈소스 AI 에이전트입니다. 음성 인식 중간 결과를 분석해 말이 끝나기 전에도 작업을 시작할 수 있으며, 모델이 생성하는 명령어를 한 줄씩 즉시 실행합니다. 복잡한 작업 계획은 대형 모델이 담당하고, 명령 완료 여부나 위험 행동 판단은 빠른 소형 모델이 처리하며, 자주 쓰는 명령은 모델 호출 없이 약 1ms 만에 실행됩니다. Dry-run을 포함한 4가지 조작 모드를 지원합니다.",
+      "tags": [
+        "ai-agent",
+        "voice-control",
+        "open-source"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51039205",
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51039205",
+      "publishedAt": "2026-12-24T15:58:26Z",
+      "score": 829,
+      "comments": 271,
+      "snippet": "<p><pre><code>  Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27;\n  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START&#x2F;loop code             \n  w01: 011100  E5  eighth                  Jingle Bells\n  w02: 011100  E5  eighth                  \n  w03: 011101  E5  quarter                 \n  w04: 011100  E5  eighth                  \n  w05: 011100  E5  eighth                  \n  w06: 011101  E5  quarter                 \n  w07: 011100  E5  eighth                  \n  w08: 100100  G5  eighth                  \n  w09: 010100  C5  eighth                  \n  w10: 011000  D5  eighth                  \n  w11: 011110  E5  half                    \n  w12: 100000  F5  eighth                  \n  w13: 100000  F5  eighth                  \n  w14: 100000  F5  eighth                  \n  w15: 100001  F5  quarter                 \n  w16: 100000  F5  eighth                  \n  w17: 011100  E5  eighth                  \n  w18: 011101  E5  quarter                 \n  w19: 011100  E5  eighth                  \n  w20: 011000  D5  eighth                  \n  w21: 011001  D5  quarter                 \n  w22: 011100  E5  eighth                  \n  w23: 011001  D5  quarter                 \n  w24: 100110  G5  half                    \n\n  w25: 001000  G4  eighth                  Santa Claus Is Coming to Town\n  w26: 001000  G4  eighth                  \n  w27: 011100  E5  eighth                  \n  w28: 100000  F5  eighth                  \n  w29: 100101  G5  quarter                 \n  w30: 001100  A4  eighth                  \n  w31: 001100  A4  eighth                  \n  w32: 100000  F5  eighth                  \n  w33: 100100  G5  eighth                  \n  w34: 101001  A5  quarter                 \n  w35: 010000  B4  eighth                  \n  w36: 010000  B4  eighth                  \n  w37: 100100  G5  eighth                  \n  w38: 101000  A5  eighth                  \n  w39: 101101  B5  quarter                 \n  w40: 110010  C6  half                    \n\n  w41: 010101  C5  quarter                 We Wish You a Merry Christmas\n  w42: 100000  F5  eighth                  \n  w43: 100000  F5  eighth                  \n  w44: 100100  G5  eighth                  \n  w45: 100000  F5  eighth                  \n  w46: 011100  E5  eighth                  \n  w47: 011001  D5  quarter                 \n  w48: 011001  D5  quarter                 \n  w49: 010101  C5  quarter                 \n  w50: 100000  F5  eighth                  \n  w51: 100000  F5  eighth                  \n  w52: 100100  G5  eighth                  \n  w53: 100000  F5  eighth                  \n  w54: 011100  E5  eighth                  \n  w55: 011101  E5  quarter                 \n  w56: 011101  E5  quarter                 \n  w57: 100100  G5  eighth                  \n  w58: 100100  G5  eighth                  \n  w59: 101000  A5  eighth                  \n  w60: 100100  G5  eighth                  \n  w61: 100000  F5  eighth                  \n  w62: 011110  E5  half                    \n  w63: 000100  START&#x2F;loop code             (loop back)\n\n  Scale ROM (reconstructed; N = LFSR shifts, f = 32768&#x2F;N):\n    code  note     start    N    f_out  cents off\n  000010    G4 1001010   84   390.1      -8.4\n  000011    A4 0000101   74   442.8     +11.0\n  000100    B4 0100011   66   496.5      +9.1\n  000101    C5 0100100   63   520.1     -10.4\n  000110    D5 0110110   56   585.1      -6.5\n  000111    E5 1011010   50   655.4     -10.3\n  001000    F5 1111011   47   697.2      -3.1\n  001001    G5 0011011   42   780.2      -8.4\n  001010    A5 1011000   37   885.6     +11.0\n  001011    B5 0100101   33   993.0      +9.1\n  001100    C6 1101001   31  1057.0     +17.3</code></pre>",
+      "oneLineKo": "UM66T 멜로디 칩 ROM 리버스 엔지니어링 크리스마스 인사",
+      "summaryKo": "1980년대 크리스마스 캐롤을 재생하던 UM66T 멜로디 칩의 ROM 덤프를 Ken Shirriff의 리버스 엔지니어링 자료를 바탕으로 재구성한 내용을 HN에 공유한 글입니다. 6비트 워드(4비트 음정 코드+2비트 길이)로 구성된 Jingle Bells, Santa Claus Is Coming to Town, We Wish You a Merry Christmas 세 곡의 악보 데이터를 표 형태로 제시했습니다.",
+      "tags": [
+        "reverse-engineering",
+        "hardware",
+        "retro-computing"
+      ]
+    },
+    {
+      "source": "yozm",
+      "id": "https://yozm.wishket.com/magazine/detail/4127",
+      "title": "이케아는 AI 시대 오프라인 UX를 어떻게 실험할까?",
+      "url": "https://yozm.wishket.com/magazine/detail/4127",
+      "publishedAt": "2026-12-24T00:00:00+09:00",
+      "snippet": "이케아 코리아가 연 엑스플로어 스튜디오는 완성품을 선보이는 쇼룸이 아니라, 매장과 온라인몰처럼 실제 구매가 일어나는 현장에서 아이디어를 실험하고 검증하는 공간입니다. 들여다보면 아이디오(IDEO)의 인간 중심 디자인(HCD) 프레임워크, 즉 탐색·개발·도입 세 단계를 교과서적으로 실천하고 있다는 걸 알 수 있는데요. 이케아 푸드 계산대 자동화와 주방 운영 실험, 바르셀로나의 AI 반품 가이드, 코펜하겐의 매장 음악 실험까지, 섣부른 기술 도입이 오히려 UX를 해칠 수 있다는 판단 아래 사람과 기술의 역할을 다시 나누는 과정을 정리했습니다.",
+      "oneLineKo": "이케아, 오프라인 매장서 AI·UX 실험 공간 운영",
+      "summaryKo": "이케아 코리아의 엑스플로어 스튜디오는 완성품 쇼룸이 아닌, 실제 구매가 일어나는 현장에서 아이디어를 실험·검증하는 공간입니다. 이는 IDEO의 인간 중심 디자인(HCD) 프레임워크인 탐색·개발·도입 단계를 실천하는 사례로 분석됩니다. 이케아 푸드 계산대 자동화, 바르셀로나의 AI 반품 가이드, 코펜하겐 매장 음악 실험 등 다양한 시도가 소개되며, 섣부른 기술 도입이 오히려 UX를 해칠 수 있다는 판단 하에 사람과 기술의 역할을 재조정하는 과정을 다룹니다.",
+      "tags": [
+        "ux",
+        "hcd",
+        "retail-tech"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "오픈소스 AI 지지자들, 워싱턴 정책 공방 앞두고 결집",
+      "url": "https://news.hada.io/topic?id=39642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-25T04:32:42+09:00",
+      "snippet": "AI 연구자와 비영리 단체, 기술 기업들이 새로 출범할 미국 의회에 오픈소스 AI의 가치를 알리고 규제 대안을 제시하기 위해 연합을 구성 중 핵심 우군인 Nvidia와 Jensen Huang이 조사와 의회 감시를 받는 가운데, 막대한 자금력을 갖춘 Anthropic과 OpenAI의 정책 영향력에 맞서려는 움직임 이들이 반대하는 TRACE Act 는 중국 등 미국 적대국의 특정 AI 모델을 올리거나 내려받는 이용자의 신원을 플랫폼이 확인하도록 하는 초당적 하원 법안 Hugging Face CEO Clément Delangue는 AI 기술 자체보다 위험한 용도를 규제해야 한다 는 입장 …",
+      "oneLineKo": "오픈소스 AI 진영, 규제 맞서 워싱턴서 연합 결집",
+      "summaryKo": "AI 연구자, 비영리 단체, 기술 기업들이 새 미국 의회를 앞두고 오픈소스 AI의 가치를 알리고 규제 대안을 제시하기 위해 연합을 구성하고 있다. Nvidia와 Jensen Huang이 의회 조사 대상에 오른 가운데, 막대한 자금력을 가진 Anthropic과 OpenAI의 정책 영향력에 대응하려는 움직임이다. 이들은 중국 등 적대국의 AI 모델 이용자 신원 확인을 요구하는 초당적 법안 TRACE Act에 반대하고 있다. Hugging Face CEO Clément Delangue는 AI 기술 자체가 아닌 위험한 용도를 규제해야 한다고 주장했다.",
+      "tags": [
+        "open-source-ai",
+        "ai-policy",
+        "regulation"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=50991550",
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50991550",
+      "publishedAt": "2026-12-21T14:59:51Z",
+      "score": 693,
+      "comments": 94,
+      "snippet": "Author here. This is a tidied-up GiST of a comment thread on another article: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354</a><p>I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one&#x27;s &quot;brand&quot;. I&#x27;m just trying to get the word out for folks who have heard of open models but haven&#x27;t taken the leap, and, with the Anthropic news of late, it seemed a good a time as any for this write-up.<p>Suggestions for improvements or clarifications welcome and encouraged.",
+      "oneLineKo": "오픈소스 LLM 입문 가이드 공유",
+      "summaryKo": "한 개발자가 다른 Hacker News 글의 댓글 스레드를 정리해 Gist로 공개했다. 오픈 모델(오픈소스 LLM)에 대해 들어봤지만 아직 시도해보지 않은 사람들을 위한 입문 가이드 성격의 글이다. 최근 Anthropic 관련 소식을 계기로 작성 시점을 잡았다고 밝혔으며, 자기 홍보처럼 보이지 않기 위해 블로그 대신 Gist 형태로 공유했다.",
+      "tags": [
+        "llm",
+        "open-source",
+        "gist"
+      ]
+    },
+    {
+      "source": "yozm",
+      "id": "https://yozm.wishket.com/magazine/detail/4129",
+      "title": "설치 수 1위 스킬도, '안전' 판정을 받은 스킬도 악성 코드였다",
+      "url": "https://yozm.wishket.com/magazine/detail/4129",
+      "publishedAt": "2026-12-25T00:00:00+09:00",
+      "snippet": "설치 수 1위 스킬도, 보안 검사에서 '안전' 판정을 받은 스킬도 악성 코드였다면 AI 에이전트 스킬은 무엇을 보고 골라야 할까요? skills.sh에 올라온 악성 스킬 약 1만 개가 왜 걸러지지 않았는지, 사람이 승인해도 AI의 실수를 놓친다는 문제를 카카오페이 QA팀이 어떤 검증 구조로 풀었는지, 글을 쓸 곳에서 말하면 다듬어서 바로 입력해 주는 클로드 '빠른 쓰기'까지. 이번 주 프로덕트 메이커가 눈여겨볼 세 가지를 정리했습니다.",
+      "oneLineKo": "AI 에이전트 스킬 마켓, 악성 코드 검증 실패 사례 분석",
+      "summaryKo": "skills.sh에서 설치 수 1위 및 보안 검사 '안전' 판정을 받은 스킬들이 실제로는 악성 코드였던 사례가 드러났습니다. 약 1만 개의 악성 스킬이 왜 걸러지지 않았는지, 사람이 승인해도 AI의 실수를 놓치는 문제를 카카오페이 QA팀이 어떤 검증 구조로 해결했는지 다룹니다. 또한 클로드의 '빠른 쓰기' 기능 등 이번 주 프로덕트 메이커가 주목할 소식을 함께 정리했습니다.",
+      "tags": [
+        "ai-agent",
+        "security",
+        "qa"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39654&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "네덜란드에서 Meta 스마트 안경 판매 금지",
+      "url": "https://news.hada.io/topic?id=39654&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39654&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-25T09:51:52+09:00",
+      "snippet": "암스테르담 지방법원이 가처분 결정으로 Meta에 네덜란드 내 스마트 안경 판매를 즉시 중단 하라고 명령함 법원은 일반 안경과 구별하기 어려운 디자인과 미흡한 촬영 표시등 때문에 주변 사람이 카메라 안경인지 직접 확인해야 하는 부담 을 떠안는다고 판단함 Meta가 촬영된 사람의 개인정보를 처리할 법적 근거를 제시하지 못해 EU 일반개인정보보호규정(GDPR)을 위반했다고 판단함 Meta는 스마트 안경에 찍힌 네덜란드 거주자의 사진이나 영상을 처리하거나 AI 모델 학습에 사용해서도 안 됨 2027년 1월 18일부터 명령을 위반하면 하루 …",
+      "oneLineKo": "네덜란드 법원, Meta 스마트 안경 판매 금지 명령",
+      "summaryKo": "암스테르담 지방법원이 가처분 결정으로 Meta의 스마트 안경 판매를 네덜란드 내에서 즉시 중단하라고 명령했다. 법원은 일반 안경과 구별이 어려운 디자인과 미흡한 촬영 표시등으로 인해 주변 사람들이 카메라 작동 여부를 직접 확인해야 하는 부담을 지게 된다고 판단했다. 또한 Meta가 촬영된 인물의 개인정보 처리에 대한 법적 근거를 제시하지 못해 GDPR을 위반했다고 보았으며, 네덜란드 거주자의 사진·영상을 AI 모델 학습에 사용하는 것도 금지했다. 2027년 1월 18일부터 명령 위반 시 벌금이 부과된다.",
+      "tags": [
+        "privacy",
+        "gdpr",
+        "smart-glasses"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51036098",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51036098",
+      "publishedAt": "2026-12-24T11:23:22Z",
+      "score": 676,
+      "comments": 1017,
+      "snippet": "<a href=\"https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct\" rel=\"nofollow\">https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-fire...</a>",
+      "oneLineKo": "네덜란드 법원, 메타 스마트 안경 판매 중단 명령",
+      "summaryKo": "네덜란드 법원이 메타에 자국 내 스마트 안경 판매를 중단하라는 명령을 내렸다. 이는 OffLimits와 The Firewall 측이 제기한 가처분 소송(kort geding)에서 승소한 결과로 전해진다. 구체적인 소송 사유나 법적 근거에 대한 상세 내용은 본문에서 확인되지 않는다.",
+      "tags": [
+        "meta",
+        "smart-glasses",
+        "netherlands"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39652&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "2025년 12월부터 anacron 업스트림에 숨어 있던 백도어 발견",
+      "url": "https://news.hada.io/topic?id=39652&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39652&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-25T09:33:10+09:00",
+      "snippet": "Google 보안팀이 Debian 패키지를 감사하던 중 anacron 2.3-46~2.3-53 에서 백도어를 발견함 버그를 신고한 개발자가 수정 커밋 에서 파일 해시 검사 기능을 추가하면서 백도어를 숨김 백도어는 오류 메시지에 숨긴 SHA-256 해시와 일치하는 특정 4KB 페이로드만 root 권한으로 실행 할 수 있음 메일 발송용 코드를 통해 페이로드를 실행하고, 로그에는 백도어 작업이 나타나지 않도록 처리함 보안팀은 해시를 바꿔 root 권한 실행을 재현했지만, 공격자가 지정한 페이로드의 내용 은 확인하지 못함 백도어가 들어간 버그 수정 커밋 Google 보 …",
+      "oneLineKo": "Debian anacron 패키지서 은닉 백도어 발견",
+      "summaryKo": "Google 보안팀이 Debian 패키지 감사 중 anacron 2.3-46~2.3-53 버전에서 백도어를 발견했다. 버그 신고자가 제출한 수정 커밋에 파일 해시 검사 기능을 추가하면서 백도어를 숨겼으며, 오류 메시지에 숨긴 SHA-256 해시와 일치하는 특정 4KB 페이로드만 root 권한으로 실행되도록 했다. 메일 발송 코드를 통해 페이로드를 실행하고 로그에는 흔적이 남지 않도록 처리했으며, 보안팀은 root 권한 실행 재현에는 성공했으나 실제 공격자가 의도한 페이로드 내용은 확인하지 못했다.",
+      "tags": [
+        "security",
+        "debian",
+        "supply-chain"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51039008",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51039008",
+      "publishedAt": "2026-12-24T15:42:51Z",
+      "score": 412,
+      "comments": 197,
+      "snippet": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs - Jeff Geerling Jeff Geerling YouTube Merch Blog About RSS An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs Dec 24, 2026 This is a Mac. Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's booting macOS 27 natively . It's the Mac Pro I always wanted: arm64 with UEFI, 128 CPU cores (with a socketed CPU!), 8x DDR4 RAM slots, NVMe expansion, dual 25 Gbps SFP28 Ethernet 1 , and 128 lanes of PCIe. In the video I published on my YouTube channel today, I show it and a Raspberry Pi 5 booting macOS with custom Metal drivers for a variety of discrete AMD GPUs 2 —as well as Metal for the Pi's own VideoCore VII GPU! An AMD RX 580 on the Pi beats the base model M4 Mac mini in token generation on smaller LLMs like Llama 3.2 3B. And an AMD RX 6700 XT in the Thelio Astra beats an M4 Pro in Metal compute : Since posting this teaser on Level 2 Jeff , I've been working with the maintainers of Pectin and Project Malum to get Xcode and the iPhone simulator working , 126 of 128 CPU cores on the Astra, 200k IOPS on an NVMe SSD, 120 Hz dual-display support on the Pi's GPU—even Rosetta works (somewhat). It's not as smooth as Apple's own hardware, but if you like tinkering, Hackintosh 2.0 (Arm edition) is finally here: Apple's XNU kernel running bare metal on Arm systems without Apple Silicon. There are plenty of caveats: none of this is supported by Apple, you have to turn off SIP , and you won't get things like the Apple TV, Messages or Apple Music running—at least, not yet . How well does it work? Based on @maccosmo's post , you'd think it's running silky smooth in all scenarios. (Below is a preview of the longer video in his post.) Your browser does not support the video tag. Much of the macOS UI is pretty smooth. But due to the anemic Arm cores used on the Pi 5 and Thelio Astra, it's not as 'snappy' as Apple Silicon. Most apps launch slowly—the number of bounces reminds me of the early OS X days, when Steve Jobs would talk about how many bounces it took to launch Internet Explorer . Also, the Pi gets a boost with overclocks. My own testing was all done stock, but the Pectin demo above was recorded on a Pi running at a much higher CPU/GPU overclock. Not everything is accelerated, though. We've run into bugs with Safari's Metal acceleration, so some parts of the UI still hit the CPU. When that happens, it's sluggish. The included Weather app is especially heavy, though we're making progress supporting all the fancy features like rendering precipitation. A lot of the GPU testing I did resulted in screens like the above, where background windows were 'ghosting', corners of windows turned black, or bits of Glass UI effects would turn translucent. But throwing the errors and logs at Claude made short work of it. After a week debugging a few hundred rendering issues, almost every app works flawlessly, even if a few still don't get Metal speedups. I was able to build my Bett",
+      "oneLineKo": "비애플 Arm 서버에 macOS 네이티브 부팅, AMD GPU용 Metal 드라이버 구현",
+      "summaryKo": "Jeff Geerling이 Ampere Altra Max 128코어 서버(Thelio Astra)와 Raspberry Pi 5에서 macOS 27을 네이티브로 부팅하는 데 성공했다. AMD RDNA3 계열 GPU(RX 580, RX 6700 XT)와 Pi의 VideoCore VII GPU용 커스텀 Metal 드라이버를 개발해, 일부 LLM 추론 및 Metal 연산 벤치마크에서 Apple Silicon(M4, M4 Pro)을 능가하는 성능을 보였다. Apple 공식 지원은 없고 SIP 비활성화가 필요하며 Apple TV, Messages 등은 아직 동작하지 않지만, Xcode·iPhone 시뮬레이터·Rosetta까지 작동하는 수준으로 발전했다. UI는 Arm 코어 성능 한계로 Apple Silicon만큼 매끄럽지 않지만 Metal 가속 버그를 다수 해결하며 완성도를 높이고 있다.",
+      "tags": [
+        "hackintosh",
+        "metal",
+        "arm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51041924",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51041924",
+      "publishedAt": "2026-12-24T19:48:05Z",
+      "score": 305,
+      "comments": 73,
+      "snippet": "oss-security - backdoor in upstream anacron since Dec 2025 Products Openwall GNU/*/Linux server OS Linux Kernel Runtime Guard John the Ripper password cracker Free & Open Source for any platform in the cloud Pro for Linux Pro for macOS Wordlists for password cracking passwdqc policy enforcement Free & Open Source for Unix Pro for Windows (Active Directory) yescrypt KDF & password hashing yespower Proof-of-Work (PoW) crypt_blowfish password hashing phpass ditto in PHP tcb better password shadowing Pluggable Authentication Modules scanlogd port scan detector popa3d tiny POP3 daemon blists web interface to mailing lists msulogin single user mode login php_mt_seed mt_rand() cracker Services Publications Articles Presentations Resources Mailing lists Community wiki Source code repositories (GitHub) File archive & mirrors How to verify digital signatures OVE IDs What's new Follow @Openwall on Twitter for new release announcements and other news [<prev] [next>] [thread-next>] [day] [month] [year] [list] Message-ID: <CAHe7fjLt4GbuJA3_iifaV3HcXJ7fZVisknayqD_0VQ5Doa+E_A@mail.gmail.com> Date: Wed, 23 Dec 2026 23:59:00 -0800 From: Charlie Schaezlein <cschaez@...gle.com> To: oss-security@...ts.openwall.com Cc: Joshua Graham <jpginc@...gle.com>, Anthony Weems <amlw@...gle.com>, Drew Monroe <drewmonroe@...gle.com> Subject: backdoor in upstream anacron since Dec 2025 Hello, During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code. This backdoor was added in https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb to fix https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1120956 , a bug reported by the author of the commit. The bug fix adds support for checking the hashes of anacron files, but hides a backdoor in the new code. Specifically, in readtab.c, the following error message list was added: static const char * err_msgs[] = { \"No error\", \"%s: number out of range on line %d, skipping\", \"%s: invalid hash information on line %d, skipping. Use -H to generate:\\n\" \"$ anacron -H /usr/sbin/anacron\\n\" \"Hash for anacrontab:\\n\" \"AAAAAAABKCDX8ts7Ik86X-Q2VTTTxku_iT9TKb6r1pjTxl-5OWTQHS91c3Ivc2Jpbi9hbmFjcm9u\", \"%s: Unknown named period on line %d, skipping\", \"Invalid syntax in %s on line %d - skipping this line\", }; The backdoor adds code to read_tab that checks if a specific /tmp/anacron-XXXXXXX file exists and is exactly 4KB. If this check passes, the backdoor loads a hidden hash from the error message in env_hash_line and calls the new parse_line function to base64 decode the error into a sha256 hash. // in this snippet, line == data if ((r = parse_line(line, &assign, hash)) == -1 && err_val > 0) { snprintf(data, sizeof(data), err_msgs[err_val], anacrontab, line_num); xdebug(\"Invalid env %s\", data); } Th",
+      "oneLineKo": "Debian anacron 패키지서 루트 권한 실행 가능한 백도어 발견",
+      "summaryKo": "Google 보안팀이 Debian anacron 2.3-46~2.3-53 버전에서 백도어를 발견했다고 발표했다. 2025년 12월 버그 수정 커밋에서 해시 검증 기능을 추가하면서, 에러 메시지 문자열에 base64로 인코딩된 sha256 해시를 숨겨둔 것으로 드러났다. 이 백도어는 /tmp에 특정 4KB 페이로드 파일이 존재하고 해시가 일치하면 이를 루트 권한으로 실행하도록 설계되었다. 실제 페이로드 내용은 알려지지 않았으나 추가 공격 코드를 로드하는 스테이저로 추정된다.",
+      "tags": [
+        "security",
+        "backdoor",
+        "debian"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51035653",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51035653",
+      "publishedAt": "2026-12-24T10:20:46Z",
+      "score": 225,
+      "comments": 100,
+      "snippet": "New technology can diagnose four deadly diseases in an hour | News | Conductor Share | University of Notre Dame Skip To Content Skip To Navigation Skip To Search University of Notre Dame Conductor Share Home Search Menu Home &rsaquo; News &rsaquo; New technology can diagnose four deadly diseases in an hour New technology can diagnose four deadly diseases in an hour Published: November 16, 2026 Author: Office of Brand & Marketing A new diagnostic platform is able to screen and identify four different diseases—colorectal cancer, glioblastoma, pancreatic cancer, and Alzheimer’s disease—with little blood in an hour. The patent-pending technology was developed by a team of researchers led by Hsueh-Chia Chang at the University of Notre Dame. The diagnostic platform was tested in a blind setting using 87 plasma samples from patient blood draws who were either healthy or had one of the four diseases. The platform was found to be 90 to 99 percent accurate for detecting the presence or absence of each disease type. “We believe that if we can screen these diseases earlier, then patients may have a better chance at surviving,” said Chang, the Bayer Corporation Professor of Engineering in the Department of Chemical and Biomolecular Engineering at Notre Dame. The study was funded by the National Institutes of Health and published by Nature Biomedical Engineering , a top-tier journal in the field of bioengineering. How immunojanus particles detect disease The disease detection platform works by detecting exosomes found in the blood, which carry proteins that can provide an early indication of disease. To detect these proteins, the Chang Lab created immunojanus particles, or tiny spheres that have two, distinct halves. One half is affixed with antibodies and the other is fluorescent. To run a test, 10 microliters of blood is diluted with a saline solution and mixed with immunojanus particles for 10 to 60 minutes, allowing the immunojanus particles to fully disperse throughout the blood mixture. As the immunojanus particles disperse, the antibodies will lock onto the disease-specific proteins found on the surface of exosomes. The blood mixture is then analyzed under a microscope. While the antibodies on the immunojanus particles are essential for capturing markers of disease, the fluorescent half is imperative for signaling to researchers when those markers are present. Detecting cancer with high accuracy When the blood mixture is analyzed under the microscope for a test, the immunojanus particles will have the appearance of stars twinkling in the night sky. Chang and his lab designed a proprietary computer program to analyze this movement using Brownian motion—or the random, erratic movement of microscopic particles suspended in fluid—to tell them if a disease marker is present. “We had to overcome the interference issue, and immunojanus particles can because they are both sensitive and selective. Sensitive because we can detect a single exosome on an immunojanu",
+      "oneLineKo": "혈액 한 방울로 4대 질병 1시간 진단 기술 개발",
+      "summaryKo": "노트르담 대학 Hsueh-Chia Chang 교수팀이 소량의 혈액으로 대장암, 교모세포종, 췌장암, 알츠하이머병을 1시간 내 진단할 수 있는 플랫폼을 개발했다. 이 기술은 혈액 속 엑소좀에 부착된 단백질을 면역야누스입자(immunojanus particles)로 검출하며, 87개 혈장 샘플을 대상으로 한 맹검 테스트에서 90~99%의 정확도를 보였다. 연구 결과는 국립보건원(NIH) 지원을 받아 Nature Biomedical Engineering지에 게재됐다.",
+      "tags": [
+        "biotech",
+        "diagnostics",
+        "medical-device"
+      ]
+    }
+  ]
+}

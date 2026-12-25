@@ -1,117 +1,5 @@
 [
   {
-    "id": "https://news.hada.io/topic?id=37749&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "news.hada.io/topic?id=37749",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50611576",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37745&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "news.hada.io/topic?id=37745",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50614249",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "ladybird.org/posts/alpha",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37742&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "news.hada.io/topic?id=37742",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50615308",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "twitter.com/ylecun/status/2124550037912920090",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37736&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "news.hada.io/topic?id=37736",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50609685",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "z.ai/blog/glm-5.4",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37763&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "news.hada.io/topic?id=37763",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50606192",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "spelunkr.tv",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37755&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "news.hada.io/topic?id=37755",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50617499",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "arm.jonpalmisc.com",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50615481",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "blog.kagi.com/kagi-mail-public-beta",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50620349",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "stalw.art/blog/microsoft-exchange-replacement",
-    "date": "2026-11-24"
-  },
-  {
     "id": "https://news.hada.io/topic?id=37807&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-11-25"
   },
@@ -3534,5 +3422,149 @@
   {
     "id": "filfre.net/2026/12/baldurs-gate-ii",
     "date": "2026-12-24"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39657&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "news.hada.io/topic?id=39657",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51036170",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://yozm.wishket.com/magazine/detail/4124",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "yozm.wishket.com/magazine/detail/4124",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39643&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "news.hada.io/topic?id=39643",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51027595",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://yozm.wishket.com/magazine/detail/4118",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "yozm.wishket.com/magazine/detail/4118",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39647&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "news.hada.io/topic?id=39647",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51039205",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "news.ycombinator.com/item?id=51039205",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://yozm.wishket.com/magazine/detail/4127",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "yozm.wishket.com/magazine/detail/4127",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "news.hada.io/topic?id=39642",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50991550",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://yozm.wishket.com/magazine/detail/4129",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "yozm.wishket.com/magazine/detail/4129",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39654&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "news.hada.io/topic?id=39654",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51036098",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39652&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "news.hada.io/topic?id=39652",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51039008",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51041924",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "openwall.com/lists/oss-security/2026/12/24/12",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51035653",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour",
+    "date": "2026-12-25"
   }
 ]
