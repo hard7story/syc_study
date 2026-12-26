@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T01:56:15.278Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39715&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "그럭처럼 생각하는 AI 개발자 - 비공식 LLM 부록",
+      "url": "https://news.hada.io/topic?id=39715&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39715&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-26T10:06:21+09:00",
+      "snippet": "LLM에 코딩을 맡긴다면 답을 몰라서 막힌 일보다 답은 알지만 손이 많이 가는 일 부터 고르는 게 좋음 LLM이 순식간에 70%를 해결해도 그럴듯하게 틀린 코드를 이해하고 고치느라 나머지 30%를 마무리하는 데 처음부터 직접 짤 때보다 더 오래 걸릴 수 있음 LLM이 같은 함수의 변종을 47개나 만들면 버그 하나를 고칠 때마다 그 친척들까지 찾아다녀야 하니 그럭의 숙적 ‘복잡성 악마’만 신이 남 애플리케이션 전체 대신 함수 하나씩 맡기고, LLM이 어떤 가정을 했고 어떤 예외 상황을 고려했는지 되물으며 검토하는 방식이 유용함 코드 …",
+      "oneLineKo": "LLM 코딩 활용 시 함정과 검토 전략 정리",
+      "summaryKo": "LLM에게 코딩을 맡길 때는 답을 몰라 막힌 일보다 손이 많이 가는 일을 고르는 것이 효율적이라고 설명한다. LLM이 빠르게 70%를 해결해도 그럴듯하게 틀린 코드를 고치는 나머지 30% 작업에 더 오랜 시간이 걸릴 수 있다는 점을 지적한다. 같은 함수의 변종을 과도하게 생성하면 버그 수정 시 복잡성이 커지므로, 애플리케이션 전체가 아닌 함수 단위로 맡기고 LLM의 가정과 예외 처리를 되물으며 검토하는 방식이 유용하다고 조언한다.",
+      "tags": [
+        "llm",
+        "ai-coding",
+        "code-review"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51050528",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51050528",
+      "publishedAt": "2026-12-25T15:34:21Z",
+      "score": 257,
+      "comments": 170,
+      "snippet": "Just read through Anthropic’s privacy policy<p><a href=\"https:&#x2F;&#x2F;www.anthropic.com&#x2F;legal&#x2F;privacy\" rel=\"nofollow\">https:&#x2F;&#x2F;www.anthropic.com&#x2F;legal&#x2F;privacy</a><p>Section 10 says about my inputs and outputs:\nTo improve the Services and conduct research (excluding model training)<p>Section 2 says:\n...to train and improve Anthropic AI models, unless you opt out through your account settings.<p>Q: If I opt out, can they still use my traces to build RL environments to solve problems that are &quot;alike&quot; to mine?<p>That would explain these subsidized $20&#x2F;$200 subscriptions.",
+      "oneLineKo": "Anthropic 옵트아웃 데이터의 RL 환경 활용 여부 질문",
+      "summaryKo": "한 HN 사용자가 Anthropic의 개인정보 정책을 분석하며, 모델 훈련을 옵트아웃해도 해당 대화 트레이스가 RL 환경 구축에 활용될 수 있는지 질문했습니다. 정책상 '서비스 개선 및 연구(모델 훈련 제외)' 목적으로는 입력·출력을 사용할 수 있다는 점을 근거로 들었습니다. 작성자는 이러한 데이터 활용이 저렴한 구독 요금제의 숨은 이유일 수 있다고 추측했습니다.",
+      "tags": [
+        "anthropic",
+        "privacy",
+        "llm"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39708&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Cinetic - 코딩 에이전트가 코드로 제품 출시 영상과 모션 그래픽을 제작하는 오픈소스 스킬",
+      "url": "https://news.hada.io/topic?id=39708&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39708&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-26T09:00:04+09:00",
+      "snippet": "Claude Code/Codex에 만들고 싶은 영상을 설명하면 대본 작성부터 애니메이션, 장면 전환, 음악에 맞춘 편집, 최종 영상 검수 까지 진행할 수 있도록 돕는 모션 디자인 스킬 제품 출시 영상, 기능 시연, 업데이트 소개, 개념 설명 영상 등을 제작할 수 있으며, 완성된 영상과 함께 수정 가능한 소스 코드 를 제공 글자의 기준선, 윤곽선, 자간 등을 계산해 타이포그래피 애니메이션을 만들고, 마스크와 8가지 합성 효과를 이용해 장면을 연결 참고 영상을 제공하면 로컬 파일에서 움직임과 타이밍을 분석해 새로운 디자인에 활용할 수 있음 …",
+      "oneLineKo": "코딩 에이전트용 오픈소스 영상 제작 스킬 'Cinetic'",
+      "summaryKo": "Cinetic은 Claude Code나 Codex 같은 코딩 에이전트에 원하는 영상을 설명하면 대본 작성부터 애니메이션, 장면 전환, 음악 편집, 최종 검수까지 자동으로 처리해주는 모션 디자인 스킬입니다. 제품 출시 영상, 기능 시연, 업데이트 소개 등을 제작할 수 있으며 완성된 영상과 함께 수정 가능한 소스 코드를 제공합니다. 타이포그래피 애니메이션을 위해 글자의 기준선, 윤곽선, 자간 등을 계산하고, 마스크와 8가지 합성 효과로 장면을 연결합니다. 참고 영상을 제공하면 움직임과 타이밍을 분석해 새로운 디자인에 활용할 수도 있습니다.",
+      "tags": [
+        "coding-agent",
+        "motion-design",
+        "open-source"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51049398",
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51049398",
+      "publishedAt": "2026-12-25T13:35:44Z",
+      "score": 577,
+      "comments": 188,
+      "snippet": "The Grug Brained Developer The Grug Brained Developer A layman's guide to thinking like the self-aware smol brained Book | Swag Introduction this collection of thoughts on software development gathered by grug brain developer grug brain developer not so smart, but grug brain developer program many long year and learn some things although mostly still confused grug brain developer try collect learns into small, easily digestible and funny page, not only for you, the young grug, but also for him because as grug brain developer get older he forget important things, like what had for breakfast or if put pants on big brained developers are many, and some not expected to like this, make sour face THINK they are big brained developers many, many more, and more even definitely probably maybe not like this, many sour face (such is internet) (note: grug once think big brained but learn hard way) is fine! is free country sort of and end of day not really matter too much, but grug hope you fun reading and maybe learn from many, many mistake grug make over long program life The Eternal Enemy: Complexity apex predator of grug is complexity complexity bad say again: complexity very bad you say now: complexity very , very bad given choice between complexity or one on one against t-rex, grug take t-rex: at least grug see t-rex complexity is spirit demon that enter codebase through well-meaning but ultimately very clubbable non grug-brain developers and project managers who not fear complexity spirit demon or even know about sometime one day code base understandable and grug can get work done, everything good! next day impossible: complexity demon spirit has entered code and very dangerous situation! grug no able see complexity demon, but grug sense presence in code base demon complexity spirit mocking him make change here break unrelated thing there what!?! mock mock mock ha ha so funny grug love programming and not becoming shiney rock speculator like grug senior advise club not work on demon spirit complexity and bad idea actually hit developer who let spirit in with club: sometimes grug himself! sadly, often grug himself so grug say again and say often: complexity very , very bad Saying No best weapon against complexity spirit demon is magic word: \"no\" \"no, grug not build that feature\" \"no, grug not build that abstraction\" \"no, grug not put water on body every day or drink less black think juice you stop repeat ask now\" note, this good engineering advice but bad career advice: \"yes\" is magic word for more shiney rock and put in charge of large tribe of developer sad but true: learn \"yes\" then learn blame other grugs when fail, ideal career advice but grug must to grug be true, and \"no\" is magic grug word. Hard say at first, especially if you nice grug and don't like disappoint people (many such grugs!) but easier over time even though shiney rock pile not as high as might otherwise be is ok: how many shiney rock grug really need anyway? Saying ok sometimes com",
+      "oneLineKo": "복잡함을 경계하는 소박한 개발자 철학, 그럭 브레인 개발자",
+      "summaryKo": "'그럭 브레인 개발자(Grug Brained Developer)'는 소프트웨어 개발에서 복잡성을 최대의 적으로 규정하고, 이를 경계하는 유머러스한 개발 철학을 담은 글이다. 저자는 복잡성을 '스피릿 데몬'에 비유하며, 이를 막는 가장 강력한 무기로 '아니오(no)'라고 말하는 법을 강조한다. 불필요한 기능이나 과도한 추상화를 거절하는 것이 장기적으로 코드베이스를 건강하게 유지하는 핵심이라고 설명한다. 겸손하고 실용적인 태도로 오랜 개발 경험에서 얻은 교훈들을 재치 있게 전달한다.",
+      "tags": [
+        "software-engineering",
+        "complexity",
+        "best-practices"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39712&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Basalt - GPU 메모리보다 큰 LLM을 빠르게 실행하는 Blackwell 전용 추론 엔진",
+      "url": "https://news.hada.io/topic?id=39712&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39712&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-26T09:40:02+09:00",
+      "snippet": "RTX 50 시리즈 등 NVIDIA Blackwell GPU에서 시스템 RAM까지 활용해 VRAM보다 큰 언어 모델을 실행 할 수 있는 오픈소스 추론 엔진 MoE 모델이 토큰마다 일부 전문가(Expert)만 활성화하는 특성을 활용해, GPU 메모리에 들어가지 않는 전문가는 시스템 RAM에 두고 필요할 때 불러옴 RTX 5090 한 장에서 Qwen3.8-Flash-Next(NVFP4)를 실행한 자체 벤치마크 에서 llama.cpp, Infernix, Strata 등 7개 추론 엔진 중 모든 테스트에서 가장 빠른 토큰 생성 속도 를 기록 일반 텍스트 생성 시 초당 180토큰(Infernix 163, llama.cpp 39), 구조화된 출력은 초당 354토큰(Infernix 349, llama.cpp 39) …",
+      "oneLineKo": "Blackwell GPU 전용 오픈소스 LLM 추론 엔진 Basalt 공개",
+      "summaryKo": "Basalt는 NVIDIA Blackwell GPU(RTX 50 시리즈)에서 시스템 RAM까지 활용해 VRAM보다 큰 LLM을 실행할 수 있는 오픈소스 추론 엔진이다. MoE 모델이 토큰마다 일부 전문가만 활성화하는 특성을 이용해, GPU 메모리에 들어가지 않는 전문가는 시스템 RAM에 두고 필요시 불러오는 방식을 사용한다. RTX 5090에서 Qwen3.8-Flash-Next(NVFP4) 모델을 실행한 자체 벤치마크 결과, llama.cpp·Infernix·Strata 등 7개 추론 엔진 중 모든 테스트에서 가장 빠른 토큰 생성 속도를 기록했다. 일반 텍스트 생성 시 초당 180토큰, 구조화된 출력은 초당 354토큰으로 Infernix와 llama.cpp를 크게 앞섰다.",
+      "tags": [
+        "llm",
+        "inference-engine",
+        "gpu"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51050196",
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51050196",
+      "publishedAt": "2026-12-25T14:59:10Z",
+      "score": 523,
+      "comments": 404,
+      "snippet": "Found a backdoor on my NixOS laptop disguised as a \"nix-update\" service? - Help - NixOS Discourse = 40rem)\" rel=\"stylesheet\" data-target=\"discourse-events_desktop\" /> = 40rem)\" rel=\"stylesheet\" data-target=\"poll_desktop\" /> NixOS Discourse Found a backdoor on my NixOS laptop disguised as a \"nix-update\" service? Help yueyinqiu October 27, 2026, 10:24am 1 Hi everyone, It seems that I’ve found a backdoor program on my NixOS laptop: ~/.local/share/nix/nix-update — a 12 MB Go binary ~/.config/systemd/user/nix-update.service ~/.config/systemd/user/nix-update.timer These files are not managed by my home-manager (not symlinks). I had deepseek do the reverse engineering, and it concludes that: It’s a heavily customized build of ligolo-ng (reverse-tunnel / pivoting tool), with: garble obfuscation (buildinfo stripped, module path mangled to github.com/kDNkzoAkg/HnDBPpdeA , hardcoded C2 domain encrypted at rest) uTLS / uQUIC TLS+QUIC fingerprint mimicry (refraction-networking, gaukas/clienthellod) post-quantum crypto (kyber/dilithium/mldsa via cloudflare/circl) gopacket TUN, hashicorp/yamux, coder/websocket, msgpack protocol features: file upload/download, remote exec (os/exec), port-forwarding (“Listener” packets) — i.e. full pivoting + RCE C2: pytorch-models-cdn.com / 139[.]180[.]189[.]72 (Singapore Vultr). That IP has been flagged as C2 in threat intel since at least 2025-01. Installed 2026-10-22 22:04–22:07, in a scripted burst (binary written over ~95s, then timer, service, chmod, daemon-reload). No trace in bash history, no SSH login, no cron, no proxy logs, no auditd (not enabled). So the install was done silently by something already running on the box. There’s also an older odd file ~/.sys1og.conf (content is a UUID) from 2026-07-17 that I haven’t identified yet. So it appears to be a completely legitimate backdoor program… Has anyone seen a similar program, where might it have come from, and how can I protect my devices from it? Thanks in advance! NixSecOps! What if NixOS could actively defend itself? yueyinqiu October 27, 2026, 10:26am 2 By the way, ClamAV failed to identify it: clamscan ~/.local/share/nix Loading: 19s, ETA: 0s [========================>] 3.63M/3.63M sigs Compiling: 3s, ETA: 0s [========================>] 41/41 tasks /home/yueyinqiu/.local/share/nix/trusted-settings.json: OK /home/yueyinqiu/.local/share/nix/nix-update: OK ----------- SCAN SUMMARY ----------- Known viruses: 3628193 Engine version: 1.5.4 Scanned directories: 1 Scanned files: 2 Infected files: 0 Data scanned: 13.12 MiB Data read: 11.73 MiB (ratio 1.12:1) Time: 24.354 sec (0 m 24 s) Start Date: 2026:10:27 17:53:00 End Date: 2026:10:27 17:53:24 NotAShelf October 27, 2026, 10:55am 3 I’d be more concerned about where you got this rather than what. Do you have a lot of 3rd party flake inputs/channels/pins? Maybe NUR? not-jack October 27, 2026, 11:29am 4 Throw it into a VM without internet and see where it tries to connect to! yueyinqiu October 27, 2026, 1:59pm 5 Yes, the ",
+      "oneLineKo": "NixOS 노트북에서 위장형 백도어 발견",
+      "summaryKo": "한 사용자가 자신의 NixOS 노트북에서 'nix-update' 서비스로 위장된 백도어 프로그램을 발견했다. 분석 결과 ligolo-ng 기반의 커스터마이징된 Go 바이너리로, garble 난독화, uTLS/uQUIC 핑거프린트 위장, 포스트퀀텀 암호화 등을 사용해 C2 서버와 통신하며 파일 업로드/다운로드, 원격 실행, 포트 포워딩 등 완전한 피보팅·RCE 기능을 갖추고 있었다. home-manager로 관리되지 않는 파일이며 설치 흔적이 짧은 시간 내 스크립트로 이루어졌으나 침입 경로는 불명확하고 ClamAV도 탐지하지 못했다.",
+      "tags": [
+        "nixos",
+        "malware",
+        "backdoor"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39696&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Ask HN: Anthropic은 모델 학습에 데이터 사용을 거부한 사용자의 Claude 이용 기록도 강화학습 환경 구...",
+      "url": "https://news.hada.io/topic?id=39696&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39696&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-26T04:33:10+09:00",
+      "snippet": "Anthropic 개인정보 처리방침 제10조에 따르면 입력과 출력을 모델 학습을 제외한 서비스 개선과 연구 에 쓸 수 있음 제2조에 따르면 계정 설정에서 거부하지 않는 한 입력과 출력을 Anthropic AI 모델 학습과 개선에 쓸 수 있음 모델 학습에 내 데이터를 쓰지 않도록 설정해도 내가 다룬 문제와 ‘비슷한’ 문제를 풀기 위한 강화학습 환경을 만드는 데 내 이용 기록을 쓸 수 있는지 궁금함 그렇다면 Anthropic이 20달러와 200달러짜리 구독 요금제의 비용을 일부 부담하는 이유도 설명될 듯함",
+      "oneLineKo": "Anthropic 데이터 학습 거부해도 RL 환경 구축엔 쓰일까",
+      "summaryKo": "한 사용자가 Anthropic의 개인정보 처리방침을 근거로, 모델 학습에 데이터 사용을 거부해도 비슷한 문제 해결을 위한 강화학습 환경 구축에 이용 기록이 활용될 수 있는지 의문을 제기했습니다. 방침상 입력과 출력은 모델 학습 외 서비스 개선과 연구에 사용될 수 있으며, 계정 설정에서 거부하지 않는 한 모델 학습에도 사용될 수 있다고 명시되어 있습니다. 작성자는 이것이 Anthropic이 구독 요금제 비용을 일부 부담하는 이유를 설명할 수도 있다고 추측합니다.",
+      "tags": [
+        "anthropic",
+        "privacy",
+        "reinforcement-learning"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51053188",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51053188",
+      "publishedAt": "2026-12-25T19:58:31Z",
+      "score": 207,
+      "comments": 124,
+      "snippet": "X JavaScript is not available. We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center. Help Center Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.",
+      "oneLineKo": "Anthropic 직원, Opus 5.6의 규칙 집착 경향 인정",
+      "summaryKo": "Anthropic 직원이 자사 모델 Opus 5.6이 규칙과 가드레일에 대해 과도하게 신경 쓰는(paranoia) 경향을 보인다는 점을 트위터를 통해 확인했다는 내용의 게시물입니다. 다만 기사 본문은 X(트위터)의 JavaScript 비활성화 안내 페이지만 제공되어 구체적인 발언 내용이나 맥락은 확인할 수 없습니다. 제목에서 유추할 수 있는 범위 내에서 모델의 안전장치 관련 행동 특성이 화제가 되었다는 점만 파악됩니다.",
+      "tags": [
+        "anthropic",
+        "llm",
+        "ai-safety"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39707&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Ask HN: Apple Studio M5 Ultra 256GB RAM 모델을 리스하는 게 최고의 AI 구독일까?",
+      "url": "https://news.hada.io/topic?id=39707&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39707&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-26T08:43:48+09:00",
+      "snippet": "구매가는 10,799달러로, 36개월간 월 224.16달러 씩 리스료를 내고 만기에 구매가와 판매세를 합한 금액에서 이미 낸 리스료를 뺀 차액만 내면 되니 사실상 36개월 무이자 할부로 봄 Mount Thor처럼 에이전트 작업용으로 Apple Silicon 클라우드 인프라를 구축하는 기업이 늘고 칩 부족도 이어진다면 고성능 장비의 중고 가격이 훨씬 더디게 떨어질 가능성이 있음 컨텍스트 길이가 100만 토큰인 Muse Spark Glimmer 모델 4~7개를 동시에 실행 해 여러 에이전트를 돌리고 소형 모델을 직접 미세 조정해 볼 여력도 있음 지금은 최첨단 모델 수 …",
+      "oneLineKo": "M5 Ultra 256GB 리스 vs AI 구독 비교 논의",
+      "summaryKo": "Hacker News에 올라온 질문으로, Apple Studio M5 Ultra 256GB RAM 모델을 36개월 리스로 구매하는 것이 AI 구독보다 나은 선택인지 논의한다. 구매가 10,799달러를 36개월 할부로 내면 사실상 무이자 할부 효과가 있으며, 만기 시 잔여 구매가와 세금에서 기납부 리스료를 뺀 차액만 지불하면 된다. 기업들이 Apple Silicon 기반 AI 인프라를 늘리고 칩 부족이 지속되면 중고 가격 하락이 더딜 수 있다는 전망도 포함된다. 100만 토큰 컨텍스트의 Muse, Spark, Glimmer 모델 여러 개를 동시 실행하거나 소형 모델을 직접 파인튜닝할 수 있는 활용 여력도 언급된다.",
+      "tags": [
+        "apple-silicon",
+        "ai-infra",
+        "local-llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51053147",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51053147",
+      "publishedAt": "2026-12-25T19:53:20Z",
+      "score": 155,
+      "comments": 325,
+      "snippet": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I&#x27;m interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year?<p>As for myself, I&#x27;ve finally read A Tale of Two Cities, by Charles Dickens.<p>The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It&#x27;s the first thriller&#x2F;crime series I&#x27;ve read in a long time and it made me want to read more of this sort of stories.<p>I attempted James Joyce&#x27;s Ulysses for the third time and at this point I&#x27;m ready to accept that it&#x27;s not for me.<p>The last book I&#x27;ve read this year that I&#x27;d recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would.",
+      "oneLineKo": "해커뉴스 이용자들의 2026년 읽은 소설 추천 스레드",
+      "summaryKo": "비기술 주제로, 해커뉴스에서 올해 읽은 소설을 공유하는 질문글입니다. 작성자는 디킨스의 '두 도시 이야기', 돈 윈슬로의 카르텔 3부작, 스탕달의 '적과 흑' 등을 언급하며 제임스 조이스의 '율리시스'는 세 번째 시도에도 포기했다고 밝혔습니다. 고전부터 최근 범죄 스릴러까지 다양한 장르의 소설 추천을 묻는 커뮤니티 토론입니다.",
+      "tags": [
+        "books",
+        "community",
+        "hacker-news"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39703&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Loyal Puli 1.5 - 도구 호출 성능을 높인 6.9GB 로컬 AI",
+      "url": "https://news.hada.io/topic?id=39703&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39703&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-26T07:40:13+09:00",
+      "snippet": "Loyal AI가 매개변수 300억 개를 6.9GB에 담은 개인용 AI 비서 모델 Puli 1.5 를 공개함 Muse Glimmer 1.5 30B를 기반으로 거의 모든 가중치를 세 가지 값 중 하나로 저장하면서 131K 토큰의 컨텍스트를 유지함 모델 크기는 16비트 원본의 8분의 1이며, Loyal AI 자체 평가에서 7개 벤치마크 점수는 원본 대비 평균 90% 같은 크기의 전작보다 7개 평가 모두에서 점수가 올랐으며, 여러 건의 도구 호출을 한 번에 처리하는 평가에서는 64.0점에서 91.0점으로 상승 함 별도 라이선스에 따라 Anthropic과 그 대리인은 Puli 1.5를 쓸 수 없으며 …",
+      "oneLineKo": "300억 파라미터를 6.9GB로 압축한 로컬 AI, 도구 호출 성능 개선",
+      "summaryKo": "Loyal AI가 300억 매개변수 모델을 6.9GB로 양자화한 개인용 AI 비서 Puli 1.5를 공개했다. Muse Glimmer 1.5 30B 기반으로 거의 모든 가중치를 3개 값으로 저장해 16비트 원본 대비 8분의 1 크기이면서도 벤치마크 평균 90% 성능을 유지한다. 특히 여러 도구 호출을 한 번에 처리하는 평가에서 64.0점에서 91.0점으로 크게 향상되었다. 단, 별도 라이선스로 Anthropic 및 그 대리인의 사용은 금지된다.",
+      "tags": [
+        "llm",
+        "quantization",
+        "local-ai"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51047663",
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "url": "https://github.com/1c3d1v3r/C-Portify",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51047663",
+      "publishedAt": "2026-12-25T09:12:35Z",
+      "score": 132,
+      "comments": 25,
+      "snippet": "GitHub - 1c3d1v3r/C-Portify: USB-B to USB-C conversion kit · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} 1c3d1v3r C-Portify Repository navigation Code Pull requests Discussions Actions Projects Security and quality Insights More items C-Portify Public Notifications You must be signed in to change notification settings Fork 12 ( 12 ) Star 218 ( 218 ) You must be signed in to star a repository About USB-B to USB-C conversion kit Resources Readme Activity Stars 218 stars Watchers 2 watching Forks 12 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 31 Commits 31 Commits Folders and files Name Name Last commit message Last commit date files files images images README.md README.md View all files Repository files navigation README More items C-Portify C-Portify is a USB-B to USB-C conversion kit. It can replace a through hole USB-B connector. Order from PCBway or download the gerber files and order from your preferred PCB fab. Links to PCBway: main PCB & face plate PCB . Notice the main PCB is standard 1.6mm thick but the face plate is 1.2 mm thick. Assembly Solder the connector J1 and resistors R1 & R2 into place. Add good amount of solder to the face plate top solder pad. Support the face plate again",
+      "oneLineKo": "USB-B를 USB-C로 바꾸는 오픈소스 변환 키트",
+      "summaryKo": "C-Portify는 기존 through-hole USB-B 커넥터를 USB-C로 교체할 수 있는 오픈소스 변환 키트입니다. 메인 PCB와 페이스플레이트로 구성되며, PCBway에서 주문하거나 거버 파일을 받아 원하는 PCB 제작업체에 맡길 수 있습니다. 조립 과정은 커넥터와 저항(R1, R2) 납땜, 페이스플레이트 접합 등으로 이루어집니다.",
+      "tags": [
+        "usb-c",
+        "hardware",
+        "pcb"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51049698",
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51049698",
+      "publishedAt": "2026-12-25T14:05:26Z",
+      "score": 130,
+      "comments": 50,
+      "snippet": "Release 2026.52.0 (alpha) · LadybirdBrowser/ladybird · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} LadybirdBrowser ladybird Repository navigation Code Issues 871 ( 871 ) Pull requests 53 ( 53 ) Only collaborators can create PRs Actions Security and quality 43 ( 43 ) Insights More items Releases 2026.52.0 2026.52.0 (alpha) Latest Latest Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No results found View all tags gmta released this 22 Dec 18:59 2026.52.0 This tag was signed with the committer’s verified signature . gmta Jelle Raaijmakers SSH Key Fingerprint: zpYdZ2zDMZ20b3Qa8ATGtotdPTgVc0dc6mAy7eruWxE Verified Learn about vigilant mode . 839165a Ladybird 2026.52.0 brings extension sidebars, sign-in prompts for password-protected sites, and suggestions while you type in form fields. Ladybird updates itself on macOS and through the package manager on Linux, or you can download it from https://ladybird.org/download/ . Extensions #18670 : Extensions can show a sidebar next to the page. You can resize it, and it stays open when you switch tabs. #18949 : You can allow an extension to run in private windows. This is off by default for",
+      "oneLineKo": "Ladybird 2026.52.0, 비밀번호 관리자 개선 등 반영",
+      "summaryKo": "오픈소스 브라우저 Ladybird의 2026.52.0 알파 버전이 공개되었다. 이번 업데이트에는 익스텐션 사이드바 기능, 비밀번호 보호 사이트 로그인 프롬프트, 폼 입력 필드 자동완성 제안 등이 포함됐다. 익스텐션이 리사이즈 가능한 사이드바를 탭 전환 시에도 유지하며 표시할 수 있고, 프라이빗 창에서 익스텐션 실행을 허용하는 옵션도 추가됐다(기본값은 꺼짐). macOS에서는 자동 업데이트, Linux에서는 패키지 매니저를 통한 업데이트를 지원한다.",
+      "tags": [
+        "browser",
+        "ladybird",
+        "open-source"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51052301",
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51052301",
+      "publishedAt": "2026-12-25T18:26:27Z",
+      "score": 127,
+      "comments": 63,
+      "snippet": "Challenging projects every programmer should try - Austin Z. Henley Austin Z. Henley I build tools for people austin.henley@microsoft.com @austinzhenley github/AZHenley Home | Publications | Teaching | Blog Challenging projects every programmer should try 12/11/2019 This post spurred a lot of discussion on Hacker News , Reddit , and again on Hacker News . I collected some of the suggested projects and put them in a list at the end of this post. Check out the sequel to this post: More challenging projects every programmer should try . Check out the second sequel too: Challenging algorithms and data structures every programmer should try . I talk to a lot of students and professional developers that often want to start a side project, but aren't sure what to build. Below is a handful of software projects that taught me a lot. In fact, they're great because you could build them multiple times and learn new things each time. So whenever I don't know what to build or I want to learn a new programming language or framework, I start with one of these: Text editor 2D game - Space Invaders Compiler - Tiny BASIC Mini operating system Spreadsheet ( hard! ) Video game console emulator ( hard! ) Text Editor We use text editors every day, but do you know how they really work? Ignoring all of the fancy features that your favorite editor has, how would you implement a textbox that supports a movable text cursor and selecting, inserting, and deleting text? No, you can't use the builtin textbox component from your favorite GUI framework! The biggest challenge is figuring out how to store the text document in memory. My first thought was to use an array, but that has horrible performance if the user inserts text anywhere other than the end of the document. Luckily, there are some nice data structures to learn to solve this. Another hurdle was learning how a text cursor behaves in popular editors. For example, if I press the up arrow key with the cursor in the middle of the document, where will the cursor move? Same column? Not if that line is shorter. Keep pressing up. The cursor will snap back to the original column once a line is long enough. It turns out that the cursor has a memory for the column and tries to get back to it. It is these details that I never noticed until I tried to implement it. After implementing the basic editor, I challenge you to implement two more features: undo/redo and word wrapping. Implementing undo/redo in an efficient way was mind blowing to me! I first tried keeping an array of previous states, then tried the Memento pattern, before finally settling on the Command pattern. Word wrapping forces you to separate the visual aspects of a text line from the memory aspects. Things to learn: Data structures for storing the text: array, rope , gap buffer , piece table . Behavior and implementation of the text cursor. Design patterns for undo/redo: memento , command . Abstractions to separate the visual and memory aspects of the text. Further",
+      "oneLineKo": "프로그래머가 도전해볼 만한 학습 프로젝트 목록 소개",
+      "summaryKo": "저자가 추천하는 '도전적인 프로젝트' 목록으로 텍스트 에디터, 2D 게임(Space Invaders), 컴파일러(Tiny BASIC), 미니 운영체제, 스프레드시트, 비디오 게임 콘솔 에뮬레이터 등이 포함된다. 각 프로젝트는 여러 번 만들어도 매번 새로운 것을 배울 수 있다는 점에서 추천된다. 특히 텍스트 에디터 구현 시 텍스트 저장 자료구조(배열, rope, gap buffer, piece table)와 커서 동작, undo/redo 패턴(memento, command) 등 세부 설계 고민을 상세히 다룬다. 이 글은 HN과 Reddit에서 큰 반향을 얻어 후속편들도 작성되었다.",
+      "tags": [
+        "programming",
+        "data-structures",
+        "side-project"
+      ]
+    }
+  ]
+}
