@@ -1,117 +1,5 @@
 [
   {
-    "id": "https://news.hada.io/topic?id=37932&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "news.hada.io/topic?id=37932",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50660180",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "janlukas.blog/posts/ai-self-hosting",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37928&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "news.hada.io/topic?id=37928",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50653477",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "techstackups.com/articles/google-workspace-ai-agents-mcp",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37930&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "news.hada.io/topic?id=37930",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50655868",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "themouseless.dev/vim",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37919&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "news.hada.io/topic?id=37919",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50655664",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "news.ycombinator.com/item?id=50655664",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37915&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "news.hada.io/topic?id=37915",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50653667",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "github.com/intel/intel-one-mono",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37927&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "news.hada.io/topic?id=37927",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50654289",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50657265",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "devnull.land/amd-specific-llama-cpp",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50657530",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "github.com/antonpictures/youtube-punisher",
-    "date": "2026-11-27"
-  },
-  {
     "id": "https://news.hada.io/topic?id=37978&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-11-28"
   },
@@ -3566,5 +3454,117 @@
   {
     "id": "aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
     "date": "2026-12-27"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "news.hada.io/topic?id=39819",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51073598",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39825&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "news.hada.io/topic?id=39825",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51077249",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "news.hada.io/topic?id=39832",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51074546",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "news.hada.io/topic?id=39829",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51065904",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "media.mit.edu/projects/non-overlapping-floral-patterns/overview",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39828&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "news.hada.io/topic?id=39828",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51072633",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "eprint.iacr.org/2026/3595",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39823&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "news.hada.io/topic?id=39823",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51075712",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "chunkofcoal.com/posts/gpu-json",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51072336",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "asahilinux.org/2026/12/progress-report-7-4",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51035710",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "sylvestre.dev/blog/human-mouse-movement",
+    "date": "2026-12-28"
   }
 ]

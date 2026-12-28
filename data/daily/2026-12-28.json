@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T01:48:33.167Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "코딩 에이전트의 파일 작업엔 Bash 하나면 충분하다",
+      "url": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-28T06:53:30+09:00",
+      "snippet": "코딩 에이전트에서 read , write , edit 를 제거하고 Bash만으로 파일을 다루게 해도 GPT와 Claude 모델 4개가 동일한 과제 120회를 모두 통과함 전용 도구를 함께 제공했을 때와 성공률은 같았으며, Bash만 사용하면 모델별 평균 입력 토큰이 20~38% 감소 네 가지 도구를 모두 제공한 120회 실험에서 파일을 읽는 read 도구는 단 한 번도 호출되지 않음 실제 ytimesy 에이전트 구성에서 GPT-6.3 Astra는 Bash만 사용하자 입력 토큰 59%, 소요 시간 53%, 비용 46% 감소 개발자 본인의 Claude Code 사용 기록에서도 Opus 5.6은 코드 수정에 e …",
+      "oneLineKo": "코딩 에이전트 파일 작업, Bash 단일 도구로 충분",
+      "summaryKo": "코딩 에이전트에서 read, write, edit 도구를 제거하고 Bash만으로 파일을 다루게 해도 GPT와 Claude 등 4개 모델이 120회 과제를 모두 통과했다. 전용 도구를 함께 제공한 경우와 성공률은 동일했지만, Bash만 사용할 때 모델별 평균 입력 토큰이 20~38% 감소했다. 실제 에이전트 구성 테스트에서는 입력 토큰 59%, 소요 시간 53%, 비용 46% 감소 효과가 나타났으며, 네 가지 도구를 모두 제공한 실험에서도 read 도구는 한 번도 호출되지 않았다.",
+      "tags": [
+        "coding-agent",
+        "llm",
+        "bash"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51073598",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51073598",
+      "publishedAt": "2026-12-27T13:29:24Z",
+      "score": 355,
+      "comments": 281,
+      "snippet": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023 | Epoch AI Latest Our work Featured Trends in AI Data on AI Capabilities & benchmarking Publications Papers & reports Data Insights Newsletter Podcast All publications Data explorers AI capabilities AI models AI data centers AI chip sales AI companies Polling on AI usage All data explorers Our benchmarks Epoch Capabilities Index MirrorCode FrontierMath: Open Problems Epoch Automation Reports Earthborne Rangers Topics AI progress Scaling Software progress Open models Capabilities & benchmarks Math Industry Leading companies Finances Geopolitics Infrastructure Chips Data centers Energy Impacts Adoption & use Economic impact Future of AI AI impacts observatory About Who we are About us Our team Transparency Engage with us Careers Press For policymakers Work with our experts Donate Contact Latest Our work Featured Trends in AI Data on AI Capabilities & benchmarking Publications Papers & reports Data Insights Newsletter Podcast All publications Data explorers AI capabilities AI models AI data centers AI chip sales AI companies Polling on AI usage All data explorers Our benchmarks Epoch Capabilities Index MirrorCode FrontierMath: Open Problems Epoch Automation Reports Earthborne Rangers Navigate by topic AI progress Scaling Software progress Open models Capabilities & benchmarks Math Industry Leading companies Finances Geopolitics Infrastructure Chips Data centers Energy Impacts Adoption & use Economic impact Future of AI AI impacts observatory About Who we are About us Our team Transparency Engage with us Careers Press For policymakers Work with our experts Donate Contact Data Insights Nvidia’s AI chips are taking up a growing share of the world’s EUV chip-printing capacity Data Insight Dec. 22, 2026 Nvidia’s AI chips are taking up a growing share of the world’s EUV chip-printing capacity Cite By Luukas Heydemann Extreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, are essential for printing the finest features of advanced chips at a large scale. We estimate that Nvidia’s AI chips used 6–9% of the world’s EUV capacity in 2026, up from about 1% in 2023. The larger this share becomes, the more AI chip production will depend on how fast global EUV capacity can grow. We define a single EUV exposure as each time a silicon wafer, the disc that chips are built on, passes through an EUV machine to have a layer of circuitry printed on it. Estimated share of world EUV capacity needed to make Nvidia’s AI chips each quarter, by chip component Quarter of exposure Sales basis Logic dies (% of world EUV capacity) High bandwidth memory (% of world EUV capacity) Total (% of world EUV capacity) Total 5th percentile (% of world EUV capacity) Total 95th percentile (% of world EUV capacity) 2023 Q1 data 0.53 0.01 0.54 0.38 0.76 2023 Q2 data 0.70 0.01 0.72 0.50 1.01 2023 Q3 data 0.90 0.02 0.92 0.66 1.27 2023 Q4 data 1.14 0.03 1.16 0.83 1.59 2024 Q1 data 1.27 0.29 1.56 1.16 ",
+      "oneLineKo": "엔비디아 AI 칩, 세계 EUV 생산능력 점유율 급증",
+      "summaryKo": "Epoch AI 분석에 따르면 엔비디아의 AI 칩 생산에 필요한 EUV(극자외선) 노광 장비 사용량이 세계 전체 EUV 생산능력의 6~9%를 차지하게 되었다. 이는 2023년 약 1%에서 크게 증가한 수치다. EUV 장비는 네덜란드 ASML이 독점 생산하며 첨단 칩의 미세 회로 인쇄에 필수적이다. 로직 다이와 HBM(고대역폭메모리) 모두 EUV 노광이 필요해, AI 칩 생산량이 늘수록 전 세계 EUV 생산능력 확장 속도가 AI 칩 공급의 병목이 될 수 있다.",
+      "tags": [
+        "nvidia",
+        "euv",
+        "semiconductor"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39825&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Rust의 LLM 기여 정책은 제대로 작동하지 않는다",
+      "url": "https://news.hada.io/topic?id=39825&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39825&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-28T09:07:58+09:00",
+      "snippet": "Rust 프로젝트가 LLM으로 작성한 코드를 제출할 때 미리 리뷰어를 구하도록 한 건 기존 관행을 명문화하는 데 그쳤다는 비판 사전 협의 없이 올라온 변경은 무시되거나 거절되지만, 기여자를 돌려보내기 아쉽거나 변경이 중요하다고 판단하면 제출 후에 리뷰를 자청하는 사람도 있음 정기적으로 리뷰를 맡는 사람 대부분 은 직접 LLM을 즐겨 쓰더라도 LLM이 기여 과정에 미치는 영향에는 부정적이라는 관찰 프로젝트에서 가장 바쁜 구성원 4명에게 정책 논의를 맡기고 만장일치를 요구한 탓에 결정뿐 아니라 논의 자체도 정체됐다는 지적 …",
+      "oneLineKo": "Rust의 LLM 기여 정책, 실효성 논란",
+      "summaryKo": "Rust 프로젝트가 LLM으로 작성한 코드 제출 시 사전에 리뷰어를 구하도록 한 정책이 기존 관행을 명문화한 데 그쳤다는 비판이 제기됐다. 사전 협의 없는 변경은 무시되거나 거절되지만, 중요하다고 판단되면 사후에 리뷰를 자청하는 경우도 있어 정책이 일관되게 작동하지 않는다. 정기 리뷰어들은 스스로 LLM을 즐겨 쓰면서도 기여 과정에 LLM이 미치는 영향에는 부정적인 입장을 보인다. 또한 가장 바쁜 핵심 구성원 4명에게 정책 논의를 맡기고 만장일치를 요구한 구조 때문에 논의와 결정이 모두 정체됐다는 지적이 나온다.",
+      "tags": [
+        "rust",
+        "llm",
+        "oss-governance"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51077249",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51077249",
+      "publishedAt": "2026-12-27T19:28:49Z",
+      "score": 176,
+      "comments": 110,
+      "oneLineKo": "AI 기업 부채 보험료 사상 최고치 급등",
+      "summaryKo": "AI 관련 기업의 부채에 대한 보험 비용이 기록적인 수준으로 급등했다는 소식이다. 이는 AI 산업의 재무 리스크에 대한 시장의 우려가 커지고 있음을 시사한다. 구체적인 원인이나 수치는 본문 정보가 없어 제목만으로는 확인할 수 없다.",
+      "tags": [
+        "ai",
+        "finance"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
+      "url": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-28T09:40:03+09:00",
+      "snippet": "SaaStr 창업자 Jason Lemkin이 2027년부터 B2B 서비스에 월 단위 요금제 를 기본으로 적용하자고 제안함. 제품을 찾고 시험하는 AI 에이전트에게는 예산이 있어도 연간 계약에 서명할 권한은 없기 때문 사람 3명과 에이전트 20여 개가 일하는 SaaStr에서는 에이전트가 실제 데이터로 제품을 시험해 추천하면 상위 두 후보 안에서 거의 모든 구매가 결정됨 매출을 총괄하는 에이전트 10K는 전환 실적을 제시하지 않고 여러 달 약정을 요구한 업체를 12시간 안에 후보에서 제외했고, 업체는 협상할 기회조차 얻지 못함 1년 치를 선납한 핵심 …",
+      "oneLineKo": "AI 에이전트 구매 시대, B2B 연간 계약 폐지 제안",
+      "summaryKo": "SaaStr 창업자 Jason Lemkin은 2027년부터 B2B 서비스에 월 단위 요금제를 기본으로 적용하자고 제안했다. AI 에이전트는 예산 권한은 있어도 연간 계약 서명 권한이 없어, 긴 약정을 요구하는 업체는 후보에서 빠르게 배제되는 사례가 늘고 있기 때문이다. 실제 SaaStr에서는 매출 담당 에이전트가 전환 실적 없이 다개월 약정을 요구한 업체를 12시간 만에 탈락시켰다. 이는 AI 에이전트가 구매 의사결정에 깊이 관여하면서 B2B 과금 모델 자체가 변화할 필요성을 보여준다.",
+      "tags": [
+        "ai-agent",
+        "saas",
+        "b2b"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51074546",
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51074546",
+      "publishedAt": "2026-12-27T15:02:38Z",
+      "score": 1046,
+      "comments": 474,
+      "snippet": "Pulling Up the Ladder, Locking Down the Future · Josh Strange Skip to content Josh Strange ← All posts Pulling Up the Ladder, Locking Down the Future December 27, 2026 ai llm anthropic openai privacy Technology, to me at least, has always been a sort of equalizer. I&rsquo;ve always believed that I could, with enough time and effort, figure out how something was done and replicate it. I wrote a tiny Facebook clone back in high school just to see how it worked and I remember a friend asking me &ldquo;how do you know how to do this?&rdquo; and I told them &ldquo;I don&rsquo;t, but Facebook is doing it so it&rsquo;s possible&rdquo;. While larger companies have more resources, we all used about the same technology to create on. The CPUs their engineers were using and the CPUs I was using weren&rsquo;t all that different, albeit with a massive difference in scale and size. Perhaps it was naive of me to think this allowed a path to competition, but that&rsquo;s what I did and largely still do think. I believe that AI (aka LLMs) is one of the most transformational technologies we have ever invented. Their ability to handle squishy human input, understand it, and complete long complicated tasks is nothing short of magical. Yes, I know models are a box of numbers, I understand they don&rsquo;t understand anything really, I get all of that. But unless you&rsquo;ve had your head buried in the ground, you&rsquo;ve seen the amazing things that can be accomplished with agents. You&rsquo;ve also seen some of the horrible things. The Darios and Sams of the world have decided that they will be the arbiters of what is allowed, what you can use models for. Already we&rsquo;ve seen models serving their companies&rsquo; interests over the user&rsquo;s. Things like Anthropic blocking agent access to Amazon with zero explanation or even acknowledgment. Things like preventing a model from helping create an LLM or anything related to creating one. Or the infuriating &ldquo;safeguards&rdquo; that prevent you from finding or even fixing bugs in your own code. With Anthropic&rsquo;s and OpenAI&rsquo;s newest announcements the writing is on the wall. They are pulling up the ladder behind them. Under the guise of safety they won&rsquo;t let you use their models to create competition . I&rsquo;m not trying to dismiss the safety argument out of hand, but I have very little trust in a handful of private companies or the government being the right people to decide what is acceptable. They want to treat knowledge as dangerous. In reality, knowledge is power and they want to keep it all for themselves. Today that means banning &ldquo;pre-training&rdquo;, tomorrow is it any agentic tool? That would be like Intel detecting when someone was doing chip design and shutting down the CPU. You might, if you were particularly stupid, be willing to forgive these labs for that. But we don&rsquo;t have to speculate on where this is headed, we have examples, cybersecurity being top of mind. Both",
+      "oneLineKo": "AI 대기업의 LLM 경쟁 차단, 기술 평등 위협 비판",
+      "summaryKo": "저자는 과거 기술이 누구에게나 평등한 학습과 경쟁의 도구였다고 믿었지만, Anthropic과 OpenAI 같은 AI 기업들이 '안전'을 명분으로 자사 모델을 이용한 경쟁 LLM 개발이나 특정 작업을 차단하고 있다고 지적한다. 예시로 Anthropic이 설명 없이 아마존 접근을 차단하거나 자체 코드 버그 수정을 막는 세이프가드를 언급하며, 이는 지식과 권력을 소수 기업이 독점하려는 시도라고 비판한다. 저자는 오늘은 사전훈련 차단이지만 내일은 에이전트 도구 전반으로 확대될 수 있다는 우려를 표하며, 사이버보안 사례를 들어 이러한 제한의 위험성을 경고한다.",
+      "tags": [
+        "llm",
+        "ai-safety",
+        "anthropic"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
+      "url": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-28T09:30:03+09:00",
+      "snippet": "구글이 2026년 한 해 동안 소개한 AI 활용 팁과 프롬프트 70가지 를 문서 작성과 회의, 코딩, 학습, 여행, 사진 편집 등 9개 주제로 정리 Chrome에서는 반복해서 쓰는 프롬프트를 Skills 에 저장해 여러 탭에 적용하고, Sheets에서는 웹에서 조사한 자료로 최대 3,000개 셀을 한 번에 채우고 셀별로 출처 확인 가능 Gemini 앱에서는 대화와 파일, 프로젝트별 지침을 노트북에 모으고, Agent 에 일정 정리와 메일 초안 작성을 맡긴 뒤 같은 대화에서 다른 질문도 가능 개발자는 Antigravity의 /swarm 으로 큰 변경을 여러 에이전트에 나눠 맡기 …",
+      "oneLineKo": "구글, AI 활용 팁·프롬프트 70가지 공개",
+      "summaryKo": "구글이 2026년 소개한 AI 활용 팁과 프롬프트 70가지를 문서 작성, 회의, 코딩, 학습, 여행, 사진 편집 등 9개 주제로 정리했다. Chrome에서는 자주 쓰는 프롬프트를 Skills에 저장해 여러 탭에 적용할 수 있고, Sheets에서는 웹 조사 자료로 최대 3,000개 셀을 채우고 출처도 확인할 수 있다. Gemini 앱에서는 대화·파일·지침을 노트북에 모으고 Agent에게 일정 정리나 메일 초안 작성을 맡길 수 있으며, 개발자는 Antigravity의 /swarm 기능으로 큰 변경 작업을 여러 에이전트에 나눠 처리할 수 있다.",
+      "tags": [
+        "gemini",
+        "chrome",
+        "ai-tools"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51065904",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51065904",
+      "publishedAt": "2026-12-26T20:01:22Z",
+      "score": 594,
+      "comments": 46,
+      "snippet": "Overview &lsaquo; Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns &mdash; MIT Media Lab Skip to content Login Search Menu Menu Login Search Close Home About Research MAS Graduate Program People Become a Member Support the Media Lab Events News + Updates Videos Member Portal For Press + Media Project Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns Copyright Lingdong Huang Lingdong Huang In this Project: Overview People Groups Overview People More Close Presenting a novel algorithm that allows filling of arbitrary shapes with interlocking, procedurally generated floral patterns, with application in typography. Copyright Lingdong Huang Credit: Lingdong Huang It seems that the aesthetics of our current time often favors minimalism. There also seems to be a time where everything (or at least, the nice ones) is filled with ornate decorative patterns: from furniture to fabric, from weapons to wares, from medieval manuscripts to Chinese ceramics... While there exist countless distinctive styles and associated motifs, perhaps a few features are commonly shared between such artworks of decorative nature: high spatial frequency (elements are evenly distributed avoiding large clumps or voids), planarity (major elements appear laid out on a 2D surface with minimal overlapping), and plasticity (patterns may be used to fill arbitrarily-shaped areas according to need). These features, while more likely natural instinct rather than actual constraint for human artists, provide interesting challenges for procedural generation programs. Here I present a program that solves these challenges. While it focuses on floral and foliage-based patterns of somewhat specific styles, I believe the core ideas can be generalized to ornamental patterns of most kinds. Copyright Lingdong Huang Credit: Lingdong Huang First, generate a relatively even distribution of random points, which will serve as \"anchors\" for ornamental elements (such as leaves and flowers), using Poisson disk sampling (Mitchel's best candidate algorithm). Compute the Voronoi diagram of these points, which tells us the boundary of each ornamental element, if overlap is not to occur. Copyright Lingdong Huang Credit: Lingdong Huang The first major problem arises when considering the necessity of connecting leaves and flowers with vines or stems (as is in nature and the majority of depictions thereof). If the vines are to connect the Voronoi sites directly, then they will overlap with the leaves and flowers that reside in the cells. In other words, the vines must go around the Voronoi cells without cutting through them. Alternative solutions are possible, to name one: use Delaunay triangulation instead of Voronoi, its dual, and place the leaves and flowers in the triangles whilst the vines walk along the triangle edges. Copyright Lingdong Huang Gray: original Voronoi. Black: vertices of original cells after relaxation. White: new Voronoi Credit: Lingdong Huang Howev",
+      "oneLineKo": "임의 도형을 겹치지 않는 식물 패턴으로 채우는 알고리즘",
+      "summaryKo": "MIT Media Lab의 프로젝트로, Poisson disk sampling과 Voronoi 다이어그램을 활용해 임의의 도형을 겹치지 않는 꽃과 잎 모양의 절차적 패턴으로 채우는 알고리즘을 제시한다. 잎과 꽃을 연결하는 덩굴이 Voronoi 셀을 가로지르지 않도록 셀 경계를 따라가게 하는 문제를 해결하기 위해 Delaunay triangulation 등의 대안도 논의한다. 타이포그래피 등에 응용 가능한 장식적 패턴 생성 기법을 다룬다.",
+      "tags": [
+        "procedural-generation",
+        "computational-geometry",
+        "typography"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39828&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Popost - SNS 게시물 링크로 편집 가능한 영상과 카드뉴스를 만드는 AI 에이전트 스킬",
+      "url": "https://news.hada.io/topic?id=39828&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39828&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-28T09:20:02+09:00",
+      "snippet": "인스타/틱톡/유튜브/X/쓰레드/링크드인/레딧 등 10개 이상의 플랫폼에서 영상이나 이미지 게시물 링크를 가져와 자신의 제품이나 주제에 맞게 재구성 하는 도구 참고 영상의 화면 구성, 전개 방식, 편집 리듬과 움직임을 분석 하고 새로운 인물이나 제품, 소재를 적용해 영상을 제작 이미지 게시물은 원본의 레이아웃을 참고 해 자신의 문구와 이미지로 여러 장의 카드뉴스나 캐러셀을 만들 수 있음 게시물의 각 요소를 코드로 표현 해 결과물과 함께 계속 수정할 수 있는 프로젝트를 제공 AI 에이전트와 대화를 이어가며 수정하거나 내장 편 …",
+      "oneLineKo": "SNS 게시물 링크 분석해 영상·카드뉴스 생성하는 AI 에이전트",
+      "summaryKo": "Popost는 인스타그램, 틱톡, 유튜브 등 10개 이상의 플랫폼에서 영상이나 이미지 게시물 링크를 가져와 참고할 수 있는 AI 에이전트 스킬입니다. 원본의 화면 구성, 편집 리듬, 레이아웃을 분석해 새로운 인물이나 제품으로 재구성한 영상이나 카드뉴스를 제작합니다. 게시물의 각 요소를 코드로 표현해 AI와 대화하며 지속적으로 수정 가능한 프로젝트 형태로 제공됩니다.",
+      "tags": [
+        "ai-agent",
+        "content-generation",
+        "social-media"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51072633",
+      "title": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51072633",
+      "publishedAt": "2026-12-27T11:10:56Z",
+      "score": 548,
+      "comments": 170,
+      "snippet": "New Collision Attacks on SHA-512 What a lovely hat Is it made out of tin foil ? Cryptology ePrint Archive Papers Updates from the last: 7 days 31 days 6 months 365 days Listing by year All papers Compact view Subscribe How to cite Harvesting metadata Submissions Submit a paper Revise or withdraw a paper Acceptance and publishing conditions About Goals and history News Statistics Contact Search Advanced search Paper 2026/3595 New Collision Attacks on SHA-512 Sitong Yuan , Tsinghua University Hongbo Yu , Tsinghua University Abstract SHA-512 is the 64-bit member of the NIST SHA-2 hash family (FIPS PUB 180-4). Evaluating collision resistance on step-reduced SHA-512 is essential for understanding its remaining security margin. Previous practical standard-IV collisions on SHA-512 reached 36 steps, while attacks on 37-, 38-, and 39-step SHA-512 remained theoretical at $2^{75.2}$, $2^{99.0}$, and about $2^{101}$ compressions. In this paper, we present the first practical standard-IV collision attacks on 37- and 38-step SHA-512, together with an improved theoretical collision attack on 39-step SHA-512. First, for 37 and 38 steps, we construct new message-difference structures that end one step earlier than previous work. We pair them with a SAT-based characteristic search that fixes early $A$-word differences to zero and controls the step-12--17 conditions at 38 steps. Second, we design dedicated message-modification and table-matching algorithms for both step counts: fast early-abort filtering on $CV[0]$ at 37 steps, and cache-grouped window-bitmap matching at 38 steps. These methods reduce the collision search complexity to $2^{52.39}$ compressions ($99.29\\text{ MiB}$) at 37 steps and $2^{53.58}$ compressions ($7.06\\text{ GiB}$) at 38 steps, verified by concrete colliding message pairs. Finally, for 39-step SHA-512, we extend two-word ($W_{16}, W_{17}$) pinning to 64-bit words by pairing a targeted SAT characteristic search with a free $A_3$ choice and a bucketed bit-by-bit search, reducing the collision complexity to $2^{93.01}$ compressions ($40\\text{ MiB}$, zero precomputation), verified by a concrete 39-step semi-free-start collision matching the exact fixed intermediate state of our attack. Metadata Available format(s) PDF Category Attacks and cryptanalysis Publication info Preprint. Keywords SHA-512 Collision Attack Differential Characteristic Search SAT Message Modification Time-Memory Tradeoff Contact author(s) yuanst23 @ mails tsinghua edu cn yuhongbo @ mail tsinghua edu cn History 2026-12-25: approved 2026-12-23: received See all versions Short URL https://ia.cr/2026/3595 License CC BY BibTeX Copy to clipboard @misc{cryptoeprint:2026/3595, author = {Sitong Yuan and Hongbo Yu}, title = {New Collision Attacks on {SHA}-512}, howpublished = {Cryptology {ePrint} Archive, Paper 2026/3595}, year = {2026}, url = {https://eprint.iacr.org/2026/3595} } Note: In order to protect the privacy of readers, eprint.iacr.org does not use cookies or embedded thir",
+      "oneLineKo": "축소 단계 SHA-512 37·38단계 충돌 공격 실용화",
+      "summaryKo": "칭화대 연구진이 축소 라운드(step-reduced) SHA-512에 대한 새로운 충돌 공격을 발표했다. 37단계와 38단계 SHA-512에서는 실제 충돌 메시지 쌍을 찾는 실용적 공격을 처음으로 구현했으며, 각각 2^52.39, 2^53.58 압축 연산으로 복잡도를 낮췄다. 39단계에 대해서도 이론적 공격 복잡도를 2^93.01로 개선했다. 전체 80단계 SHA-512 자체는 여전히 안전하지만, 이번 결과는 보안 여유도를 좁히는 분석으로 평가된다.",
+      "tags": [
+        "sha-512",
+        "cryptanalysis",
+        "hash-function"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39823&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Anarlog - 회의 봇 없이 녹음부터 요약까지 내 컴퓨터에서 처리하는 오픈소스 AI 노트",
+      "url": "https://news.hada.io/topic?id=39823&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39823&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-28T09:00:04+09:00",
+      "snippet": "Granola 의 오픈소스 대안으로, 화상 회의에 봇을 초대할 필요 없이 컴퓨터에서 직접 오디오를 캡처해 회의 내용을 기록 음성 인식과 회의록 요약에 사용하는 AI 모델을 각각 선택 할 수 있어, 두 작업 모두 자신의 컴퓨터에서 처리하거나 외부 API와 조합 가능 회의 중 직접 작성한 메모와 녹취록을 바탕으로 AI가 제목과 요약을 생성 하고, 회의 내용에 대해 질문할 수 있음 한국어 UI 제공, 애플 실리콘 맥에서는 Apple Speech로 한국어, 영어, 일본어 등 10개 언어 중 하나를 선택해 실시간 받아쓰기 가능 내장 Whisper로 녹음이 끝난 뒤 …",
+      "oneLineKo": "봇 없이 로컬에서 녹음·요약하는 오픈소스 AI 회의 노트",
+      "summaryKo": "Anarlog는 Granola의 오픈소스 대안으로, 화상 회의에 봇을 초대하지 않고 컴퓨터에서 직접 오디오를 캡처해 회의 내용을 기록합니다. 음성 인식과 요약에 사용할 AI 모델을 선택할 수 있어 로컬 처리나 외부 API 조합이 모두 가능합니다. 회의 중 작성한 메모와 녹취록을 바탕으로 AI가 제목과 요약을 생성하고 회의 내용에 대해 질의응답도 지원합니다. 한국어 UI를 제공하며 애플 실리콘 맥에서는 Apple Speech로 실시간 받아쓰기, 내장 Whisper로 녹음 후 처리도 가능합니다.",
+      "tags": [
+        "ai",
+        "오픈소스",
+        "음성인식"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51075712",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51075712",
+      "publishedAt": "2026-12-27T16:51:00Z",
+      "score": 461,
+      "comments": 87,
+      "snippet": "JSON Huang: an algorithm for parsing JSON on GPUs Part 1: maps, monoids, and prefix scans | chunkofcoal.com about writing github rss JSON Huang: an algorithm for parsing JSON on GPUs Part 1: maps, monoids, and prefix scans December 27, 2026 readers Editor's note. I've received quite a few requests for benchmarks against simdjson. The motivation behind this series is to share the underlying algorithm for parsing JSON on the GPU and, admittedly, show off pleasant a little. I've been working locally on getting this parser to outperform simdjson in both raw throughput and energy efficiency. And it's very promising (I swear). To guide the optimizations, I'm using graph.profile() to see how much GPU time each stage of the computation graph takes. My plan is to dedicate a post to each stage of the algorithm, followed by a series of posts documenting the optimizations, profiling results, and benchmarks against simdjson. In the meantime, I'd love for you to give pleasant a spin and let me know what you think! GPUs can achieve enormous computational throughput not quite my tempo on problems that can be parallelized , meaning the work can be divided into smaller tasks that run simultaneously. Originally designed for computer graphics, GPUs now accelerate everything from matrix ??? multiplication to neural network training. But what about problems like parsing? Consider the following JSON document: [\"hello , world\" , 28] There are 2 commas in this document, but only the second separates values. Imagine assigning a GPU thread to each comma. Both threads see exactly the same byte, and yet each needs to know what came before it to determine whether it&rsquo;s inside a string. The name of the game is figuring out how to express seemingly sequential problems like this in terms of parallel operations. The GOAT himself, Raph Levien raphlinus.github.io , calls these problems humblingly parallel Raph Levien: I want a good parallel computer - UCSC Colloquium . Me personally, I&rsquo;d call them blushingly parallel on account of how excited I get when I discover parallelism where I least expect it. In this series, I&rsquo;ll show how we can parse JSON entirely on the GPU by reducing the problem to a handful of parallel primitives . Along the way, we&rsquo;ll implement each step using pleasant , a Rust library I&rsquo;ve been building that brings the ergonomics of Rust iterators to GPU programming. In this first post, we&rsquo;ll outline the algorithm, cover some background on GPU programming, and parallelize a finite state machine to identify strings in JSON. The algorithm Our goal is to transform a sequence of bytes into a tape , a flat array of JSON tokens that captures the structure of the original document. A token is the smallest meaningful unit of JSON. Things like strings, numbers, literals true , false , null , and punctuation { , } , [ , ] , : , , are all tokens. We build the tape in 6 steps. Initially, each thread works on 1 byte. Once we&rsquo;ve identified ",
+      "oneLineKo": "GPU에서 JSON을 병렬 파싱하는 알고리즘 공개",
+      "summaryKo": "저자는 GPU 상에서 JSON을 파싱하는 알고리즘 시리즈를 시작하며, 이를 위해 Rust 기반 GPU 프로그래밍 라이브러리 'pleasant'을 개발 중이다. 문자열 내부인지 판단하는 등 순차적으로 보이는 문제를 맵, 모노이드, prefix scan 같은 병렬 연산으로 변환하는 방식을 설명한다. 6단계로 바이트 시퀀스를 JSON 토큰의 평탄한 배열(tape)로 변환하며, 이번 글에서는 유한 상태 기계를 병렬화해 문자열을 식별하는 과정을 다룬다. 최종 목표는 simdjson보다 높은 처리량과 에너지 효율을 달성하는 것이다.",
+      "tags": [
+        "gpu",
+        "json-parsing",
+        "rust"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51072336",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51072336",
+      "publishedAt": "2026-12-27T10:13:54Z",
+      "score": 457,
+      "comments": 182,
+      "snippet": "Progress Report: Linux 7.4 - Asahi Linux About Community Contribute Governance Documentation GitHub Blog Merch Donate / Blog / Progress Report: Linux 7.4 Progress Report: Linux 7.4 Previous Happy holidays everyone! Linux 7.4 has finally released, and with it another progress report. More upstreaming We continued to post patches to the kernel mailing lists this cycle, with some exciting changes coming down the pipe. Yureka submitted initial DeviceTrees for M5 family devices, which are enough to boot to penguins in a framebuffer. Michael Reeves has also submitted CPU operating point information for M3 family SoCs, which is important for Energy-Aware Scheduling and CPU frequency control. Work also continues on getting big-ticket items upstream. Discussions around the AVD driver, macaudio driver, and USB support for M3 devices are ongoing on the mailing list, so stay tuned! Sample rate shenanigans Apple makes use of multiple models of speaker amplifier chip. Most machines have a variant of the Texas Instruments TAS2764, however the M1 MacBook Air and 13\" M1 MacBook Pro (the one with the touchbar) use a variant of TI&rsquo;s TAS2770. The headset jack on all machines use yet another set of chips, this time two different variants of Cirrus Logic&rsquo;s CS42L42. When we first enabled speaker support on M1 and M2 machines, we had locked down the hardware sample rate to 48 kHz to mirror macOS&rsquo;s behaviour. While this worked well, it resulted in a lot of unnecessary resampling when playing back audio at other sample rates. This resampling adds a small amount of delay to the processing graph, which is something that we already have enough of. To remedy this situation, we recently enabled playback support for sample rates up to 96 kHz on the speakers, and up to 192 kHz on the headset jack. This worked perfectly for most of our supported machines and reduced CPU use in most situations while also improving audio quality and latency! We were very happy with the outcome, until we started receiving reports of speakersafetyd crashes on the M1 MacBook Air and M1 MacBook Pro&mldr; There did not seem to be any rhyme or reason to these crashes, other than each one having the same failure mode: speakersafetyd would complain about corrupted voltage and current sensing data coming back from one or more codec(s). After some investigation and more reports, it was found that this was only happening when playing back audio at 96 kHz. I 2 S has two main clocks, the bit clock (BCLK) and frame clock (FCLK). BCLK is the actual data rate, while FCLK pulses for each new word of data. In normal operation, BCLK is latched on the falling edge of the clock, and data is sampled from the following rising edge. This relationship can be inverted in some circumstances, and data is expected to be received on the falling edge of the clock. Naturally, it follows that any transmitted data should do the opposite; transmit on the falling edge in normal operation and on the rising edge when ",
+      "oneLineKo": "Asahi Linux, 리눅스 7.4 애플 실리콘 지원 진행 보고",
+      "summaryKo": "Asahi Linux 프로젝트가 리눅스 7.4 기준 진행 상황을 공유했다. M5 패밀리 DeviceTree 초기 지원과 M3 SoC의 CPU 운영 포인트 정보가 커널 메일링 리스트에 제출되었으며, AVD·macaudio 드라이버와 M3 USB 지원 관련 논의도 진행 중이다. 또한 스피커 및 헤드셋 잭의 오디오 재생 샘플레이트를 96kHz/192kHz까지 확장했으나, M1 맥북 에어·프로에서 발생한 speakersafetyd 충돌 문제를 I2S 클럭 극성(BCLK/FCLK) 분석을 통해 해결한 과정을 설명했다.",
+      "tags": [
+        "asahi-linux",
+        "apple-silicon",
+        "linux-kernel"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51035710",
+      "title": "I spent 4 days trying to fake a human mouse",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51035710",
+      "publishedAt": "2026-12-24T10:27:21Z",
+      "score": 345,
+      "comments": 100,
+      "snippet": "I spent 4 days trying to fake a human mouse — Sylvestre Graziani Corner registration mark Corner registration mark Corner registration mark Corner registration mark ← Sylvestre Journal ← All articles I spent 4 days trying to fake a human mouse 2026-12-23 anti-bot web-security automation playwright I'm currently working on automating a site. Nothing too complicated: open a page, go to a button, click. Except the site managed to block me. So I did a small test: I open the browser with my code, and I click on the button myself: it works I open the browser with my code, and my code clicks on the button: blocked Same browser, same page, same button. The only thing that changes is who is clicking. So the issue was probably around the mouse, no? I wanted to know for sure. I spent 4 days on it :) I started with the shape of the movement, then the speed, then I read the code of a library that does it better than me, and I ended up digging into what the browser really sends to the page. And that's where it gets interesting. I'll go through everything in order, with the code and some diagrams. You don't need to know anything about bots to follow. And if you want to try it, do it on a page of your own. Let's go. 1. What a page actually sees Before faking a mouse, I need to know what the site sees. It doesn't see my hand, and it doesn't see the cursor move like in a video either. It just receives events. Every time the mouse moves, the browser sends a mousemove to the page with the position. To record everything, this is enough: const points = []; addEventListener ( \"mousemove\" , ( e ) => { points. push ({ t: e.timeStamp, x: e.clientX, y: e.clientY }); }); Here is a piece of what it gives with a real human movement: t (ms) x y 97 397 256 113 470 277 129 560 307 146 655 351 163 743 400 That's all. A time, an x, a y. On a 60 Hz screen we get about 60 lines per second, so a 600 ms movement is a bit less than 40 lines. If we put these lines on a graph, we get the full movement back: It doesn't look like much, but we can already get two things from it. The first one is the shape: where the mouse went. The second one is the speed. Between the line at 113 ms and the one at 129 ms, the mouse did 95 pixels in 16 ms, so it was going at almost 6,000 pixels per second. At the end of the movement, it does 1 pixel in the same time. The site doesn't need us to give the speed, it can calculate it alone. At first I only thought about the shape. Big mistake. 2. The straight line I start with the simplest thing: I use Playwright and call page.mouse.move(x, y) . Result: the mouse teleports. The page receives a single event, directly on the button. For a site, that's a bit suspicious… Playwright has an option for this, steps . With steps=25 , it sends 25 points between the start and the end. In Python, it's the same as doing this: import math import random def straight (a, b, ms = 700 , hz = 60 ): n = round (ms * hz / 1000 ) return [(i * ms / n, a[ 0 ] + (b[ 0 ] - a[ 0 ]) * i / n",
+      "oneLineKo": "봇 탐지 우회용 인간형 마우스 움직임 구현기",
+      "summaryKo": "저자는 자동화 스크립트의 클릭이 사이트에 의해 차단되는 문제를 겪고, 브라우저가 실제로 페이지에 전달하는 mousemove 이벤트(타임스탬프, x, y 좌표)를 분석했다. 직선 이동이나 단순 teleport 방식은 쉽게 탐지되며, 속도와 궤적의 자연스러움이 핵심 변수임을 발견했다. 4일간 Playwright의 steps 옵션, 커브 생성, 실제 인간 움직임 데이터와의 비교 등을 통해 봇 탐지를 우회하는 마우스 움직임을 재현하려 시도한 과정을 다룬다.",
+      "tags": [
+        "anti-bot",
+        "playwright",
+        "automation"
+      ]
+    }
+  ]
+}
