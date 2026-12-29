@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T04:06:02.525Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39889&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "DeClaude - Claude 구독 해지와 다른 AI로의 이전을 돕는 커뮤니티 운동",
+      "url": "https://news.hada.io/topic?id=39889&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39889&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-29T06:40:21+09:00",
+      "snippet": "Anthropic의 AI 연구 제한과 계정 정지 정책 등에 반발해 Claude 구독을 해지하고 다른 AI로 이전하자 는 커뮤니티 운동 Anthropic이 Opus 5.6에서 외부 사용자의 LLM 사전학습 연구를 제한하면서도 자사 내부 연구 모델은 제외한 것이 직접적인 계기 Yann LeCun도 “Time to DeClaude”라며 지지를 표했고, 일부 기업은 Claude Max 구독을 모두 해지했다고 밝힘 대체 AI 도구 비교, 프로젝트와 대화 데이터 이전, 구독 해지, 계정 정지 시 대응 방법 등을 안내 작업 기록과 스킬, 프로젝트 지침을 별도로 관리해 특정 AI 공급자에 종속되 …",
+      "oneLineKo": "Claude 해지·타 AI 이전 돕는 'DeClaude' 운동 확산",
+      "summaryKo": "Anthropic이 Opus 5.6에서 외부 사용자의 LLM 사전학습 연구는 제한하면서 자사 내부 연구 모델은 예외로 둔 정책에 반발해 'DeClaude'라는 커뮤니티 운동이 시작됐다. Yann LeCun도 지지를 표했고 일부 기업은 Claude Max 구독을 모두 해지했다고 밝혔다. 이 운동은 대체 AI 도구 비교, 프로젝트·대화 데이터 이전, 구독 해지 및 계정 정지 대응 방법을 안내한다. 특정 AI 공급자에 종속되지 않도록 작업 기록, 스킬, 프로젝트 지침을 별도로 관리할 것을 권장한다.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "llm"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51093851",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51093851",
+      "publishedAt": "2026-12-28T20:36:56Z",
+      "score": 775,
+      "comments": 272,
+      "snippet": "GitHub - LayoutXML/Umber-Finch-check: Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} LayoutXML Umber-Finch-check Repository navigation Code Issues 6 ( 6 ) Pull requests 1 ( 1 ) Actions Security and quality Insights More items Umber-Finch-check Public Notifications You must be signed in to change notification settings Fork 5 ( 5 ) Star 177 ( 177 ) You must be signed in to star a repository About Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed Topics anthropic anthropic-claude check claude finch privacy umber Resources Readme Activity Stars 177 stars Watchers 1 watching Forks 5 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 10 Commits 10 Commits Folders and files Name Name Last commit message Last commit date README.md README.md nopular-banner.png nopular-banner.png test_umber_finch_check.py test_umber_finch_check.py umber_finch_check.py umber_finch_check.py View all files Repository files navigation README More items umber-finch-check Did Claude Desktop's hidden device check run on your computer? Made by Rokas , who is also making Nopular , a f",
+      "oneLineKo": "Claude Desktop 숨겨진 기기 점검 여부 확인 도구 공개",
+      "summaryKo": "Claude Desktop에 'Umber Finch'라는 이름의 숨겨진 디바이스 체크 기능이 존재하는 것으로 알려졌다. 이 GitHub 저장소는 해당 기능이 자신의 컴퓨터에서 실행되었는지, 그리고 설치되었는지를 확인할 수 있는 스크립트를 제공한다. 개발자는 Python 스크립트와 테스트 코드를 통해 사용자가 직접 점검할 수 있도록 공개했다. 프라이버시 및 투명성 문제로 커뮤니티의 관심을 받고 있다.",
+      "tags": [
+        "claude",
+        "privacy",
+        "desktop-app"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39897&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Fraude - Anthropic의 각종 논란을 기록하는 ‘수치의 전당’",
+      "url": "https://news.hada.io/topic?id=39897&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39897&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-29T08:40:17+09:00",
+      "snippet": "Anthropic을 둘러싼 정책 변경, 서비스 장애, 성능 저하, 과금 문제, 저작권 소송 등을 한곳에 모은 공개 아카이브 2023년 10월부터 2026년 12월까지 52건의 논란을 정책, 법률, 신뢰성, 품질, 안전 5개 분야 로 분류 경쟁사의 Claude 접근 차단, 구독 요금제 혜택 축소, Claude Code 성능 저하, 캐시 정책 변경에 따른 추가 과금 의혹 등을 기록 공식 발표와 법원 문서, 당사자의 GitHub 이슈 등 1차 자료 26건과 커뮤니티 보고 26건 을 구분하고 원문과 증빙 자료를 함께 제공 누구나 GitHub 이슈로 제보할 수 있으며, 프로젝트 자체에도 …",
+      "oneLineKo": "Anthropic 논란 모음 공개 아카이브 'Fraude' 등장",
+      "summaryKo": "Fraude는 Anthropic을 둘러싼 정책 변경, 서비스 장애, 성능 저하, 과금 문제, 저작권 소송 등 각종 논란을 모은 공개 아카이브다. 2023년 10월부터 2026년 12월까지의 52건의 사례를 정책, 법률, 신뢰성, 품질, 안전 5개 분야로 분류했다. 공식 발표, 법원 문서, GitHub 이슈 등 1차 자료 26건과 커뮤니티 보고 26건을 구분해 원문과 증빙 자료를 함께 제공한다. 누구나 GitHub 이슈를 통해 새로운 사례를 제보할 수 있다.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "오픈소스아카이브"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51097445",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51097445",
+      "publishedAt": "2026-12-29T01:18:53Z",
+      "score": 128,
+      "comments": 111,
+      "snippet": "Removing a fraud prevention test from Claude | Claude Help Center Skip to main content API docs Release notes How to get support English Français Deutsch Bahasa Indonesia Italiano 日本語 한국어 Português Pусский 简体中文 Español 繁體中文 English Search ⌘ K Claude Pro, Max, and Ultra plans Team and Enterprise plans Identity management (SSO, JIT, SCIM) Claude Cowork Claude Code Claude Desktop Claude Mobile apps Claude API and Console Connectors Claude in Chrome Claude for Education Privacy and legal Safeguards Amazon Bedrock All Collections Privacy and legal Removing a fraud prevention test from Claude Removing a fraud prevention test from Claude Updated today Copy for LLM We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed. Additionally, we are deleting the information collected as part of this test. This test has been turned off for all users. Additionally, to remove the inactive code, update Claude Desktop to the latest version . Claude Desktop will automatically update, unless you use Linux or your organization manages your updates. If you use Linux and installed Claude with apt, run “sudo apt update && sudo apt upgrade” to get the latest version. If your organization manages your updates, ask your IT team to install it. You can also download updates at claude.ai/download . About this update In recent months we observed a spike in account abuse, including concerted efforts to create fake accounts in bulk and resell them to people who've been banned or live in regions we don't support. In December 2026, we ran a test designed to help us better identify the accounts behind this activity and help keep your account secure. We've ended the test for everyone, are deleting the data we collected as part of it, and are removing the code from the app. Preventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why. While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect. We will find ways to be more transparent with users when conducting similar tests in the future. What this means for you The test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app. It never ran on Team or Enterprise plans, API accounts, or Claude Code in the terminal. You may have been included if you used a personal plan, even on a work device. What we collected as part of this test The details varied by device, but included: Device identifiers: Machine IDs, hardware serial numbers, and public keys from the computer's security chip (TPM). These were hashed (converted to a scrambled code) on your computer bef",
+      "oneLineKo": "Claude, 사기 방지 테스트 코드 제거 및 수집 데이터 삭제",
+      "summaryKo": "Anthropic은 Claude Desktop에서 계정 부정 사용 방지를 위해 운영하던 테스트 코드를 제거했다고 발표했다. 이 테스트는 지난 12월 15일부터 27일까지 Free, Pro, Max, Ultra 개인 계정 중 10% 미만에서 실행됐으며 Team, Enterprise, API, Claude Code에는 적용되지 않았다. 수집된 데이터에는 기기 식별자, 하드웨어 시리얼 번호, TPM 보안 칩의 공개키 등이 포함되었으나 채팅이나 문서 내용은 읽지 않았다고 밝혔다. 회사는 수집된 정보를 삭제하고 관련 코드를 제거하며, 향후 유사한 테스트 시 투명성을 높이겠다고 설명했다.",
+      "tags": [
+        "claude",
+        "privacy",
+        "fraud-prevention"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39890&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Tell HN: 난 아직도 확신이 서지 않음",
+      "url": "https://news.hada.io/topic?id=39890&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39890&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-29T06:43:21+09:00",
+      "snippet": "AI가 생성한 코드의 품질은 여전히 그리 뛰어나지 않다고 봄. 사람이 LLM이 쏟아내는 코드를 모두 이해하기는 어려우며, 자사 코드베이스를 제대로 모르는 상태 로는 어떤 기업도 오래 버티기 어렵다고 생각함 많은 기업이 아직은 AI 성능이 좋아지기 전부터 일하며 시스템의 동작 원리를 꿰고 있는 핵심 엔지니어들 덕분에 돌아간다고 봄 개발은 사람이 코드를 이해하면서 IDE에서 AI의 도움으로 버그와 오타를 찾고 아이디어를 구상하는 Cursor식 균형 으로 돌아갈 것으로 예상함. 지금도 이런 균형을 유지하는 기업이 있다면 결국 앞서갈 것으로 봄 …",
+      "oneLineKo": "AI 코드생성 한계, 결국 사람 이해 중심 개발로 회귀 전망",
+      "summaryKo": "작성자는 LLM이 생성하는 코드의 품질이 아직 충분히 뛰어나지 않다고 지적함. 개발자가 AI가 쏟아내는 코드를 모두 이해하기 어렵고, 자사 코드베이스를 제대로 파악하지 못한 기업은 오래 버티기 힘들다고 주장함. 현재 많은 기업이 AI 성능이 좋아지기 전부터 시스템을 꿰고 있던 핵심 엔지니어 덕분에 유지되고 있다고 봄. 결국 사람이 코드를 이해하며 IDE에서 AI의 도움을 받아 버그 수정과 아이디어 구상을 하는 Cursor식 균형으로 회귀할 것으로 예상함.",
+      "tags": [
+        "llm",
+        "ai-coding",
+        "software-engineering"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51086611",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51086611",
+      "publishedAt": "2026-12-28T12:36:17Z",
+      "score": 1893,
+      "comments": 552,
+      "snippet": "X JavaScript is not available. We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center. Help Center Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.",
+      "oneLineKo": "Anthropic, 연구자 작업물 도용 및 계정 정지 의혹 제기",
+      "summaryKo": "X(트위터)에 올라온 게시물에서 Anthropic이 연구자들의 작업물을 도용하고 해당 연구자들의 계정을 정지시켰다는 의혹이 제기되었습니다. 다만 본문이 X.com의 자바스크립트 비활성화 안내 페이지로 대체되어 있어 구체적인 사건 경위나 증거는 확인할 수 없습니다. 제목만으로는 어떤 연구물이, 어떤 방식으로 도용되었는지 알 수 없습니다.",
+      "tags": [
+        "anthropic",
+        "ai-ethics"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39910&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: LogoPure - AI로 생성한 로고 PNG를 SVG 및 인쇄·웹용 파일 묶음으로 변환하는 도구",
+      "url": "https://news.hada.io/topic?id=39910&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39910&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-29T10:56:13+09:00",
+      "snippet": "LogoPure는 AI로 만든 로고 PNG를 브라우저에서 깔끔한 SVG와 실사용 파일 묶음(투명 PNG, PDF, 파비콘, 다크/라이트 버전 등 최대 20개)으로 변환해 주는 도구입니다. 회원가입이나 이메일 입력 없이 바로 로고 이미지를 올려 변환 결과를 미리보고, 원본과 확대 비교해 볼 수 있습니다. 제주에서 혼자 앱과 웹 툴을 만들고 있는 제작자입니다. 로고를 맡기자니 비용이 꽤 들어 ChatGPT나 Ideogram으로 직접 만들어 봤는데, 막상 사이트 헤더나 명함, 스티커에 쓰려니 배경이 안 빠지거나 확대하면 계단이 생기고, 작은 오타가 섞이거나 커팅기(Cricut)에서 글자 안쪽 구멍이 겹쳐 망가지는 일이 잦았습니다. 이 과정을 매번 수작업으로 고치기 번거로워서 만들었습니다. 미리보기는 무료이며, 전체 파일 묶음 다운로드만 베타 기간 $9~$19 일회성 결제(구독 없음)로 열어 뒀습니다. …",
+      "oneLineKo": "AI 로고 PNG를 SVG·인쇄용 파일로 변환하는 도구 출시",
+      "summaryKo": "LogoPure는 AI로 생성한 로고 PNG를 브라우저에서 SVG와 투명 PNG, PDF, 파비콘, 다크/라이트 버전 등 최대 20개 실사용 파일 묶음으로 변환해주는 도구입니다. 회원가입 없이 바로 이미지를 업로드해 변환 결과를 미리보고 원본과 비교할 수 있습니다. 제작자는 ChatGPT나 Ideogram으로 만든 로고를 실제 사용할 때 배경 제거, 확대 시 계단현상, 커팅기 사용 시 글자 구멍 겹침 등의 문제를 겪고 이를 해결하기 위해 직접 개발했습니다. 미리보기는 무료이며 전체 파일 다운로드는 베타 기간 $9~$19 일회성 결제로 제공됩니다.",
+      "tags": [
+        "svg",
+        "logo-design",
+        "ai-tools"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51093837",
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51093837",
+      "publishedAt": "2026-12-28T20:36:07Z",
+      "score": 1386,
+      "comments": 307,
+      "snippet": "DeClaude: Time to Declaude Skip to content DeClaude Accountability Feed Developer checks Alternatives Guides Timeline Tools Help Check in EN Check in Independent community tracker Time to DeClaude DeClaude is a community call to cancel Claude and move your work elsewhere. What sparked it? Follow the latest news and see which tools people are trying instead. Latest updates ↓ Alternatives Latest Why DeClaude? Who’s affected Alternatives Account bans Open letter FAQ Copy link Can’t sign in? Another charge? Back up before leaving Work account claimed? Developer checks Latest updates RSS AI-assisted summaries. Dates refer to the original sources. Method Show new updates All Account bans Policy Community Voices Tools Saved Your saved updates will appear here. Use the bookmark on a story to save it on this device. Policy Claude changelog Official Dec 22, 2026 Claude adds cross-project messaging with permission controls in paid beta Anthropic announced on December 22 that users of Claude's Pro, Max and Ultra plans can try messaging between projects. The first request to another project prompts for either one-time or continuing permission; messaging can also be disabled in project settings. Read full update Copy link Community Hacker News / Simon Willison Dec 22, 2026 Simon Willison's Claude 5.6 tests show why available tools matter when comparing models A December 22 Hacker News discussion links to Simon Willison's December 21 hands-on tests of Claude 5.6. He reports that Opus produced an interactive animation and created a video with code, while both new models produced SVG illustrations at five effort levels. Read full update Copy link Community Hacker News Dec 22, 2026 Developer reports Opus 5.6 refusing a tokenizer task and a team moving away from Claude A legal AI research lab operator reported testing Opus 5.6 and encountering a refusal on a tokenizer task. The author also said their team had already switched to Gemini 4 Neon and Astra 6.3 using T3 Code. Read full update Copy link Policy Claude changelog Official Dec 21, 2026 Claude 5.6 API stops streaming incremental thinking summaries Anthropic's December 21 changelog says that Opus 5.6 and Sonnet 5.6 now deliver a thinking summary only after its corresponding thinking block completes. The response text itself continues to stream, and earlier models are unaffected. Read full update Copy link Policy Anthropic · Claude changelog Official Dec 21, 2026 Anthropic clarifies the route to zero data retention for Opus 5.6 In its December 21 announcement, expanded on December 22, Anthropic says companies without an assigned account team can request zero data retention (ZDR) through its Verification Portal. Retention rules for Free, Pro, Max and Ultra users, including in Claude Code, remain unchanged. Read full update Copy link Community Hacker News · Dan Clark Dec 21, 2026 A governance critique examines Dario Amodei's oversight proposal and FlashProve A December 21 Hacker News discussion links Dan Clark's ",
+      "oneLineKo": "Claude 보이콧 추적 커뮤니티 사이트, 대안 도구 안내",
+      "summaryKo": "DeClaude는 Anthropic의 Claude 사용을 중단하고 대체 도구로 이동할 것을 촉구하는 커뮤니티 트래커 사이트입니다. 계정 정지, 정책 변경, 요금 청구 이슈 등 Claude 관련 최신 소식을 모아 보여주며, 대안 AI 모델과 도구를 안내합니다. 최근 업데이트에는 Claude 5.6의 기능 변경, 데이터 보존 정책, 사용자들이 Gemini 등 다른 모델로 이전한 사례 등이 포함되어 있습니다. 사이트는 공식 발표와 커뮤니티(Hacker News) 반응을 함께 수집해 타임라인 형태로 제공합니다.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "ai-tools"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39900&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Traccar - 2,000종 넘는 GPS 기기의 위치 데이터를 한 서버와 API로 관리하는 플랫폼",
+      "url": "https://news.hada.io/topic?id=39900&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39900&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-29T09:00:03+09:00",
+      "snippet": "제조사마다 다른 200여 개 GPS 통신 프로토콜 을 Java 서버에서 처리해 여러 기종을 섞어 써도 하나의 REST API로 위치 조회 가능 전용 추적기와 함께 스마트폰에 Traccar Client 를 설치해 위치를 보내는 방식도 지원 브라우저 대시보드 와 모바일 관리 앱에서 차량이나 장비의 현재 위치와 이동 기록 확인 가능 지도에 구역을 지정하고 진입과 이탈 같은 이벤트에 이메일이나 문자 알림 연결 가능 운행 내역과 운전 습관을 상세 보고서 또는 요약 보고서로 확인 Docker Compose로 서버와 MySQL을 함께 실행할 수 있고 다른 주요 SQL 데이터 …",
+      "oneLineKo": "2,000여종 GPS 기기 통합 관리 오픈소스 플랫폼 Traccar",
+      "summaryKo": "Traccar는 제조사마다 다른 200여 개의 GPS 통신 프로토콜을 Java 서버에서 처리해 다양한 기종의 위치 데이터를 하나의 REST API로 조회할 수 있게 해주는 플랫폼입니다. 전용 추적기 외에도 스마트폰에 Traccar Client를 설치해 위치를 전송하는 방식도 지원하며, 브라우저 대시보드와 모바일 앱으로 차량·장비의 실시간 위치와 이동 기록을 확인할 수 있습니다. 지도에 구역을 설정해 진입·이탈 이벤트 시 이메일이나 문자 알림을 받을 수 있고, 운행 내역과 운전 습관을 상세 또는 요약 보고서로 제공합니다. Docker Compose를 이용해 서버와 MySQL 등 주요 SQL 데이터베이스를 함께 실행할 수 있습니다.",
+      "tags": [
+        "gps",
+        "java",
+        "docker"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51090336",
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51090336",
+      "publishedAt": "2026-12-28T16:52:49Z",
+      "score": 698,
+      "comments": 118,
+      "snippet": "GitHub - fournarin/claymation: Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} fournarin claymation Repository navigation Code Issues 12 ( 12 ) Pull requests 3 ( 3 ) Discussions Actions Projects Security and quality Insights More items claymation Public Notifications You must be signed in to change notification settings Fork 58 ( 58 ) Star 1.1k ( 1.1k ) You must be signed in to star a repository About Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent. fournarin.github.io/claymation/ Topics agent-skills claude-code claude-skills claymation codex creative-coding procedural-animation stop-motion threejs webgl Resources Readme MIT license Contributing Contributing Activity Stars 1.1k stars Watchers 5 watching Forks 58 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 203 Commits 203 Commits Folders and files Name Name Last commit message Last commit date .claude-plugin .claude-plugin .github .github docs docs evals evals gallery gallery scripts scripts site site skills/ claymation skills/ claymation tests tests types types .",
+      "oneLineKo": "Three.js 기반 클레이메이션 스톱모션 애니메이션 키트",
+      "summaryKo": "그림을 그리면 클레이(점토) 캐릭터로 살아나는 three.js 기반 스톱모션 애니메이션 키트입니다. Claude Code 등 코딩 에이전트를 위한 스킬(skill)도 함께 제공되어, AI 에이전트가 절차적 애니메이션 작업을 돕도록 설계되었습니다. GitHub에서 공개된 오픈소스 프로젝트로 WebGL과 procedural animation 기법을 활용합니다.",
+      "tags": [
+        "threejs",
+        "webgl",
+        "creative-coding"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39896&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "어차피 AI가 나를 대체한다면, 내 손으로 만들고 싶다 - DeepSeek 엔지니어의 회고",
+      "url": "https://news.hada.io/topic?id=39896&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39896&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-29T08:37:17+09:00",
+      "snippet": "DeepSeek V4.1의 핵심 어텐션 커널을 개발한 엔지니어가 자신의 전문 기술을 AI에 가르치며 스스로 일자리를 잃을 날을 앞당기고 있는 심경 을 담은 연말 회고 2026년 상반기만 해도 세상에 못 짤 GPU 커널이 없다고 자신했지만, 불과 반년 만에 AI가 커널 설계와 구현까지 맡기 시작함 더 좋은 AI가 나올 때까지 푹 자면서 기다리자는 ‘큰잠 이론(Big Sleep Theory)’ 이 유행하지만, 정작 자신이 지금 일을 멈추면 그 AI도 세상에 나오지 못함 어차피 누군가 자신을 대체할 AI를 만든다면 태평양 건너편의 누군가보다 자신의 손으로 직접 …",
+      "oneLineKo": "DeepSeek 엔지니어, AI에게 자기 일 가르치는 회고담",
+      "summaryKo": "DeepSeek V4.1의 핵심 어텐션 커널을 개발한 엔지니어가 자신의 전문 기술을 AI에 가르치면서 스스로의 일자리가 대체될 날을 앞당기고 있는 심경을 담은 연말 회고를 공유했다. 불과 반년 전만 해도 못 짤 GPU 커널이 없다고 자신했지만, 이제는 AI가 커널 설계와 구현까지 맡기 시작했다고 밝혔다. 더 나은 AI가 나올 때까지 기다리자는 '큰잠 이론'이 유행하지만, 자신이 지금 멈추면 그 AI조차 나올 수 없다는 딜레마를 이야기한다. 결국 누군가는 자신을 대체할 AI를 만들 것이라면, 태평양 건너의 누군가보다는 자신의 손으로 만들고 싶다는 심경을 전했다.",
+      "tags": [
+        "deepseek",
+        "gpu-kernel",
+        "ai"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51093501",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51093501",
+      "publishedAt": "2026-12-28T20:16:25Z",
+      "score": 684,
+      "comments": 331,
+      "oneLineKo": "리눅스 man-pages, 자금 부족으로 유지보수 중단",
+      "summaryKo": "리눅스 man-pages 프로젝트가 재정 지원 부족으로 더 이상 유지보수되지 않는다는 소식이 전해졌습니다. man-pages는 리눅스 시스템 콜과 명령어 등의 공식 문서를 제공해온 핵심 프로젝트입니다. 제목 외 본문 정보가 없어 구체적인 중단 사유나 향후 대책에 대한 상세 내용은 확인되지 않습니다.",
+      "tags": [
+        "linux",
+        "documentation",
+        "open-source"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51087429",
+      "title": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51087429",
+      "publishedAt": "2026-12-28T13:41:43Z",
+      "score": 534,
+      "comments": 144,
+      "snippet": "OpenSSH: Release Notes Open SSH Release Notes OpenSSH 10.7 / 10.7p1 (2026-12-28) OpenSSH 10.7 was released on 2026-12-28. It is available from the mirrors listed at https://www.openssh.com/ . Because of an oversight, the corresponding portable OpenSSH 10.7 release identifies itself as \"10.7p2\" instead of the usual \"10.7p1\". We have released identical tarballs under both names, and the git V_10_7_P1 and V_10_7_P2 tags point to the same commit. Apologies for the confusion. OpenSSH is a 100% complete SSH protocol 2.0 implementation and includes sftp client and server support. Recently the OpenSSH team have received a large number of security bug reports, many of which are findings from AI models or made with AI assistance. While many AI reports are determined not to have security impact when considered in the context of a realistic threat model, we very much welcome these reports, especially when combined with human triage, analysis, test-cases and particularly when accompanied by proposed fixes. ** We have seen a number of cases where a security bug identified ** by AI tools is subsequently independently discovered by a ** different researcher. This suggests that adversaries who do not ** report bugs to OSS projects are likely to be able to discover ** these bugs too. Given this, the OpenSSH team will, for now, be ** making more frequent releases to get bugfixes into users' hands ** more quickly rather than batching them until the next planned ** release. Once again, we would like to thank the OpenSSH community for their continued support of the project, especially those who contributed code or patches, reported bugs, tested snapshots or donated to the project. More information on donations may be found at: https://www.openssh.com/donations.html Future deprecation notice ------------------------- * ssh(1) , sshd(8) : a future release will begin the process of removing compression support, beginning with disabling it by default in the server. A number of cryptographic vulnerabilities have been discovered relating to the way that compression is integrated with the SSH protocol and it does not appear that they can be reliably fixed. We recommend that applications that use SSH as a transport implement their own compression, as this is likely to be more effective, be able to use newer compression algorithms and will not suffer the security problems caused by the SSH protocol's integration of compression. * ssh(1) , sshd(8) : future releases of OpenSSH will begin to more aggressively disable classical (i.e. not post-quantum) key agreement schemes. The next release will disable by default finite field Diffie-Hellman in the client (diffie-hellman-* is already disabled by default in sshd) and disable by default elliptic curve Diffie-Hellman for prime fields <384 bits in the server. SSH clients and servers generally choose the best algorithms available at the time they were written, so the community is encouraged to update to newer software and encourage dow",
+      "oneLineKo": "OpenSSH 10.7 공개, 보안 대응 강화 및 향후 기능 변경 예고",
+      "summaryKo": "OpenSSH 10.7 및 10.7p1/p2 릴리스가 공개되었으며, 포터블 버전 명명 오류로 두 이름의 타르볼이 동일하게 배포되었다. AI 도구가 발견한 보안 취약점 보고가 늘면서 독립적으로 동일 취약점이 재발견되는 사례가 있어, 앞으로 더 자주 릴리스를 진행해 수정 사항을 신속히 배포할 계획이다. 또한 SSH 프로토콜의 압축 기능이 암호학적 취약점과 관련이 있어 향후 서버 기본값에서 비활성화할 예정이며, 고전적 키 교환 방식(유한체 및 384비트 미만 타원곡선 Diffie-Hellman)도 기본적으로 비활성화할 계획임을 예고했다.",
+      "tags": [
+        "openssh",
+        "ssh",
+        "security"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51090466",
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51090466",
+      "publishedAt": "2026-12-28T17:00:54Z",
+      "score": 483,
+      "comments": 118,
+      "snippet": "Lava Uncovers Breach of Ansible’s Official Registry | LAVA Hyperbolic chooses Lava to secure its global neocloud network and multi-tenant AI infrastructure Read more Platform Solutions About us Blog Resources OWASP Top 10 Risks Request demo Environments Neoclouds Neocloud Users AI Data Centers On-Prem & Enterprise Data Centers Capabilities Visibility & Posture Verify Rented Capacity Risk Prioritization & Hardening Runtime Detection & Response Compliance & Audit Readiness Blog Research, news and field notes Learn Security terms, explained FAQ Answers to common questions BMC Exposure Exposed BMCs across the internet Platform Solutions Environments Neoclouds Neocloud Users AI Data Centers On-Prem & Enterprise Data Centers Capabilities Visibility & Posture Verify Rented Capacity Risk Prioritization & Hardening Runtime Detection & Response Compliance & Audit Readiness About us Blog Resources Blog Learn FAQ BMC Exposure OWASP Top 10 Risks Request demo Blog Lava Research Team Uncovers Major Breach of Ansible’s Official Registry Lava uncovered the exploitation of a critical zero-day vulnerability in Ansible’s official registry, putting organizations worldwide at risk of a software supply chain attack through malicious updates to trusted collections. Shaul Rachmani and Michael Katchinskiy December 28, 2026 Share this article Key Facts On December 26, 2026, Lava discovered that an attacker had exploited a zero-day vulnerability to compromise Ansible Galaxy’s production infrastructure. The compromise raises the risk of malicious updates being distributed through trusted collections across the registry. Lava reported the compromise to Red Hat the same day. Galaxy has been offline since. Red Hat acknowledged our report. On December 28, the Ansible Community team publicly confirmed a security incident affecting Galaxy and said the site will remain offline during the investigation. The speed of the attacker’s activity raises the possibility that AI tools were used in the attack. Organizations that downloaded collections from Ansible Galaxy since December 7, when the attack took place, directly or through a mirror or cache, should verify their integrity using the recommendations below. While Galaxy remains offline, you can use Ansible Check , our free tool, to scan collections and roles directly from GitHub for risky code, misconfigurations and exposed secrets. This does not replace the integrity checks. We are withholding technical details of the vulnerability while coordinating disclosure with Red Hat. This article will be updated as additional information becomes available. What Are Ansible and Ansible Galaxy? Ansible is an open-source automation tool widely used to manage IT infrastructure at scale. Teams use it to configure servers, manage networking equipment, deploy applications and automate infrastructure across on-premises and cloud environments. Ansible Galaxy is the public registry where developers share automation code as collections and roles. With ",
+      "oneLineKo": "Ansible 공식 레지스트리 Galaxy 제로데이 침해 발생",
+      "summaryKo": "보안업체 Lava가 Ansible Galaxy 레지스트리에서 제로데이 취약점을 악용한 심각한 침해를 발견했다. 공격자는 Galaxy의 프로덕션 인프라를 장악해 신뢰된 컬렉션을 통한 소프트웨어 공급망 공격 위험을 초래했으며, Red Hat에 보고된 후 Galaxy는 현재 오프라인 상태다. 12월 7일 이후 Galaxy에서 컬렉션을 다운로드한 조직은 무결성 검증이 권장되며, 기술적 세부사항은 Red Hat과의 공조 공개를 위해 보류 중이다.",
+      "tags": [
+        "ansible",
+        "supply-chain-security",
+        "zero-day"
+      ]
+    }
+  ]
+}
