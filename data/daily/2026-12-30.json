@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T02:21:15.264Z",
+  "model": "anthropic/claude-sonnet-5",
+  "articles": [
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39962&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "바이브 코딩으로 만든 프로젝트는 오픈소스라도 믿지 말라",
+      "url": "https://news.hada.io/topic?id=39962&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39962&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-30T05:39:44+09:00",
+      "snippet": "오픈소스의 장점은 누구나 코드를 읽을 수 있다는 것이지만, 누군가 실제로 코드를 검토했다는 보장은 없음 GitHub에 매일 수많은 도구와 애플리케이션이 등장하는 가운데, 프로그래밍을 할 줄 모르는 사람이 바이브 코딩으로 만든 프로젝트도 많아지고 있음 코드의 오류를 잘 찾아내는 AI 도구가 정작 코드를 생성할 때는 심각한 오류를 만들어내기도 함 특히 제작자조차 자신이 만든 소프트웨어의 코드를 이해하지 못하는 상황 이 문제 참여자가 많은 오픈소스 프로젝트에서도 다른 사람이 작성한 코드를 꼼꼼히 읽는 개발자는 드물며, …",
+      "oneLineKo": "바이브 코딩 오픈소스, 검증 없이 믿지 마라",
+      "summaryKo": "GitHub에는 프로그래밍 지식 없이 AI를 이용한 바이브 코딩으로 만들어진 프로젝트가 늘고 있다. 오픈소스는 누구나 코드를 볼 수 있다는 장점이 있지만, 실제로 코드를 검토했다는 보장은 없다. AI는 코드 오류를 잘 찾아내는 반면 생성 시에는 심각한 오류를 만들어내기도 하며, 제작자조차 자신이 만든 코드를 이해하지 못하는 경우도 있다. 참여자가 많은 프로젝트에서도 타인의 코드를 꼼꼼히 검토하는 개발자는 드물어 보안과 품질에 대한 우려가 제기된다.",
+      "tags": [
+        "vibe-coding",
+        "opensource",
+        "ai"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51108351",
+      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "url": "https://pentester.ca/blog/troomi",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51108351",
+      "publishedAt": "2026-12-29T19:11:52Z",
+      "score": 117,
+      "comments": 42,
+      "snippet": "Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice | Pentester.ca Skip to main content Based in Tokyo, E: [email protected] Japan --:--:-- (GMT+9) Home What You Get Why Hire Me? Who Have I Helped? Talks & Events The Feedback Blog Contact BLOG Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice By Kae | Pentester.ca | December 29, 2026 I reported this in December 2025. They said they'd compensate me and explore ongoing audits. Then they stopped responding. A year later they sent me a marketing email titled \"Troomi Wrapped: A Year of Protecting Childhood 💛\". So here we are. What is Troomi? Troomi Wireless is a Utah-based company that sells Samsung phones loaded with their proprietary \"KidSmart OS\" to parents of children ages 5-17. They've raised $11 million in venture capital, were recognized on Utah Business's Fast 50 fastest-growing companies list, and won Safewise's \"Best First Phone\" in their Kids Safety Awards. Their whole pitch is safety. Their marketing says \"military-grade security to combat predators and intrusions\" and \"defense-grade security to safeguard privacy.\" They claim COPPA compliance. Plans start at $14.95/month. In December 2025, I found that their entire backend API didn't check if you owned the thing you were asking about. The Vulnerability Troomi's parent portal API ( parent.troomi.com ) had a systemic BOLA across nearly every endpoint. Device IDs were sequential integers. User IDs were predictable. The API validated that you had a token, but never validated that the token belonged to the user or device you were requesting. Every endpoint. Every resource. Any authenticated user could access, modify, or control any other user's account and any child's device on the platform. Privilege Escalation Most of the vulnerabilities below didn't require admin access. The endpoints were wide open to any authenticated user. But privesc was possible and gave access to additional admin-only endpoints, so let's start there. PUT /api/v1/user accepted arbitrary field updates with no server-side validation. {\"id\": 59466, \"data\": {\"roleId\": 5}} and you're an admin. Once escalated, the \"Super User\" dashboard exposed the entire customer database: names, emails, phone numbers, referral codes. The sidebar had Customers, Device, Phone Settings, Mobile Data, Parent Portal Content Management, Shop Content Management, Fulfillment, Fraud Order Review, Config Change History, Support, Display Manager, Troomi Apps, Troomi Store Blocklist, Super User Settings, and Business Stats. The works. The Troomi \"Super User\" admin panel. But again, most of what follows didn't need this. The endpoints below were open to any authenticated user. Reading Any Child's Call Logs and Contacts GET /api/v1/device/communication-stats accepted a deviceId parameter and returned the full call log for that device. No ownership check. Sequential device IDs. GET to /api/v1/device/communication-stats?deviceId=64610 . A ",
+      "oneLineKo": "아동 전용폰 Troomi, 전 엔드포인트서 소유권 검증 없는 심각한 보안 결함",
+      "summaryKo": "어린이용 스마트폰을 판매하는 Troomi Wireless의 부모용 포털 API에서 거의 모든 엔드포인트에 BOLA(Broken Object Level Authorization) 취약점이 발견됐다. 토큰 소유자 검증 없이 순차적 ID만으로 다른 사용자의 계정이나 자녀 기기에 접근·제어가 가능했고, 서버 측 검증 부재로 역할 필드를 임의로 바꿔 관리자 권한까지 획득할 수 있었다. 이를 통해 통화기록, 연락처 등 민감 정보와 전체 고객 데이터베이스에 접근 가능했음이 드러났다. 연구자는 2025년 12월 이를 제보했으나 회사 측 대응이 끊겼다고 밝혔다.",
+      "tags": [
+        "security",
+        "vulnerability",
+        "api"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "개발자들은 왜 일자리를 잃을 생각에 신이 났을까?",
+      "url": "https://news.hada.io/topic?id=39970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-30T09:08:48+09:00",
+      "snippet": "일부 개발자는 LLM 덕분에 일을 더 빨리 끝낼 수 있어 신이 났지만, 고용주에게 더 매력적인 건 개발자의 교섭력을 없앨 기회 라는 주장 LLM이 생성하는 코드는 이미 충분히 쓸 만함. 기업에 중요한 건 고객을 잃지 않으면서 개발 비용을 얼마나 줄일 수 있느냐 임 LLM 사용에는 전염성 이 있음. 생성된 코드가 쌓이면 개발자가 자신이 제출한 코드조차 이해하기 어려워지고, 유지보수와 코드 리뷰까지 LLM에 의존하게 됨 경쟁사가 LLM으로 비용을 줄이고 출시를 앞당기면 사람 중심의 개발을 고수하던 기업도 결국 개발자 대부분을 대체하려 …",
+      "oneLineKo": "LLM 코드생성, 개발자 교섭력 약화 우려",
+      "summaryKo": "일부 개발자가 LLM으로 업무 속도가 빨라져 좋아하지만, 고용주 입장에서는 개발자의 교섭력을 없앨 기회로 보는 시각이 있다는 주장이다. LLM이 생성한 코드는 이미 실용적인 수준이며, 기업은 고객 이탈 없이 개발 비용을 줄이는 데 집중한다. LLM 사용은 전염성이 있어 생성 코드가 쌓이면 개발자조차 자신의 코드를 이해하기 어려워지고 유지보수·리뷰까지 LLM에 의존하게 된다. 경쟁사가 LLM으로 비용 절감과 출시 속도를 높이면 사람 중심 개발을 고수하던 기업도 결국 개발자 대체 압박을 받게 된다.",
+      "tags": [
+        "llm",
+        "software-development",
+        "labor"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51104011",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51104011",
+      "publishedAt": "2026-12-29T14:16:35Z",
+      "score": 1545,
+      "comments": 769,
+      "snippet": "<a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa...</a><p><a href=\"https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;29&#x2F;technology&#x2F;google-attacker-stole-code-ai-models.html\" rel=\"nofollow\">https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;29&#x2F;technology&#x2F;google-attacke...</a>",
+      "oneLineKo": "구글, 테스트 환경서 Gemini 관련 코드 유출 발생",
+      "summaryKo": "구글이 공식 블로그를 통해 테스트 환경에서 발생한 승인되지 않은 데이터 유출 사건을 발표했다. 가디언과 뉴욕타임스 보도에 따르면 크리스마스 연휴 기간 공격자가 Gemini AI 모델과 관련된 코드를 탈취한 것으로 알려졌다. 구체적인 피해 범위나 공격 경위에 대한 상세 내용은 아직 명확히 공개되지 않았다.",
+      "tags": [
+        "security",
+        "gemini",
+        "data-breach"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39977&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "왜 다들 AI로 똑같은 브라우저 게임을 만들까?",
+      "url": "https://news.hada.io/topic?id=39977&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39977&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-30T10:33:39+09:00",
+      "snippet": "연말에 브라우저 게임 게시물이 쏟아진 건 게임에 대한 관심이 커져서라기보다 초기화 전에 AI 구독 한도를 다 쓰려는 심리 때문일 수 있음 구체적인 설계 없이 AI에 AAA급 게임을 만들어 달라고만 하면 화면과 조작법은 물론 제목까지 비슷해질 수 있음 공개 프롬프트 43개를 대조한 결과, 서로 다른 계정에서 10단어 이상 연속으로 일치한 사례는 한 쌍뿐 코딩 도구에서 바로 게임을 배포하고 첫 플레이어까지 찾아 주는 플랫폼들은 골드러시에서 개발자에게 삽을 파는 셈 Astrocade가 발표한 10월 플레이 횟수 3억 5천만 회 만으로는 얼 …",
+      "oneLineKo": "AI 브라우저 게임, 왜 다들 비슷해질까",
+      "summaryKo": "연말 브라우저 게임 게시물 폭증은 게임에 대한 관심보다 AI 구독 한도를 초기화 전에 다 쓰려는 심리 때문일 수 있다고 분석한다. 구체적 설계 없이 AI에 AAA급 게임 제작을 요청하면 화면, 조작법, 제목까지 비슷해지는 경향이 나타난다. 공개된 프롬프트 43개를 비교한 결과 10단어 이상 연속 일치한 사례는 단 한 쌍뿐이었다. 코딩 도구에서 바로 게임을 배포하고 첫 플레이어까지 연결해주는 플랫폼들은 이 흐름 속에서 개발자에게 도구를 파는 역할을 한다.",
+      "tags": [
+        "ai",
+        "게임개발",
+        "브라우저게임"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51102377",
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "url": "https://github.com/constantterm/gln",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51102377",
+      "publishedAt": "2026-12-29T11:58:22Z",
+      "score": 297,
+      "comments": 203,
+      "snippet": "<a href=\"https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;was-maths-grand-unified-theory-just-solved-by-ai&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;was-maths-grand-u...</a>",
+      "oneLineKo": "GL_n 랭글랜즈 상호성과 그랜드 리만 가설 연구 공개",
+      "summaryKo": "이 GitHub 저장소는 수체(number field) 위의 GL_n에 대한 랭글랜즈 상호성(Langlands reciprocity)과 그랜드 리만 가설(Grand Riemann Hypothesis)에 관한 수학적 연구를 담고 있습니다. 함께 링크된 Scientific American 기사는 AI가 수학의 '대통일 이론'으로 불리는 랭글랜즈 프로그램 관련 문제를 풀었는지에 대한 의문을 제기합니다. 본문 내용이 제한적이어서 구체적인 증명 방식이나 결과의 검증 여부는 명확히 알 수 없습니다.",
+      "tags": [
+        "mathematics",
+        "langlands-program",
+        "number-theory"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39976&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Show GN: Crowdians - AI와 내린 결정과 맥락은 따로 기록하고 다시 불러오는 도구",
+      "url": "https://news.hada.io/topic?id=39976&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39976&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-30T10:26:15+09:00",
+      "snippet": "요즘 GeekNews를 보면 AI의 속도는 빨라졌는데 오히려 개발자가 지친다는 글이 자주 보입니다. 저 역시 여러 AI 도구를 오가며 빠르게 코드를 뽑아내다 보니, 정작 며칠 뒤 \"우리가 왜 이 구조로 결정했지?\"를 다시 AI에게 설명하고 있는 제 모습을 자주 보게 되었습니다. AI가 코드를 작성하는 속도가 빨라질수록 코드를 한 줄씩 다 따라가기는 점점 어려워집니다. 코드는 Git에 남지만, 그 코드를 만들기까지 던졌던 질문, 버렸던 대안, 최종 결정의 이유 같은 생각의 맥락 은 대화창 속에 흩어졌다가 새 세션을 열면 그대로 사라집니 …",
+      "oneLineKo": "AI 코딩 중 의사결정 맥락 기록·재사용 도구 공개",
+      "summaryKo": "AI 도구로 코드를 빠르게 작성하다 보면 왜 그런 구조로 결정했는지에 대한 맥락이 대화창에 흩어져 사라지는 문제가 있습니다. Crowdians는 AI와 나눈 대화에서 결정 사항과 그 배경이 된 맥락을 별도로 기록하고, 필요할 때 다시 불러올 수 있도록 돕는 도구입니다. Git에는 코드만 남고 사라지는 논의 과정과 선택의 이유를 보존해 개발자의 피로를 줄이는 것을 목표로 합니다.",
+      "tags": [
+        "ai",
+        "developer-tools",
+        "productivity"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51109070",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51109070",
+      "publishedAt": "2026-12-29T20:01:30Z",
+      "score": 760,
+      "comments": 295,
+      "snippet": "glibc local root bug, CVE-2026-136270 · Wakefield Research Careers Sign in Research A 26-year-old glibc bug gives you root without a password For 26 years, any user on most Linux systems could pick the character set su uses for its error messages. Our agents got root, before any password prompt, while testing how it reported an invalid option in UTF-7. Updated December 29, 2026 On this page What counts as language Environment variable handling in glibc UTF-7 and null termination Changes introduced in 2020 Local privilege escalation Patching glibc Prior research String termination Affected Linux distributions Mitigation Also see We reproduced the bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch and helped glibc fix it. Most systems are still vulnerable. Are you affected? ↓ Yigit Colakoglu , Toon Kling , Ozgun Kultekin , and Taha Biyikli at Wakefield $ su -Z su: invalid option -- 'Z' Try 'su --help' for more information. $ LANGUAGE=de su -Z su: Ung ü ltige Option -- Z Try 'su --help' for more information. $ OUTPUT_CHARSET='UTF-7// ...02656.02657... ' LANGUAGE=de su -Z +ACU-s: Ung +APw- ltige Option -- +ACU-c +AA 56.02657.02658.02659.02660.02661.02662.02663.02664.02665.02666.02667.02668.02669... $ OUTPUT_CHARSET=\"$(python exploit.py)\" LANGUAGE=de su -Z $ id uid=0(root) gid=0(root) groups=0(root) $ Nov 2026 What counts as language In Linux, the LANGUAGE env variable controls the language programs respond with while OUTPUT_CHARSET selects the encoding used when printing. When testing glibc recently, Wakefield agents set LANGUAGE=de and OUTPUT_CHARSET= UTF-7 on Debian 12, and ran su with invalid arguments. no settings invalid option LANGUAGE=de Ung ü ltige Option and OUTPUT_CHARSET=UTF-7 Ung +APw- ltige Option $ OUTPUT_CHARSET='UTF-7//... 02656.02657 ...' LANGUAGE=de su -Z +ACU-s: Ung+APw-ltige Option -- +ACU-c +AA 56.02657.02658.02659... The pattern in line 2 came from the marker in OUTPUT_CHARSET . It should not have appeared in the error message. Digging into the code, we noticed that an encoding issue inside glibc led to attacker-controlled input being used as the second parameter in fprintf . There was a format string vulnerability in glibc itself! With this, it took our agents a couple of cents to write an exploit that dropped a root shell on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch. 1999 → 2000 Environment variable handling in glibc OUTPUT_CHARSET arrived in glibc in August 1999. 1998 LANGUAGE checked in setuid programs 1999 OUTPUT_CHARSET not checked glibc · c90a2db6 · Aug 22 1999 Full diff · Raw patch Ulrich Drepper was switching gettext , the part of glibc that looks up translations, over to glibc’s own character converter, gconv . Halfway through intl/loadmsgcat.c there’s a comment explaining what to do if the machine’s locale is set up wrong. glibc · intl/loadmsgcat.c @ c90a2db6 Commit · Full diff · Raw patch glibc's gettext looks up the message, then converts the translation to the character set your terminal uses. OUT",
+      "oneLineKo": "26년 묵은 glibc 취약점, 비밀번호 없이 root 권한 획득",
+      "summaryKo": "Wakefield 연구팀이 glibc의 환경변수 처리에서 26년간 존재한 로컬 권한 상승 취약점(CVE-2026-13627x)을 발견했다. LANGUAGE와 OUTPUT_CHARSET 환경변수를 조작해 su 명령의 오류 메시지 출력 과정에서 포맷 스트링 취약점을 유발, 공격자 입력이 fprintf의 인자로 사용되도록 만들 수 있었다. 이를 이용해 Debian, Ubuntu, RHEL, Fedora, Amazon Linux, Arch 등 주요 리눅스 배포판에서 비밀번호 없이 root 셸을 획득하는 데 성공했으며, glibc 패치가 진행되었으나 대부분의 시스템은 아직 취약한 상태다.",
+      "tags": [
+        "glibc",
+        "privilege-escalation",
+        "linux-security"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "피클과 ‘모두의 AI’: Fake it은 전략이 아닌 빚",
+      "url": "https://news.hada.io/topic?id=39975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-30T10:21:49+09:00",
+      "snippet": "피클은 모형과 CG로 만든 AI 안경 시연 영상을 ‘라이브 데모’로 소개하고 예약금을 받음 약속한 2분기에 배송하지 못한 피클은 영상에 모형과 CG를 쓴 사실을 인정하고 예약금을 전액 환불했다고 밝힘 문제는 기술이 미완성이었다는 점보다 구매자가 그 사실을 모른 채 예약을 결정했다는 데 있음 첫 아이폰 시연도 오류를 피하려고 순서를 미리 짜 뒀지만, 애플은 약속한 제품을 짧은 시간 안에 내놓음 ‘될 때까지 된 척하기’는 신뢰를 미리 당겨 쓰는 일 로, 해명만으로는 그 빚을 갚을 수 없음 과기정통부 장관은 국무회의에서 ‘모 …",
+      "oneLineKo": "피클, AI 안경 시연 조작 논란과 예약금 전액 환불",
+      "summaryKo": "피클은 모형과 CG로 만든 AI 안경 시연 영상을 '라이브 데모'로 소개하며 예약금을 받았으나, 약속한 2분기 배송에 실패했다. 이후 영상에 모형과 CG가 사용된 사실을 인정하고 예약금을 전액 환불했다고 밝혔다. 문제의 핵심은 기술 미완성이 아니라 구매자가 그 사실을 모른 채 예약을 결정했다는 점이며, 이는 신뢰를 미리 당겨 쓴 것으로 해명만으로는 해결되지 않는 '빚'에 비유된다. 글은 애플의 초기 아이폰 시연 사례와 비교하며 '될 때까지 된 척하기' 전략의 위험성을 지적한다.",
+      "tags": [
+        "ai",
+        "product-launch",
+        "trust"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51106419",
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51106419",
+      "publishedAt": "2026-12-29T16:56:17Z",
+      "score": 597,
+      "comments": 243,
+      "snippet": "380kv.eu: Europe's electricity, live, by country 380 kv .eu Europe's electricity, live. Pick a country. Netherlands Belgium Luxembourg Germany Denmark France Austria Czechia Spain Italy Norway Portugal Sweden Croatia, preview Estonia, preview Hungary, preview Latvia, preview Lithuania, preview Romania, preview Slovakia, preview United Kingdom, not ours Bosnia and Herzegovina, not ours Finland, not ours Poland, not ours Slovenia, not ours Albania Bulgaria Cyprus Greece Iceland Ireland Kosovo Malta Moldova Montenegro North Macedonia Serbia Switzerland Ukraine Netherlands NL Belgium BE Luxembourg LU Germany DE Denmark DK France FR Austria AT Czechia CZ Spain ES Italy IT Norway NO Portugal PT Sweden SE Croatia preview HR Estonia preview EE Hungary preview HU Latvia preview LV Lithuania preview LT Romania preview RO Slovakia preview SK United Kingdom not ours UK Bosnia and Herzegovina not ours BA Finland not ours FI Poland not ours PL Slovenia not ours SI Albania AL Bulgaria BG Cyprus CY Greece GR Iceland IS Ireland IE Kosovo XK Malta MT Moldova MD Montenegro ME North Macedonia MK Serbia RS Switzerland CH Ukraine UA Albania Not yet. Want it? Mail us Bulgaria Not yet. Want it? Mail us Cyprus Not yet. Want it? Mail us Greece Not yet. Want it? Mail us Iceland Not yet. Want it? Mail us Ireland Not yet. Want it? Mail us Kosovo Not yet. Want it? Mail us Malta Not yet. Want it? Mail us Moldova Not yet. Want it? Mail us Montenegro Not yet. Want it? Mail us North Macedonia Not yet. Want it? Mail us Serbia Not yet. Want it? Mail us Switzerland Not yet. Want it? Mail us Ukraine Not yet. Want it? Mail us Live Netherlands 50hertz.nl Belgium be.380kv.eu Luxembourg lu.380kv.eu Germany de.380kv.eu Denmark dk.380kv.eu France fr.380kv.eu Austria at.380kv.eu Czechia cz.380kv.eu Spain es.380kv.eu Italy it.380kv.eu Norway no.380kv.eu Portugal pt.380kv.eu Sweden se.380kv.eu Croatia hr.380kv.eu Preview Estonia ee.380kv.eu Preview Hungary hu.380kv.eu Preview Latvia lv.380kv.eu Preview Lithuania lt.380kv.eu Preview Romania ro.380kv.eu Preview Slovakia sk.380kv.eu Preview United Kingdom fiftyhertz.uk Not ours, but worth a look Bosnia and Herzegovina 50hz.ba Not ours, but worth a look Finland 50hertsia.fi Not ours, but worth a look Poland 50herz.pl Not ours, but worth a look Slovenia 50hz.si Not ours, but worth a look Not yet Albania Bulgaria Cyprus Greece Iceland Ireland Kosovo Malta Moldova Montenegro North Macedonia Serbia Switzerland Ukraine Independent: not connected to any grid operator. info@50hertz.nl",
+      "oneLineKo": "유럽 국가별 실시간 전력망 현황 사이트",
+      "summaryKo": "380kv.eu는 유럽 각국의 전력 상황을 실시간으로 보여주는 웹사이트입니다. 네덜란드, 독일, 프랑스 등 다수 국가는 자체 서비스로 제공되며, 일부 국가는 preview 상태이거나 타 운영자의 사이트로 연결됩니다. 아직 지원되지 않는 국가들은 요청을 받아 추가할 수 있도록 안내하고 있습니다.",
+      "tags": [
+        "energy",
+        "electricity-grid",
+        "europe"
+      ]
+    },
+    {
+      "source": "geeknews",
+      "id": "https://news.hada.io/topic?id=39961&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title": "Anthropic이 나쁜 회사인 이유",
+      "url": "https://news.hada.io/topic?id=39961&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "commentsUrl": "https://news.hada.io/topic?id=39961&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-30T05:36:44+09:00",
+      "snippet": "개인정보 보호 및 공급업체 위험 관리 기업 Osano의 CEO Arlo Gilbert가 Claude 구독을 해지하고 다른 기업에도 해지를 권하는 이유 를 정리 고객이 공급자와 계약을 해지할 때의 대책은 마련하지만, 반대로 내일 아침 공급자가 일방적으로 우리 회사의 접근을 차단한다면 어떻게 대응할 수 있을지 질문 Claude가 요청을 거부하면 알아차릴 수 있지만, 자동화된 업무 과정에서 데이터나 논지를 사용자 모르게 삭제한다면 이미 납품한 결과물 중 무엇을 다시 검증해야 할지 알기 어려움 사전 고지 없는 답변 제한과 기기 정보 수집, 데이터 …",
+      "oneLineKo": "Anthropic, 일방적 접근 차단 논란으로 비판",
+      "summaryKo": "Osano의 CEO Arlo Gilbert가 Claude 구독을 해지하며 Anthropic의 문제를 지적했다. 공급자가 사전 고지 없이 접근을 차단하거나 자동화 과정에서 데이터나 결과물을 사용자 모르게 변경할 수 있다는 위험성을 제기했다. 또한 사전 고지 없는 답변 제한과 기기 정보 수집 등 고객 신뢰를 저해하는 관행도 비판 대상에 올랐다.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "ai-ethics"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51105330",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51105330",
+      "publishedAt": "2026-12-29T15:45:09Z",
+      "score": 457,
+      "comments": 115,
+      "snippet": "GitHub - simeronAI/marlin: Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723) · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} simeronAI marlin Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items marlin Public Notifications You must be signed in to change notification settings Fork 9 ( 9 ) Star 236 ( 236 ) You must be signed in to star a repository About Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723) arxiv.org/abs/2612.39723 Topics kv-cache latent-reasoning llm looped-transformers pytorch Resources Readme License Contributing Contributing Security policy Security policy Activity Custom properties Stars 236 stars Watchers 1 watching Forks 9 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 3 Commits 3 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows assets assets eval_results eval_results examples examples experiments experiments marlin marlin tests tests .gitignore .gitignore CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.md README.md SECURITY.md SECURITY.md pyproject.toml pyproject.toml requirement",
+      "oneLineKo": "26억 파라미터 모델 Marlin, 대형 모델 능가 주장",
+      "summaryKo": "Marlin-4B는 2.6GB 크기의 루프형 언어 모델로, 파라미터 없는 순환 KV 메모리 구조를 특징으로 합니다. 초당 115토큰의 속도로 Mistral 24B와 Gemma 12B보다 우수한 성능을 낸다고 주장하는 GitHub 저장소입니다. 관련 논문은 arXiv:2612.39723로 공개되어 있으며, kv-cache와 latent-reasoning, looped-transformers 기법을 활용합니다.",
+      "tags": [
+        "llm",
+        "kv-cache",
+        "looped-transformers"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51104263",
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51104263",
+      "publishedAt": "2026-12-29T14:34:50Z",
+      "score": 373,
+      "comments": 121,
+      "oneLineKo": "레이브 테이프 1700개 인터넷 아카이브 업로드",
+      "summaryKo": "1700개에 달하는 레이브(rave) 관련 테이프가 인터넷 아카이브(Internet Archive)에 업로드되었다는 소식이다. 본문 내용은 제공되지 않아 구체적인 업로드 주체나 시기, 테이프의 상세 내용은 알 수 없다. 제목만으로는 디지털 아카이빙을 통한 레이브 문화 기록 보존과 관련된 소식으로 추정된다.",
+      "tags": [
+        "internet-archive",
+        "digital-archiving"
+      ]
+    },
+    {
+      "source": "hn",
+      "id": "https://news.ycombinator.com/item?id=51109767",
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "commentsUrl": "https://news.ycombinator.com/item?id=51109767",
+      "publishedAt": "2026-12-29T20:50:58Z",
+      "score": 307,
+      "comments": 241,
+      "snippet": "For example one I came across that I found really great is called The Machinery of Life<p>It basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 pages with a bunch of visualizations<p>Any other books like this where it’s information dense but short and not just a textbook?<p>To put it like karpathy, a high “eurekas per second”",
+      "oneLineKo": "짧지만 정보 밀도 높은 책 추천 요청",
+      "summaryKo": "한 Hacker News 사용자가 '초당 유레카 밀도'가 높은, 분량은 적지만 정보가 농축된 책을 추천해달라고 질문했다. 예시로 세포 기작과 단백질 합성을 150페이지로 설명하는 'The Machinery of Life'를 언급했다. 교과서처럼 장황하지 않으면서도 핵심 지식을 압축적으로 전달하는 다른 책들을 찾고 있다.",
+      "tags": [
+        "books",
+        "askhn"
+      ]
+    }
+  ]
+}
